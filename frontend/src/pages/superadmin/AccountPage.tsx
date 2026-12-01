@@ -3,7 +3,7 @@ import { KeyRound } from 'lucide-react';
 import { platformAuth, clearPlatformSession } from '../../platform/api';
 import { usePlatformAuth } from '../../platform/PlatformAuthContext';
 import { getErrorMessage } from '../../api/client';
-import { Banner, Button, Card, Field, Input, KeyValue, PageHeader } from '../../components/ui';
+import { Banner, Button, Card, Field, Input, KeyValue, PageHeader, FormErrorSummary } from '../../components/ui';
 import { tr } from '../../i18n';
 
 const policy = (p: string) => p.length >= 12 && /[a-z]/.test(p) && /[A-Z]/.test(p) && /\d/.test(p) && /[^A-Za-z0-9]/.test(p);
@@ -47,6 +47,7 @@ export const AccountPage: React.FC = () => {
         <Card title={tr('Change password')} subtitle={tr('All your sessions are signed out afterwards.')} className="lg:col-span-2">
           <form onSubmit={submit} className="space-y-4" noValidate>
             {error && <Banner tone="danger">{error}</Banner>}
+            <FormErrorSummary errors={errors} show={touched} labels={{ current: tr('Current password'), next: tr('New password'), confirm: tr('Confirm new password') }} />
             <Field label={tr('Current password')} required error={touched ? errors.current : null}>{(id) => <Input id={id} type="password" autoComplete="current-password" value={current} onChange={(e) => setCurrent(e.target.value)} />}</Field>
             <div className="grid gap-4 sm:grid-cols-2">
               <Field label={tr('New password')} required error={touched ? errors.next : null} hint={tr('12+ characters: upper, lower, number and symbol.')}>{(id) => <Input id={id} type="password" autoComplete="new-password" value={next} onChange={(e) => setNext(e.target.value)} />}</Field>

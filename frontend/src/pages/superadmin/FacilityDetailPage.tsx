@@ -5,7 +5,7 @@ import { platformApi } from '../../platform/api';
 import type { FacilityDetail, FacilityDetailsInput, FacilityStatus } from '../../platform/types';
 import { FACILITY_STATUS, FACILITY_TYPE_LABELS, REGISTRATION_STATUS, SOURCE_LABELS, actionLabel } from '../../platform/labels';
 import { getErrorMessage } from '../../api/client';
-import { Banner, Button, Card, Dialog, EmptyState, Field, KeyValue, PageHeader, ProgressBar, Segmented, Skeleton, StatCard, StatusPill, Textarea } from '../../components/ui';
+import { Banner, Button, Card, Dialog, EmptyState, Field, KeyValue, PageHeader, ProgressBar, Segmented, Skeleton, StatCard, StatusPill, Textarea, FormErrorSummary, MinLengthHint } from '../../components/ui';
 import { METHOD_LABELS, VEHICLE_LABELS, count, dateOnly, dateTime, money, moneyShort } from '../../lib/format';
 import { FacilityDetailsForm, normaliseFacility, validateFacility } from './FacilityDetailsForm';
 import { localized } from '../../i18n';
@@ -284,11 +284,12 @@ export const FacilityDetailPage: React.FC = () => {
       <Dialog open={!!editing} wide title={tr('Edit facility details')} onClose={() => setEditing(null)}
         footer={<><Button variant="secondary" onClick={() => setEditing(null)}>{tr('Cancel')}</Button><Button loading={working} onClick={saveEdit}>{tr('Save changes')}</Button></>}>
         {dialogError && <Banner tone="danger" className="mb-4">{dialogError}</Banner>}
+        <FormErrorSummary errors={editErrors} show={editTouched} labels={{ name: tr('Facility name') }} className="mb-4" />
         {editing && <FacilityDetailsForm value={editing} onChange={setEditing} errors={editErrors} showErrors={editTouched} />}
       </Dialog>
 
       <Dialog open={!!statusAction} title={statusAction ? `${statusAction.label} ${s.name}?` : ''} description={statusAction?.description} onClose={() => setStatusAction(null)}
-        footer={<><Button variant="secondary" onClick={() => setStatusAction(null)}>{tr('Cancel')}</Button>
+        footer={<>{!!reasonRequired && <MinLengthHint value={reason} min={5} />}<Button variant="secondary" onClick={() => setStatusAction(null)}>{tr('Cancel')}</Button>
           <Button variant={statusAction?.variant ?? 'primary'} loading={working} disabled={!!reasonRequired && reason.trim().length < 5} onClick={applyStatus}>{statusAction?.label}</Button></>}>
         {dialogError && <Banner tone="danger" className="mb-4">{dialogError}</Banner>}
         <Field label={tr('Reason')} required={!!reasonRequired} hint={tr('Recorded in the platform audit log and shown on the facility.')}>

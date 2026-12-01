@@ -28,10 +28,10 @@ export const Alert: React.FC<AlertProps> = ({ type, message, onClose, className 
   };
 
   return (
-    <div className={`flex items-center justify-between p-3.5 rounded-lg border text-sm shadow-xs ${styles[type]} ${className}`}>
-      <div className="flex items-center gap-2.5">
+    <div className={`flex items-start justify-between p-3.5 rounded-lg border text-sm shadow-xs ${styles[type]} ${className}`}>
+      <div className="flex items-start gap-2.5">
         {icons[type]}
-        <span className="font-medium">{message}</span>
+        <span className="whitespace-pre-line font-medium">{message}</span>
       </div>
       {onClose && (
         <button

@@ -21,7 +21,7 @@ import { getErrorMessage } from '../../api/client';
 import type { ActiveSessionResponse, AvailablePaymentMethod, ExitResponse, PaymentMethod, PaymentResponse } from '../../types';
 import { Navbar } from '../../components/common/Navbar';
 import { PaymentMethodPicker, referenceError } from '../../components/payment/PaymentMethodPicker';
-import { Banner, Button, Card, Dialog, EmptyState, Field, Input, KeyValue, PageHeader, StatusPill, Textarea } from '../../components/ui';
+import { Banner, Button, Card, Dialog, EmptyState, Field, Input, KeyValue, PageHeader, StatusPill, Textarea, MinLengthHint } from '../../components/ui';
 import { METHOD_LABELS, VEHICLE_LABELS, dateOnly, dateTime, duration, money, timeOnly } from '../../lib/format';
 import { tr, trNode } from '../../i18n';
 
@@ -431,7 +431,7 @@ export const ExitStaffDashboard: React.FC = () => {
         description={tr('The customer will need to pay again with another method.')}
         onClose={() => setRejecting(null)}
         footer={
-          <>
+          <><MinLengthHint value={rejectReason} min={3} />
             <Button variant="secondary" onClick={() => setRejecting(null)}>{tr('Cancel')}</Button>
             <Button variant="danger" loading={working} disabled={rejectReason.trim().length < 3} onClick={() => rejecting && verify(rejecting, false, rejectReason.trim())}>
               {tr('Reject transfer')}
@@ -450,7 +450,7 @@ export const ExitStaffDashboard: React.FC = () => {
         description={session ? tr('{0} will be written off for {1}.', { 0: money(session.outstandingAmount), 1: session.licensePlate }) : undefined}
         onClose={() => setOverrideOpen(false)}
         footer={
-          <>
+          <><MinLengthHint value={overrideReason} min={10} />
             <Button variant="secondary" onClick={() => setOverrideOpen(false)}>{tr('Cancel')}</Button>
             <Button variant="warning" loading={working} disabled={overrideReason.trim().length < 10} onClick={override}>
               {tr('Authorise exit')}

@@ -1,6 +1,7 @@
 import axios, { type AxiosError } from 'axios';
 import type { ApiError } from '../types';
 import { getLanguage, tr } from '../i18n';
+import { problemLines, serverFieldProblems } from '../lib/validation';
 
 export const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
@@ -95,26 +96,14 @@ export function localizeServerMessage(code: string | undefined, message: string)
 export function getErrorMessage(error: unknown): string {
   if (axios.isAxiosError(error) && error.response?.data) {
     const data = error.response.data as ApiError;
-    const validationMessages = Array.isArray(data.details)
-      ? data.details.flatMap((detail: unknown) => {
-          if (
-            typeof detail === 'object' &&
-            detail !== null &&
-            'field' in detail &&
-            'message' in detail &&
-            typeof detail.field === 'string' &&
-            typeof detail.message === 'string'
-          ) {
-            return [`${detail.field}: ${detail.message}`];
-          }
-          return [];
-        })
-      : [];
+    const lines = problemLines(serverFieldProblems(data.details));
+    if (lines.length) {
+      const generic = !data.message || /^(The request is invalid\.|Invalid request\.|Validation failed.*)$/i.test(data.message);
+      const intro = generic ? tr('Please correct the following:') : localizeServerMessage(data.code, data.message);
+      return `${intro}\n${lines.map((line) => `• ${line}`).join('\n')}`;
+    }
     if (data.message) {
-      const message = localizeServerMessage(data.code, data.message);
-      return validationMessages.length
-        ? `${message} ${validationMessages.join(' ')}`
-        : message;
+      return localizeServerMessage(data.code, data.message);
     }
     if (data.code) {
       return `Error (${data.code}): ${data.status}`;
@@ -124,4 +113,15 @@ export function getErrorMessage(error: unknown): string {
     return error.message;
   }
   return tr('An unexpected error occurred. Please try again.');
+}
+
+/** Server validation problems keyed by field name (last path segment), for showing next to inputs. */
+export function getFieldErrors(error: unknown): Record<string, string> {
+  if (!axios.isAxiosError(error) || !error.response?.data) return {};
+  const result: Record<string, string> = {};
+  for (const p of serverFieldProblems((error.response.data as ApiError).details)) {
+    const key = p.field.split('.').pop()?.replace(/\[\d+\]$/, '') ?? p.field;
+    if (key && !result[key]) result[key] = p.label ? `${p.label} ${p.problem}` : p.problem;
+  }
+  return result;
 }

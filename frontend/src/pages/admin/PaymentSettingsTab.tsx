@@ -3,7 +3,7 @@ import { Eye, EyeOff, Hourglass, Lock, ShieldCheck } from 'lucide-react';
 import { paymentApi } from '../../api/paymentApi';
 import { getErrorMessage } from '../../api/client';
 import type { PaymentMethod, PaymentResponse, PaymentSetting, PaymentSettingRequest } from '../../types';
-import { Banner, Button, Card, Dialog, Field, Input, Skeleton, StatusPill, Textarea, Toggle } from '../../components/ui';
+import { Banner, Button, Card, Dialog, Field, Input, Skeleton, StatusPill, Textarea, Toggle, FormErrorSummary, MinLengthHint } from '../../components/ui';
 import { METHOD_ICONS } from '../../components/payment/PaymentMethodPicker';
 import { METHOD_LABELS, dateTime, money } from '../../lib/format';
 import { localized } from '../../i18n';
@@ -59,11 +59,11 @@ function validate(method: PaymentMethod, form: FormState, setting: PaymentSettin
   if (needsAll && !form.accountHolderName.trim()) errors.accountHolderName = tr('Required to enable bank transfer');
   if (needsAll && !form.bankName.trim()) errors.bankName = tr('Required to enable bank transfer');
   const ifsc = form.ifscCode.trim().toUpperCase();
-  if (ifsc && !IFSC.test(ifsc)) errors.ifscCode = '11 characters: 4 letters, 0, then 6 letters/digits';
+  if (ifsc && !IFSC.test(ifsc)) errors.ifscCode = tr('11 characters: 4 letters, 0, then 6 letters/digits');
   if (needsAll && !ifsc) errors.ifscCode = tr('Required to enable bank transfer');
   if (form.changeAccount) {
     const account = form.accountNumber.replace(/\s/g, '');
-    if (account && !ACCOUNT.test(account)) errors.accountNumber = '9 to 18 digits';
+    if (account && !ACCOUNT.test(account)) errors.accountNumber = tr('9 to 18 digits');
     if (needsAll && !account && !setting.accountNumber) errors.accountNumber = tr('Required to enable bank transfer');
     if (account && account !== form.confirmAccountNumber.replace(/\s/g, '')) errors.confirmAccountNumber = tr('Account numbers do not match');
   }
@@ -127,6 +127,7 @@ const MethodCard: React.FC<{ setting: PaymentSetting; onSaved: (setting: Payment
     >
       <div className="space-y-4">
         {error && <Banner tone="danger" onClose={() => setError(null)}>{error}</Banner>}
+        <FormErrorSummary errors={errors} show={touched} />
         <Toggle checked={form.enabled} onChange={(enabled) => set({ enabled })} label={tr('Accept this method')} description={tr('Disabled methods are hidden from the entry and exit consoles.')} />
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -324,7 +325,7 @@ export const PaymentSettingsTab: React.FC = () => {
         title={tr('Reject bank transfer')}
         onClose={() => setRejecting(null)}
         footer={
-          <>
+          <><MinLengthHint value={reason} min={3} />
             <Button variant="secondary" onClick={() => setRejecting(null)}>{tr('Cancel')}</Button>
             <Button variant="danger" loading={working} disabled={reason.trim().length < 3} onClick={() => rejecting && verify(rejecting, false, reason.trim())}>{tr('Reject')}</Button>
           </>

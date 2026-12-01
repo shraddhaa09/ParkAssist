@@ -33,6 +33,13 @@ export const SuperAdminLoginPage: React.FC = () => {
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
     setError(null);
+    const missing = mfaToken
+      ? (code.trim() ? [] : [tr('Authentication code is required')])
+      : [!username.trim() && tr('Username is required'), !password && tr('Password is required'), captcha && !captchaAnswer.trim() && tr('Answer the security question')].filter((m): m is string => !!m);
+    if (missing.length) {
+      setError(`${tr('Please correct the following:')}\n${missing.map((m) => `• ${m}`).join('\n')}`);
+      return;
+    }
     setLoading(true);
     try {
       const response = mfaToken
@@ -111,7 +118,7 @@ export const SuperAdminLoginPage: React.FC = () => {
               )}
             </Field>
           )}
-          <Button type="submit" block size="lg" loading={loading} disabled={mfaToken ? code.length !== 6 : !username || !password}>
+          <Button type="submit" block size="lg" loading={loading} >
             {mfaToken ? tr('Verify') : tr('Sign in')}
           </Button>
           <p className="text-center text-xs text-slate-500">

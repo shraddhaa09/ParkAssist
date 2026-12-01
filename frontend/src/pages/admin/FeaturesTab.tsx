@@ -27,7 +27,7 @@ import type {
   ParkingFeature,
   ParkingFeatureRequest,
 } from '../../types';
-import { Banner, Button, Card, Dialog, EmptyState, Field, Input, Select, Skeleton, StatusPill, Textarea, Toggle } from '../../components/ui';
+import { Banner, Button, Card, Dialog, EmptyState, Field, Input, Select, Skeleton, StatusPill, Textarea, Toggle, FormErrorSummary } from '../../components/ui';
 import { dateTime } from '../../lib/format';
 import { localized } from '../../i18n';
 import { tr, trNode } from '../../i18n';
@@ -194,7 +194,7 @@ function validate(draft: Draft): Record<string, string> {
   const seen = new Set<string>();
   draft.locations.forEach((location, index) => {
     const id = location.identifier?.trim() ?? '';
-    if (spec.identifierRequired && !id) errors[`${index}.identifier`] = `${spec.identifierLabel} is required`;
+    if (spec.identifierRequired && !id) errors[`${index}.identifier`] = tr('{0} is required', { 0: spec.identifierLabel });
     if (id) {
       if (seen.has(id.toUpperCase())) errors[`${index}.identifier`] = tr('Used twice');
       seen.add(id.toUpperCase());
@@ -203,7 +203,7 @@ function validate(draft: Draft): Record<string, string> {
     if (!placed) errors[`${index}.place`] = tr('Give an area, floor, zone, slot or description');
     spec.locationAttributes.forEach((attr) => {
       const value = location.attributes[attr.key];
-      if ('required' in attr && attr.required && (value === undefined || value === '')) errors[`${index}.${attr.key}`] = `${attr.label} is required`;
+      if ('required' in attr && attr.required && (value === undefined || value === '')) errors[`${index}.${attr.key}`] = tr('{0} is required', { 0: attr.label });
       if (attr.kind === 'number' && value !== undefined && value !== '') {
         const n = Number(value);
         if (!Number.isFinite(n) || (attr.min != null && n < attr.min) || (attr.max != null && n > attr.max)) {
@@ -420,6 +420,10 @@ export const FeaturesTab: React.FC = () => {
       >
         {draft && (
           <div className="space-y-5">
+            <FormErrorSummary
+              show={touched}
+              errors={Object.entries(errors).map(([key, message]) => (/^\d+\./.test(key) ? `${tr('Location {0}', { 0: Number(key.split('.')[0]) + 1 })}: ${message}` : message))}
+            />
             <div className="grid gap-4 sm:grid-cols-2">
               <Field label={tr('Name')} required error={show('featureName')}>
                 {(id) => <Input id={id} value={draft.featureName} maxLength={80} onChange={(e) => setDraft({ ...draft, featureName: e.target.value })} placeholder={tr('e.g. EV Charging')} invalid={!!show('featureName')} />}

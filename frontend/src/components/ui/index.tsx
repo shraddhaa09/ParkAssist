@@ -1,5 +1,6 @@
 import React, { useEffect, useId, useState } from 'react';
 import { tr } from '../../i18n';
+import { fieldLabel } from '../../lib/validation';
 import { AlertTriangle, CheckCircle2, Eye, EyeOff, Info, Loader2, X, XCircle } from 'lucide-react';
 import { twMerge } from 'tailwind-merge';
 
@@ -301,7 +302,7 @@ export const Banner: React.FC<{
     <span className="mt-0.5 shrink-0">{BANNER[tone].icon}</span>
     <div className="min-w-0 flex-1">
       {title && <p className="font-semibold">{title}</p>}
-      {children && <div className={cx(title && 'mt-0.5', 'leading-relaxed')}>{children}</div>}
+      {children && <div className={cx(title && 'mt-0.5', 'whitespace-pre-line leading-relaxed')}>{children}</div>}
     </div>
     {action}
     {onClose && (
@@ -462,3 +463,43 @@ export const Dialog: React.FC<{
 };
 
 export { cx };
+
+/**
+ * Lists every problem in a form after a submit attempt, so users see at once what is missing.
+ * Pass the same error map the fields use; empty entries are ignored.
+ */
+export const FormErrorSummary: React.FC<{
+  errors: Record<string, string | null | undefined> | (string | null | undefined)[];
+  show?: boolean;
+  /** Field names for the summary, when the message alone does not say which field it is about. */
+  labels?: Record<string, string>;
+  className?: string;
+}> = ({ errors, show = true, labels, className }) => {
+  const entries: [string, string][] = Array.isArray(errors)
+    ? errors.filter((m): m is string => !!m).map((m) => ['', m])
+    : Object.entries(errors).filter((e): e is [string, string] => !!e[1]);
+  const messages = Array.from(new Set(entries.map(([key, message]) => {
+    const label = key ? labels?.[key] ?? fieldLabel(key) : '';
+    return label && !message.toLowerCase().includes(label.toLowerCase()) ? `${label}: ${message}` : message;
+  })));
+  if (!show || messages.length === 0) return null;
+  return (
+    <Banner tone="danger" title={tr('Please correct the following:')} className={className}>
+      <ul className="mt-1 list-disc space-y-0.5 pl-5">
+        {messages.map((m) => <li key={m}>{m}</li>)}
+      </ul>
+    </Banner>
+  );
+};
+
+/** Explains why a confirm button is still disabled: how many more characters a reason needs. */
+export const MinLengthHint: React.FC<{ value: string; min: number; className?: string }> = ({ value, min, className }) => {
+  const missing = min - value.trim().length;
+  return (
+    <span className={cx('mr-auto self-center text-xs font-medium', missing > 0 ? 'text-amber-700' : 'text-emerald-700', className)} aria-live="polite">
+      {missing > 0
+        ? (missing === 1 ? tr('1 more character needed') : tr('{0} more characters needed', { 0: missing }))
+        : tr('Looks good')}
+    </span>
+  );
+};

@@ -5,7 +5,7 @@ import { platformApi } from '../../platform/api';
 import type { PageResponse, Registration, RegistrationStatus } from '../../platform/types';
 import { FACILITY_TYPE_LABELS, REGISTRATION_STATUS, SOURCE_LABELS } from '../../platform/labels';
 import { getErrorMessage } from '../../api/client';
-import { Banner, Button, Card, Dialog, EmptyState, Field, KeyValue, PageHeader, Segmented, Skeleton, StatusPill, Textarea } from '../../components/ui';
+import { Banner, Button, Card, Dialog, EmptyState, Field, KeyValue, PageHeader, Segmented, Skeleton, StatusPill, Textarea, MinLengthHint } from '../../components/ui';
 import { dateTime } from '../../lib/format';
 import { tr, trNode } from '../../i18n';
 
@@ -113,7 +113,7 @@ export const RegistrationsPage: React.FC = () => {
 
       <Dialog open={!!selected} wide title={selected?.facilityName ?? ''} description={selected ? tr('Submitted {0} · {1}', { 0: dateTime(selected.submittedAt), 1: SOURCE_LABELS[selected.source] }) : undefined} onClose={close}
         footer={selected?.status === 'PENDING' ? (decision ? (
-          <>
+          <>{decision === 'reject' && <MinLengthHint value={note} min={5} />}
             <Button variant="secondary" onClick={() => { setDecision(null); setDialogError(null); }}>{tr('Back')}</Button>
             <Button variant={decision === 'approve' ? 'success' : 'danger'} loading={working} disabled={decision === 'reject' && note.trim().length < 5} onClick={decide}>
               {decision === 'approve' ? tr('Approve and create') : tr('Reject registration')}

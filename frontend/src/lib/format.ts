@@ -1,5 +1,5 @@
 import type { PaymentMethod, VehicleCategory } from '../types';
-import { dateLocale, localized } from '../i18n';
+import { dateLocale, localized, tr } from '../i18n';
 
 const inr = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const inrShort = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 });
@@ -51,11 +51,11 @@ export const hourLabel = (hour: number) => {
 /** Mirrors the backend rule: 4–12 letters/digits after removing spaces and hyphens, at least one of each. */
 export function plateError(raw: string): string | null {
   const value = raw.trim().toUpperCase();
-  if (!value) return 'Registration number is required';
-  if (!/^[A-Z0-9][A-Z0-9 -]*[A-Z0-9]$/.test(value)) return 'Use letters, digits, spaces or hyphens only';
+  if (!value) return tr('Registration number is required');
+  if (!/^[A-Z0-9][A-Z0-9 -]*[A-Z0-9]$/.test(value)) return tr('Use letters, digits, spaces or hyphens only');
   const key = value.replace(/[^A-Z0-9]/g, '');
-  if (key.length < 4 || key.length > 12) return 'Must contain 4–12 letters and digits';
-  if (!/[A-Z]/.test(key) || !/[0-9]/.test(key)) return 'Must contain both letters and digits';
+  if (key.length < 4 || key.length > 12) return tr('Must contain 4–12 letters and digits');
+  if (!/[A-Z]/.test(key) || !/[0-9]/.test(key)) return tr('Must contain both letters and digits');
   return null;
 }
 

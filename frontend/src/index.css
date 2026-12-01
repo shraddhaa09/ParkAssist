@@ -24,6 +24,11 @@
 }
 
 @layer components {
+  /* Fields the browser rejected on submit (set by lib/formValidation). */
+  input[aria-invalid='true'], select[aria-invalid='true'], textarea[aria-invalid='true'] {
+    @apply border-rose-400 bg-rose-50/40 ring-2 ring-rose-200;
+  }
+
   /* Shared table look used across admin and platform pages. */
   .data-table thead {
     @apply bg-gradient-to-r from-brand-50 via-indigo-50/70 to-sky-50/60 text-left text-[11px] font-semibold uppercase tracking-wide text-indigo-900/70;

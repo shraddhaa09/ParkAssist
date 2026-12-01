@@ -4,14 +4,14 @@ import { ArrowLeft, Building2 } from 'lucide-react';
 import { platformApi } from '../../platform/api';
 import type { FacilityAdmin, FacilityDetailsInput, NewAdminAccount } from '../../platform/types';
 import { getErrorMessage } from '../../api/client';
-import { Banner, Button, Card, Field, Input, PageHeader, Segmented } from '../../components/ui';
+import { Banner, Button, Card, Field, Input, PageHeader, Segmented, FormErrorSummary } from '../../components/ui';
 import { FacilityDetailsForm, emptyFacility, normaliseFacility, validateFacility } from './FacilityDetailsForm';
 import { tr } from '../../i18n';
 
 export const validateAccount = (a: NewAdminAccount, confirm: string): Record<string, string> => {
   const e: Record<string, string> = {};
   if (!a.name.trim()) e.adminName = tr('Full name is required');
-  if (!/^[A-Za-z0-9._-]{3,100}$/.test(a.username)) e.username = '3-100 letters, digits, dots, hyphens or underscores';
+  if (!/^[A-Za-z0-9._-]{3,100}$/.test(a.username)) e.username = tr('Username must be 3–100 letters, digits, dots, hyphens or underscores');
   if (a.password.length < 8 || !/[A-Za-z]/.test(a.password) || !/\d/.test(a.password)) e.password = tr('At least 8 characters with letters and digits');
   if (confirm !== a.password) e.confirm = tr('Passwords do not match');
   return e;
@@ -105,6 +105,7 @@ export const RegisterFacilityPage: React.FC = () => {
           )}
         </div>
       </Card>
+      <FormErrorSummary errors={errors} show={touched} labels={{ name: tr('Facility name'), confirm: tr('Confirm password'), existing: tr('Facility administrator') }} />
       <div className="flex justify-end gap-2">
         <Button variant="secondary" onClick={() => navigate('/super-admin/facilities')}>{tr('Cancel')}</Button>
         <Button type="submit" loading={saving}>{tr('Register facility')}</Button>

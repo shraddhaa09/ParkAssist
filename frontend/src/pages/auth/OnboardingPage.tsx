@@ -5,7 +5,7 @@ import { useLanguage } from '../../context/LanguageContext';
 import { authApi } from '../../api/authApi';
 import { getErrorMessage } from '../../api/client';
 import type { FacilityDetailsInput } from '../../platform/types';
-import { Banner, Button, Card, Field, Input } from '../../components/ui';
+import { Banner, Button, Card, Field, Input, FormErrorSummary } from '../../components/ui';
 import { FacilityDetailsForm, emptyFacility, normaliseFacility, validateFacility } from '../superadmin/FacilityDetailsForm';
 import { tr, trNode } from '../../i18n';
 
@@ -31,8 +31,8 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({ onNavigateToLogi
   }, []);
 
   const errors: Record<string, string> = { ...validateFacility(facility) };
-  if (!account.adminName.trim()) errors.adminName = tr('Your name is required');
-  if (!/^[A-Za-z0-9._-]{3,100}$/.test(account.username)) errors.username = '3–100 letters, digits, dots, hyphens or underscores';
+  if (!account.adminName.trim()) errors.adminName = tr('Full name is required');
+  if (!/^[A-Za-z0-9._-]{3,100}$/.test(account.username)) errors.username = tr('Username must be 3–100 letters, digits, dots, hyphens or underscores');
   if (account.password.length < 8 || !/[A-Za-z]/.test(account.password) || !/\d/.test(account.password)) errors.password = tr('At least 8 characters with letters and digits');
   if (account.confirmPassword !== account.password) errors.confirmPassword = tr('Passwords do not match');
   if (initialSetup === false && !invitationCode.trim()) errors.invitationCode = tr('An invitation code is required');
@@ -111,7 +111,7 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({ onNavigateToLogi
                 <Field label={tr('Confirm password')} required error={show('confirmPassword')}>{(id) => <Input id={id} type="password" autoComplete="new-password" value={account.confirmPassword} onChange={(e) => setAccount({ ...account, confirmPassword: e.target.value })} />}</Field>
               </div>
             </Card>
-            {touched && Object.keys(errors).length > 0 && <Banner tone="warning">{tr('Please correct the highlighted fields.')}</Banner>}
+            <FormErrorSummary errors={errors} show={touched} labels={{ name: tr('Facility name') }} />
             <div className="flex flex-col-reverse gap-3 sm:flex-row sm:justify-between">
               <Button variant="secondary" icon={<ArrowLeft className="h-4 w-4" />} onClick={onNavigateToLogin}>{tr('Back to sign in')}</Button>
               <Button type="submit" loading={loading}>{initialSetup ? tr('Create facility') : tr('Submit registration')}</Button>

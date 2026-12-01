@@ -5,7 +5,7 @@ import { platformApi } from '../../platform/api';
 import type { FacilityAdmin, FacilityAdminDetail, FacilitySummary, NewAdminAccount, PageResponse } from '../../platform/types';
 import { FACILITY_STATUS, actionLabel } from '../../platform/labels';
 import { getErrorMessage } from '../../api/client';
-import { Banner, Button, Card, Dialog, EmptyState, Field, Input, PageHeader, Select, Skeleton, StatusPill, Textarea } from '../../components/ui';
+import { Banner, Button, Card, Dialog, EmptyState, Field, Input, PageHeader, Select, Skeleton, StatusPill, Textarea, FormErrorSummary } from '../../components/ui';
 import { dateTime } from '../../lib/format';
 import { validateAccount } from './RegisterFacilityPage';
 import { tr, trNode } from '../../i18n';
@@ -176,6 +176,7 @@ export const AdminsPage: React.FC = () => {
         footer={<><Button variant="secondary" onClick={() => setCreating(false)}>{tr('Cancel')}</Button><Button loading={working} onClick={create}>{tr('Create account')}</Button></>}>
         <div className="space-y-4">
           {dialogError && <Banner tone="danger">{dialogError}</Banner>}
+          <FormErrorSummary errors={createErrors} show={touched} labels={{ confirm: tr('Confirm password'), facilities: tr('Facilities') }} />
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label={tr('Full name')} required error={touched ? createErrors.adminName : null}>{(id) => <Input id={id} maxLength={150} value={account.name} onChange={(e) => setAccount({ ...account, name: e.target.value })} />}</Field>
             <Field label={tr('Username')} required error={touched ? createErrors.username : null}>{(id) => <Input id={id} maxLength={100} autoComplete="off" value={account.username} onChange={(e) => setAccount({ ...account, username: e.target.value })} />}</Field>

@@ -17,8 +17,8 @@ export function validateFacility(f: FacilityDetailsInput): Record<string, string
   else if (f.name.length > 150) e.name = tr('At most 150 characters');
   if (f.address.trim().length < 3) e.address = tr('Enter the street address');
   if (f.holdTimeoutSeconds != null && (f.holdTimeoutSeconds < 30 || f.holdTimeoutSeconds > 600)) e.holdTimeoutSeconds = tr('Between 30 and 600 seconds');
-  if (f.postalCode && !/^[A-Za-z0-9 -]{3,12}$/.test(f.postalCode)) e.postalCode = '3-12 letters or digits';
-  if (f.contactPhone && !/^[+0-9 ()-]{7,20}$/.test(f.contactPhone)) e.contactPhone = '7-20 digits';
+  if (f.postalCode && !/^[A-Za-z0-9 -]{3,12}$/.test(f.postalCode)) e.postalCode = tr('3–12 letters or digits');
+  if (f.contactPhone && !/^[+0-9 ()-]{7,20}$/.test(f.contactPhone)) e.contactPhone = tr('7–20 digits');
   if (f.contactEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.contactEmail)) e.contactEmail = tr('Enter a valid email address');
   if (f.totalCapacity != null && (f.totalCapacity < 1 || f.totalCapacity > 100000)) e.totalCapacity = tr('Between 1 and 100,000');
   if (f.floors != null && (f.floors < 1 || f.floors > 200)) e.floors = tr('Between 1 and 200');
