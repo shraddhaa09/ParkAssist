@@ -12,6 +12,7 @@ import {
   User,
   ArrowRight,
 } from 'lucide-react';
+import { tr, trNode } from '../../i18n';
 
 export const AuditLogsTab: React.FC = () => {
   const { t } = useLanguage();
@@ -56,7 +57,7 @@ export const AuditLogsTab: React.FC = () => {
             {t('auditLogsTitle')}
           </h3>
           <p className="text-xs text-slate-500 mt-0.5">
-            Immutable server-generated trail of staff overrides, assignments, and administrative actions
+            {tr('Immutable server-generated trail of staff overrides, assignments, and administrative actions')}
           </p>
         </div>
 
@@ -75,8 +76,8 @@ export const AuditLogsTab: React.FC = () => {
       <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
         <div className="p-4 sm:p-5 border-b border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h4 className="text-sm font-bold text-slate-900">Audit Events ({filteredLogs.length})</h4>
-            <p className="text-xs text-slate-500">Chronological activity record</p>
+            <h4 className="text-sm font-bold text-slate-900">{trNode('Audit Events ({0})', { 0: filteredLogs.length })}</h4>
+            <p className="text-xs text-slate-500">{tr('Chronological activity record')}</p>
           </div>
 
           <div className="relative rounded-xl shadow-xs w-full sm:w-64">
@@ -87,7 +88,7 @@ export const AuditLogsTab: React.FC = () => {
               type="text"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              placeholder="Search action or operator..."
+              placeholder={tr('Search action or operator...')}
               className="block w-full pl-9 pr-3 py-1.5 border border-slate-300 rounded-xl text-xs focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
             />
           </div>
@@ -95,20 +96,20 @@ export const AuditLogsTab: React.FC = () => {
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs text-slate-600">
-            <thead className="bg-slate-100 text-slate-700 uppercase font-bold tracking-wider border-b border-slate-200">
+            <thead className="bg-gradient-to-r from-brand-50 via-indigo-50/70 to-sky-50/60 text-indigo-900/80 uppercase font-bold tracking-wider border-b border-indigo-100">
               <tr>
                 <th className="px-4 py-3">{t('timestamp')}</th>
                 <th className="px-4 py-3">{t('actor')}</th>
                 <th className="px-4 py-3">{t('action')}</th>
                 <th className="px-4 py-3">{t('notes')}</th>
-                <th className="px-4 py-3 text-right">Location Transition</th>
+                <th className="px-4 py-3 text-right">{tr('Location Transition')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
               {filteredLogs.length === 0 ? (
                 <tr>
                   <td colSpan={5} className="text-center py-8 text-slate-400">
-                    No audit records recorded yet.
+                    {tr('No audit records recorded yet.')}
                   </td>
                 </tr>
               ) : (
@@ -151,13 +152,13 @@ export const AuditLogsTab: React.FC = () => {
                       <td className="px-4 py-3 text-right font-mono text-[11px]">
                         {log.originalSlotId || log.selectedSlotId ? (
                           <div className="flex items-center justify-end gap-1 font-semibold text-slate-700">
-                            <span className="text-slate-400">Rec:</span>
-                            <span className="truncate max-w-[80px]" title={log.originalSlotId || 'None'}>
-                              {log.originalSlotId ? log.originalSlotId.slice(0, 8) : 'Auto'}
+                            <span className="text-slate-400">{tr('Rec:')}</span>
+                            <span className="truncate max-w-[80px]" title={log.originalSlotId || tr('None')}>
+                              {log.originalSlotId ? log.originalSlotId.slice(0, 8) : tr('Auto')}
                             </span>
                             <ArrowRight className="w-3 h-3 text-amber-600" />
-                            <span className="text-slate-400">Chose:</span>
-                            <span className="truncate max-w-[80px]" title={log.selectedSlotId || 'None'}>
+                            <span className="text-slate-400">{tr('Chose:')}</span>
+                            <span className="truncate max-w-[80px]" title={log.selectedSlotId || tr('None')}>
                               {log.selectedSlotId ? log.selectedSlotId.slice(0, 8) : '-'}
                             </span>
                           </div>

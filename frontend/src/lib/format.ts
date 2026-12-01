@@ -1,4 +1,5 @@
 import type { PaymentMethod, VehicleCategory } from '../types';
+import { dateLocale, localized } from '../i18n';
 
 const inr = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const inrShort = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 });
@@ -21,25 +22,25 @@ export function duration(minutes: number | null | undefined): string {
 }
 
 export const dateTime = (iso: string | null | undefined) =>
-  iso ? new Date(iso).toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—';
+  iso ? new Date(iso).toLocaleString(dateLocale(), { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', numberingSystem: 'latn' }) : '—';
 export const dateOnly = (iso: string | null | undefined) =>
-  iso ? new Date(iso).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }) : '—';
+  iso ? new Date(iso).toLocaleDateString(dateLocale(), { day: '2-digit', month: 'short', year: 'numeric', numberingSystem: 'latn' }) : '—';
 export const timeOnly = (iso: string | null | undefined) =>
-  iso ? new Date(iso).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' }) : '—';
+  iso ? new Date(iso).toLocaleTimeString(dateLocale(), { hour: '2-digit', minute: '2-digit', numberingSystem: 'latn' }) : '—';
 
-export const VEHICLE_LABELS: Record<VehicleCategory, string> = {
+export const VEHICLE_LABELS: Record<VehicleCategory, string> = localized({
   TWO_WHEELER: '2-wheeler',
   FOUR_WHEELER: '4-wheeler',
   COMMERCIAL: 'Commercial',
-};
+});
 
-export const METHOD_LABELS: Record<PaymentMethod, string> = {
+export const METHOD_LABELS: Record<PaymentMethod, string> = localized({
   CASH: 'Cash',
   UPI: 'UPI',
   CARD: 'Card',
   OTHER: 'Other',
   BANK_TRANSFER: 'Bank transfer',
-};
+});
 
 export const hourLabel = (hour: number) => {
   const suffix = hour < 12 ? 'am' : 'pm';

@@ -2,6 +2,7 @@ import React from 'react';
 import type { ParkingSlot } from '../../types';
 import { Zap, Check, Lock, Clock, Sparkles } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
+import { tr } from '../../i18n';
 
 interface SlotItemProps {
   slot: ParkingSlot;
@@ -93,7 +94,7 @@ export const SlotItem: React.FC<SlotItemProps> = ({
       className={`relative flex flex-col justify-between p-3 rounded-xl border transition-all duration-150 min-h-[90px] select-none ${display.bg} ${
         !isClickable && !disabled ? 'cursor-default' : ''
       }`}
-      title={`Slot ${slot.slotNumber} - ${slot.status}${slot.supportsEv ? ' (EV Supported)' : ''}`}
+      title={tr('Slot {0} - {1}{2}', { 0: slot.slotNumber, 1: slot.status, 2: slot.supportsEv ? ' (EV Supported)' : '' })}
     >
       {/* Top Header: Slot Number + EV / Features */}
       <div className="flex items-start justify-between gap-1">
@@ -104,7 +105,7 @@ export const SlotItem: React.FC<SlotItemProps> = ({
           {slot.supportsEv && (
             <span
               className="p-0.5 rounded-full bg-emerald-100 text-emerald-700 border border-emerald-300"
-              title="EV Charging Available"
+              title={tr('EV Charging Available')}
             >
               <Zap className="w-3 h-3 fill-emerald-500 text-emerald-600" />
             </span>

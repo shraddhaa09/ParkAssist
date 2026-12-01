@@ -3,6 +3,7 @@ import type { UserRole, Facility, LoginResponse, MyFacility } from '../types';
 import { authApi } from '../api/authApi';
 import { facilityApi } from '../api/facilityApi';
 import { SESSION_KEYS, clearSession, storeTokens } from '../api/client';
+import { tr } from '../i18n';
 
 export interface UserSession {
   userId: string;
@@ -110,7 +111,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   }, [clearNotice, loadContext]);
 
   const establish = useCallback(async (response: LoginResponse, username: string) => {
-    if (!response.token || !response.user) throw new Error('Sign-in did not complete.');
+    if (!response.token || !response.user) throw new Error(tr('Sign-in did not complete.'));
     storeTokens(response.token, response.refreshToken);
     clearNotice();
     setToken(response.token);
@@ -126,7 +127,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const switchFacility = useCallback(async (facilityId: string) => {
     const response = await authApi.switchFacility(facilityId);
-    if (!response.token || !response.user) throw new Error('Could not switch facility.');
+    if (!response.token || !response.user) throw new Error(tr('Could not switch facility.'));
     storeTokens(response.token, response.refreshToken);
     setToken(response.token);
     setUser((current) => {
@@ -167,7 +168,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 export const useAuth = (): AuthContextType => {
   const context = useContext(AuthContext);
   if (!context) {
-    throw new Error('useAuth must be used within an AuthProvider');
+    throw new Error(tr('useAuth must be used within an AuthProvider'));
   }
   return context;
 };

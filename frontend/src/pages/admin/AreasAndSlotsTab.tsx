@@ -28,6 +28,7 @@ import {
   Filter,
   Info,
 } from 'lucide-react';
+import { tr, trNode } from '../../i18n';
 
 export const AreasAndSlotsTab: React.FC = () => {
   const { t } = useLanguage();
@@ -165,7 +166,7 @@ export const AreasAndSlotsTab: React.FC = () => {
         featureIds: newArea.featureIds,
       });
       setIsAreaModalOpen(false);
-      setSuccess(`Parking area "${newArea.name}" created successfully!`);
+      setSuccess(tr('Parking area "{0}" created successfully!', { 0: newArea.name }));
       setNewArea({
         name: '',
         areaType: 'SLOT_BASED',
@@ -210,7 +211,7 @@ export const AreasAndSlotsTab: React.FC = () => {
         featureIds: editAreaData.featureIds,
       });
       setIsEditAreaModalOpen(false);
-      setSuccess(`Parking area "${editAreaData.name}" updated successfully!`);
+      setSuccess(tr('Parking area "{0}" updated successfully!', { 0: editAreaData.name }));
       await fetchData();
     } catch (err) {
       setError(getErrorMessage(err));
@@ -224,10 +225,10 @@ export const AreasAndSlotsTab: React.FC = () => {
     try {
       if (area.status === 'BLOCKED') {
         await parkingApi.activateArea(area.id);
-        setSuccess(`Area "${area.name}" activated successfully.`);
+        setSuccess(tr('Area "{0}" activated successfully.', { 0: area.name }));
       } else {
         await parkingApi.deactivateArea(area.id);
-        setSuccess(`Area "${area.name}" deactivated (set to BLOCKED).`);
+        setSuccess(tr('Area "{0}" deactivated (set to BLOCKED).', { 0: area.name }));
       }
       await fetchData();
     } catch (err) {
@@ -237,7 +238,7 @@ export const AreasAndSlotsTab: React.FC = () => {
 
   // 5. Delete Area
   const handleDeleteArea = async (area: ParkingArea) => {
-    if (!window.confirm(`Are you sure you want to delete parking area "${area.name}"? This action cannot be undone.`)) {
+    if (!window.confirm(tr('Are you sure you want to delete parking area "{0}"? This action cannot be undone.', { 0: area.name }))) {
       return;
     }
     setError(null);
@@ -245,7 +246,7 @@ export const AreasAndSlotsTab: React.FC = () => {
 
     try {
       await parkingApi.deleteArea(area.id);
-      setSuccess(`Parking area "${area.name}" deleted successfully.`);
+      setSuccess(tr('Parking area "{0}" deleted successfully.', { 0: area.name }));
       await fetchData();
     } catch (err) {
       setError(getErrorMessage(err));
@@ -267,7 +268,7 @@ export const AreasAndSlotsTab: React.FC = () => {
         featureIds: newSlot.featureIds,
       });
       setIsSlotModalOpen(false);
-      setSuccess(`Slot "${newSlot.slotNumber}" created successfully!`);
+      setSuccess(tr('Slot "{0}" created successfully!', { 0: newSlot.slotNumber }));
       setNewSlot((prev) => ({ ...prev, slotNumber: '' }));
       await fetchData();
     } catch (err) {
@@ -292,7 +293,7 @@ export const AreasAndSlotsTab: React.FC = () => {
         featureIds: batchSlot.featureIds,
       });
       setIsBatchSlotModalOpen(false);
-      setSuccess(`Successfully generated ${res.createdCount} slots automatically!`);
+      setSuccess(tr('Successfully generated {0} slots automatically!', { 0: res.createdCount }));
       await fetchData();
     } catch (err) {
       setError(getErrorMessage(err));
@@ -302,7 +303,7 @@ export const AreasAndSlotsTab: React.FC = () => {
   // 8. Open Block Slot Modal
   const handleOpenBlockModal = (slot: ParkingSlot) => {
     setBlockingSlot(slot);
-    setBlockReason('Under maintenance');
+    setBlockReason(tr('Under maintenance'));
     setIsBlockModalOpen(true);
   };
 
@@ -316,7 +317,7 @@ export const AreasAndSlotsTab: React.FC = () => {
     try {
       await parkingApi.updateSlotStatus(blockingSlot.id, 'BLOCKED', blockReason.trim());
       setIsBlockModalOpen(false);
-      setSuccess(`Slot ${blockingSlot.slotNumber} blocked: "${blockReason}"`);
+      setSuccess(tr('Slot {0} blocked: "{1}"', { 0: blockingSlot.slotNumber, 1: blockReason }));
       await fetchData();
     } catch (err) {
       setError(getErrorMessage(err));
@@ -330,7 +331,7 @@ export const AreasAndSlotsTab: React.FC = () => {
 
     try {
       await parkingApi.updateSlotStatus(slot.id, 'AVAILABLE');
-      setSuccess(`Slot ${slot.slotNumber} reopened and is now AVAILABLE.`);
+      setSuccess(tr('Slot {0} reopened and is now AVAILABLE.', { 0: slot.slotNumber }));
       await fetchData();
     } catch (err) {
       setError(getErrorMessage(err));
@@ -372,7 +373,7 @@ export const AreasAndSlotsTab: React.FC = () => {
             {t('parkingAreas')} & {t('slotsAndCapacity')}
           </h3>
           <p className="text-xs text-slate-500 mt-0.5">
-            Manage smart parking zones, automated slot generation, capacity thresholds and slot lifecycle
+            {tr('Manage smart parking zones, automated slot generation, capacity thresholds and slot lifecycle')}
           </p>
         </div>
 
@@ -382,7 +383,7 @@ export const AreasAndSlotsTab: React.FC = () => {
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 text-white text-xs font-bold shadow-md hover:bg-brand-700 transition-all cursor-pointer"
           >
             <Plus className="w-4 h-4" />
-            Add Parking Area
+            {tr('Add Parking Area')}
           </button>
 
           {slotBasedAreas.length > 0 && (
@@ -392,14 +393,14 @@ export const AreasAndSlotsTab: React.FC = () => {
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold shadow-md hover:bg-slate-800 transition-all cursor-pointer"
               >
                 <Plus className="w-4 h-4" />
-                Add Single Slot
+                {tr('Add Single Slot')}
               </button>
               <button
                 onClick={() => setIsBatchSlotModalOpen(true)}
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-purple-50 text-purple-800 border border-purple-200 text-xs font-bold hover:bg-purple-100 transition-all cursor-pointer"
               >
                 <Sparkles className="w-4 h-4 text-purple-600" />
-                Auto Slot Generator
+                {tr('Auto Slot Generator')}
               </button>
             </>
           )}
@@ -415,22 +416,21 @@ export const AreasAndSlotsTab: React.FC = () => {
           <div>
             <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2">
               <Warehouse className="w-4 h-4 text-brand-600" />
-              Parking Areas & Capacity Utilization
+              {tr('Parking Areas & Capacity Utilization')}
             </h4>
             <p className="text-xs text-slate-500 mt-0.5">
-              Live capacity breakdown, occupancy tier, and area management controls
+              {tr('Live capacity breakdown, occupancy tier, and area management controls')}
             </p>
           </div>
           <span className="text-xs font-semibold bg-slate-200 text-slate-700 px-2.5 py-1 rounded-full">
-            {areas.length} Total Areas
-          </span>
+            {trNode('{0} Total Areas', { 0: areas.length })}</span>
         </div>
 
         {areas.length === 0 ? (
           <div className="text-center py-12 text-slate-400">
             <Warehouse className="w-10 h-10 mx-auto text-slate-300 mb-2" />
-            <p className="font-semibold text-sm text-slate-600">No parking areas created yet.</p>
-            <p className="text-xs text-slate-400 mt-1">Click "Add Parking Area" above to create your first parking zone.</p>
+            <p className="font-semibold text-sm text-slate-600">{tr('No parking areas created yet.')}</p>
+            <p className="text-xs text-slate-400 mt-1">{tr('Click "Add Parking Area" above to create your first parking zone.')}</p>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 p-5">
@@ -467,11 +467,11 @@ export const AreasAndSlotsTab: React.FC = () => {
                         <h5 className="text-sm font-bold text-slate-900">{area.name}</h5>
                         <div className="flex items-center gap-1.5 mt-1">
                           <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200">
-                            {area.areaType === 'SLOT_BASED' ? 'Slot-Based' : 'Capacity-Based'}
+                            {area.areaType === 'SLOT_BASED' ? tr('Slot-Based') : tr('Capacity-Based')}
                           </span>
                           {area.supportsEv && (
                             <span className="inline-flex items-center gap-0.5 text-[10px] font-bold px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">
-                              <Zap className="w-3 h-3 fill-emerald-500" /> EV Ready
+                              <Zap className="w-3 h-3 fill-emerald-500" />{' '}{tr('EV Ready')}
                             </span>
                           )}
                         </div>
@@ -480,15 +480,15 @@ export const AreasAndSlotsTab: React.FC = () => {
                       <div className="flex flex-col items-end gap-1">
                         {area.status === 'BLOCKED' ? (
                           <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-red-100 text-red-700 border border-red-200">
-                            DEACTIVATED
+                            {tr('DEACTIVATED')}
                           </span>
                         ) : (
                           <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-700 border border-emerald-200">
-                            ACTIVE
+                            {tr('ACTIVE')}
                           </span>
                         )}
                         <span className={`text-[10px] font-bold px-2 py-0.5 rounded-md border ${occupancyBadge}`}>
-                          {isHigh ? 'High Occupancy' : isMed ? 'Med Occupancy' : 'Low Occupancy'}
+                          {isHigh ? tr('High Occupancy') : isMed ? tr('Med Occupancy') : tr('Low Occupancy')}
                         </span>
                       </div>
                     </div>
@@ -496,7 +496,7 @@ export const AreasAndSlotsTab: React.FC = () => {
                     {/* Utilization Bar */}
                     <div className="space-y-1 mb-4">
                       <div className="flex justify-between text-xs font-bold">
-                        <span className="text-slate-600">Utilization</span>
+                        <span className="text-slate-600">{tr('Utilization')}</span>
                         <span className="text-slate-900 font-mono">{utilPct}%</span>
                       </div>
                       <div className="w-full bg-slate-100 rounded-full h-2 overflow-hidden">
@@ -507,23 +507,23 @@ export const AreasAndSlotsTab: React.FC = () => {
                     {/* 5-Metric Grid */}
                     <div className="grid grid-cols-5 gap-1.5 py-2.5 px-2 bg-slate-50/80 rounded-xl border border-slate-100 mb-3 text-center">
                       <div>
-                        <div className="text-[10px] font-bold text-slate-500 uppercase">Total</div>
+                        <div className="text-[10px] font-bold text-slate-500 uppercase">{tr('Total')}</div>
                         <div className="text-sm font-black text-slate-900">{total}</div>
                       </div>
                       <div>
-                        <div className="text-[10px] font-bold text-emerald-600 uppercase">Avail</div>
+                        <div className="text-[10px] font-bold text-emerald-600 uppercase">{tr('Avail')}</div>
                         <div className="text-sm font-black text-emerald-600">{available}</div>
                       </div>
                       <div>
-                        <div className="text-[10px] font-bold text-amber-600 uppercase">Held</div>
+                        <div className="text-[10px] font-bold text-amber-600 uppercase">{tr('Held')}</div>
                         <div className="text-sm font-black text-amber-600">{held}</div>
                       </div>
                       <div>
-                        <div className="text-[10px] font-bold text-red-600 uppercase">Occ</div>
+                        <div className="text-[10px] font-bold text-red-600 uppercase">{tr('Occ')}</div>
                         <div className="text-sm font-black text-red-600">{occupied}</div>
                       </div>
                       <div>
-                        <div className="text-[10px] font-bold text-slate-600 uppercase">Block</div>
+                        <div className="text-[10px] font-bold text-slate-600 uppercase">{tr('Block')}</div>
                         <div className="text-sm font-black text-slate-700">{blocked}</div>
                       </div>
                     </div>
@@ -547,7 +547,7 @@ export const AreasAndSlotsTab: React.FC = () => {
                       className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-bold transition-colors cursor-pointer"
                     >
                       <Edit2 className="w-3.5 h-3.5" />
-                      Edit
+                      {tr('Edit')}
                     </button>
 
                     <div className="flex items-center gap-1.5">
@@ -561,18 +561,18 @@ export const AreasAndSlotsTab: React.FC = () => {
                       >
                         {area.status === 'BLOCKED' ? (
                           <>
-                            <Unlock className="w-3.5 h-3.5" /> Activate
+                            <Unlock className="w-3.5 h-3.5" />{' '}{tr('Activate')}
                           </>
                         ) : (
                           <>
-                            <Ban className="w-3.5 h-3.5" /> Deactivate
+                            <Ban className="w-3.5 h-3.5" />{' '}{tr('Deactivate')}
                           </>
                         )}
                       </button>
 
                       <button
                         onClick={() => handleDeleteArea(area)}
-                        title="Delete parking area (only allowed if no active sessions exist)"
+                        title={tr('Delete parking area (only allowed if no active sessions exist)')}
                         className="p-1.5 rounded-lg text-red-600 hover:bg-red-50 border border-red-200 transition-colors cursor-pointer"
                       >
                         <Trash2 className="w-3.5 h-3.5" />
@@ -601,9 +601,9 @@ export const AreasAndSlotsTab: React.FC = () => {
       <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
         <div className="p-4 sm:p-5 border-b border-slate-200 bg-slate-50/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h4 className="text-sm font-bold text-slate-900">Configured Slots Inventory</h4>
+            <h4 className="text-sm font-bold text-slate-900">{tr('Configured Slots Inventory')}</h4>
             <p className="text-xs text-slate-500 mt-0.5">
-              Filter by zone or status, manage lockouts with reasons, and inspect complete status change histories
+              {tr('Filter by zone or status, manage lockouts with reasons, and inspect complete status change histories')}
             </p>
           </div>
 
@@ -616,7 +616,7 @@ export const AreasAndSlotsTab: React.FC = () => {
                 onChange={(e) => setSelectedAreaFilter(e.target.value)}
                 className="px-2.5 py-1.5 border border-slate-300 rounded-xl text-xs font-semibold bg-white text-slate-700"
               >
-                <option value="ALL">All Areas</option>
+                <option value="ALL">{tr('All Areas')}</option>
                 {slotBasedAreas.map((a) => (
                   <option key={a.id} value={a.id}>{a.name}</option>
                 ))}
@@ -628,48 +628,47 @@ export const AreasAndSlotsTab: React.FC = () => {
               onChange={(e) => setSelectedStatusFilter(e.target.value)}
               className="px-2.5 py-1.5 border border-slate-300 rounded-xl text-xs font-semibold bg-white text-slate-700"
             >
-              <option value="ALL">All Statuses</option>
-              <option value="AVAILABLE">Available</option>
-              <option value="HELD">Held</option>
-              <option value="OCCUPIED">Occupied</option>
-              <option value="BLOCKED">Blocked</option>
+              <option value="ALL">{tr('All Statuses')}</option>
+              <option value="AVAILABLE">{tr('Available')}</option>
+              <option value="HELD">{tr('Held')}</option>
+              <option value="OCCUPIED">{tr('Occupied')}</option>
+              <option value="BLOCKED">{tr('Blocked')}</option>
             </select>
 
             <span className="text-xs font-semibold bg-slate-200 text-slate-700 px-2.5 py-1 rounded-full">
-              {filteredSlots.length} Slots
-            </span>
+              {trNode('{0} Slots', { 0: filteredSlots.length })}</span>
           </div>
         </div>
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs text-slate-600">
-            <thead className="bg-slate-100 text-slate-700 uppercase font-bold tracking-wider border-b border-slate-200">
+            <thead className="bg-gradient-to-r from-brand-50 via-indigo-50/70 to-sky-50/60 text-indigo-900/80 uppercase font-bold tracking-wider border-b border-indigo-100">
               <tr>
-                <th className="px-4 py-3">Slot Number</th>
-                <th className="px-4 py-3">Area</th>
-                <th className="px-4 py-3">Status</th>
-                <th className="px-4 py-3">EV Support</th>
-                <th className="px-4 py-3">Features</th>
-                <th className="px-4 py-3 text-right">Actions</th>
+                <th className="px-4 py-3">{tr('Slot Number')}</th>
+                <th className="px-4 py-3">{tr('Area')}</th>
+                <th className="px-4 py-3">{tr('Status')}</th>
+                <th className="px-4 py-3">{tr('EV Support')}</th>
+                <th className="px-4 py-3">{tr('Features')}</th>
+                <th className="px-4 py-3 text-right">{tr('Actions')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
               {filteredSlots.length === 0 ? (
                 <tr>
                   <td colSpan={6} className="text-center py-8 text-slate-400">
-                    No matching parking slots found.
+                    {tr('No matching parking slots found.')}
                   </td>
                 </tr>
               ) : (
                 filteredSlots.map((slot) => {
                   const area = areas.find((a) => a.id === slot.areaId);
                   return (
-                    <tr key={slot.id} className="hover:bg-slate-50/80 transition-colors">
+                    <tr key={slot.id} className="transition-colors hover:bg-brand-50/50">
                       <td className="px-4 py-3 font-bold text-slate-900 font-mono">
                         {slot.slotNumber}
                       </td>
                       <td className="px-4 py-3 font-medium text-slate-700">
-                        {area?.name || 'Area'}
+                        {area?.name || tr('Area')}
                       </td>
                       <td className="px-4 py-3">
                         <div className="flex items-center gap-1.5">
@@ -687,10 +686,10 @@ export const AreasAndSlotsTab: React.FC = () => {
                       <td className="px-4 py-3">
                         {slot.supportsEv ? (
                           <span className="inline-flex items-center gap-1 text-emerald-700 font-bold">
-                            <Zap className="w-3.5 h-3.5 fill-emerald-500" /> Yes
+                            <Zap className="w-3.5 h-3.5 fill-emerald-500" />{' '}{tr('Yes')}
                           </span>
                         ) : (
-                          <span className="text-slate-400">No</span>
+                          <span className="text-slate-400">{tr('No')}</span>
                         )}
                       </td>
                       <td className="px-4 py-3">
@@ -717,7 +716,7 @@ export const AreasAndSlotsTab: React.FC = () => {
                               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-amber-700 bg-amber-50 hover:bg-amber-100 border border-amber-200 font-medium text-xs transition-colors cursor-pointer"
                             >
                               <Ban className="w-3.5 h-3.5" />
-                              Block
+                              {tr('Block')}
                             </button>
                           )}
                           {slot.status === 'BLOCKED' && (
@@ -726,17 +725,17 @@ export const AreasAndSlotsTab: React.FC = () => {
                               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 font-medium text-xs transition-colors cursor-pointer"
                             >
                               <Unlock className="w-3.5 h-3.5" />
-                              Reopen
+                              {tr('Reopen')}
                             </button>
                           )}
                           {(slot.status === 'OCCUPIED' || slot.status === 'HELD') && (
-                            <span className="text-slate-400 text-xs italic px-1">In use</span>
+                            <span className="text-slate-400 text-xs italic px-1">{tr('In use')}</span>
                           )}
 
                           {/* History inspection button */}
                           <button
                             onClick={() => handleOpenSlotHistory(slot)}
-                            title="Inspect status change timeline"
+                            title={tr('Inspect status change timeline')}
                             className="p-1 rounded-md text-slate-500 hover:text-slate-900 hover:bg-slate-100 border border-slate-200 transition-colors cursor-pointer"
                           >
                             <History className="w-3.5 h-3.5" />
@@ -756,27 +755,27 @@ export const AreasAndSlotsTab: React.FC = () => {
       <Modal
         isOpen={isAreaModalOpen}
         onClose={() => setIsAreaModalOpen(false)}
-        title="Create New Parking Area"
+        title={tr('Create New Parking Area')}
         maxWidth="lg"
       >
         <form onSubmit={handleCreateArea} className="space-y-4">
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Area Name
+              {tr('Area Name')}
             </label>
             <input
               type="text"
               required
               value={newArea.name}
               onChange={(e) => setNewArea({ ...newArea, name: e.target.value })}
-              placeholder="e.g. Basement 1, Level 2, Open Two-Wheeler Lot"
+              placeholder={tr('e.g. Basement 1, Level 2, Open Two-Wheeler Lot')}
               className="block w-full px-3 py-2 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
             />
           </div>
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Area Type
+              {tr('Area Type')}
             </label>
             <div className="grid grid-cols-2 gap-3">
               <button
@@ -788,9 +787,9 @@ export const AreasAndSlotsTab: React.FC = () => {
                     : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
                 }`}
               >
-                <div className="font-bold text-xs">Slot-Based</div>
+                <div className="font-bold text-xs">{tr('Slot-Based')}</div>
                 <div className="text-[11px] text-slate-500 mt-0.5">
-                  Discrete individual numbered spots with precise assignment
+                  {tr('Discrete individual numbered spots with precise assignment')}
                 </div>
               </button>
 
@@ -803,9 +802,9 @@ export const AreasAndSlotsTab: React.FC = () => {
                     : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
                 }`}
               >
-                <div className="font-bold text-xs">Capacity-Based</div>
+                <div className="font-bold text-xs">{tr('Capacity-Based')}</div>
                 <div className="text-[11px] text-slate-500 mt-0.5">
-                  Open lot with maximum capacity counter (no individual slots)
+                  {tr('Open lot with maximum capacity counter (no individual slots)')}
                 </div>
               </button>
             </div>
@@ -814,7 +813,7 @@ export const AreasAndSlotsTab: React.FC = () => {
           {newArea.areaType === 'CAPACITY_BASED' && (
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Maximum Capacity
+                {tr('Maximum Capacity')}
               </label>
               <input
                 type="number"
@@ -837,13 +836,13 @@ export const AreasAndSlotsTab: React.FC = () => {
             />
             <label htmlFor="areaEv" className="text-sm font-semibold text-slate-800 flex items-center gap-1">
               <Zap className="w-4 h-4 text-emerald-600" />
-              Supports EV Charging
+              {tr('Supports EV Charging')}
             </label>
           </div>
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Supported Vehicle Categories
+              {tr('Supported Vehicle Categories')}
             </label>
             <div className="flex gap-2">
               {(['TWO_WHEELER', 'FOUR_WHEELER', 'COMMERCIAL'] as VehicleCategory[]).map((cat) => {
@@ -874,7 +873,7 @@ export const AreasAndSlotsTab: React.FC = () => {
           {features.length > 0 && (
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Area Features
+                {tr('Area Features')}
               </label>
               <div className="flex flex-wrap gap-2">
                 {features.map((f) => {
@@ -909,14 +908,14 @@ export const AreasAndSlotsTab: React.FC = () => {
               onClick={() => setIsAreaModalOpen(false)}
               className="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
-              Cancel
+              {tr('Cancel')}
             </button>
             <button
               type="submit"
               disabled={!newArea.name.trim() || newArea.supportedCategories.length === 0}
               className="px-5 py-2 rounded-xl bg-brand-600 text-white text-xs font-bold hover:bg-brand-700 shadow-md disabled:opacity-50"
             >
-              Save Area
+              {tr('Save Area')}
             </button>
           </div>
         </form>
@@ -926,13 +925,13 @@ export const AreasAndSlotsTab: React.FC = () => {
       <Modal
         isOpen={isEditAreaModalOpen}
         onClose={() => setIsEditAreaModalOpen(false)}
-        title={`Edit Parking Area: ${editingArea?.name || ''}`}
+        title={tr('Edit Parking Area: {0}', { 0: editingArea?.name || '' })}
         maxWidth="lg"
       >
         <form onSubmit={handleUpdateArea} className="space-y-4">
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Area Name
+              {tr('Area Name')}
             </label>
             <input
               type="text"
@@ -945,14 +944,14 @@ export const AreasAndSlotsTab: React.FC = () => {
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Area Type (Immutable)
+              {tr('Area Type (Immutable)')}
             </label>
             <div className="p-3 bg-slate-100 rounded-xl border border-slate-200 flex items-center justify-between">
               <span className="text-xs font-bold text-slate-800">
-                {editingArea?.areaType === 'SLOT_BASED' ? 'Slot-Based' : 'Capacity-Based'}
+                {editingArea?.areaType === 'SLOT_BASED' ? tr('Slot-Based') : tr('Capacity-Based')}
               </span>
               <span className="text-[11px] font-semibold text-slate-500 flex items-center gap-1">
-                <Info className="w-3.5 h-3.5" /> Type cannot be changed after creation
+                <Info className="w-3.5 h-3.5" />{' '}{tr('Type cannot be changed after creation')}
               </span>
             </div>
           </div>
@@ -960,7 +959,7 @@ export const AreasAndSlotsTab: React.FC = () => {
           {editingArea?.areaType === 'CAPACITY_BASED' && (
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Maximum Capacity
+                {tr('Maximum Capacity')}
               </label>
               <input
                 type="number"
@@ -970,9 +969,7 @@ export const AreasAndSlotsTab: React.FC = () => {
                 onChange={(e) => setEditAreaData({ ...editAreaData, maxCapacity: parseInt(e.target.value) || 1 })}
                 className="block w-full px-3 py-2 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white"
               />
-              <span className="text-[11px] text-slate-500 mt-1 block">
-                Cannot be set lower than current occupancy ({editingArea?.currentOccupancy || 0})
-              </span>
+              <span className="text-[11px] text-slate-500 mt-1 block">{trNode('Cannot be set lower than current occupancy ({0})', { 0: editingArea?.currentOccupancy || 0 })}</span>
             </div>
           )}
 
@@ -986,13 +983,13 @@ export const AreasAndSlotsTab: React.FC = () => {
             />
             <label htmlFor="editAreaEv" className="text-sm font-semibold text-slate-800 flex items-center gap-1">
               <Zap className="w-4 h-4 text-emerald-600" />
-              Supports EV Charging
+              {tr('Supports EV Charging')}
             </label>
           </div>
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Supported Vehicle Categories
+              {tr('Supported Vehicle Categories')}
             </label>
             <div className="flex gap-2">
               {(['TWO_WHEELER', 'FOUR_WHEELER', 'COMMERCIAL'] as VehicleCategory[]).map((cat) => {
@@ -1023,7 +1020,7 @@ export const AreasAndSlotsTab: React.FC = () => {
           {features.length > 0 && (
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Area Features
+                {tr('Area Features')}
               </label>
               <div className="flex flex-wrap gap-2">
                 {features.map((f) => {
@@ -1058,14 +1055,14 @@ export const AreasAndSlotsTab: React.FC = () => {
               onClick={() => setIsEditAreaModalOpen(false)}
               className="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
-              Cancel
+              {tr('Cancel')}
             </button>
             <button
               type="submit"
               disabled={!editAreaData.name.trim() || editAreaData.supportedCategories.length === 0}
               className="px-5 py-2 rounded-xl bg-brand-600 text-white text-xs font-bold hover:bg-brand-700 shadow-md disabled:opacity-50"
             >
-              Update Area
+              {tr('Update Area')}
             </button>
           </div>
         </form>
@@ -1075,12 +1072,12 @@ export const AreasAndSlotsTab: React.FC = () => {
       <Modal
         isOpen={isSlotModalOpen}
         onClose={() => setIsSlotModalOpen(false)}
-        title="Create Single Parking Slot"
+        title={tr('Create Single Parking Slot')}
       >
         <form onSubmit={handleCreateSlot} className="space-y-4">
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Parking Area
+              {tr('Parking Area')}
             </label>
             <select
               value={newSlot.areaId}
@@ -1097,7 +1094,7 @@ export const AreasAndSlotsTab: React.FC = () => {
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Slot Number / Identifier
+              {tr('Slot Number / Identifier')}
             </label>
             <input
               type="text"
@@ -1119,13 +1116,13 @@ export const AreasAndSlotsTab: React.FC = () => {
             />
             <label htmlFor="slotEv" className="text-sm font-semibold text-slate-800 flex items-center gap-1">
               <Zap className="w-4 h-4 text-emerald-600" />
-              Slot Supports EV Charging
+              {tr('Slot Supports EV Charging')}
             </label>
           </div>
 
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Supported Vehicle Categories
+              {tr('Supported Vehicle Categories')}
             </label>
             <div className="flex gap-2">
               {(['TWO_WHEELER', 'FOUR_WHEELER', 'COMMERCIAL'] as VehicleCategory[]).map((cat) => {
@@ -1156,7 +1153,7 @@ export const AreasAndSlotsTab: React.FC = () => {
           {features.length > 0 && (
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Slot Features
+                {tr('Slot Features')}
               </label>
               <div className="flex flex-wrap gap-2">
                 {features.map((f) => {
@@ -1191,14 +1188,14 @@ export const AreasAndSlotsTab: React.FC = () => {
               onClick={() => setIsSlotModalOpen(false)}
               className="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
-              Cancel
+              {tr('Cancel')}
             </button>
             <button
               type="submit"
               disabled={!newSlot.slotNumber.trim() || newSlot.supportedCategories.length === 0}
               className="px-5 py-2 rounded-xl bg-brand-600 text-white text-xs font-bold hover:bg-brand-700 shadow-md disabled:opacity-50"
             >
-              Save Slot
+              {tr('Save Slot')}
             </button>
           </div>
         </form>
@@ -1208,12 +1205,12 @@ export const AreasAndSlotsTab: React.FC = () => {
       <Modal
         isOpen={isBatchSlotModalOpen}
         onClose={() => setIsBatchSlotModalOpen(false)}
-        title="Automatic Batch Slot Generator"
+        title={tr('Automatic Batch Slot Generator')}
       >
         <form onSubmit={handleBatchCreateSlots} className="space-y-4">
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Target Parking Area
+              {tr('Target Parking Area')}
             </label>
             <select
               value={batchSlot.areaId}
@@ -1231,7 +1228,7 @@ export const AreasAndSlotsTab: React.FC = () => {
           <div className="grid grid-cols-3 gap-3">
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Prefix
+                {tr('Prefix')}
               </label>
               <input
                 type="text"
@@ -1244,7 +1241,7 @@ export const AreasAndSlotsTab: React.FC = () => {
             </div>
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Start Number
+                {tr('Start Number')}
               </label>
               <input
                 type="number"
@@ -1257,7 +1254,7 @@ export const AreasAndSlotsTab: React.FC = () => {
             </div>
             <div>
               <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-                Total Count
+                {tr('Total Count')}
               </label>
               <input
                 type="number"
@@ -1281,7 +1278,7 @@ export const AreasAndSlotsTab: React.FC = () => {
             />
             <label htmlFor="batchEv" className="text-sm font-semibold text-slate-800 flex items-center gap-1">
               <Zap className="w-4 h-4 text-emerald-600" />
-              Enable EV Charging on all generated slots
+              {tr('Enable EV Charging on all generated slots')}
             </label>
           </div>
 
@@ -1291,14 +1288,12 @@ export const AreasAndSlotsTab: React.FC = () => {
               onClick={() => setIsBatchSlotModalOpen(false)}
               className="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
-              Cancel
+              {tr('Cancel')}
             </button>
             <button
               type="submit"
               className="px-5 py-2 rounded-xl bg-purple-600 text-white text-xs font-bold hover:bg-purple-700 shadow-md"
-            >
-              Generate {batchSlot.count} Slots
-            </button>
+            >{trNode('Generate {0} Slots', { 0: batchSlot.count })}</button>
           </div>
         </form>
       </Modal>
@@ -1307,32 +1302,32 @@ export const AreasAndSlotsTab: React.FC = () => {
       <Modal
         isOpen={isBlockModalOpen}
         onClose={() => setIsBlockModalOpen(false)}
-        title={`Block Parking Slot: ${blockingSlot?.slotNumber || ''}`}
+        title={tr('Block Parking Slot: {0}', { 0: blockingSlot?.slotNumber || '' })}
       >
         <form onSubmit={handleConfirmBlockSlot} className="space-y-4">
           <div>
             <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
-              Reason for Blocking Slot
+              {tr('Reason for Blocking Slot')}
             </label>
             <input
               type="text"
               required
               value={blockReason}
               onChange={(e) => setBlockReason(e.target.value)}
-              placeholder="e.g. EV charger broken, Floor cleaning, Reserved for VIP"
+              placeholder={tr('e.g. EV charger broken, Floor cleaning, Reserved for VIP')}
               className="block w-full px-3 py-2 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-amber-500 bg-white"
             />
           </div>
 
           <div className="space-y-1.5">
-            <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Quick Suggestions:</span>
+            <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wider">{tr('Quick Suggestions:')}</span>
             <div className="flex flex-wrap gap-1.5">
               {[
-                'Under maintenance',
-                'EV charger undergoing repair',
-                'Reserved for VIP / Events',
-                'Area surface cleaning',
-                'Sensor calibration',
+                tr('Under maintenance'),
+                tr('EV charger undergoing repair'),
+                tr('Reserved for VIP / Events'),
+                tr('Area surface cleaning'),
+                tr('Sensor calibration'),
               ].map((suggestion) => (
                 <button
                   key={suggestion}
@@ -1352,13 +1347,13 @@ export const AreasAndSlotsTab: React.FC = () => {
               onClick={() => setIsBlockModalOpen(false)}
               className="px-4 py-2 rounded-xl border border-slate-300 text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
-              Cancel
+              {tr('Cancel')}
             </button>
             <button
               type="submit"
               className="px-5 py-2 rounded-xl bg-amber-600 text-white text-xs font-bold hover:bg-amber-700 shadow-md"
             >
-              Confirm Block
+              {tr('Confirm Block')}
             </button>
           </div>
         </form>
@@ -1368,23 +1363,23 @@ export const AreasAndSlotsTab: React.FC = () => {
       <Modal
         isOpen={isHistoryModalOpen}
         onClose={() => setIsHistoryModalOpen(false)}
-        title={`Slot Status Change History: ${historySlot?.slotNumber || ''}`}
+        title={tr('Slot Status Change History: {0}', { 0: historySlot?.slotNumber || '' })}
         maxWidth="lg"
       >
         <div className="space-y-4">
           {loadingHistory ? (
             <div className="py-8"><LoadingSpinner /></div>
           ) : slotHistories.length === 0 ? (
-            <p className="text-center py-6 text-sm text-slate-400">No status change history recorded yet.</p>
+            <p className="text-center py-6 text-sm text-slate-400">{tr('No status change history recorded yet.')}</p>
           ) : (
             <div className="overflow-x-auto max-h-[350px] overflow-y-auto">
               <table className="w-full text-left text-xs text-slate-600">
-                <thead className="bg-slate-100 text-slate-700 uppercase font-bold sticky top-0 border-b border-slate-200">
+                <thead className="bg-gradient-to-r from-brand-50 via-indigo-50/70 to-sky-50/60 text-indigo-900/80 uppercase font-bold sticky top-0 border-b border-indigo-100">
                   <tr>
-                    <th className="px-3 py-2.5">Date & Time</th>
-                    <th className="px-3 py-2.5">Transition</th>
-                    <th className="px-3 py-2.5">Changed By</th>
-                    <th className="px-3 py-2.5">Reason / Note</th>
+                    <th className="px-3 py-2.5">{tr('Date & Time')}</th>
+                    <th className="px-3 py-2.5">{tr('Transition')}</th>
+                    <th className="px-3 py-2.5">{tr('Changed By')}</th>
+                    <th className="px-3 py-2.5">{tr('Reason / Note')}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
@@ -1395,7 +1390,7 @@ export const AreasAndSlotsTab: React.FC = () => {
                       </td>
                       <td className="px-3 py-2.5">
                         <span className="inline-flex items-center gap-1 font-bold">
-                          <span className="text-slate-500">{h.previousStatus || 'INIT'}</span>
+                          <span className="text-slate-500">{h.previousStatus || tr('INIT')}</span>
                           <span>→</span>
                           <span className={h.newStatus === 'BLOCKED' ? 'text-red-600' : h.newStatus === 'AVAILABLE' ? 'text-emerald-600' : 'text-slate-800'}>
                             {h.newStatus}
@@ -1420,7 +1415,7 @@ export const AreasAndSlotsTab: React.FC = () => {
               onClick={() => setIsHistoryModalOpen(false)}
               className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800"
             >
-              Close
+              {tr('Close')}
             </button>
           </div>
         </div>

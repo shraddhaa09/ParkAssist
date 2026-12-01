@@ -1,9 +1,11 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { LanguageSwitcher } from '../../components/common/LanguageSwitcher';
 import { Car, Clock3, MapPin, RefreshCw, Search } from 'lucide-react';
 import { apiClient, getErrorMessage } from '../../api/client';
 import { FACILITY_TYPE_LABELS } from '../../platform/labels';
 import { Banner, Button, EmptyState, Input, ProgressBar, Skeleton, StatusPill } from '../../components/ui';
 import { count } from '../../lib/format';
+import { tr, trNode } from '../../i18n';
 
 interface PublicFacility {
   id: string;
@@ -40,52 +42,52 @@ export const FindParkingPage: React.FC = () => {
   useEffect(() => { const t = window.setInterval(load, 60000); return () => window.clearInterval(t); }, [load]);
 
   return (
-    <div className="min-h-screen bg-slate-50">
-      <header className="border-b border-slate-200 bg-white">
+    <div className="min-h-screen">
+      <header className="bg-gradient-to-r from-slate-950 via-indigo-950 to-brand-900 shadow-lg">
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-4">
-          <a href="/" className="flex items-center gap-2 font-semibold text-slate-900">
-            <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white"><Car className="h-5 w-5" /></span>
-            ParkAssist
+          <a href="/" className="flex items-center gap-2 font-semibold text-white">
+            <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-sky-400 via-brand-500 to-violet-500 text-white shadow-lg"><Car className="h-5 w-5" /></span>
+            {tr('ParkAssist')}
           </a>
-          <a href="/" className="text-sm font-medium text-slate-600 hover:text-slate-900">Staff sign-in</a>
+          <div className="flex items-center gap-3"><LanguageSwitcher variant="dark" /><a href="/" className="text-sm font-medium text-indigo-100 hover:text-white">{tr('Staff sign-in')}</a></div>
         </div>
       </header>
       <main className="mx-auto max-w-5xl space-y-6 px-4 py-8">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight text-slate-900">Find parking</h1>
-          <p className="text-sm text-slate-500">Live availability at ParkAssist facilities. Updates every minute.</p>
+          <h1 className="text-2xl font-semibold tracking-tight text-slate-900">{tr('Find parking')}</h1>
+          <p className="text-sm text-slate-500">{tr('Live availability at ParkAssist facilities. Updates every minute.')}</p>
         </div>
         <div className="flex gap-3">
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <Input aria-label="Search by name, city or area" className="pl-9" placeholder="Search by name, city or area" value={q} onChange={(e) => setQ(e.target.value)} />
+            <Input aria-label={tr('Search by name, city or area')} className="pl-9" placeholder={tr('Search by name, city or area')} value={q} onChange={(e) => setQ(e.target.value)} />
           </div>
-          <Button variant="secondary" icon={<RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />} onClick={load}>Refresh</Button>
+          <Button variant="secondary" icon={<RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />} onClick={load}>{tr('Refresh')}</Button>
         </div>
         {error && <Banner tone="danger">{error}</Banner>}
         {!items ? (
           <div className="grid gap-4 sm:grid-cols-2"><Skeleton className="h-40" /><Skeleton className="h-40" /></div>
         ) : items.length === 0 ? (
-          <div className="rounded-2xl border border-slate-200 bg-white"><EmptyState icon={<MapPin className="h-6 w-6" />} title={query ? 'No facilities match your search' : 'No facilities are open yet'} /></div>
+          <div className="rounded-2xl border border-slate-200 bg-white"><EmptyState icon={<MapPin className="h-6 w-6" />} title={query ? tr('No facilities match your search') : tr('No facilities are open yet')} /></div>
         ) : (
           <ul className="grid gap-4 sm:grid-cols-2">
             {items.map((f) => {
               const pct = f.totalSpaces ? f.availableSpaces / f.totalSpaces : 0;
               const tone = f.availableSpaces === 0 ? 'danger' : pct < 0.15 ? 'warning' : 'success';
               return (
-                <li key={f.id} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <li key={f.id} className="animate-fade-in-up rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-950/10">
                   <div className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
                       <h2 className="font-semibold text-slate-900">{f.name}</h2>
                       <p className="text-xs text-slate-500">{FACILITY_TYPE_LABELS[f.facilityType] ?? f.facilityType}</p>
                     </div>
-                    <StatusPill tone={tone}>{f.availableSpaces === 0 ? 'Full' : `${count(f.availableSpaces)} free`}</StatusPill>
+                    <StatusPill tone={tone}>{f.availableSpaces === 0 ? tr('Full') : tr('{0} free', { 0: count(f.availableSpaces) })}</StatusPill>
                   </div>
                   <p className="mt-3 flex items-start gap-1.5 text-sm text-slate-600"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />{[f.address, f.city, f.state].filter(Boolean).join(', ') || '—'}</p>
                   {f.operatingHours && <p className="mt-1 flex items-center gap-1.5 text-sm text-slate-600"><Clock3 className="h-4 w-4 text-slate-400" />{f.operatingHours}</p>}
                   <div className="mt-4 space-y-1.5">
-                    <ProgressBar value={f.totalSpaces - f.availableSpaces} max={f.totalSpaces} tone={tone === 'success' ? 'brand' : tone} label="Occupancy" />
-                    <p className="text-xs text-slate-500">{count(f.availableSpaces)} of {count(f.totalSpaces)} spaces available</p>
+                    <ProgressBar value={f.totalSpaces - f.availableSpaces} max={f.totalSpaces} tone={tone === 'success' ? 'brand' : tone} label={tr('Occupancy')} />
+                    <p className="text-xs text-slate-500">{trNode('{0} of {1} spaces available', { 0: count(f.availableSpaces), 1: count(f.totalSpaces) })}</p>
                   </div>
                   {f.description && <p className="mt-3 line-clamp-2 text-xs text-slate-500">{f.description}</p>}
                 </li>

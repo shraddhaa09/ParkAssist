@@ -22,6 +22,8 @@ import { PaymentMethodPicker, referenceError } from '../../components/payment/Pa
 import { useLiveAvailability } from '../../hooks/useLiveAvailability';
 import { Banner, Button, Card, Field, Input, PageHeader, Segmented, Select, Skeleton, StatusPill, Toggle } from '../../components/ui';
 import { VEHICLE_LABELS, money, plateError, timeOnly } from '../../lib/format';
+import { localized } from '../../i18n';
+import { tr, trNode } from '../../i18n';
 
 interface RecentEntry {
   ticketNumber: string;
@@ -38,11 +40,11 @@ interface PendingHold {
   expiresAt: string;
 }
 
-const CATEGORY_OPTIONS: { value: VehicleCategory; label: string; icon: React.ReactNode }[] = [
+const CATEGORY_OPTIONS: { value: VehicleCategory; label: string; icon: React.ReactNode }[] = localized([
   { value: 'TWO_WHEELER', label: '2-wheeler', icon: <Bike className="h-4 w-4" aria-hidden /> },
   { value: 'FOUR_WHEELER', label: '4-wheeler', icon: <Car className="h-4 w-4" aria-hidden /> },
   { value: 'COMMERCIAL', label: 'Commercial', icon: <Truck className="h-4 w-4" aria-hidden /> },
-];
+]);
 
 const plateKey = (plate: string) => plate.toUpperCase().replace(/[^A-Z0-9]/g, '');
 
@@ -150,7 +152,7 @@ export const EntryStaffDashboard: React.FC = () => {
     const timing = candidate.paymentTiming;
     const needsPayment = timing === 'PAY_AT_ENTRY';
     if (needsPayment && !paymentMethod) {
-      setError('Choose how the customer is paying the entry fee.');
+      setError(tr('Choose how the customer is paying the entry fee.'));
       return;
     }
     if (needsPayment && selectedMethod?.requiresVerification && referenceError(reference)) return;
@@ -207,19 +209,19 @@ export const EntryStaffDashboard: React.FC = () => {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50">
+    <div className="flex min-h-screen flex-col">
       <Navbar />
       <main className="mx-auto w-full max-w-7xl flex-1 space-y-6 px-4 py-6 sm:px-6 lg:px-8">
         <PageHeader
           icon={<LogIn className="h-5 w-5" />}
-          title="Entry gate"
-          subtitle="Register the vehicle — the system assigns the best slot and stamps the entry time."
-          actions={issued && <Button variant="secondary" onClick={reset}>New entry</Button>}
+          title={tr('Entry gate')}
+          subtitle={tr('Register the vehicle — the system assigns the best slot and stamps the entry time.')}
+          actions={issued && <Button variant="secondary" onClick={reset}>{tr('New entry')}</Button>}
         />
 
         {isAdmin && (
-          <Banner tone="info" title="Preview mode">
-            Tickets can only be issued from an entry-staff account. Administrators can review availability and pricing here.
+          <Banner tone="info" title={tr('Preview mode')}>
+            {tr('Tickets can only be issued from an entry-staff account. Administrators can review availability and pricing here.')}
           </Banner>
         )}
         {error && <Banner tone="danger" onClose={() => setError(null)}>{error}</Banner>}
@@ -229,9 +231,9 @@ export const EntryStaffDashboard: React.FC = () => {
         ) : (
           <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
             <form onSubmit={onSubmit} className="space-y-6 lg:col-span-7" noValidate>
-              <Card title="Vehicle" subtitle="Registration number is required for every entry.">
+              <Card title={tr('Vehicle')} subtitle={tr('Registration number is required for every entry.')}>
                 <div className="space-y-5">
-                  <Field label="Registration number" required error={plateTouched ? plateProblem : null} hint="Letters and digits, e.g. MH 12 AB 1234">
+                  <Field label={tr('Registration number')} required error={plateTouched ? plateProblem : null} hint={tr('Letters and digits, e.g. MH 12 AB 1234')}>
                     {(id, describedBy) => (
                       <Input
                         id={id}
@@ -245,7 +247,7 @@ export const EntryStaffDashboard: React.FC = () => {
                         onChange={(event) => setPlate(event.target.value.toUpperCase())}
                         onBlur={() => setPlateTouched(true)}
                         invalid={plateTouched && !!plateProblem}
-                        placeholder="MH 12 AB 1234"
+                        placeholder={tr('MH 12 AB 1234')}
                         className="h-14 font-mono text-2xl font-semibold tracking-widest uppercase"
                       />
                     )}
@@ -253,40 +255,40 @@ export const EntryStaffDashboard: React.FC = () => {
 
                   <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
                     <div>
-                      <p className="mb-1.5 text-xs font-semibold text-slate-700">Vehicle type</p>
-                      <Segmented ariaLabel="Vehicle type" value={category} onChange={setCategory} options={CATEGORY_OPTIONS} />
+                      <p className="mb-1.5 text-xs font-semibold text-slate-700">{tr('Vehicle type')}</p>
+                      <Segmented ariaLabel={tr('Vehicle type')} value={category} onChange={setCategory} options={CATEGORY_OPTIONS} />
                     </div>
                     <Toggle
                       checked={electric}
                       onChange={setElectric}
-                      label="Electric vehicle"
-                      description="Prefer EV-capable spaces"
+                      label={tr('Electric vehicle')}
+                      description={tr('Prefer EV-capable spaces')}
                       disabled={category === 'COMMERCIAL'}
                     />
                   </div>
                 </div>
               </Card>
 
-              <Card title="Allocation preference">
+              <Card title={tr('Allocation preference')}>
                 <div className="space-y-4">
                   <Segmented<RequirementPreference>
-                    ariaLabel="Allocation preference"
+                    ariaLabel={tr('Allocation preference')}
                     value={preference}
                     onChange={(value) => {
                       setPreference(value);
                       if (value !== 'FEATURE') setFeatureId('');
                     }}
                     options={[
-                      { value: 'ANY', label: 'Best available' },
-                      { value: 'LOWEST_PRICE', label: 'Lowest price' },
-                      { value: 'FEATURE', label: 'Needs a feature', disabled: activeFeatures.length === 0 },
+                      { value: 'ANY', label: tr('Best available') },
+                      { value: 'LOWEST_PRICE', label: tr('Lowest price') },
+                      { value: 'FEATURE', label: tr('Needs a feature'), disabled: activeFeatures.length === 0 },
                     ]}
                   />
                   {preference === 'FEATURE' && (
-                    <Field label="Required feature" required>
+                    <Field label={tr('Required feature')} required>
                       {(id) => (
                         <Select id={id} value={featureId} onChange={(event) => setFeatureId(event.target.value)}>
-                          <option value="">Select a feature…</option>
+                          <option value="">{tr('Select a feature…')}</option>
                           {activeFeatures.map((feature) => (
                             <option key={feature.id} value={feature.id}>{feature.featureName}</option>
                           ))}
@@ -302,7 +304,7 @@ export const EntryStaffDashboard: React.FC = () => {
                           <span className="flex-1">{location.position}</span>
                           {location.status !== 'AVAILABLE' && (
                             <StatusPill tone={location.status === 'IN_USE' ? 'warning' : 'danger'}>
-                              {location.status === 'IN_USE' ? 'In use' : 'Out of service'}
+                              {location.status === 'IN_USE' ? tr('In use') : tr('Out of service')}
                             </StatusPill>
                           )}
                         </li>
@@ -312,22 +314,22 @@ export const EntryStaffDashboard: React.FC = () => {
                 </div>
               </Card>
 
-              <Card title="Assignment" subtitle="Updates live as availability changes. The slot is held only when you issue the ticket.">
+              <Card title={tr('Assignment')} subtitle={tr('Updates live as availability changes. The slot is held only when you issue the ticket.')}>
                 {previewLoading && !preview ? (
                   <Skeleton className="h-20" />
                 ) : recommendation ? (
                   <div className="space-y-5">
                     <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-brand-100 bg-brand-50/50 p-4">
                       <div>
-                        <p className="text-xs font-medium text-brand-800">Assigned location</p>
-                        <p className="text-2xl font-semibold text-slate-900">{recommendation.slotNumber ?? 'Open bay'}</p>
+                        <p className="text-xs font-medium text-brand-800">{tr('Assigned location')}</p>
+                        <p className="text-2xl font-semibold text-slate-900">{recommendation.slotNumber ?? tr('Open bay')}</p>
                         <p className="text-sm text-slate-600">{recommendation.areaName}</p>
                       </div>
                       <div className="text-right">
-                        <StatusPill tone={payAtEntry ? 'warning' : 'info'}>{payAtEntry ? 'Pay at entry' : 'Pay at exit'}</StatusPill>
+                        <StatusPill tone={payAtEntry ? 'warning' : 'info'}>{payAtEntry ? tr('Pay at entry') : tr('Pay at exit')}</StatusPill>
                         {recommendation.estimatedPrice != null && (
                           <p className="mt-1 text-sm text-slate-600">
-                            {payAtEntry ? 'Entry fee ' : 'From '}
+                            {payAtEntry ? tr('Entry fee ') : tr('From ')}
                             <span className="font-semibold text-slate-900">{money(recommendation.estimatedPrice)}</span>
                           </p>
                         )}
@@ -336,9 +338,9 @@ export const EntryStaffDashboard: React.FC = () => {
 
                     {payAtEntry && (
                       <div>
-                        <p className="mb-2 text-xs font-semibold text-slate-700">Entry fee payment</p>
+                        <p className="mb-2 text-xs font-semibold text-slate-700">{tr('Entry fee payment')}</p>
                         {methods.length === 0 ? (
-                          <Banner tone="warning">No payment methods are enabled. Ask an administrator to enable one.</Banner>
+                          <Banner tone="warning">{tr('No payment methods are enabled. Ask an administrator to enable one.')}</Banner>
                         ) : (
                           <PaymentMethodPicker
                             methods={methods}
@@ -355,25 +357,25 @@ export const EntryStaffDashboard: React.FC = () => {
 
                     <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
                       <p className="flex items-center gap-1.5 text-xs text-slate-500">
-                        <Clock className="h-3.5 w-3.5" aria-hidden /> Entry time is recorded by the server when the ticket is issued.
+                        <Clock className="h-3.5 w-3.5" aria-hidden />{' '}{tr('Entry time is recorded by the server when the ticket is issued.')}
                       </p>
                       <Button type="submit" size="lg" loading={submitting} disabled={isAdmin || (plateTouched && !!plateProblem)} icon={<CheckCircle2 className="h-5 w-5" />}>
-                        {payAtEntry ? 'Collect fee & issue ticket' : 'Issue ticket'}
+                        {payAtEntry ? tr('Collect fee & issue ticket') : tr('Issue ticket')}
                       </Button>
                     </div>
                   </div>
                 ) : isAdmin ? (
-                  <p className="text-sm text-slate-500">Slot assignment runs when entry staff register a vehicle.</p>
+                  <p className="text-sm text-slate-500">{tr('Slot assignment runs when entry staff register a vehicle.')}</p>
                 ) : preference === 'FEATURE' && !featureId ? (
-                  <p className="text-sm text-slate-500">Choose the required feature to see the assignment.</p>
+                  <p className="text-sm text-slate-500">{tr('Choose the required feature to see the assignment.')}</p>
                 ) : (
                   <div className="space-y-4">
-                    <Banner tone="warning" title="No suitable slot">
-                      {preview?.message || `No ${VEHICLE_LABELS[category]} space matches this request right now.`}
+                    <Banner tone="warning" title={tr('No suitable slot')}>
+                      {preview?.message || tr('No {0} space matches this request right now.', { 0: VEHICLE_LABELS[category] })}
                     </Banner>
                     {preview && preview.alternatives.length > 0 && (
                       <div>
-                        <p className="mb-2 text-xs font-semibold text-slate-700">Alternatives you can offer</p>
+                        <p className="mb-2 text-xs font-semibold text-slate-700">{tr('Alternatives you can offer')}</p>
                         <ul className="divide-y divide-slate-100 rounded-xl border border-slate-200">
                           {preview.alternatives.slice(0, 5).map((alt) => (
                             <li key={`${alt.areaId}-${alt.slotId}`} className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
@@ -382,12 +384,12 @@ export const EntryStaffDashboard: React.FC = () => {
                                 <p className="text-xs text-slate-500">{alt.reason}</p>
                               </div>
                               <Button size="sm" variant="secondary" loading={submitting} disabled={isAdmin} onClick={() => issueTicket(alt, null)}>
-                                Use this space
+                                {tr('Use this space')}
                               </Button>
                             </li>
                           ))}
                         </ul>
-                        <p className="mt-2 text-xs text-slate-500">Choosing an alternative is recorded as a manual override in the audit log.</p>
+                        <p className="mt-2 text-xs text-slate-500">{tr('Choosing an alternative is recorded as a manual override in the audit log.')}</p>
                       </div>
                     )}
                   </div>
@@ -399,7 +401,7 @@ export const EntryStaffDashboard: React.FC = () => {
               <AvailabilityPanel data={live.data} status={live.status} error={live.error} highlightAreaId={recommendation?.areaId} />
 
               {activeFeatures.length > 0 && (
-                <Card title="Facility features" subtitle="Where to direct customers">
+                <Card title={tr('Facility features')} subtitle={tr('Where to direct customers')}>
                   <ul className="space-y-3">
                     {activeFeatures.slice(0, 6).map((feature) => (
                       <li key={feature.id}>
@@ -407,7 +409,7 @@ export const EntryStaffDashboard: React.FC = () => {
                           {feature.category === 'EV_CHARGING' ? <Zap className="h-4 w-4 text-amber-500" aria-hidden /> : <Sparkles className="h-4 w-4 text-brand-600" aria-hidden />}
                           {feature.featureName}
                           {feature.locations.length > 0 && (
-                            <span className="text-xs font-normal text-slate-500">· {feature.availableLocations}/{feature.locations.length} available</span>
+                            <span className="text-xs font-normal text-slate-500">{trNode('· {0}/{1} available', { 0: feature.availableLocations, 1: feature.locations.length })}</span>
                           )}
                         </p>
                         {feature.locations.slice(0, 3).map((location) => (
@@ -419,9 +421,9 @@ export const EntryStaffDashboard: React.FC = () => {
                 </Card>
               )}
 
-              <Card title="Recent entries" subtitle="This session">
+              <Card title={tr('Recent entries')} subtitle={tr('This session')}>
                 {recent.length === 0 ? (
-                  <p className="flex items-center gap-2 text-sm text-slate-500"><Info className="h-4 w-4" aria-hidden /> Tickets you issue appear here.</p>
+                  <p className="flex items-center gap-2 text-sm text-slate-500"><Info className="h-4 w-4" aria-hidden />{' '}{tr('Tickets you issue appear here.')}</p>
                 ) : (
                   <ul className="divide-y divide-slate-100">
                     {recent.map((item) => (
@@ -443,7 +445,7 @@ export const EntryStaffDashboard: React.FC = () => {
               {!isAdmin && (
                 <p className="flex items-start gap-2 px-1 text-xs text-slate-500">
                   <ShieldAlert className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
-                  A vehicle that is already parked cannot be issued a second ticket. Process its exit first.
+                  {tr('A vehicle that is already parked cannot be issued a second ticket. Process its exit first.')}
                 </p>
               )}
             </aside>

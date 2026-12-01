@@ -29,6 +29,8 @@ import type {
 } from '../../types';
 import { Banner, Button, Card, Dialog, EmptyState, Field, Input, Select, Skeleton, StatusPill, Textarea, Toggle } from '../../components/ui';
 import { dateTime } from '../../lib/format';
+import { localized } from '../../i18n';
+import { tr, trNode } from '../../i18n';
 
 type AttrSpec =
   | { key: string; label: string; kind: 'text'; placeholder?: string; required?: boolean }
@@ -46,7 +48,7 @@ interface CategorySpec {
   hint: string;
 }
 
-const EV_CONNECTORS = [
+const EV_CONNECTORS = localized([
   { value: 'CCS2', label: 'CCS2 (DC fast)' },
   { value: 'TYPE_2', label: 'Type 2 (AC)' },
   { value: 'CHADEMO', label: 'CHAdeMO (DC)' },
@@ -54,9 +56,9 @@ const EV_CONNECTORS = [
   { value: 'BHARAT_DC001', label: 'Bharat DC-001' },
   { value: 'GB_T', label: 'GB/T' },
   { value: 'TYPE_1', label: 'Type 1 (AC)' },
-];
+]);
 
-const CATEGORIES: Record<FeatureCategory, CategorySpec> = {
+const CATEGORIES: Record<FeatureCategory, CategorySpec> = localized({
   EV_CHARGING: {
     label: 'EV charging',
     icon: <Zap className="h-4 w-4" aria-hidden />,
@@ -139,11 +141,11 @@ const CATEGORIES: Record<FeatureCategory, CategorySpec> = {
     hint: 'Any other amenity. Describe it and where it is.',
     locationAttributes: [],
   },
-};
+});
 
-const STATUS_LABEL: Record<FeatureStatus, string> = { ACTIVE: 'Active', MAINTENANCE: 'Maintenance', INACTIVE: 'Inactive' };
+const STATUS_LABEL: Record<FeatureStatus, string> = localized({ ACTIVE: 'Active', MAINTENANCE: 'Maintenance', INACTIVE: 'Inactive' });
 const STATUS_TONE: Record<FeatureStatus, 'success' | 'warning' | 'neutral'> = { ACTIVE: 'success', MAINTENANCE: 'warning', INACTIVE: 'neutral' };
-const LOCATION_LABEL: Record<FeatureLocationStatus, string> = { AVAILABLE: 'Available', IN_USE: 'In use', OUT_OF_SERVICE: 'Out of service' };
+const LOCATION_LABEL: Record<FeatureLocationStatus, string> = localized({ AVAILABLE: 'Available', IN_USE: 'In use', OUT_OF_SERVICE: 'Out of service' });
 const LOCATION_TONE: Record<FeatureLocationStatus, 'success' | 'warning' | 'danger'> = { AVAILABLE: 'success', IN_USE: 'warning', OUT_OF_SERVICE: 'danger' };
 
 interface LocationDraft extends FeatureLocationRequest {
@@ -188,30 +190,30 @@ const toDraft = (feature: ParkingFeature | null): Draft =>
 function validate(draft: Draft): Record<string, string> {
   const errors: Record<string, string> = {};
   const spec = CATEGORIES[draft.category];
-  if (!draft.featureName.trim()) errors.featureName = 'Name is required';
+  if (!draft.featureName.trim()) errors.featureName = tr('Name is required');
   const seen = new Set<string>();
   draft.locations.forEach((location, index) => {
     const id = location.identifier?.trim() ?? '';
     if (spec.identifierRequired && !id) errors[`${index}.identifier`] = `${spec.identifierLabel} is required`;
     if (id) {
-      if (seen.has(id.toUpperCase())) errors[`${index}.identifier`] = 'Used twice';
+      if (seen.has(id.toUpperCase())) errors[`${index}.identifier`] = tr('Used twice');
       seen.add(id.toUpperCase());
     }
     const placed = location.areaId || location.floorLevel?.trim() || location.zone?.trim() || location.slotReference?.trim() || location.description?.trim();
-    if (!placed) errors[`${index}.place`] = 'Give an area, floor, zone, slot or description';
+    if (!placed) errors[`${index}.place`] = tr('Give an area, floor, zone, slot or description');
     spec.locationAttributes.forEach((attr) => {
       const value = location.attributes[attr.key];
       if ('required' in attr && attr.required && (value === undefined || value === '')) errors[`${index}.${attr.key}`] = `${attr.label} is required`;
       if (attr.kind === 'number' && value !== undefined && value !== '') {
         const n = Number(value);
         if (!Number.isFinite(n) || (attr.min != null && n < attr.min) || (attr.max != null && n > attr.max)) {
-          errors[`${index}.${attr.key}`] = `Between ${attr.min} and ${attr.max}`;
+          errors[`${index}.${attr.key}`] = tr('Between {0} and {1}', { 0: attr.min, 1: attr.max });
         }
       }
     });
   });
   if (draft.category === 'EV_CHARGING' && draft.status === 'ACTIVE' && draft.locations.length === 0) {
-    errors.locations = 'Add at least one charging point';
+    errors.locations = tr('Add at least one charging point');
   }
   return errors;
 }
@@ -295,7 +297,7 @@ export const FeaturesTab: React.FC = () => {
     try {
       if (draft.id) await parkingApi.updateFeature(draft.id, payload);
       else await parkingApi.createFeature(payload);
-      setSuccess(`${payload.featureName} saved.`);
+      setSuccess(tr('{0} saved.', { 0: payload.featureName }));
       setDraft(null);
       await load();
     } catch (err) {
@@ -310,7 +312,7 @@ export const FeaturesTab: React.FC = () => {
     setSaving(true);
     try {
       await parkingApi.deleteFeature(deleting.id);
-      setSuccess(`${deleting.featureName} deleted.`);
+      setSuccess(tr('{0} deleted.', { 0: deleting.featureName }));
       setDeleting(null);
       await load();
     } catch (err) {
@@ -325,11 +327,11 @@ export const FeaturesTab: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h2 className="text-lg font-semibold text-slate-900">Parking features</h2>
-          <p className="text-sm text-slate-500">Amenities and where they are, shown to entry staff and on tickets.</p>
+          <h2 className="text-lg font-semibold text-slate-900">{tr('Parking features')}</h2>
+          <p className="text-sm text-slate-500">{tr('Amenities and where they are, shown to entry staff and on tickets.')}</p>
         </div>
         <Button icon={<Plus className="h-4 w-4" />} onClick={() => { setDraft(toDraft(null)); setTouched(false); }}>
-          Add feature
+          {tr('Add feature')}
         </Button>
       </div>
 
@@ -340,8 +342,8 @@ export const FeaturesTab: React.FC = () => {
         <div className="grid gap-4 md:grid-cols-2"><Skeleton className="h-40" /><Skeleton className="h-40" /></div>
       ) : features.length === 0 ? (
         <Card>
-          <EmptyState icon={<Sparkles className="h-6 w-6" />} title="No features yet" action={<Button onClick={() => { setDraft(toDraft(null)); setTouched(false); }}>Add the first feature</Button>}>
-            Add EV chargers, accessible bays, cameras and other amenities with their exact locations.
+          <EmptyState icon={<Sparkles className="h-6 w-6" />} title={tr('No features yet')} action={<Button onClick={() => { setDraft(toDraft(null)); setTouched(false); }}>{tr('Add the first feature')}</Button>}>
+            {tr('Add EV chargers, accessible bays, cameras and other amenities with their exact locations.')}
           </EmptyState>
         </Card>
       ) : (
@@ -357,25 +359,25 @@ export const FeaturesTab: React.FC = () => {
                     {feature.featureName}
                   </span>
                 }
-                subtitle={`${spec.label}${feature.locations.length ? ` · ${feature.availableLocations} of ${feature.locations.length} available` : ''}`}
+                subtitle={feature.locations.length ? tr('{0} · {1} of {2} available', { 0: spec.label, 1: feature.availableLocations, 2: feature.locations.length }) : spec.label}
                 actions={
                   <>
                     <StatusPill tone={STATUS_TONE[feature.status]}>{STATUS_LABEL[feature.status]}</StatusPill>
-                    <Button size="sm" variant="ghost" aria-label={`Edit ${feature.featureName}`} icon={<Pencil className="h-4 w-4" />} onClick={() => { setDraft(toDraft(feature)); setTouched(false); }} />
-                    <Button size="sm" variant="ghost" aria-label={`Delete ${feature.featureName}`} icon={<Trash2 className="h-4 w-4 text-rose-600" />} onClick={() => setDeleting(feature)} />
+                    <Button size="sm" variant="ghost" aria-label={tr('Edit {0}', { 0: feature.featureName })} icon={<Pencil className="h-4 w-4" />} onClick={() => { setDraft(toDraft(feature)); setTouched(false); }} />
+                    <Button size="sm" variant="ghost" aria-label={tr('Delete {0}', { 0: feature.featureName })} icon={<Trash2 className="h-4 w-4 text-rose-600" />} onClick={() => setDeleting(feature)} />
                   </>
                 }
               >
                 {feature.description && <p className="mb-3 text-sm text-slate-600">{feature.description}</p>}
                 {feature.locations.length === 0 ? (
-                  <p className="text-sm text-slate-500">No locations recorded.</p>
+                  <p className="text-sm text-slate-500">{tr('No locations recorded.')}</p>
                 ) : (
                   <ul className="space-y-2">
                     {feature.locations.map((location) => (
                       <li key={location.id} className="flex items-start gap-2 text-sm">
                         <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" aria-hidden />
                         <div className="min-w-0 flex-1">
-                          <p className="text-slate-800">{location.position || 'Unspecified'}</p>
+                          <p className="text-slate-800">{location.position || tr('Unspecified')}</p>
                           {Object.keys(location.attributes).length > 0 && (
                             <p className="text-xs text-slate-500">
                               {spec.locationAttributes
@@ -396,7 +398,7 @@ export const FeaturesTab: React.FC = () => {
                     ))}
                   </ul>
                 )}
-                {feature.updatedAt && <p className="mt-3 text-xs text-slate-400">Updated {dateTime(feature.updatedAt)}</p>}
+                {feature.updatedAt && <p className="mt-3 text-xs text-slate-400">{trNode('Updated {0}', { 0: dateTime(feature.updatedAt) })}</p>}
               </Card>
             );
           })}
@@ -406,46 +408,46 @@ export const FeaturesTab: React.FC = () => {
       <Dialog
         open={!!draft}
         wide
-        title={draft?.id ? 'Edit feature' : 'Add feature'}
+        title={draft?.id ? tr('Edit feature') : tr('Add feature')}
         description={draft ? CATEGORIES[draft.category].hint : undefined}
         onClose={() => setDraft(null)}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setDraft(null)}>Cancel</Button>
-            <Button loading={saving} onClick={save}>Save feature</Button>
+            <Button variant="secondary" onClick={() => setDraft(null)}>{tr('Cancel')}</Button>
+            <Button loading={saving} onClick={save}>{tr('Save feature')}</Button>
           </>
         }
       >
         {draft && (
           <div className="space-y-5">
             <div className="grid gap-4 sm:grid-cols-2">
-              <Field label="Name" required error={show('featureName')}>
-                {(id) => <Input id={id} value={draft.featureName} maxLength={80} onChange={(e) => setDraft({ ...draft, featureName: e.target.value })} placeholder="e.g. EV Charging" invalid={!!show('featureName')} />}
+              <Field label={tr('Name')} required error={show('featureName')}>
+                {(id) => <Input id={id} value={draft.featureName} maxLength={80} onChange={(e) => setDraft({ ...draft, featureName: e.target.value })} placeholder={tr('e.g. EV Charging')} invalid={!!show('featureName')} />}
               </Field>
-              <Field label="Category" required>
+              <Field label={tr('Category')} required>
                 {(id) => (
                   <Select id={id} value={draft.category} onChange={(e) => setDraft({ ...draft, category: e.target.value as FeatureCategory })}>
                     {(Object.keys(CATEGORIES) as FeatureCategory[]).map((key) => <option key={key} value={key}>{CATEGORIES[key].label}</option>)}
                   </Select>
                 )}
               </Field>
-              <Field label="Status">
+              <Field label={tr('Status')}>
                 {(id) => (
                   <Select id={id} value={draft.status} onChange={(e) => setDraft({ ...draft, status: e.target.value as FeatureStatus })}>
                     {(Object.keys(STATUS_LABEL) as FeatureStatus[]).map((key) => <option key={key} value={key}>{STATUS_LABEL[key]}</option>)}
                   </Select>
                 )}
               </Field>
-              <Field label="Description" className="sm:col-span-2">
-                {(id) => <Textarea id={id} rows={2} maxLength={500} value={draft.description} onChange={(e) => setDraft({ ...draft, description: e.target.value })} placeholder="What customers should know" />}
+              <Field label={tr('Description')} className="sm:col-span-2">
+                {(id) => <Textarea id={id} rows={2} maxLength={500} value={draft.description} onChange={(e) => setDraft({ ...draft, description: e.target.value })} placeholder={tr('What customers should know')} />}
               </Field>
             </div>
 
             <div>
               <div className="mb-2 flex items-center justify-between">
-                <p className="text-sm font-semibold text-slate-900">Locations</p>
+                <p className="text-sm font-semibold text-slate-900">{tr('Locations')}</p>
                 <Button size="sm" variant="secondary" icon={<Plus className="h-4 w-4" />} onClick={() => setDraft({ ...draft, locations: [...draft.locations, newLocation()] })}>
-                  Add location
+                  {tr('Add location')}
                 </Button>
               </div>
               {show('locations') && <p className="mb-2 text-xs font-medium text-rose-600">{show('locations')}</p>}
@@ -455,41 +457,41 @@ export const FeaturesTab: React.FC = () => {
                   return (
                     <div key={location.key} className="rounded-xl border border-slate-200 p-4">
                       <div className="mb-3 flex items-center justify-between">
-                        <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Location {index + 1}</p>
+                        <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{trNode('Location {0}', { 0: index + 1 })}</p>
                         <Button size="sm" variant="ghost" icon={<Trash2 className="h-4 w-4" />} onClick={() => setDraft({ ...draft, locations: draft.locations.filter((_, i) => i !== index) })}>
-                          Remove
+                          {tr('Remove')}
                         </Button>
                       </div>
                       <div className="grid gap-3 sm:grid-cols-3">
                         <Field label={spec.identifierLabel} required={spec.identifierRequired} error={show(`${index}.identifier`)}>
                           {(id) => <Input id={id} maxLength={40} value={location.identifier ?? ''} onChange={(e) => updateLocation(index, { identifier: e.target.value })} placeholder={spec.identifierPlaceholder} invalid={!!show(`${index}.identifier`)} />}
                         </Field>
-                        <Field label="Parking area">
+                        <Field label={tr('Parking area')}>
                           {(id) => (
                             <Select id={id} value={location.areaId ?? ''} onChange={(e) => updateLocation(index, { areaId: e.target.value || null })}>
-                              <option value="">Not in a parking area</option>
+                              <option value="">{tr('Not in a parking area')}</option>
                               {areas.map((area) => <option key={area.id} value={area.id}>{area.name}</option>)}
                             </Select>
                           )}
                         </Field>
-                        <Field label="Status">
+                        <Field label={tr('Status')}>
                           {(id) => (
                             <Select id={id} value={location.status ?? 'AVAILABLE'} onChange={(e) => updateLocation(index, { status: e.target.value as FeatureLocationStatus })}>
                               {(Object.keys(LOCATION_LABEL) as FeatureLocationStatus[]).map((key) => <option key={key} value={key}>{LOCATION_LABEL[key]}</option>)}
                             </Select>
                           )}
                         </Field>
-                        <Field label="Floor / level">
-                          {(id) => <Input id={id} maxLength={40} value={location.floorLevel ?? ''} onChange={(e) => updateLocation(index, { floorLevel: e.target.value })} placeholder="Level 1" />}
+                        <Field label={tr('Floor / level')}>
+                          {(id) => <Input id={id} maxLength={40} value={location.floorLevel ?? ''} onChange={(e) => updateLocation(index, { floorLevel: e.target.value })} placeholder={tr('Level 1')} />}
                         </Field>
-                        <Field label="Zone / section">
-                          {(id) => <Input id={id} maxLength={60} value={location.zone ?? ''} onChange={(e) => updateLocation(index, { zone: e.target.value })} placeholder="Zone A" />}
+                        <Field label={tr('Zone / section')}>
+                          {(id) => <Input id={id} maxLength={60} value={location.zone ?? ''} onChange={(e) => updateLocation(index, { zone: e.target.value })} placeholder={tr('Zone A')} />}
                         </Field>
-                        <Field label="Near slot">
+                        <Field label={tr('Near slot')}>
                           {(id) => <Input id={id} maxLength={60} value={location.slotReference ?? ''} onChange={(e) => updateLocation(index, { slotReference: e.target.value })} placeholder="C1-04" />}
                         </Field>
-                        <Field label="Directions" className="sm:col-span-3" error={show(`${index}.place`)}>
-                          {(id) => <Input id={id} maxLength={255} value={location.description ?? ''} onChange={(e) => updateLocation(index, { description: e.target.value })} placeholder="e.g. Left of the lift lobby" invalid={!!show(`${index}.place`)} />}
+                        <Field label={tr('Directions')} className="sm:col-span-3" error={show(`${index}.place`)}>
+                          {(id) => <Input id={id} maxLength={255} value={location.description ?? ''} onChange={(e) => updateLocation(index, { description: e.target.value })} placeholder={tr('e.g. Left of the lift lobby')} invalid={!!show(`${index}.place`)} />}
                         </Field>
                         {spec.locationAttributes.map((attr) => {
                           const value = location.attributes[attr.key];
@@ -506,7 +508,7 @@ export const FeaturesTab: React.FC = () => {
                               {(id) =>
                                 attr.kind === 'select' ? (
                                   <Select id={id} value={(value as string) ?? ''} onChange={(e) => updateAttr(index, attr.key, e.target.value || undefined)} invalid={!!err}>
-                                    <option value="">Select…</option>
+                                    <option value="">{tr('Select…')}</option>
                                     {attr.options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
                                   </Select>
                                 ) : (
@@ -534,7 +536,7 @@ export const FeaturesTab: React.FC = () => {
                 })}
                 {draft.locations.length === 0 && (
                   <p className="rounded-xl border border-dashed border-slate-300 p-4 text-center text-sm text-slate-500">
-                    <Car className="mx-auto mb-1 h-5 w-5 text-slate-400" aria-hidden /> No locations. Add where this feature is found.
+                    <Car className="mx-auto mb-1 h-5 w-5 text-slate-400" aria-hidden />{' '}{tr('No locations. Add where this feature is found.')}
                   </p>
                 )}
               </div>
@@ -545,17 +547,17 @@ export const FeaturesTab: React.FC = () => {
 
       <Dialog
         open={!!deleting}
-        title={`Delete ${deleting?.featureName ?? 'feature'}?`}
-        description="Its locations are removed and it is detached from parking areas and slots. Features used in past parking requests cannot be deleted — set them to Inactive instead."
+        title={tr('Delete {0}?', { 0: deleting?.featureName ?? 'feature' })}
+        description={tr('Its locations are removed and it is detached from parking areas and slots. Features used in past parking requests cannot be deleted — set them to Inactive instead.')}
         onClose={() => setDeleting(null)}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setDeleting(null)}>Cancel</Button>
-            <Button variant="danger" loading={saving} onClick={confirmDelete}>Delete</Button>
+            <Button variant="secondary" onClick={() => setDeleting(null)}>{tr('Cancel')}</Button>
+            <Button variant="danger" loading={saving} onClick={confirmDelete}>{tr('Delete')}</Button>
           </>
         }
       >
-        <p className="text-sm text-slate-600">This cannot be undone.</p>
+        <p className="text-sm text-slate-600">{tr('This cannot be undone.')}</p>
       </Dialog>
     </div>
   );

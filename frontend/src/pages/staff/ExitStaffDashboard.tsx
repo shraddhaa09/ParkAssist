@@ -23,6 +23,7 @@ import { Navbar } from '../../components/common/Navbar';
 import { PaymentMethodPicker, referenceError } from '../../components/payment/PaymentMethodPicker';
 import { Banner, Button, Card, Dialog, EmptyState, Field, Input, KeyValue, PageHeader, StatusPill, Textarea } from '../../components/ui';
 import { METHOD_LABELS, VEHICLE_LABELS, dateOnly, dateTime, duration, money, timeOnly } from '../../lib/format';
+import { tr, trNode } from '../../i18n';
 
 /** Minutes since entry, ticking with the server clock offset so staff see the same duration the server bills. */
 function useLiveMinutes(session: ActiveSessionResponse | null) {
@@ -76,7 +77,7 @@ export const ExitStaffDashboard: React.FC = () => {
   const lookup = useCallback(async (value: string) => {
     const text = value.trim();
     if (!text) {
-      setError('Enter or scan a ticket number or registration number.');
+      setError(tr('Enter or scan a ticket number or registration number.'));
       return;
     }
     setSearching(true);
@@ -149,7 +150,7 @@ export const ExitStaffDashboard: React.FC = () => {
         setReferenceTouched(true);
         if (refProblem) return;
         await paymentApi.record({ sessionId: session.sessionId, paymentMethod: method, transactionReference: reference.trim() });
-        setNotice('Bank transfer recorded. Confirm it once the amount shows in the account, then complete the exit.');
+        setNotice(tr('Bank transfer recorded. Confirm it once the amount shows in the account, then complete the exit.'));
         await refreshSession();
         loadPending();
         return;
@@ -168,7 +169,7 @@ export const ExitStaffDashboard: React.FC = () => {
   const verify = (payment: PaymentResponse, approved: boolean, note?: string) =>
     run(async () => {
       await paymentApi.verify(payment.id, approved, note);
-      setNotice(approved ? `Transfer ${payment.transactionReference} confirmed.` : `Transfer ${payment.transactionReference} rejected.`);
+      setNotice(approved ? tr('Transfer {0} confirmed.', { 0: payment.transactionReference }) : tr('Transfer {0} rejected.', { 0: payment.transactionReference }));
       setRejecting(null);
       setRejectReason('');
       loadPending();
@@ -186,26 +187,26 @@ export const ExitStaffDashboard: React.FC = () => {
 
   const statusPill = () => {
     if (!session) return null;
-    if (hasPending) return <StatusPill tone="warning" icon={<Hourglass className="h-3 w-3" aria-hidden />}>Transfer awaiting verification</StatusPill>;
-    if (refund > 0) return <StatusPill tone="info" icon={<Undo2 className="h-3 w-3" aria-hidden />}>Refund due</StatusPill>;
-    if (session.exitAllowed) return <StatusPill tone="success" icon={<CheckCircle2 className="h-3 w-3" aria-hidden />}>Paid — ready to exit</StatusPill>;
-    return <StatusPill tone="danger" icon={<AlertTriangle className="h-3 w-3" aria-hidden />}>Payment due</StatusPill>;
+    if (hasPending) return <StatusPill tone="warning" icon={<Hourglass className="h-3 w-3" aria-hidden />}>{tr('Transfer awaiting verification')}</StatusPill>;
+    if (refund > 0) return <StatusPill tone="info" icon={<Undo2 className="h-3 w-3" aria-hidden />}>{tr('Refund due')}</StatusPill>;
+    if (session.exitAllowed) return <StatusPill tone="success" icon={<CheckCircle2 className="h-3 w-3" aria-hidden />}>{tr('Paid — ready to exit')}</StatusPill>;
+    return <StatusPill tone="danger" icon={<AlertTriangle className="h-3 w-3" aria-hidden />}>{tr('Payment due')}</StatusPill>;
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50">
+    <div className="flex min-h-screen flex-col">
       <Navbar />
       <main className="mx-auto w-full max-w-7xl flex-1 space-y-6 px-4 py-6 sm:px-6 lg:px-8">
         <PageHeader
           icon={<LogOut className="h-5 w-5" />}
-          title="Exit gate"
-          subtitle="Find the vehicle, settle the fee and release the space."
-          actions={(session || receipt) && <Button variant="secondary" icon={<RotateCcw className="h-4 w-4" />} onClick={reset}>Next vehicle</Button>}
+          title={tr('Exit gate')}
+          subtitle={tr('Find the vehicle, settle the fee and release the space.')}
+          actions={(session || receipt) && <Button variant="secondary" icon={<RotateCcw className="h-4 w-4" />} onClick={reset}>{tr('Next vehicle')}</Button>}
         />
 
         {isAdmin && (
-          <Banner tone="info" title="Administrator view">
-            Look up vehicles, verify bank transfers and authorise exits with an unpaid balance. Routine exits are completed by exit staff.
+          <Banner tone="info" title={tr('Administrator view')}>
+            {tr('Look up vehicles, verify bank transfers and authorise exits with an unpaid balance. Routine exits are completed by exit staff.')}
           </Banner>
         )}
         {error && <Banner tone="danger" onClose={() => setError(null)}>{error}</Banner>}
@@ -226,7 +227,7 @@ export const ExitStaffDashboard: React.FC = () => {
                 >
                   <div className="relative flex-1">
                     <ScanLine className="pointer-events-none absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" aria-hidden />
-                    <label htmlFor="exit-search" className="sr-only">Ticket or registration number</label>
+                    <label htmlFor="exit-search" className="sr-only">{tr('Ticket or registration number')}</label>
                     <Input
                       id="exit-search"
                       ref={searchRef}
@@ -235,35 +236,35 @@ export const ExitStaffDashboard: React.FC = () => {
                       spellCheck={false}
                       value={query}
                       onChange={(event) => setQuery(event.target.value.toUpperCase())}
-                      placeholder="Scan ticket or type registration number"
+                      placeholder={tr('Scan ticket or type registration number')}
                       className="h-14 pl-11 font-mono text-lg font-semibold uppercase tracking-wide placeholder:font-sans placeholder:text-base placeholder:font-normal placeholder:normal-case placeholder:tracking-normal"
                     />
                   </div>
                   <Button type="submit" size="lg" loading={searching} icon={<Search className="h-5 w-5" />} className="h-14">
-                    Find vehicle
+                    {tr('Find vehicle')}
                   </Button>
                 </form>
-                <p className="mt-2 text-xs text-slate-500">Lost ticket? Search by registration number — any spacing or hyphens work.</p>
+                <p className="mt-2 text-xs text-slate-500">{tr('Lost ticket? Search by registration number — any spacing or hyphens work.')}</p>
               </Card>
 
               {!session ? (
                 <Card>
-                  <EmptyState icon={<Search className="h-6 w-6" />} title="No vehicle selected">
-                    Scan the customer's ticket or enter the registration number to see the parking duration and fee.
+                  <EmptyState icon={<Search className="h-6 w-6" />} title={tr('No vehicle selected')}>
+                    {tr('Scan the customer\'s ticket or enter the registration number to see the parking duration and fee.')}
                   </EmptyState>
                 </Card>
               ) : (
                 <Card
                   title={
                     <span className="flex flex-wrap items-center gap-3">
-                      <span className="font-mono text-xl tracking-wide">{session.licensePlate ?? 'Unregistered'}</span>
+                      <span className="font-mono text-xl tracking-wide">{session.licensePlate ?? tr('Unregistered')}</span>
                       {statusPill()}
                     </span>
                   }
                   subtitle={
                     <span>
-                      Ticket <span className="font-mono">{session.ticketNumber}</span> · {VEHICLE_LABELS[session.vehicleCategory]}
-                      {session.electric && <Zap className="ml-1 inline h-3 w-3 text-amber-500" aria-label="EV" />} ·{' '}
+                      {tr('Ticket')}{' '}<span className="font-mono">{session.ticketNumber}</span> · {VEHICLE_LABELS[session.vehicleCategory]}
+                      {session.electric && <Zap className="ml-1 inline h-3 w-3 text-amber-500" aria-label={tr('EV')} />} ·{' '}
                       {session.slotNumber ? `${session.areaName} · ${session.slotNumber}` : session.areaName}
                     </span>
                   }
@@ -272,22 +273,22 @@ export const ExitStaffDashboard: React.FC = () => {
                     <div>
                       <div className="grid grid-cols-2 gap-3">
                         <div className="rounded-xl bg-slate-50 p-3">
-                          <p className="text-xs text-slate-500">Entered</p>
+                          <p className="text-xs text-slate-500">{tr('Entered')}</p>
                           <p className="text-lg font-semibold text-slate-900">{timeOnly(session.entryTime)}</p>
                           <p className="text-xs text-slate-500">{dateOnly(session.entryTime)}</p>
                         </div>
                         <div className="rounded-xl bg-slate-50 p-3">
-                          <p className="text-xs text-slate-500">Parked for</p>
+                          <p className="text-xs text-slate-500">{tr('Parked for')}</p>
                           <p className="flex items-center gap-1.5 text-lg font-semibold text-slate-900">
                             <Clock className="h-4 w-4 text-slate-400" aria-hidden /> {duration(minutes)}
                           </p>
-                          <p className="text-xs text-slate-500">Measured by server</p>
+                          <p className="text-xs text-slate-500">{tr('Measured by server')}</p>
                         </div>
                       </div>
-                      <p className="mt-3 text-xs text-slate-500">Tariff: {session.tariff}</p>
+                      <p className="mt-3 text-xs text-slate-500">{trNode('Tariff: {0}', { 0: session.tariff })}</p>
                       {session.payments.length > 0 && (
                         <div className="mt-4">
-                          <p className="mb-1 text-xs font-semibold text-slate-700">Payments</p>
+                          <p className="mb-1 text-xs font-semibold text-slate-700">{tr('Payments')}</p>
                           <ul className="divide-y divide-slate-100 text-sm">
                             {session.payments.map((payment) => (
                               <li key={payment.id} className="flex items-center justify-between gap-2 py-1.5">
@@ -298,7 +299,7 @@ export const ExitStaffDashboard: React.FC = () => {
                                 <span className="flex items-center gap-2">
                                   <span className="font-medium tabular-nums">{money(payment.amount)}</span>
                                   <StatusPill tone={payment.paymentStatus === 'COMPLETED' ? 'success' : payment.paymentStatus === 'PENDING' ? 'warning' : payment.paymentStatus === 'REFUNDED' ? 'info' : 'danger'}>
-                                    {payment.paymentStatus.toLowerCase()}
+                                    {tr(payment.paymentStatus.charAt(0) + payment.paymentStatus.slice(1).toLowerCase())}
                                   </StatusPill>
                                 </span>
                               </li>
@@ -309,18 +310,18 @@ export const ExitStaffDashboard: React.FC = () => {
                     </div>
 
                     <div className="rounded-xl border border-slate-200 p-4">
-                      <KeyValue label="Parking charge" value={money(session.calculatedCharge)} />
-                      <KeyValue label="Paid" value={money(session.paidAmount)} />
-                      {session.pendingAmount > 0 && <KeyValue label="Awaiting verification" value={money(session.pendingAmount)} />}
+                      <KeyValue label={tr('Parking charge')} value={money(session.calculatedCharge)} />
+                      <KeyValue label={tr('Paid')} value={money(session.paidAmount)} />
+                      {session.pendingAmount > 0 && <KeyValue label={tr('Awaiting verification')} value={money(session.pendingAmount)} />}
                       <div className="mt-2 border-t border-slate-200 pt-3">
                         {refund > 0 ? (
                           <>
-                            <p className="text-xs font-medium text-sky-700">Refund to customer</p>
+                            <p className="text-xs font-medium text-sky-700">{tr('Refund to customer')}</p>
                             <p className="text-3xl font-semibold tabular-nums text-sky-700">{money(refund)}</p>
                           </>
                         ) : (
                           <>
-                            <p className="text-xs font-medium text-slate-500">{session.outstandingAmount > 0 ? 'Amount due' : 'Balance'}</p>
+                            <p className="text-xs font-medium text-slate-500">{session.outstandingAmount > 0 ? tr('Amount due') : tr('Balance')}</p>
                             <p className={`text-3xl font-semibold tabular-nums ${session.outstandingAmount > 0 ? 'text-slate-900' : 'text-emerald-700'}`}>
                               {money(session.outstandingAmount)}
                             </p>
@@ -334,14 +335,14 @@ export const ExitStaffDashboard: React.FC = () => {
                     {hasPending ? (
                       <div className="space-y-3">
                         {pendingForSession.map((payment) => (
-                          <Banner key={payment.id} tone="warning" title={`Bank transfer ${money(payment.amount)} · ref ${payment.transactionReference}`}>
-                            Check the facility's bank account for this credit before releasing the vehicle.
+                          <Banner key={payment.id} tone="warning" title={tr('Bank transfer {0} · ref {1}', { 0: money(payment.amount), 1: payment.transactionReference })}>
+                            {tr('Check the facility\'s bank account for this credit before releasing the vehicle.')}
                             <div className="mt-3 flex flex-wrap gap-2">
                               <Button size="sm" variant="success" loading={working} icon={<ShieldCheck className="h-4 w-4" />} onClick={() => verify(payment, true)}>
-                                Received — confirm
+                                {tr('Received — confirm')}
                               </Button>
                               <Button size="sm" variant="secondary" disabled={working} icon={<XCircle className="h-4 w-4" />} onClick={() => setRejecting(payment)}>
-                                Not received
+                                {tr('Not received')}
                               </Button>
                             </div>
                           </Banner>
@@ -349,17 +350,15 @@ export const ExitStaffDashboard: React.FC = () => {
                       </div>
                     ) : refund > 0 ? (
                       !isAdmin && (
-                        <Button size="lg" block loading={working} icon={<Undo2 className="h-5 w-5" />} onClick={completeExit}>
-                          Return {money(refund)} & complete exit
-                        </Button>
+                        <Button size="lg" block loading={working} icon={<Undo2 className="h-5 w-5" />} onClick={completeExit}>{trNode('Return {0} & complete exit', { 0: money(refund) })}</Button>
                       )
                     ) : balance > 0 ? (
                       <div className="space-y-4">
                         {!isAdmin && (
                           <>
-                            <p className="text-sm font-semibold text-slate-900">Collect {money(balance)}</p>
+                            <p className="text-sm font-semibold text-slate-900">{trNode('Collect {0}', { 0: money(balance) })}</p>
                             {methods.length === 0 ? (
-                              <Banner tone="warning">No payment methods are enabled. Ask an administrator to enable one.</Banner>
+                              <Banner tone="warning">{tr('No payment methods are enabled. Ask an administrator to enable one.')}</Banner>
                             ) : (
                               <PaymentMethodPicker
                                 methods={methods}
@@ -372,25 +371,25 @@ export const ExitStaffDashboard: React.FC = () => {
                               />
                             )}
                             <Button size="lg" block loading={working} disabled={!method} icon={<CheckCircle2 className="h-5 w-5" />} onClick={collectAndExit}>
-                              {selected?.requiresVerification ? `Record transfer of ${money(balance)}` : `Collect ${money(balance)} & release vehicle`}
+                              {selected?.requiresVerification ? tr('Record transfer of {0}', { 0: money(balance) }) : tr('Collect {0} & release vehicle', { 0: money(balance) })}
                             </Button>
                           </>
                         )}
                         {isAdmin && (
                           <Button variant="warning" block icon={<ShieldCheck className="h-4 w-4" />} onClick={() => setOverrideOpen(true)}>
-                            Authorise exit without full payment
+                            {tr('Authorise exit without full payment')}
                           </Button>
                         )}
                       </div>
                     ) : (
                       !isAdmin && (
                         <Button size="lg" variant="success" block loading={working} icon={<LogOut className="h-5 w-5" />} onClick={completeExit}>
-                          Complete exit & release space
+                          {tr('Complete exit & release space')}
                         </Button>
                       )
                     )}
                     {isAdmin && hasPending && (
-                      <Button variant="ghost" className="mt-3" onClick={() => setOverrideOpen(true)}>Authorise exit without waiting</Button>
+                      <Button variant="ghost" className="mt-3" onClick={() => setOverrideOpen(true)}>{tr('Authorise exit without waiting')}</Button>
                     )}
                   </div>
                 </Card>
@@ -398,9 +397,9 @@ export const ExitStaffDashboard: React.FC = () => {
             </div>
 
             <aside className="space-y-6 lg:col-span-4">
-              <Card title="Transfers to verify" subtitle="Bank transfers recorded but not yet confirmed" bodyClassName="p-0">
+              <Card title={tr('Transfers to verify')} subtitle={tr('Bank transfers recorded but not yet confirmed')} bodyClassName="p-0">
                 {pending.length === 0 ? (
-                  <p className="px-5 py-6 text-sm text-slate-500">Nothing waiting.</p>
+                  <p className="px-5 py-6 text-sm text-slate-500">{tr('Nothing waiting.')}</p>
                 ) : (
                   <ul className="divide-y divide-slate-100">
                     {pending.map((payment) => (
@@ -411,10 +410,10 @@ export const ExitStaffDashboard: React.FC = () => {
                           </button>
                           <span className="font-semibold tabular-nums">{money(payment.amount)}</span>
                         </div>
-                        <p className="text-xs text-slate-500">Ref {payment.transactionReference} · {dateTime(payment.paymentTime)}</p>
+                        <p className="text-xs text-slate-500">{trNode('Ref {0} · {1}', { 0: payment.transactionReference, 1: dateTime(payment.paymentTime) })}</p>
                         <div className="mt-2 flex gap-2">
-                          <Button size="sm" variant="secondary" disabled={working} onClick={() => verify(payment, true)}>Confirm</Button>
-                          <Button size="sm" variant="ghost" disabled={working} onClick={() => setRejecting(payment)}>Reject</Button>
+                          <Button size="sm" variant="secondary" disabled={working} onClick={() => verify(payment, true)}>{tr('Confirm')}</Button>
+                          <Button size="sm" variant="ghost" disabled={working} onClick={() => setRejecting(payment)}>{tr('Reject')}</Button>
                         </div>
                       </li>
                     ))}
@@ -428,39 +427,39 @@ export const ExitStaffDashboard: React.FC = () => {
 
       <Dialog
         open={!!rejecting}
-        title="Reject bank transfer"
-        description="The customer will need to pay again with another method."
+        title={tr('Reject bank transfer')}
+        description={tr('The customer will need to pay again with another method.')}
         onClose={() => setRejecting(null)}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setRejecting(null)}>Cancel</Button>
+            <Button variant="secondary" onClick={() => setRejecting(null)}>{tr('Cancel')}</Button>
             <Button variant="danger" loading={working} disabled={rejectReason.trim().length < 3} onClick={() => rejecting && verify(rejecting, false, rejectReason.trim())}>
-              Reject transfer
+              {tr('Reject transfer')}
             </Button>
           </>
         }
       >
-        <Field label="Reason" required hint="Recorded in the audit log.">
-          {(id) => <Textarea id={id} rows={3} value={rejectReason} onChange={(e) => setRejectReason(e.target.value)} placeholder="e.g. No matching credit in the bank statement" />}
+        <Field label={tr('Reason')} required hint={tr('Recorded in the audit log.')}>
+          {(id) => <Textarea id={id} rows={3} value={rejectReason} onChange={(e) => setRejectReason(e.target.value)} placeholder={tr('e.g. No matching credit in the bank statement')} />}
         </Field>
       </Dialog>
 
       <Dialog
         open={overrideOpen}
-        title="Authorise exit with unpaid balance"
-        description={session ? `${money(session.outstandingAmount)} will be written off for ${session.licensePlate}.` : undefined}
+        title={tr('Authorise exit with unpaid balance')}
+        description={session ? tr('{0} will be written off for {1}.', { 0: money(session.outstandingAmount), 1: session.licensePlate }) : undefined}
         onClose={() => setOverrideOpen(false)}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setOverrideOpen(false)}>Cancel</Button>
+            <Button variant="secondary" onClick={() => setOverrideOpen(false)}>{tr('Cancel')}</Button>
             <Button variant="warning" loading={working} disabled={overrideReason.trim().length < 10} onClick={override}>
-              Authorise exit
+              {tr('Authorise exit')}
             </Button>
           </>
         }
       >
-        <Field label="Reason" required hint="At least 10 characters. Your name, the amount and this reason are recorded in the audit log.">
-          {(id) => <Textarea id={id} rows={3} value={overrideReason} onChange={(e) => setOverrideReason(e.target.value)} placeholder="e.g. Ambulance on duty — fee waived by duty manager" />}
+        <Field label={tr('Reason')} required hint={tr('At least 10 characters. Your name, the amount and this reason are recorded in the audit log.')}>
+          {(id) => <Textarea id={id} rows={3} value={overrideReason} onChange={(e) => setOverrideReason(e.target.value)} placeholder={tr('e.g. Ambulance on duty — fee waived by duty manager')} />}
         </Field>
       </Dialog>
     </div>
@@ -478,30 +477,30 @@ const ExitReceipt: React.FC<{
     <div id="printable-ticket" className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg">
       <div className={`px-6 py-5 text-white ${exit.overridden ? 'bg-amber-600' : 'bg-emerald-600'}`}>
         <p className="flex items-center gap-1.5 text-sm font-medium">
-          <CheckCircle2 className="h-4 w-4" aria-hidden /> {exit.overridden ? 'Exit authorised by administrator' : 'Exit complete — space released'}
+          <CheckCircle2 className="h-4 w-4" aria-hidden /> {exit.overridden ? tr('Exit authorised by administrator') : tr('Exit complete — space released')}
         </p>
-        <p className="mt-1 text-lg font-semibold">{facilityName ?? 'ParkAssist'}</p>
+        <p className="mt-1 text-lg font-semibold">{facilityName ?? tr('ParkAssist')}</p>
       </div>
       <div className="px-6 py-5">
         <p className="font-mono text-xl font-semibold tracking-wide text-slate-900">{exit.licensePlate}</p>
-        <p className="text-sm text-slate-500">Ticket <span className="font-mono">{exit.ticketNumber}</span></p>
+        <p className="text-sm text-slate-500">{tr('Ticket')}{' '}<span className="font-mono">{exit.ticketNumber}</span></p>
         <div className="mt-4 divide-y divide-slate-100">
-          <KeyValue label="Entry" value={dateTime(exit.entryTime)} />
-          <KeyValue label="Exit" value={dateTime(exit.exitTime)} />
-          <KeyValue label="Duration" value={duration(exit.durationMinutes)} />
-          <KeyValue label="Parking charge" value={money(exit.totalActualCharge)} />
-          <KeyValue label="Paid" value={money(exit.amountPaid)} strong />
-          {exit.refundAmount > 0 && <KeyValue label="Refunded" value={money(exit.refundAmount)} />}
-          {exit.waivedAmount > 0 && <KeyValue label="Waived" value={money(exit.waivedAmount)} />}
-          {session.paymentMethod && <KeyValue label="Method" value={METHOD_LABELS[session.paymentMethod]} />}
-          {operator && <KeyValue label="Operator" value={operator} />}
+          <KeyValue label={tr('Entry')} value={dateTime(exit.entryTime)} />
+          <KeyValue label={tr('Exit')} value={dateTime(exit.exitTime)} />
+          <KeyValue label={tr('Duration')} value={duration(exit.durationMinutes)} />
+          <KeyValue label={tr('Parking charge')} value={money(exit.totalActualCharge)} />
+          <KeyValue label={tr('Paid')} value={money(exit.amountPaid)} strong />
+          {exit.refundAmount > 0 && <KeyValue label={tr('Refunded')} value={money(exit.refundAmount)} />}
+          {exit.waivedAmount > 0 && <KeyValue label={tr('Waived')} value={money(exit.waivedAmount)} />}
+          {session.paymentMethod && <KeyValue label={tr('Method')} value={METHOD_LABELS[session.paymentMethod]} />}
+          {operator && <KeyValue label={tr('Operator')} value={operator} />}
         </div>
-        <p className="mt-4 text-center text-xs text-slate-400">Thank you — drive safely.</p>
+        <p className="mt-4 text-center text-xs text-slate-400">{tr('Thank you — drive safely.')}</p>
       </div>
     </div>
     <div className="mt-4 grid grid-cols-2 gap-3 no-print">
-      <Button variant="secondary" icon={<Printer className="h-4 w-4" />} onClick={() => window.print()}>Print receipt</Button>
-      <Button icon={<RotateCcw className="h-4 w-4" />} onClick={onNext} autoFocus>Next vehicle</Button>
+      <Button variant="secondary" icon={<Printer className="h-4 w-4" />} onClick={() => window.print()}>{tr('Print receipt')}</Button>
+      <Button icon={<RotateCcw className="h-4 w-4" />} onClick={onNext} autoFocus>{tr('Next vehicle')}</Button>
     </div>
   </div>
 );

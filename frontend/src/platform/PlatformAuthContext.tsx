@@ -3,6 +3,7 @@ import { Navigate, useLocation } from 'react-router-dom';
 import { PLATFORM_KEYS, clearPlatformSession, platformAuth } from './api';
 import type { PlatformLoginResponse, PlatformUser } from './types';
 import { Spinner } from '../components/ui';
+import { tr } from '../i18n';
 
 interface PlatformAuthValue {
   user: PlatformUser | null;
@@ -68,7 +69,7 @@ export const PlatformAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
 
 export function usePlatformAuth(): PlatformAuthValue {
   const value = useContext(PlatformAuthContext);
-  if (!value) throw new Error('usePlatformAuth must be used inside PlatformAuthProvider');
+  if (!value) throw new Error(tr('usePlatformAuth must be used inside PlatformAuthProvider'));
   return value;
 }
 
@@ -77,7 +78,7 @@ export const RequirePlatformAdmin: React.FC<{ children: React.ReactNode }> = ({ 
   const { user, ready } = usePlatformAuth();
   const location = useLocation();
   if (!ready) {
-    return <div className="min-h-screen bg-slate-50"><Spinner label="Checking your session…" /></div>;
+    return <div className="min-h-screen"><Spinner label={tr('Checking your session…')} /></div>;
   }
   if (!user) return <Navigate to="/super-admin/login" replace state={{ from: location.pathname }} />;
   return <>{children}</>;

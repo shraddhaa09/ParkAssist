@@ -3,6 +3,7 @@ import type { ParkingArea, ParkingSlot } from '../../types';
 import { SlotItem } from './SlotItem';
 import { useLanguage } from '../../context/LanguageContext';
 import { Layers, Warehouse, Zap, CheckCircle2 } from 'lucide-react';
+import { tr, trNode } from '../../i18n';
 
 interface ParkingMapProps {
   areas: ParkingArea[];
@@ -64,9 +65,7 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
                   ? 'bg-brand-600 text-white shadow-xs'
                   : 'bg-white text-slate-600 hover:bg-slate-100 border border-slate-200'
               }`}
-            >
-              All Areas ({areas.length})
-            </button>
+            >{trNode('All Areas ({0})', { 0: areas.length })}</button>
             {areas.map((area) => (
               <button
                 key={area.id}
@@ -79,7 +78,7 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
               >
                 <span>{area.name}</span>
                 <span className="text-[10px] opacity-80">
-                  ({area.areaType === 'CAPACITY_BASED' ? 'Capacity' : 'Slots'})
+                  ({area.areaType === 'CAPACITY_BASED' ? tr('Capacity') : tr('Slots')})
                 </span>
               </button>
             ))}
@@ -94,7 +93,7 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-xs bg-blue-500 inline-block border border-blue-600"></span>
-            <span className="text-slate-600 font-medium">{t('legendRecommended')} / Selected</span>
+            <span className="text-slate-600 font-medium">{trNode('{0} / Selected', { 0: t('legendRecommended') })}</span>
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-3 h-3 rounded-xs bg-amber-400 inline-block border border-amber-500"></span>
@@ -115,7 +114,7 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
       <div className="p-4 sm:p-6 space-y-6">
         {filteredAreas.length === 0 ? (
           <div className="text-center py-12 text-slate-400 text-sm">
-            No parking areas configured yet.
+            {tr('No parking areas configured yet.')}
           </div>
         ) : (
           filteredAreas.map((area) => {
@@ -140,11 +139,11 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
                       <h4 className="font-bold text-slate-900 text-base">{area.name}</h4>
                       <div className="flex items-center gap-2 text-xs text-slate-500">
                         <span className="uppercase font-semibold tracking-wider">
-                          {area.areaType === 'SLOT_BASED' ? 'Slot-Based Area' : 'Open Capacity Area'}
+                          {area.areaType === 'SLOT_BASED' ? tr('Slot-Based Area') : tr('Open Capacity Area')}
                         </span>
                         {area.supportsEv && (
                           <span className="flex items-center gap-0.5 text-emerald-600 font-medium">
-                            <Zap className="w-3 h-3" /> EV Ready
+                            <Zap className="w-3 h-3" />{' '}{tr('EV Ready')}
                           </span>
                         )}
                       </div>
@@ -155,16 +154,14 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
                   <div className="flex items-center gap-3 text-xs">
                     {area.areaType === 'CAPACITY_BASED' ? (
                       <div className="bg-white px-3 py-1.5 rounded-lg border border-slate-200 font-medium shadow-2xs">
-                        <span>Capacity: </span>
+                        <span>{tr('Capacity:')}{' '}</span>
                         <strong className="text-slate-900 font-bold">{area.currentOccupancy}</strong>
                         <span className="text-slate-400"> / {area.maxCapacity}</span>
-                        <span className="ml-2 text-emerald-600 font-bold">
-                          ({area.availableCapacity} free)
-                        </span>
+                        <span className="ml-2 text-emerald-600 font-bold">{trNode('({0} free)', { 0: area.availableCapacity })}</span>
                       </div>
                     ) : (
                       <div className="bg-white px-3 py-1.5 rounded-lg border border-slate-200 font-medium shadow-2xs">
-                        <span>Slots: </span>
+                        <span>{tr('Slots:')}{' '}</span>
                         <strong className="text-slate-900 font-bold">{areaSlots.length}</strong>
                       </div>
                     )}
@@ -175,10 +172,10 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
                 {area.areaType === 'CAPACITY_BASED' && (
                   <div className="bg-white p-4 rounded-xl border border-slate-200 space-y-3">
                     <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
-                      <span>Occupancy Progress</span>
+                      <span>{tr('Occupancy Progress')}</span>
                       <span>
                         {area.maxCapacity
-                          ? `${Math.round((area.currentOccupancy / area.maxCapacity) * 100)}% Occupied`
+                          ? tr('{0}% Occupied', { 0: Math.round((area.currentOccupancy / area.maxCapacity) * 100) })
                           : 'N/A'}
                       </span>
                     </div>
@@ -218,8 +215,8 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
                         >
                           <CheckCircle2 className="w-4 h-4" />
                           {isAreaSelected || isAreaRecommended
-                            ? 'Area Selected'
-                            : 'Select This Capacity Area'}
+                            ? tr('Area Selected')
+                            : tr('Select This Capacity Area')}
                         </button>
                       </div>
                     )}
@@ -231,7 +228,7 @@ export const ParkingMap: React.FC<ParkingMapProps> = ({
                   <div>
                     {areaSlots.length === 0 ? (
                       <div className="bg-white p-6 rounded-xl border border-dashed border-slate-300 text-center text-xs text-slate-400">
-                        No individual slots created in this area yet.
+                        {tr('No individual slots created in this area yet.')}
                       </div>
                     ) : (
                       <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-2.5">

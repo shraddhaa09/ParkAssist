@@ -1,5 +1,6 @@
-import React, { useEffect, useId } from 'react';
-import { AlertTriangle, CheckCircle2, Info, Loader2, X, XCircle } from 'lucide-react';
+import React, { useEffect, useId, useState } from 'react';
+import { tr } from '../../i18n';
+import { AlertTriangle, CheckCircle2, Eye, EyeOff, Info, Loader2, X, XCircle } from 'lucide-react';
 import { twMerge } from 'tailwind-merge';
 
 /** Joins class names; later utilities win over conflicting earlier ones (e.g. w-32 over w-full). */
@@ -15,15 +16,15 @@ export const PageHeader: React.FC<{
   icon?: React.ReactNode;
   actions?: React.ReactNode;
 }> = ({ title, subtitle, icon, actions }) => (
-  <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+  <div className="flex animate-fade-in-up flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
     <div className="flex items-center gap-3 min-w-0">
       {icon && (
-        <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white shadow-sm">
+        <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-brand-500 via-indigo-500 to-violet-500 text-white shadow-lg shadow-indigo-500/25">
           {icon}
         </span>
       )}
       <div className="min-w-0">
-        <h1 className="text-xl font-semibold tracking-tight text-slate-900">{title}</h1>
+        <h1 className="bg-gradient-to-r from-slate-900 via-indigo-900 to-brand-800 bg-clip-text text-xl font-bold tracking-tight text-transparent sm:text-2xl">{title}</h1>
         {subtitle && <p className="text-sm text-slate-500">{subtitle}</p>}
       </div>
     </div>
@@ -39,9 +40,10 @@ export const Card: React.FC<{
   bodyClassName?: string;
   children: React.ReactNode;
 }> = ({ title, subtitle, actions, className, bodyClassName, children }) => (
-  <section className={cx('rounded-2xl border border-slate-200 bg-white shadow-sm', className)}>
+  <section className={cx('relative animate-fade-in-up overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm shadow-indigo-950/[0.03] transition-shadow duration-300 hover:shadow-lg hover:shadow-indigo-950/[0.06]', className)}>
     {(title || actions) && (
-      <header className="flex items-start justify-between gap-3 border-b border-slate-100 px-5 py-4">
+      <header className="relative flex items-start justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-50/60 via-white to-white px-5 py-4">
+        <span className="absolute inset-y-3 left-0 w-1 rounded-r-full bg-gradient-to-b from-brand-500 to-violet-500" aria-hidden />
         <div className="min-w-0">
           {title && <h2 className="text-sm font-semibold text-slate-900">{title}</h2>}
           {subtitle && <p className="mt-0.5 text-xs text-slate-500">{subtitle}</p>}
@@ -61,12 +63,12 @@ type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'success' | 
 type ButtonSize = 'sm' | 'md' | 'lg';
 
 const BUTTON_VARIANTS: Record<ButtonVariant, string> = {
-  primary: 'bg-brand-600 text-white hover:bg-brand-700 focus-visible:ring-brand-500 shadow-sm',
-  secondary: 'bg-white text-slate-700 border border-slate-300 hover:bg-slate-50 focus-visible:ring-slate-400',
-  ghost: 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 focus-visible:ring-slate-400',
-  danger: 'bg-rose-600 text-white hover:bg-rose-700 focus-visible:ring-rose-500 shadow-sm',
-  success: 'bg-emerald-600 text-white hover:bg-emerald-700 focus-visible:ring-emerald-500 shadow-sm',
-  warning: 'bg-amber-500 text-slate-950 hover:bg-amber-400 focus-visible:ring-amber-500 shadow-sm',
+  primary: 'bg-gradient-to-r from-brand-600 to-indigo-600 text-white hover:from-brand-700 hover:to-indigo-700 focus-visible:ring-brand-500 shadow-md shadow-brand-600/25 hover:shadow-lg hover:shadow-brand-600/30',
+  secondary: 'bg-white text-slate-700 border border-slate-300 hover:border-brand-300 hover:bg-brand-50/60 hover:text-brand-800 focus-visible:ring-brand-400',
+  ghost: 'text-slate-600 hover:bg-brand-50 hover:text-brand-800 focus-visible:ring-brand-400',
+  danger: 'bg-gradient-to-r from-rose-600 to-pink-600 text-white hover:from-rose-700 hover:to-pink-700 focus-visible:ring-rose-500 shadow-md shadow-rose-600/25',
+  success: 'bg-gradient-to-r from-emerald-600 to-teal-600 text-white hover:from-emerald-700 hover:to-teal-700 focus-visible:ring-emerald-500 shadow-md shadow-emerald-600/25',
+  warning: 'bg-gradient-to-r from-amber-400 to-orange-400 text-slate-950 hover:from-amber-500 hover:to-orange-500 focus-visible:ring-amber-500 shadow-md shadow-amber-500/25',
 };
 const BUTTON_SIZES: Record<ButtonSize, string> = {
   sm: 'h-8 px-3 text-xs gap-1.5',
@@ -87,7 +89,7 @@ export const Button: React.FC<
     type={type}
     disabled={disabled || loading}
     className={cx(
-      'inline-flex items-center justify-center rounded-xl font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer',
+      'inline-flex items-center justify-center rounded-xl font-semibold transition-all duration-150 active:scale-[0.97] disabled:active:scale-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer',
       BUTTON_VARIANTS[variant],
       BUTTON_SIZES[size],
       block && 'w-full',
@@ -138,11 +140,43 @@ const controlState = (invalid?: boolean) =>
   invalid ? 'border-rose-400 focus:border-rose-500 focus:ring-rose-200' : 'border-slate-300 focus:border-brand-500 focus:ring-brand-100';
 
 export const Input = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement> & { invalid?: boolean }>(
-  ({ invalid, className, ...rest }, ref) => (
-    <input ref={ref} aria-invalid={invalid || undefined} className={cx(CONTROL, 'h-10', controlState(invalid), className)} {...rest} />
-  ),
+  ({ invalid, className, type, ...rest }, ref) => {
+    if (type === 'password') return <PasswordInput ref={ref} invalid={invalid} className={className} {...rest} />;
+    return <input ref={ref} type={type} aria-invalid={invalid || undefined} className={cx(CONTROL, 'h-10', controlState(invalid), className)} {...rest} />;
+  },
 );
 Input.displayName = 'Input';
+
+/** Password field with a show/hide (eye) button. `inputClassName` styles the field itself. */
+export const PasswordInput = React.forwardRef<
+  HTMLInputElement,
+  Omit<React.InputHTMLAttributes<HTMLInputElement>, 'type'> & { invalid?: boolean; inputClassName?: string }
+>(({ invalid, className, inputClassName, ...rest }, ref) => {
+  const [visible, setVisible] = useState(false);
+  return (
+    <div className={cx('relative', className)}>
+      <input
+        ref={ref}
+        type={visible ? 'text' : 'password'}
+        aria-invalid={invalid || undefined}
+        className={inputClassName ?? cx(CONTROL, 'h-10 pr-10', controlState(invalid))}
+        {...rest}
+      />
+      <button
+        type="button"
+        onClick={() => setVisible((v) => !v)}
+        className="absolute inset-y-0 right-0 flex w-10 items-center justify-center rounded-r-xl text-slate-400 transition-colors hover:text-brand-600 focus-visible:outline-none focus-visible:text-brand-600 cursor-pointer"
+        aria-label={visible ? tr('Hide password') : tr('Show password')}
+        aria-pressed={visible}
+        title={visible ? tr('Hide password') : tr('Show password')}
+        tabIndex={0}
+      >
+        {visible ? <EyeOff className="h-4 w-4" aria-hidden /> : <Eye className="h-4 w-4" aria-hidden />}
+      </button>
+    </div>
+  );
+});
+PasswordInput.displayName = 'PasswordInput';
 
 export const Select: React.FC<React.SelectHTMLAttributes<HTMLSelectElement> & { invalid?: boolean }> = ({ invalid, className, children, ...rest }) => (
   <select aria-invalid={invalid || undefined} className={cx(CONTROL, 'h-10 pr-8', controlState(invalid), className)} {...rest}>
@@ -170,7 +204,7 @@ export const Toggle: React.FC<{ checked: boolean; onChange: (value: boolean) => 
       onClick={() => onChange(!checked)}
       className={cx(
         'relative mt-0.5 inline-flex h-6 w-11 shrink-0 rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2',
-        checked ? 'bg-brand-600' : 'bg-slate-300',
+        checked ? 'bg-gradient-to-r from-brand-500 to-indigo-600 shadow-inner' : 'bg-slate-300',
       )}
     >
       <span className={cx('absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform', checked ? 'translate-x-5' : 'translate-x-0.5')} />
@@ -196,7 +230,7 @@ export function Segmented<T extends string>({
   size?: 'sm' | 'md';
 }) {
   return (
-    <div role="radiogroup" aria-label={ariaLabel} className="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1">
+    <div role="radiogroup" aria-label={ariaLabel} className="inline-flex flex-wrap gap-1 rounded-xl bg-gradient-to-r from-brand-50 to-indigo-50 p-1 ring-1 ring-inset ring-indigo-100">
       {options.map((option) => {
         const active = option.value === value;
         return (
@@ -210,7 +244,7 @@ export function Segmented<T extends string>({
             className={cx(
               'inline-flex items-center gap-1.5 rounded-lg font-medium transition-colors cursor-pointer disabled:cursor-not-allowed disabled:opacity-40',
               size === 'sm' ? 'px-2.5 py-1 text-xs' : 'px-3 py-1.5 text-sm',
-              active ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900',
+              active ? 'bg-white text-brand-700 shadow-md shadow-indigo-500/10 ring-1 ring-indigo-100' : 'text-slate-600 hover:bg-white/60 hover:text-brand-700',
             )}
           >
             {option.icon}
@@ -263,7 +297,7 @@ export const Banner: React.FC<{
   action?: React.ReactNode;
   className?: string;
 }> = ({ tone, title, children, onClose, action, className }) => (
-  <div role={tone === 'danger' ? 'alert' : 'status'} className={cx('flex items-start gap-3 rounded-xl border px-4 py-3 text-sm', BANNER[tone].box, className)}>
+  <div role={tone === 'danger' ? 'alert' : 'status'} className={cx('flex animate-fade-in-up items-start gap-3 rounded-xl border px-4 py-3 text-sm shadow-sm', BANNER[tone].box, className)}>
     <span className="mt-0.5 shrink-0">{BANNER[tone].icon}</span>
     <div className="min-w-0 flex-1">
       {title && <p className="font-semibold">{title}</p>}
@@ -271,7 +305,7 @@ export const Banner: React.FC<{
     </div>
     {action}
     {onClose && (
-      <button type="button" onClick={onClose} className="shrink-0 rounded-md p-0.5 opacity-60 hover:opacity-100 cursor-pointer" aria-label="Dismiss">
+      <button type="button" onClick={onClose} className="shrink-0 rounded-md p-0.5 opacity-60 hover:opacity-100 cursor-pointer" aria-label={tr('Dismiss')}>
         <X className="h-4 w-4" />
       </button>
     )}
@@ -289,7 +323,7 @@ export const EmptyState: React.FC<{ icon?: React.ReactNode; title: string; child
   action,
 }) => (
   <div className="flex flex-col items-center justify-center px-6 py-10 text-center">
-    {icon && <div className="mb-3 rounded-2xl bg-slate-100 p-3 text-slate-500">{icon}</div>}
+    {icon && <div className="mb-3 rounded-2xl bg-gradient-to-br from-brand-50 to-violet-100 p-3 text-indigo-600 ring-1 ring-inset ring-indigo-100">{icon}</div>}
     <p className="text-sm font-semibold text-slate-900">{title}</p>
     {children && <p className="mt-1 max-w-sm text-sm text-slate-500">{children}</p>}
     {action && <div className="mt-4">{action}</div>}
@@ -316,17 +350,24 @@ export const StatCard: React.FC<{
   loading?: boolean;
 }> = ({ label, value, icon, hint, delta, tone = 'neutral', loading }) => {
   const toneRing: Record<Tone, string> = {
-    neutral: 'bg-slate-100 text-slate-600',
-    info: 'bg-sky-100 text-sky-700',
-    success: 'bg-emerald-100 text-emerald-700',
-    warning: 'bg-amber-100 text-amber-800',
-    danger: 'bg-rose-100 text-rose-700',
+    neutral: 'bg-gradient-to-br from-brand-500 to-indigo-600 text-white shadow-indigo-500/30',
+    info: 'bg-gradient-to-br from-sky-400 to-cyan-600 text-white shadow-sky-500/30',
+    success: 'bg-gradient-to-br from-emerald-400 to-teal-600 text-white shadow-emerald-500/30',
+    warning: 'bg-gradient-to-br from-amber-400 to-orange-500 text-white shadow-amber-500/30',
+    danger: 'bg-gradient-to-br from-rose-400 to-pink-600 text-white shadow-rose-500/30',
+  };
+  const toneSurface: Record<Tone, string> = {
+    neutral: 'from-indigo-50/80 border-indigo-100',
+    info: 'from-sky-50 border-sky-100',
+    success: 'from-emerald-50 border-emerald-100',
+    warning: 'from-amber-50 border-amber-100',
+    danger: 'from-rose-50 border-rose-100',
   };
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+    <div className={cx('group animate-fade-in-up rounded-2xl border bg-gradient-to-br to-white p-4 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-950/[0.06]', toneSurface[tone])}>
       <div className="flex items-center justify-between gap-2">
-        <p className="text-xs font-medium text-slate-500">{label}</p>
-        {icon && <span className={cx('rounded-lg p-1.5', toneRing[tone])}>{icon}</span>}
+        <p className="text-xs font-semibold text-slate-600">{label}</p>
+        {icon && <span className={cx('rounded-xl p-2 shadow-md transition-transform duration-200 group-hover:scale-110', toneRing[tone])}>{icon}</span>}
       </div>
       {loading ? (
         <Skeleton className="mt-2 h-7 w-24" />
@@ -360,10 +401,10 @@ export const ProgressBar: React.FC<{ value: number; max: number; tone?: 'brand' 
   label,
 }) => {
   const pct = max > 0 ? Math.min(100, Math.round((value / max) * 100)) : 0;
-  const color = tone === 'danger' ? 'bg-rose-500' : tone === 'warning' ? 'bg-amber-500' : 'bg-brand-600';
+  const color = tone === 'danger' ? 'bg-gradient-to-r from-rose-400 to-pink-600' : tone === 'warning' ? 'bg-gradient-to-r from-amber-400 to-orange-500' : 'bg-gradient-to-r from-brand-500 to-indigo-500';
   return (
     <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
-      <div className={cx('h-full rounded-full transition-all', color)} style={{ width: `${pct}%` }} />
+      <div className={cx('h-full rounded-full transition-all duration-700 ease-out', color)} style={{ width: `${pct}%` }} />
     </div>
   );
 };
@@ -395,20 +436,21 @@ export const Dialog: React.FC<{
   }, [open, onClose]);
   if (!open) return null;
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/50 p-0 sm:items-center sm:p-4 no-print" onMouseDown={onClose}>
+    <div className="fixed inset-0 z-50 flex animate-fade-in items-end justify-center bg-indigo-950/40 p-0 backdrop-blur-sm sm:items-center sm:p-4 no-print" onMouseDown={onClose}>
       <div
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
         onMouseDown={(event) => event.stopPropagation()}
-        className={cx('flex max-h-[92vh] w-full flex-col rounded-t-2xl bg-white shadow-2xl sm:rounded-2xl', wide ? 'sm:max-w-3xl' : 'sm:max-w-lg')}
+        className={cx('flex max-h-[92vh] w-full animate-scale-in flex-col overflow-hidden rounded-t-2xl bg-white shadow-2xl shadow-indigo-950/30 sm:rounded-2xl', wide ? 'sm:max-w-3xl' : 'sm:max-w-lg')}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-slate-100 px-5 py-4">
+        <div className="h-1 bg-gradient-to-r from-brand-500 via-indigo-500 to-violet-500" aria-hidden />
+        <div className="flex items-start justify-between gap-4 border-b border-slate-100 bg-gradient-to-r from-indigo-50/60 to-white px-5 py-4">
           <div>
             <h2 id={titleId} className="text-base font-semibold text-slate-900">{title}</h2>
             {description && <p className="mt-0.5 text-sm text-slate-500">{description}</p>}
           </div>
-          <button type="button" onClick={onClose} className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer" aria-label="Close">
+          <button type="button" onClick={onClose} className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer" aria-label={tr('Close')}>
             <X className="h-5 w-5" />
           </button>
         </div>

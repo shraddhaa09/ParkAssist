@@ -1,3 +1,4 @@
+import { tr } from '../i18n';
 import axios, { type AxiosError, type InternalAxiosRequestConfig } from 'axios';
 import type { ApiError, FacilityType } from '../types';
 import type {
@@ -62,7 +63,7 @@ platformClient.interceptors.response.use(
         original.headers.Authorization = `Bearer ${token}`;
         return platformClient(original);
       }
-      const message = error.response.data?.message ?? 'Your session has expired. Please sign in again.';
+      const message = tr(error.response.data?.message ?? 'Your session has expired. Please sign in again.');
       clearPlatformSession(message);
       if (!window.location.pathname.startsWith('/super-admin/login')) window.location.assign('/super-admin/login');
     }

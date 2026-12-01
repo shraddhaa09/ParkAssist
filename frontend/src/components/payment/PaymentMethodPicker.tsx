@@ -2,6 +2,7 @@ import React from 'react';
 import { Banknote, Building2, Copy, CreditCard, QrCode, Receipt } from 'lucide-react';
 import type { AvailablePaymentMethod, PaymentMethod } from '../../types';
 import { Field, Input, cx } from '../ui';
+import { tr } from '../../i18n';
 
 export const METHOD_ICONS: Record<PaymentMethod, React.ReactNode> = {
   CASH: <Banknote className="h-5 w-5" aria-hidden />,
@@ -20,24 +21,24 @@ export const PayeeDetailsCard: React.FC<{ method: AvailablePaymentMethod }> = ({
   if (!payee && !method.instructions) return null;
   const rows: [string, string | null][] = payee
     ? [
-        ['Account name', payee.accountHolderName],
+        [tr('Account name'), payee.accountHolderName],
         ['Bank', payee.bankName],
-        ['Account no.', payee.accountNumber],
+        [tr('Account no.'), payee.accountNumber],
         ['IFSC', payee.ifscCode],
         ['Branch', payee.branchName],
-        ['UPI ID', payee.upiId],
+        [tr('UPI ID'), payee.upiId],
       ]
     : [];
   return (
     <div className="rounded-xl border border-sky-200 bg-sky-50/60 p-3 text-sm">
-      <p className="text-xs font-semibold uppercase tracking-wide text-sky-800">Pay to</p>
+      <p className="text-xs font-semibold uppercase tracking-wide text-sky-800">{tr('Pay to')}</p>
       {rows.filter(([, value]) => value).length > 0 && (
         <dl className="mt-2 grid grid-cols-[auto_1fr_auto] items-center gap-x-3 gap-y-1">
           {rows.filter(([, value]) => value).map(([label, value]) => (
             <React.Fragment key={label}>
               <dt className="text-slate-500">{label}</dt>
               <dd className="font-mono font-semibold text-slate-900 break-all">{value}</dd>
-              <button type="button" onClick={() => copy(value)} className="rounded p-1 text-slate-400 hover:bg-white hover:text-slate-700 cursor-pointer" aria-label={`Copy ${label}`}>
+              <button type="button" onClick={() => copy(value)} className="rounded p-1 text-slate-400 hover:bg-white hover:text-slate-700 cursor-pointer" aria-label={tr('Copy {0}', { 0: label })}>
                 <Copy className="h-3.5 w-3.5" />
               </button>
             </React.Fragment>
@@ -61,7 +62,7 @@ export const PaymentMethodPicker: React.FC<{
   const selected = methods.find((method) => method.method === value) ?? null;
   return (
     <div className="space-y-3">
-      <div role="radiogroup" aria-label="Payment method" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+      <div role="radiogroup" aria-label={tr('Payment method')} className="grid grid-cols-2 gap-2 sm:grid-cols-3">
         {methods.map((method) => {
           const active = method.method === value;
           return (
@@ -80,7 +81,7 @@ export const PaymentMethodPicker: React.FC<{
               <span className={active ? 'text-brand-700' : 'text-slate-400'}>{METHOD_ICONS[method.method]}</span>
               <span className="min-w-0">
                 <span className="block truncate">{method.label}</span>
-                {method.requiresVerification && <span className="block text-[11px] font-normal text-slate-500">Needs verification</span>}
+                {method.requiresVerification && <span className="block text-[11px] font-normal text-slate-500">{tr('Needs verification')}</span>}
               </span>
             </button>
           );
@@ -88,14 +89,14 @@ export const PaymentMethodPicker: React.FC<{
       </div>
       {selected && (selected.payee || selected.instructions) && <PayeeDetailsCard method={selected} />}
       {selected?.requiresVerification && (
-        <Field label="Transaction reference (UTR)" required error={referenceError} hint="Shown in the customer's banking app after the transfer.">
+        <Field label={tr('Transaction reference (UTR)')} required error={referenceError} hint={tr('Shown in the customer\'s banking app after the transfer.')}>
           {(id, describedBy) => (
             <Input
               id={id}
               aria-describedby={describedBy}
               value={reference}
               onChange={(event) => onReferenceChange(event.target.value.toUpperCase())}
-              placeholder="e.g. HDFCN52026113012345"
+              placeholder={tr('e.g. HDFCN52026113012345')}
               maxLength={30}
               invalid={!!referenceError}
               className="font-mono uppercase"
@@ -109,4 +110,4 @@ export const PaymentMethodPicker: React.FC<{
 };
 
 export const referenceError = (reference: string): string | null =>
-  /^[A-Za-z0-9-]{6,30}$/.test(reference.trim()) ? null : 'Enter 6–30 letters or digits';
+  /^[A-Za-z0-9-]{6,30}$/.test(reference.trim()) ? null : tr('Enter 6–30 letters or digits');

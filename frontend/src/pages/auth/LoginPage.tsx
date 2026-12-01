@@ -1,3 +1,5 @@
+import { PasswordInput } from '../../components/ui';
+import { LanguageSwitcher } from '../../components/common/LanguageSwitcher';
 import React, { useState } from 'react';
 import axios from 'axios';
 import { useAuth } from '../../context/AuthContext';
@@ -6,6 +8,7 @@ import { authApi } from '../../api/authApi';
 import { getErrorMessage } from '../../api/client';
 import { Alert } from '../../components/common/Alert';
 import { Car, Lock, User, LogIn, ArrowRight } from 'lucide-react';
+import { tr } from '../../i18n';
 
 interface LoginPageProps {
   onNavigateToOnboarding: () => void;
@@ -42,7 +45,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
       if (response.captchaRequired && response.captchaChallenge) {
         setCaptcha(response.captchaChallenge);
         setCaptchaAnswer('');
-        setError('Answer the security question to continue.');
+        setError(tr('Answer the security question to continue.'));
         return;
       }
       await establish(response, username.trim());
@@ -60,7 +63,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-brand-950 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-indigo-950 to-brand-900 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
+      <div className="fixed right-4 top-4 z-40"><LanguageSwitcher variant="dark" /></div>
       <div className="sm:mx-auto sm:w-full sm:max-w-md">
         <div className="flex justify-center">
           <div className="bg-brand-600 text-white p-3.5 rounded-2xl shadow-xl ring-4 ring-brand-500/30">
@@ -86,7 +90,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
           {error && <Alert type="error" message={error} className="mb-5" onClose={() => setError(null)} />}
           {platformAccount && (
             <a href="/super-admin/login" className="mb-5 block rounded-xl bg-slate-900 px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-slate-800">
-              Go to the Super Admin sign-in
+              {tr('Go to the Super Admin sign-in')}
             </a>
           )}
 
@@ -105,7 +109,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
                   className="block w-full pl-10 pr-3 py-2.5 border border-slate-300 rounded-xl text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors"
-                  placeholder="admin"
+                  placeholder={tr('admin')}
                 />
               </div>
             </div>
@@ -118,12 +122,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
                 <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
                   <Lock className="w-4 h-4" />
                 </div>
-                <input
-                  type="password"
+                <PasswordInput
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="block w-full pl-10 pr-3 py-2.5 border border-slate-300 rounded-xl text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors"
+                  inputClassName="block w-full pl-10 pr-10 py-2.5 border border-slate-300 rounded-xl text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors"
                   placeholder="••••••••"
                 />
               </div>
@@ -131,10 +134,10 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
 
             {mfaToken && (
               <div>
-                <label htmlFor="mfa-code" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Authenticator code</label>
+                <label htmlFor="mfa-code" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">{tr('Authenticator code')}</label>
                 <input id="mfa-code" inputMode="numeric" autoComplete="one-time-code" required maxLength={8} value={mfaCode} onChange={(e) => setMfaCode(e.target.value)}
                   className="block w-full px-3 py-2.5 border border-slate-300 rounded-xl text-sm tracking-widest focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="123456" autoFocus />
-                <p className="mt-1 text-xs text-slate-500">Enter the 6-digit code from your authenticator app.</p>
+                <p className="mt-1 text-xs text-slate-500">{tr('Enter the 6-digit code from your authenticator app.')}</p>
               </div>
             )}
             {captcha && !mfaToken && (
@@ -164,7 +167,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
           {import.meta.env.DEV && (
             <div className="mt-6 pt-5 border-t border-slate-200">
               <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 text-center mb-2">
-                Quick Test Credentials
+                {tr('Quick Test Credentials')}
               </div>
               <div className="grid grid-cols-3 gap-2 text-xs">
                 <button
@@ -172,21 +175,21 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
                   onClick={() => handleDemoPreset('admin', 'Password@123')}
                   className="p-2 rounded-lg bg-purple-50 hover:bg-purple-100 border border-purple-200 text-purple-900 font-semibold text-center transition-colors text-[11px]"
                 >
-                  Admin
+                  {tr('Admin')}
                 </button>
                 <button
                   type="button"
                   onClick={() => handleDemoPreset('entry_staff_001', 'Staff@12345')}
                   className="p-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 font-semibold text-center transition-colors text-[11px]"
                 >
-                  Entry Staff
+                  {tr('Entry Staff')}
                 </button>
                 <button
                   type="button"
                   onClick={() => handleDemoPreset('exit_staff_001', 'Staff@12345')}
                   className="p-2 rounded-lg bg-blue-50 hover:bg-blue-100 border border-blue-200 text-blue-900 font-semibold text-center transition-colors text-[11px]"
                 >
-                  Exit Staff
+                  {tr('Exit Staff')}
                 </button>
               </div>
             </div>
@@ -202,9 +205,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
             <div className="mt-4 flex items-center justify-center gap-4 text-xs text-slate-500">
-              <a href="/find-parking" className="font-medium hover:text-slate-900">Find parking</a>
+              <a href="/find-parking" className="font-medium hover:text-slate-900">{tr('Find parking')}</a>
               <span aria-hidden>·</span>
-              <a href="/super-admin/login" className="font-medium hover:text-slate-900">Platform administration</a>
+              <a href="/super-admin/login" className="font-medium hover:text-slate-900">{tr('Platform administration')}</a>
             </div>
           </div>
         </div>

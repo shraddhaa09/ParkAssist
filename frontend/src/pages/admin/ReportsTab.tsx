@@ -58,10 +58,11 @@ import {
   moneyCompact,
   moneyShort,
 } from '../../lib/format';
+import { localized, tr, trNode } from '../../i18n';
 
 type Preset = 'TODAY' | '7D' | '30D' | '90D' | 'CUSTOM';
 const DAYS: Record<Exclude<Preset, 'CUSTOM'>, number> = { TODAY: 1, '7D': 7, '30D': 30, '90D': 90 };
-const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const WEEKDAYS = localized(['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']);
 const CATEGORY_ORDER: VehicleCategory[] = ['FOUR_WHEELER', 'TWO_WHEELER', 'COMMERCIAL'];
 
 const rangeFor = (preset: Exclude<Preset, 'CUSTOM'>) => {
@@ -91,7 +92,7 @@ const ChartCard: React.FC<{
       actions={
         table && !loading && !empty ? (
           <Button size="sm" variant="ghost" icon={showTable ? <BarChart3 className="h-4 w-4" /> : <Table2 className="h-4 w-4" />} onClick={() => setShowTable(!showTable)}>
-            {showTable ? 'Chart' : 'Table'}
+            {showTable ? tr('Chart') : tr('Table')}
           </Button>
         ) : undefined
       }
@@ -100,8 +101,8 @@ const ChartCard: React.FC<{
         <div style={{ height }}><Skeleton className="h-full w-full" /></div>
       ) : empty ? (
         <div style={{ minHeight: height }} className="flex items-center justify-center">
-          <EmptyState icon={<BarChart3 className="h-6 w-6" />} title="No activity in this period">
-            Try a wider date range or clear a filter.
+          <EmptyState icon={<BarChart3 className="h-6 w-6" />} title={tr('No activity in this period')}>
+            {tr('Try a wider date range or clear a filter.')}
           </EmptyState>
         </div>
       ) : showTable && table ? (
@@ -119,7 +120,7 @@ const ChartCard: React.FC<{
 const SimpleTable: React.FC<{ head: string[]; rows: (string | number)[][]; alignRight?: number[] }> = ({ head, rows, alignRight = [] }) => (
   <table className="w-full text-sm">
     <thead className="sticky top-0 bg-white text-left text-xs text-slate-500">
-      <tr>{head.map((h, i) => <th key={h} className={`py-1.5 pr-3 font-medium ${alignRight.includes(i) ? 'text-right' : ''}`}>{h}</th>)}</tr>
+      <tr>{head.map((h, i) => <th key={h} className={`py-1.5 pr-3 font-medium ${alignRight.includes(i) ? 'text-right' : ''}`}>{tr(h)}</th>)}</tr>
     </thead>
     <tbody className="divide-y divide-slate-100">
       {rows.map((row, r) => (
@@ -156,7 +157,7 @@ export const ReportsTab: React.FC = () => {
 
   useEffect(() => {
     if (range.from > range.to) {
-      setError('The start date must be on or before the end date.');
+      setError(tr('The start date must be on or before the end date.'));
       return;
     }
     const controller = new AbortController();
@@ -197,26 +198,26 @@ export const ReportsTab: React.FC = () => {
   const exportSummary = () => {
     if (!data) return;
     const rows: (string | number)[][] = [
-      ['ParkAssist analytics', `${data.filters.from} to ${data.filters.to}`, data.filters.timezone],
+      [tr('ParkAssist analytics'), `${data.filters.from} to ${data.filters.to}`, data.filters.timezone],
       [],
       ['Metric', 'Value'],
-      ['Net revenue (INR)', data.kpis.netRevenue],
-      ['Gross revenue (INR)', data.kpis.grossRevenue],
-      ['Refunds (INR)', data.kpis.refunds],
+      [tr('Net revenue (INR)'), data.kpis.netRevenue],
+      [tr('Gross revenue (INR)'), data.kpis.grossRevenue],
+      [tr('Refunds (INR)'), data.kpis.refunds],
       ['Transactions', data.kpis.transactions],
       ['Entries', data.kpis.entries],
       ['Exits', data.kpis.exits],
-      ['Average stay (minutes)', data.kpis.averageDurationMinutes],
-      ['Pending verification (INR)', data.kpis.pendingVerificationAmount],
-      ['Waived at override exits (INR)', data.kpis.waivedAmount],
+      [tr('Average stay (minutes)'), data.kpis.averageDurationMinutes],
+      [tr('Pending verification (INR)'), data.kpis.pendingVerificationAmount],
+      [tr('Waived at override exits (INR)'), data.kpis.waivedAmount],
       [],
-      ['Period', 'Revenue (INR)', 'Transactions', 'Entries', 'Exits'],
+      ['Period', tr('Revenue (INR)'), 'Transactions', 'Entries', 'Exits'],
       ...data.series.map((p) => [p.bucketStart, p.revenue, p.transactions, p.entries, p.exits]),
       [],
-      ['Area', 'Sessions', 'Revenue (INR)', 'Avg stay (min)', 'Utilisation now (%)'],
+      ['Area', 'Sessions', tr('Revenue (INR)'), tr('Avg stay (min)'), tr('Utilisation now (%)')],
       ...data.areaPerformance.map((a) => [a.areaName, a.sessions, a.revenue, a.averageDurationMinutes, a.utilizationNow]),
       [],
-      ['Payment method', 'Payments', 'Amount (INR)'],
+      [tr('Payment method'), 'Payments', tr('Amount (INR)')],
       ...data.paymentMix.map((m) => [METHOD_LABELS[m.method], m.count, m.amount]),
     ];
     downloadCsv(`parkassist-summary-${data.filters.from}-to-${data.filters.to}.csv`, rows);
@@ -232,7 +233,7 @@ export const ReportsTab: React.FC = () => {
         if (all.length >= res.total || res.items.length === 0) break;
       }
       downloadCsv(`parkassist-sessions-${range.from}-to-${range.to}.csv`, [
-        ['Ticket', 'Registration', 'Vehicle', 'EV', 'Area', 'Slot', 'Entry', 'Exit', 'Duration (min)', 'Status', 'Charge (INR)', 'Paid (INR)', 'Waived (INR)', 'Methods'],
+        ['Ticket', 'Registration', 'Vehicle', 'EV', 'Area', 'Slot', 'Entry', 'Exit', tr('Duration (min)'), 'Status', tr('Charge (INR)'), tr('Paid (INR)'), tr('Waived (INR)'), 'Methods'],
         ...all.map((r) => [r.ticketNumber, r.licensePlate, VEHICLE_LABELS[r.vehicleCategory], r.electric ? 'Yes' : 'No', r.areaName, r.slotNumber, r.entryTime, r.exitTime, r.durationMinutes, r.status, r.charge, r.paid, r.waived, r.paymentMethods]),
       ]);
     } catch (err) {
@@ -246,17 +247,17 @@ export const ReportsTab: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <h2 className="text-lg font-semibold text-slate-900">Reports & analytics</h2>
+          <h2 className="text-lg font-semibold text-slate-900">{tr('Reports & analytics')}</h2>
           <p className="text-sm text-slate-500">
-            {data ? `${data.filters.from} to ${data.filters.to} · ${data.filters.timezone} · grouped by ${data.filters.granularity.toLowerCase()}` : 'Loading…'}
+            {data ? tr('{0} to {1} · {2} · grouped by {3}', { 0: data.filters.from, 1: data.filters.to, 2: data.filters.timezone, 3: tr(data.filters.granularity.toLowerCase()) }) : tr('Loading…')}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
           <Button variant="secondary" size="sm" icon={<RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} />} onClick={() => setReloadKey((n) => n + 1)}>
-            Refresh
+            {tr('Refresh')}
           </Button>
-          <Button variant="secondary" size="sm" icon={<Download className="h-4 w-4" />} disabled={!data} onClick={exportSummary}>Summary CSV</Button>
-          <Button variant="secondary" size="sm" icon={<Download className="h-4 w-4" />} loading={exporting} disabled={!data} onClick={exportSessions}>Sessions CSV</Button>
+          <Button variant="secondary" size="sm" icon={<Download className="h-4 w-4" />} disabled={!data} onClick={exportSummary}>{tr('Summary CSV')}</Button>
+          <Button variant="secondary" size="sm" icon={<Download className="h-4 w-4" />} loading={exporting} disabled={!data} onClick={exportSessions}>{tr('Sessions CSV')}</Button>
         </div>
       </div>
 
@@ -264,65 +265,65 @@ export const ReportsTab: React.FC = () => {
       <Card bodyClassName="p-4">
         <div className="flex flex-wrap items-end gap-3">
           <div>
-            <p className="mb-1.5 text-xs font-semibold text-slate-700">Period</p>
+            <p className="mb-1.5 text-xs font-semibold text-slate-700">{tr('Period')}</p>
             <Segmented<Preset>
               size="sm"
-              ariaLabel="Period"
+              ariaLabel={tr('Period')}
               value={preset}
               onChange={choosePreset}
               options={[
-                { value: 'TODAY', label: 'Today' },
-                { value: '7D', label: '7 days' },
-                { value: '30D', label: '30 days' },
-                { value: '90D', label: '90 days' },
-                { value: 'CUSTOM', label: 'Custom' },
+                { value: 'TODAY', label: tr('Today') },
+                { value: '7D', label: tr('7 days') },
+                { value: '30D', label: tr('30 days') },
+                { value: '90D', label: tr('90 days') },
+                { value: 'CUSTOM', label: tr('Custom') },
               ]}
             />
           </div>
           {preset === 'CUSTOM' && (
             <div className="flex items-end gap-2">
-              <label className="text-xs font-semibold text-slate-700">From
+              <label className="text-xs font-semibold text-slate-700">{tr('From')}
                 <Input type="date" className="mt-1.5 h-9 w-40" value={range.from} max={range.to} onChange={(e) => e.target.value && setRange({ ...range, from: e.target.value })} />
               </label>
-              <label className="text-xs font-semibold text-slate-700">To
+              <label className="text-xs font-semibold text-slate-700">{tr('To')}
                 <Input type="date" className="mt-1.5 h-9 w-40" value={range.to} min={range.from} max={localIsoDate(new Date())} onChange={(e) => e.target.value && setRange({ ...range, to: e.target.value })} />
               </label>
             </div>
           )}
-          <label className="text-xs font-semibold text-slate-700">Group by
+          <label className="text-xs font-semibold text-slate-700">{tr('Group by')}
             <Select className="mt-1.5 h-9 w-32" value={granularity} onChange={(e) => setGranularity(e.target.value as Granularity)}>
-              <option value="AUTO">Auto</option>
-              <option value="DAY">Day</option>
-              <option value="WEEK">Week</option>
-              <option value="MONTH">Month</option>
+              <option value="AUTO">{tr('Auto')}</option>
+              <option value="DAY">{tr('Day')}</option>
+              <option value="WEEK">{tr('Week')}</option>
+              <option value="MONTH">{tr('Month')}</option>
             </Select>
           </label>
-          <label className="text-xs font-semibold text-slate-700">Area
+          <label className="text-xs font-semibold text-slate-700">{tr('Area')}
             <Select className="mt-1.5 h-9 w-44" value={areaId} onChange={(e) => setAreaId(e.target.value)}>
-              <option value="">All areas</option>
+              <option value="">{tr('All areas')}</option>
               {areas.map((area) => <option key={area.id} value={area.id}>{area.name}</option>)}
             </Select>
           </label>
-          <label className="text-xs font-semibold text-slate-700">Vehicle
+          <label className="text-xs font-semibold text-slate-700">{tr('Vehicle')}
             <Select className="mt-1.5 h-9 w-36" value={vehicleCategory} onChange={(e) => setVehicleCategory(e.target.value as VehicleCategory | '')}>
-              <option value="">All vehicles</option>
+              <option value="">{tr('All vehicles')}</option>
               {CATEGORY_ORDER.map((c) => <option key={c} value={c}>{VEHICLE_LABELS[c]}</option>)}
             </Select>
           </label>
-          <label className="text-xs font-semibold text-slate-700">Payment
+          <label className="text-xs font-semibold text-slate-700">{tr('Payment')}
             <Select className="mt-1.5 h-9 w-36" value={paymentMethod} onChange={(e) => setPaymentMethod(e.target.value as PaymentMethod | '')}>
-              <option value="">All methods</option>
+              <option value="">{tr('All methods')}</option>
               {(Object.keys(METHOD_LABELS) as PaymentMethod[]).map((m) => <option key={m} value={m}>{METHOD_LABELS[m]}</option>)}
             </Select>
           </label>
           {(areaId || vehicleCategory || paymentMethod) && (
-            <Button size="sm" variant="ghost" onClick={() => { setAreaId(''); setVehicleCategory(''); setPaymentMethod(''); }}>Clear filters</Button>
+            <Button size="sm" variant="ghost" onClick={() => { setAreaId(''); setVehicleCategory(''); setPaymentMethod(''); }}>{tr('Clear filters')}</Button>
           )}
         </div>
       </Card>
 
       {error && (
-        <Banner tone="danger" title="Analytics could not be loaded" action={<Button size="sm" variant="secondary" onClick={() => setReloadKey((n) => n + 1)}>Retry</Button>}>
+        <Banner tone="danger" title={tr('Analytics could not be loaded')} action={<Button size="sm" variant="secondary" onClick={() => setReloadKey((n) => n + 1)}>{tr('Retry')}</Button>}>
           {error}
         </Banner>
       )}
@@ -330,57 +331,57 @@ export const ReportsTab: React.FC = () => {
       {/* KPIs */}
       <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
         <StatCard
-          label="Net revenue"
+          label={tr('Net revenue')}
           icon={<IndianRupee className="h-4 w-4" />}
           tone="success"
           loading={busy}
           value={moneyShort(k?.netRevenue)}
-          delta={k ? (() => { const v = pctChange(k.netRevenue, k.previousNetRevenue); return v == null ? null : { value: v, label: 'vs prior period' }; })() : null}
-          hint={k ? `${count(k.transactions)} payments` : undefined}
+          delta={k ? (() => { const v = pctChange(k.netRevenue, k.previousNetRevenue); return v == null ? null : { value: v, label: tr('vs prior period') }; })() : null}
+          hint={k ? tr('{0} payments', { 0: count(k.transactions) }) : undefined}
         />
         <StatCard
-          label="Vehicles entered"
+          label={tr('Vehicles entered')}
           icon={<LogIn className="h-4 w-4" />}
           tone="info"
           loading={busy}
           value={count(k?.entries)}
-          delta={k ? (() => { const v = pctChange(k.entries, k.previousEntries); return v == null ? null : { value: v, label: 'vs prior period' }; })() : null}
-          hint={k ? `${count(k.exits)} exits` : undefined}
+          delta={k ? (() => { const v = pctChange(k.entries, k.previousEntries); return v == null ? null : { value: v, label: tr('vs prior period') }; })() : null}
+          hint={k ? tr('{0} exits', { 0: count(k.exits) }) : undefined}
         />
-        <StatCard label="Average stay" icon={<Clock className="h-4 w-4" />} loading={busy} value={duration(k?.averageDurationMinutes)} hint={k ? `${money(k.averageRevenuePerExit)} per exit` : undefined} />
+        <StatCard label={tr('Average stay')} icon={<Clock className="h-4 w-4" />} loading={busy} value={duration(k?.averageDurationMinutes)} hint={k ? tr('{0} per exit', { 0: money(k.averageRevenuePerExit) }) : undefined} />
         <StatCard
-          label="Occupancy now"
+          label={tr('Occupancy now')}
           icon={<Gauge className="h-4 w-4" />}
           tone={k && k.occupancyNowPercent >= 90 ? 'danger' : k && k.occupancyNowPercent >= 75 ? 'warning' : 'neutral'}
           loading={busy}
           value={`${k?.occupancyNowPercent ?? 0}%`}
-          hint={k ? `${count(k.occupiedNow)} of ${count(k.capacity)} spaces · ${count(k.activeNow)} parked` : undefined}
+          hint={k ? tr('{0} of {1} spaces · {2} parked', { 0: count(k.occupiedNow), 1: count(k.capacity), 2: count(k.activeNow) }) : undefined}
         />
-        <StatCard label="Peak entry hour" icon={<TrendingUp className="h-4 w-4" />} loading={busy} value={k?.peakHour != null ? `${hourLabel(k.peakHour)}–${hourLabel((k.peakHour + 1) % 24)}` : '—'} hint="Most arrivals in this period" />
-        <StatCard label="Gross / refunds" icon={<IndianRupee className="h-4 w-4" />} loading={busy} value={moneyShort(k?.grossRevenue)} hint={k ? `${money(k.refunds)} refunded` : undefined} />
+        <StatCard label={tr('Peak entry hour')} icon={<TrendingUp className="h-4 w-4" />} loading={busy} value={k?.peakHour != null ? `${hourLabel(k.peakHour)}–${hourLabel((k.peakHour + 1) % 24)}` : '—'} hint={tr('Most arrivals in this period')} />
+        <StatCard label={tr('Gross / refunds')} icon={<IndianRupee className="h-4 w-4" />} loading={busy} value={moneyShort(k?.grossRevenue)} hint={k ? tr('{0} refunded', { 0: money(k.refunds) }) : undefined} />
         <StatCard
-          label="Awaiting verification"
+          label={tr('Awaiting verification')}
           icon={<Hourglass className="h-4 w-4" />}
           tone={k && k.pendingVerificationCount > 0 ? 'warning' : 'neutral'}
           loading={busy}
           value={money(k?.pendingVerificationAmount)}
-          hint={k ? `${count(k.pendingVerificationCount)} bank transfer${k.pendingVerificationCount === 1 ? '' : 's'} · not counted as revenue` : undefined}
+          hint={k ? (k.pendingVerificationCount === 1 ? tr('1 bank transfer · not counted as revenue') : tr('{0} bank transfers · not counted as revenue', { 0: count(k.pendingVerificationCount) })) : undefined}
         />
         <StatCard
-          label="Waived at override"
+          label={tr('Waived at override')}
           icon={<ShieldAlert className="h-4 w-4" />}
           tone={k && k.overrideExits > 0 ? 'danger' : 'neutral'}
           loading={busy}
           value={money(k?.waivedAmount)}
-          hint={k ? `${count(k.overrideExits)} admin-authorised exit${k.overrideExits === 1 ? '' : 's'}` : undefined}
+          hint={k ? (k.overrideExits === 1 ? tr('1 admin-authorised exit') : tr('{0} admin-authorised exits', { 0: count(k.overrideExits) })) : undefined}
         />
       </div>
 
       {/* Revenue and traffic over time */}
       <div className="grid gap-6 xl:grid-cols-2">
         <ChartCard
-          title="Revenue"
-          subtitle="Settled payments minus refunds"
+          title={tr('Revenue')}
+          subtitle={tr('Settled payments minus refunds')}
           loading={busy}
           empty={noActivity}
           table={data && <SimpleTable head={['Period', 'Revenue', 'Payments']} alignRight={[1, 2]} rows={data.series.map((p) => [p.label, money(p.revenue), p.transactions])} />}
@@ -391,17 +392,17 @@ export const ReportsTab: React.FC = () => {
               <XAxis dataKey="label" tick={AXIS_TICK} tickLine={false} axisLine={false} interval="preserveStartEnd" minTickGap={16} />
               <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} width={56} tickFormatter={(v) => moneyCompact(v)} />
               <Tooltip cursor={{ fill: 'rgba(148,163,184,0.12)' }} content={<ChartTooltip format={(v, key) => (key === 'revenue' ? money(v) : count(v))} />} />
-              <Bar dataKey="revenue" name="Revenue" fill={SERIES[0]} radius={[4, 4, 0, 0]} maxBarSize={36} />
+              <Bar dataKey="revenue" name={tr('Revenue')} fill={SERIES[0]} radius={[4, 4, 0, 0]} maxBarSize={36} />
             </BarChart>
           </ResponsiveContainer>
         </ChartCard>
 
         <ChartCard
-          title="Vehicle traffic"
-          subtitle="Entries and exits"
+          title={tr('Vehicle traffic')}
+          subtitle={tr('Entries and exits')}
           loading={busy}
           empty={noActivity}
-          legend={<InlineLegend items={[{ label: 'Entries', color: SERIES[0] }, { label: 'Exits', color: SERIES[1] }]} />}
+          legend={<InlineLegend items={[{ label: tr('Entries'), color: SERIES[0] }, { label: tr('Exits'), color: SERIES[1] }]} />}
           table={data && <SimpleTable head={['Period', 'Entries', 'Exits']} alignRight={[1, 2]} rows={data.series.map((p) => [p.label, p.entries, p.exits])} />}
         >
           <ResponsiveContainer>
@@ -410,8 +411,8 @@ export const ReportsTab: React.FC = () => {
               <XAxis dataKey="label" tick={AXIS_TICK} tickLine={false} axisLine={false} interval="preserveStartEnd" minTickGap={16} />
               <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} width={40} allowDecimals={false} />
               <Tooltip content={<ChartTooltip format={(v) => count(v)} />} />
-              <Line type="monotone" dataKey="entries" name="Entries" stroke={SERIES[0]} strokeWidth={2} dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#fff' }} />
-              <Line type="monotone" dataKey="exits" name="Exits" stroke={SERIES[1]} strokeWidth={2} dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#fff' }} />
+              <Line type="monotone" dataKey="entries" name={tr('Entries')} stroke={SERIES[0]} strokeWidth={2} dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#fff' }} />
+              <Line type="monotone" dataKey="exits" name={tr('Exits')} stroke={SERIES[1]} strokeWidth={2} dot={false} activeDot={{ r: 4, strokeWidth: 2, stroke: '#fff' }} />
             </LineChart>
           </ResponsiveContainer>
         </ChartCard>
@@ -420,12 +421,12 @@ export const ReportsTab: React.FC = () => {
       {/* Occupancy and mix */}
       <div className="grid gap-6 xl:grid-cols-3">
         <ChartCard
-          title="Occupancy by area"
-          subtitle="Right now"
+          title={tr('Occupancy by area')}
+          subtitle={tr('Right now')}
           loading={busy}
           empty={!data || data.occupancyByArea.length === 0}
           height={Math.max(160, (data?.occupancyByArea.length ?? 3) * 44)}
-          legend={<InlineLegend items={[{ label: 'Occupied', color: SERIES[0] }, { label: 'On hold', color: SERIES[3] }, { label: 'Blocked', color: NEUTRAL_FILL }, { label: 'Free', color: EMPTY_FILL }]} />}
+          legend={<InlineLegend items={[{ label: tr('Occupied'), color: SERIES[0] }, { label: tr('On hold'), color: SERIES[3] }, { label: tr('Blocked'), color: NEUTRAL_FILL }, { label: tr('Free'), color: EMPTY_FILL }]} />}
           table={data && <SimpleTable head={['Area', 'Occupied', 'Held', 'Blocked', 'Free', 'Use']} alignRight={[1, 2, 3, 4, 5]} rows={data.occupancyByArea.map((a) => [a.areaName, a.occupied, a.held, a.blocked, a.available, `${a.utilization}%`])} />}
         >
           <ResponsiveContainer>
@@ -433,17 +434,17 @@ export const ReportsTab: React.FC = () => {
               <XAxis type="number" hide allowDecimals={false} />
               <YAxis type="category" dataKey="areaName" tick={AXIS_TICK} tickLine={false} axisLine={false} width={110} />
               <Tooltip cursor={{ fill: 'rgba(148,163,184,0.12)' }} content={<ChartTooltip format={(v) => `${count(v)} spaces`} />} />
-              <Bar dataKey="occupied" name="Occupied" stackId="a" fill={SERIES[0]} stroke="#fff" strokeWidth={2} />
-              <Bar dataKey="held" name="On hold" stackId="a" fill={SERIES[3]} stroke="#fff" strokeWidth={2} />
-              <Bar dataKey="blocked" name="Blocked" stackId="a" fill={NEUTRAL_FILL} stroke="#fff" strokeWidth={2} />
-              <Bar dataKey="available" name="Free" stackId="a" fill={EMPTY_FILL} stroke="#fff" strokeWidth={2} radius={[0, 4, 4, 0]} />
+              <Bar dataKey="occupied" name={tr('Occupied')} stackId="a" fill={SERIES[0]} stroke="#fff" strokeWidth={2} />
+              <Bar dataKey="held" name={tr('On hold')} stackId="a" fill={SERIES[3]} stroke="#fff" strokeWidth={2} />
+              <Bar dataKey="blocked" name={tr('Blocked')} stackId="a" fill={NEUTRAL_FILL} stroke="#fff" strokeWidth={2} />
+              <Bar dataKey="available" name={tr('Free')} stackId="a" fill={EMPTY_FILL} stroke="#fff" strokeWidth={2} radius={[0, 4, 4, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </ChartCard>
 
-        <Card title="Vehicle mix" subtitle="Entries by vehicle type">
+        <Card title={tr('Vehicle mix')} subtitle={tr('Entries by vehicle type')}>
           {busy ? <Skeleton className="h-56" /> : categoryTotal === 0 ? (
-            <EmptyState title="No entries in this period" />
+            <EmptyState title={tr('No entries in this period')} />
           ) : (
             <div className="flex flex-col items-center gap-4 sm:flex-row xl:flex-col 2xl:flex-row">
               <div className="h-40 w-40 shrink-0">
@@ -458,17 +459,16 @@ export const ReportsTab: React.FC = () => {
               </div>
               <div className="w-full">
                 <LegendList items={categoryData.map((c) => ({ label: c.name, color: c.color, value: count(c.entries), detail: `${Math.round((c.entries / categoryTotal) * 100)}%` }))} />
-                <p className="mt-3 border-t border-slate-100 pt-2 text-xs text-slate-500">
-                  Revenue: {categoryData.map((c) => `${c.name} ${moneyShort(c.revenue)}`).join(' · ')}
+                <p className="mt-3 border-t border-slate-100 pt-2 text-xs text-slate-500">{trNode('Revenue: {0}', { 0: categoryData.map((c) => `${c.name} ${moneyShort(c.revenue)}`).join(' · ') })}
                 </p>
               </div>
             </div>
           )}
         </Card>
 
-        <Card title="Payment methods" subtitle="Share of settled revenue">
+        <Card title={tr('Payment methods')} subtitle={tr('Share of settled revenue')}>
           {busy ? <Skeleton className="h-56" /> : !data || data.paymentMix.length === 0 ? (
-            <EmptyState title="No payments in this period" />
+            <EmptyState title={tr('No payments in this period')} />
           ) : (
             <ul className="space-y-3">
               {data.paymentMix.map((m) => {
@@ -493,12 +493,12 @@ export const ReportsTab: React.FC = () => {
       {/* Usage patterns */}
       <div className="grid gap-6 xl:grid-cols-2">
         <ChartCard
-          title="Arrivals and departures by hour"
-          subtitle="Total over the selected period"
+          title={tr('Arrivals and departures by hour')}
+          subtitle={tr('Total over the selected period')}
           loading={busy}
           empty={noActivity}
-          legend={<InlineLegend items={[{ label: 'Entries', color: SERIES[0] }, { label: 'Exits', color: SERIES[1] }]} />}
-          table={data && <SimpleTable head={['Hour', 'Entries', 'Exits', 'Avg parked']} alignRight={[1, 2, 3]} rows={data.hourly.map((h) => [hourLabel(h.hour), h.entries, h.exits, h.averageOccupancy])} />}
+          legend={<InlineLegend items={[{ label: tr('Entries'), color: SERIES[0] }, { label: tr('Exits'), color: SERIES[1] }]} />}
+          table={data && <SimpleTable head={['Hour', 'Entries', 'Exits', tr('Avg parked')]} alignRight={[1, 2, 3]} rows={data.hourly.map((h) => [hourLabel(h.hour), h.entries, h.exits, h.averageOccupancy])} />}
         >
           <ResponsiveContainer>
             <BarChart data={data?.hourly} margin={{ top: 4, right: 4, bottom: 0, left: 0 }} barGap={2} barCategoryGap="18%">
@@ -506,13 +506,13 @@ export const ReportsTab: React.FC = () => {
               <XAxis dataKey="hour" tick={AXIS_TICK} tickLine={false} axisLine={false} tickFormatter={hourLabel} interval={2} />
               <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} width={40} allowDecimals={false} />
               <Tooltip cursor={{ fill: 'rgba(148,163,184,0.12)' }} content={<ChartTooltip labelFormat={(l) => `${hourLabel(Number(l))}–${hourLabel((Number(l) + 1) % 24)}`} format={(v) => count(v)} />} />
-              <Bar dataKey="entries" name="Entries" fill={SERIES[0]} radius={[4, 4, 0, 0]} />
-              <Bar dataKey="exits" name="Exits" fill={SERIES[1]} radius={[4, 4, 0, 0]} />
+              <Bar dataKey="entries" name={tr('Entries')} fill={SERIES[0]} radius={[4, 4, 0, 0]} />
+              <Bar dataKey="exits" name={tr('Exits')} fill={SERIES[1]} radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </ChartCard>
 
-        <ChartCard title="Average vehicles parked by hour" subtitle="Typical occupancy across the day" loading={busy} empty={noActivity}>
+        <ChartCard title={tr('Average vehicles parked by hour')} subtitle={tr('Typical occupancy across the day')} loading={busy} empty={noActivity}>
           <ResponsiveContainer>
             <AreaChart data={data?.hourly} margin={{ top: 4, right: 8, bottom: 0, left: 0 }}>
               <defs>
@@ -525,16 +525,16 @@ export const ReportsTab: React.FC = () => {
               <XAxis dataKey="hour" tick={AXIS_TICK} tickLine={false} axisLine={false} tickFormatter={hourLabel} interval={2} />
               <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} width={40} />
               <Tooltip content={<ChartTooltip labelFormat={(l) => hourLabel(Number(l))} format={(v) => `${v} vehicles`} />} />
-              <Area type="monotone" dataKey="averageOccupancy" name="Avg parked" stroke={SERIES[0]} strokeWidth={2} fill="url(#occFill)" activeDot={{ r: 4, strokeWidth: 2, stroke: '#fff' }} />
+              <Area type="monotone" dataKey="averageOccupancy" name={tr('Avg parked')} stroke={SERIES[0]} strokeWidth={2} fill="url(#occFill)" activeDot={{ r: 4, strokeWidth: 2, stroke: '#fff' }} />
             </AreaChart>
           </ResponsiveContainer>
         </ChartCard>
       </div>
 
       <div className="grid gap-6 xl:grid-cols-3">
-        <Card title="Busiest times" subtitle="Entries by weekday and hour" className="xl:col-span-2">
+        <Card title={tr('Busiest times')} subtitle={tr('Entries by weekday and hour')} className="xl:col-span-2">
           {busy ? <Skeleton className="h-56" /> : noActivity ? (
-            <EmptyState title="No entries in this period" />
+            <EmptyState title={tr('No entries in this period')} />
           ) : (
             <div className="overflow-x-auto">
               <div className="min-w-[620px]">
@@ -553,7 +553,7 @@ export const ReportsTab: React.FC = () => {
                         return (
                           <span
                             key={h}
-                            title={`${day} ${hourLabel(h)}–${hourLabel((h + 1) % 24)}: ${value} entries`}
+                            title={tr('{0} {1}–{2}: {3} entries', { 0: day, 1: hourLabel(h), 2: hourLabel((h + 1) % 24), 3: value })}
                             className="h-6 rounded-[3px] outline-offset-1 hover:outline hover:outline-2 hover:outline-slate-900"
                             style={{ background: SEQUENTIAL[step] }}
                           />
@@ -563,9 +563,9 @@ export const ReportsTab: React.FC = () => {
                   ))}
                 </div>
                 <div className="mt-3 flex items-center justify-end gap-1 text-[11px] text-slate-500">
-                  Fewer
+                  {tr('Fewer')}
                   {SEQUENTIAL.map((color) => <span key={color} className="h-3 w-5 rounded-sm" style={{ background: color }} />)}
-                  More
+                  {tr('More')}
                 </div>
               </div>
             </div>
@@ -573,8 +573,8 @@ export const ReportsTab: React.FC = () => {
         </Card>
 
         <ChartCard
-          title="Length of stay"
-          subtitle="Completed visits"
+          title={tr('Length of stay')}
+          subtitle={tr('Completed visits')}
           loading={busy}
           empty={noActivity}
           table={data && <SimpleTable head={['Stay', 'Visits']} alignRight={[1]} rows={data.durationDistribution.map((b) => [b.label, b.sessions])} />}
@@ -585,25 +585,25 @@ export const ReportsTab: React.FC = () => {
               <XAxis dataKey="label" tick={AXIS_TICK} tickLine={false} axisLine={false} />
               <YAxis tick={AXIS_TICK} tickLine={false} axisLine={false} width={40} allowDecimals={false} />
               <Tooltip cursor={{ fill: 'rgba(148,163,184,0.12)' }} content={<ChartTooltip format={(v) => `${count(v)} visits`} />} />
-              <Bar dataKey="sessions" name="Visits" fill={SERIES[0]} radius={[4, 4, 0, 0]} label={{ position: 'top', fill: '#475569', fontSize: 11 }} />
+              <Bar dataKey="sessions" name={tr('Visits')} fill={SERIES[0]} radius={[4, 4, 0, 0]} label={{ position: 'top', fill: '#475569', fontSize: 11 }} />
             </BarChart>
           </ResponsiveContainer>
         </ChartCard>
       </div>
 
-      <Card title="Area performance" subtitle="Sessions and revenue by parking area in the selected period" bodyClassName="p-0">
+      <Card title={tr('Area performance')} subtitle={tr('Sessions and revenue by parking area in the selected period')} bodyClassName="p-0">
         {busy ? <div className="p-5"><Skeleton className="h-32" /></div> : !data || data.areaPerformance.length === 0 ? (
-          <EmptyState title="No parking areas" />
+          <EmptyState title={tr('No parking areas')} />
         ) : (
           <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead className="bg-slate-50 text-left text-xs text-slate-500">
+            <table className="data-table w-full text-sm">
+              <thead>
                 <tr>
-                  <th className="px-5 py-2 font-medium">Area</th>
-                  <th className="px-5 py-2 text-right font-medium">Sessions</th>
-                  <th className="px-5 py-2 font-medium">Revenue</th>
-                  <th className="px-5 py-2 text-right font-medium">Avg stay</th>
-                  <th className="px-5 py-2 text-right font-medium">In use now</th>
+                  <th className="px-5 py-2 font-medium">{tr('Area')}</th>
+                  <th className="px-5 py-2 text-right font-medium">{tr('Sessions')}</th>
+                  <th className="px-5 py-2 font-medium">{tr('Revenue')}</th>
+                  <th className="px-5 py-2 text-right font-medium">{tr('Avg stay')}</th>
+                  <th className="px-5 py-2 text-right font-medium">{tr('In use now')}</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
@@ -673,68 +673,68 @@ const SessionsTable: React.FC<{ query: AnalyticsQuery }> = ({ query }) => {
 
   return (
     <Card
-      title="Parking sessions"
-      subtitle={data ? `${count(data.total)} sessions match the filters above` : undefined}
+      title={tr('Parking sessions')}
+      subtitle={data ? tr('{0} sessions match the filters above', { 0: count(data.total) }) : undefined}
       bodyClassName="p-0"
       actions={
         <div className="flex flex-wrap gap-2">
           <div className="relative">
             <Search className="pointer-events-none absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden />
-            <Input aria-label="Search ticket or registration" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Ticket or registration" className="h-9 w-52 pl-8" />
+            <Input aria-label={tr('Search ticket or registration')} value={search} onChange={(e) => setSearch(e.target.value)} placeholder={tr('Ticket or registration')} className="h-9 w-52 pl-8" />
           </div>
-          <Select aria-label="Session status" className="h-9 w-32" value={status} onChange={(e) => setStatus(e.target.value as ParkingSessionStatus | '')}>
-            <option value="">All</option>
-            <option value="ACTIVE">Parked</option>
-            <option value="COMPLETED">Exited</option>
+          <Select aria-label={tr('Session status')} className="h-9 w-32" value={status} onChange={(e) => setStatus(e.target.value as ParkingSessionStatus | '')}>
+            <option value="">{tr('All')}</option>
+            <option value="ACTIVE">{tr('Parked')}</option>
+            <option value="COMPLETED">{tr('Exited')}</option>
           </Select>
         </div>
       }
     >
       {error && <div className="p-4"><Banner tone="danger">{error}</Banner></div>}
       <div className="overflow-x-auto">
-        <table className="w-full text-sm">
-          <thead className="bg-slate-50 text-left text-xs text-slate-500">
+        <table className="data-table w-full text-sm">
+          <thead>
             <tr>
-              <th className="px-5 py-2 font-medium">Vehicle</th>
-              <th className="px-5 py-2 font-medium">Location</th>
-              <th className="px-5 py-2 font-medium">Entry</th>
-              <th className="px-5 py-2 font-medium">Exit</th>
-              <th className="px-5 py-2 text-right font-medium">Stay</th>
-              <th className="px-5 py-2 text-right font-medium">Charge</th>
-              <th className="px-5 py-2 text-right font-medium">Paid</th>
-              <th className="px-5 py-2 font-medium">Status</th>
+              <th className="px-5 py-2 font-medium">{tr('Vehicle')}</th>
+              <th className="px-5 py-2 font-medium">{tr('Location')}</th>
+              <th className="px-5 py-2 font-medium">{tr('Entry')}</th>
+              <th className="px-5 py-2 font-medium">{tr('Exit')}</th>
+              <th className="px-5 py-2 text-right font-medium">{tr('Stay')}</th>
+              <th className="px-5 py-2 text-right font-medium">{tr('Charge')}</th>
+              <th className="px-5 py-2 text-right font-medium">{tr('Paid')}</th>
+              <th className="px-5 py-2 font-medium">{tr('Status')}</th>
             </tr>
           </thead>
           <tbody className={`divide-y divide-slate-100 ${loading ? 'opacity-60' : ''}`}>
             {data?.items.map((row) => (
-              <tr key={row.sessionId} className="hover:bg-slate-50">
+              <tr key={row.sessionId}>
                 <td className="px-5 py-2.5">
                   <span className="font-mono font-semibold text-slate-900">{row.licensePlate ?? '—'}</span>
                   <span className="block font-mono text-xs text-slate-500">{row.ticketNumber}</span>
                 </td>
-                <td className="px-5 py-2.5 text-slate-700">{row.areaName}{row.slotNumber && <span className="text-slate-500"> · {row.slotNumber}</span>}<span className="block text-xs text-slate-500">{VEHICLE_LABELS[row.vehicleCategory]}{row.electric ? ' · EV' : ''}</span></td>
+                <td className="px-5 py-2.5 text-slate-700">{row.areaName}{row.slotNumber && <span className="text-slate-500"> · {row.slotNumber}</span>}<span className="block text-xs text-slate-500">{VEHICLE_LABELS[row.vehicleCategory]}{row.electric ? tr(' · EV') : ''}</span></td>
                 <td className="px-5 py-2.5 whitespace-nowrap text-slate-700">{dateTime(row.entryTime)}</td>
                 <td className="px-5 py-2.5 whitespace-nowrap text-slate-700">{row.exitTime ? dateTime(row.exitTime) : '—'}</td>
                 <td className="px-5 py-2.5 text-right tabular-nums">{duration(row.durationMinutes)}</td>
                 <td className="px-5 py-2.5 text-right tabular-nums">{row.charge != null ? money(row.charge) : '—'}</td>
                 <td className="px-5 py-2.5 text-right tabular-nums">{money(row.paid)}{row.paymentMethods && <span className="block text-xs text-slate-500">{row.paymentMethods.split(' + ').map((m) => METHOD_LABELS[m as PaymentMethod] ?? m).join(' + ')}</span>}</td>
                 <td className="px-5 py-2.5">
-                  {row.overridden ? <StatusPill tone="danger">Override</StatusPill> : row.status === 'ACTIVE' ? <StatusPill tone="info">Parked</StatusPill> : <StatusPill tone="success">Exited</StatusPill>}
+                  {row.overridden ? <StatusPill tone="danger">{tr('Override')}</StatusPill> : row.status === 'ACTIVE' ? <StatusPill tone="info">{tr('Parked')}</StatusPill> : <StatusPill tone="success">{tr('Exited')}</StatusPill>}
                 </td>
               </tr>
             ))}
             {data && data.items.length === 0 && (
-              <tr><td colSpan={8}><EmptyState title="No sessions found">Change the search or filters.</EmptyState></td></tr>
+              <tr><td colSpan={8}><EmptyState title={tr('No sessions found')}>{tr('Change the search or filters.')}</EmptyState></td></tr>
             )}
           </tbody>
         </table>
       </div>
       {data && data.total > size && (
         <div className="flex items-center justify-between border-t border-slate-100 px-5 py-3 text-sm text-slate-600">
-          <span>Page {page + 1} of {pages}</span>
+          <span>{trNode('Page {0} of {1}', { 0: page + 1, 1: pages })}</span>
           <div className="flex gap-2">
-            <Button size="sm" variant="secondary" disabled={page === 0 || loading} onClick={() => setPage(page - 1)}>Previous</Button>
-            <Button size="sm" variant="secondary" disabled={page + 1 >= pages || loading} onClick={() => setPage(page + 1)}>Next</Button>
+            <Button size="sm" variant="secondary" disabled={page === 0 || loading} onClick={() => setPage(page - 1)}>{tr('Previous')}</Button>
+            <Button size="sm" variant="secondary" disabled={page + 1 >= pages || loading} onClick={() => setPage(page + 1)}>{tr('Next')}</Button>
           </div>
         </div>
       )}

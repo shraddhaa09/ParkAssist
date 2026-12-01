@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { AuthProvider, useAuth } from './context/AuthContext';
-import { LanguageProvider } from './context/LanguageContext';
+import { LanguageProvider, useLanguage } from './context/LanguageContext';
 import { LoginPage } from './pages/auth/LoginPage';
 import { OnboardingPage } from './pages/auth/OnboardingPage';
 import { AdminDashboard } from './pages/admin/AdminDashboard';
@@ -23,6 +23,7 @@ import { AuditLogPage } from './pages/superadmin/AuditLogPage';
 import { SettingsPage } from './pages/superadmin/SettingsPage';
 import { AccountPage } from './pages/superadmin/AccountPage';
 import { FindParkingPage } from './pages/public/FindParkingPage';
+import { tr } from './i18n';
 
 const AppContent: React.FC = () => {
   const { user, isAuthenticated, isLoading } = useAuth();
@@ -34,7 +35,7 @@ const AppContent: React.FC = () => {
   if (isLoading) {
     return (
       <div className="min-h-screen bg-slate-900 flex items-center justify-center">
-        <LoadingSpinner message="Starting ParkAssist..." />
+        <LoadingSpinner message={tr('Starting ParkAssist...')} />
       </div>
     );
   }
@@ -49,15 +50,15 @@ const AppContent: React.FC = () => {
   // Administrators can look at the operator consoles without signing in again.
   if (user.role === 'ADMIN') {
     const views: { id: 'ADMIN' | 'ENTRY' | 'EXIT'; label: string }[] = [
-      { id: 'ADMIN', label: 'Admin dashboard' },
-      { id: 'ENTRY', label: 'Entry console' },
-      { id: 'EXIT', label: 'Exit console' },
+      { id: 'ADMIN', label: tr('Admin dashboard') },
+      { id: 'ENTRY', label: tr('Entry console') },
+      { id: 'EXIT', label: tr('Exit console') },
     ];
     return (
       <div className="relative">
         <div className="flex items-center justify-between gap-3 bg-slate-900 px-4 py-1.5 text-xs text-slate-300 no-print">
-          <span className="hidden sm:inline">Viewing as administrator</span>
-          <div className="flex gap-1" role="tablist" aria-label="Switch view">
+          <span className="hidden sm:inline">{tr('Viewing as administrator')}</span>
+          <div className="flex gap-1" role="tablist" aria-label={tr('Switch view')}>
             {views.map((view) => (
               <button
                 key={view.id}
@@ -97,11 +98,9 @@ const AppContent: React.FC = () => {
 
 /** The facility application (administrators and staff), unchanged in behaviour. */
 const FacilityApp: React.FC = () => (
-  <LanguageProvider>
-    <AuthProvider>
-      <AppContent />
-    </AuthProvider>
-  </LanguageProvider>
+  <AuthProvider>
+    <AppContent />
+  </AuthProvider>
 );
 
 /** The Super Admin application is separate: its own sign-in, session storage and layout. */
@@ -128,14 +127,26 @@ const PlatformApp: React.FC = () => (
   </PlatformAuthProvider>
 );
 
-export const App: React.FC = () => (
-  <BrowserRouter>
+/**
+ * Subscribes to the language so that changing it anywhere re-renders every page in the new language.
+ */
+const AppRoutes: React.FC = () => {
+  useLanguage();
+  return (
     <Routes>
       <Route path="/super-admin/*" element={<PlatformApp />} />
       <Route path="/find-parking" element={<FindParkingPage />} />
       <Route path="*" element={<FacilityApp />} />
     </Routes>
-  </BrowserRouter>
+  );
+};
+
+export const App: React.FC = () => (
+  <LanguageProvider>
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
+  </LanguageProvider>
 );
 
 export default App;

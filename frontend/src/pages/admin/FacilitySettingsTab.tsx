@@ -6,6 +6,7 @@ import { getErrorMessage } from '../../api/client';
 import { Alert } from '../../components/common/Alert';
 import { LoadingSpinner } from '../../components/common/LoadingSpinner';
 import { Building2, Save, Clock, MapPin, Tag } from 'lucide-react';
+import { tr } from '../../i18n';
 
 export const FacilitySettingsTab: React.FC = () => {
   const { facility, refreshFacility } = useAuth();
@@ -42,7 +43,7 @@ export const FacilitySettingsTab: React.FC = () => {
     try {
       await facilityApi.updateMyFacility(formData);
       await refreshFacility();
-      setSuccess('Facility configuration updated successfully!');
+      setSuccess(tr('Facility configuration updated successfully!'));
     } catch (err) {
       setError(getErrorMessage(err));
     } finally {
@@ -62,7 +63,7 @@ export const FacilitySettingsTab: React.FC = () => {
           {t('facilitySettings')}
         </h3>
         <p className="text-xs text-slate-500 mt-0.5">
-          Configure facility profile, address, and temporary parking hold timeouts
+          {tr('Configure facility profile, address, and temporary parking hold timeouts')}
         </p>
       </div>
 
@@ -108,10 +109,10 @@ export const FacilitySettingsTab: React.FC = () => {
                   }
                   className="block w-full pl-10 pr-3 py-2.5 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 bg-white font-medium"
                 >
-                  <option value="MALL">Mall</option>
-                  <option value="PRIVATE">Private Pay & Park</option>
-                  <option value="COMMERCIAL">Commercial / Office</option>
-                  <option value="OTHER">Other</option>
+                  <option value="MALL">{tr('Mall')}</option>
+                  <option value="PRIVATE">{tr('Private Pay & Park')}</option>
+                  <option value="COMMERCIAL">{tr('Commercial / Office')}</option>
+                  <option value="OTHER">{tr('Other')}</option>
                 </select>
               </div>
             </div>
@@ -139,7 +140,7 @@ export const FacilitySettingsTab: React.FC = () => {
                   className="block w-full pl-10 pr-3 py-2.5 border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 font-medium"
                 />
               </div>
-              <p className="text-[11px] text-slate-400 mt-1">Default is 120 seconds.</p>
+              <p className="text-[11px] text-slate-400 mt-1">{tr('Default is 120 seconds.')}</p>
             </div>
 
             <div className="sm:col-span-2">

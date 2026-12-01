@@ -6,14 +6,16 @@ import type { PaymentMethod, PaymentResponse, PaymentSetting, PaymentSettingRequ
 import { Banner, Button, Card, Dialog, Field, Input, Skeleton, StatusPill, Textarea, Toggle } from '../../components/ui';
 import { METHOD_ICONS } from '../../components/payment/PaymentMethodPicker';
 import { METHOD_LABELS, dateTime, money } from '../../lib/format';
+import { localized } from '../../i18n';
+import { tr, trNode } from '../../i18n';
 
-const DESCRIPTIONS: Record<PaymentMethod, string> = {
+const DESCRIPTIONS: Record<PaymentMethod, string> = localized({
   CASH: 'Collected at the counter and recorded immediately.',
   UPI: 'Paid by scanning the facility QR / UPI ID; recorded when the operator sees the confirmation.',
   CARD: 'Paid on the card terminal; recorded when the terminal approves.',
   OTHER: 'Any other counter method (wallets, vouchers).',
   BANK_TRANSFER: 'Customer transfers to your bank account. Recorded as pending until an operator verifies the credit.',
-};
+});
 
 const IFSC = /^[A-Z]{4}0[A-Z0-9]{6}$/;
 const ACCOUNT = /^[0-9]{9,18}$/;
@@ -50,20 +52,20 @@ const toForm = (setting: PaymentSetting): FormState => ({
 
 function validate(method: PaymentMethod, form: FormState, setting: PaymentSetting): Record<string, string> {
   const errors: Record<string, string> = {};
-  if (form.upiId && !UPI.test(form.upiId.trim())) errors.upiId = 'Format: name@bank (e.g. parking@okhdfcbank)';
+  if (form.upiId && !UPI.test(form.upiId.trim())) errors.upiId = tr('Format: name@bank (e.g. parking@okhdfcbank)');
   if (method !== 'BANK_TRANSFER') return errors;
   const needsAll = form.enabled;
-  if (form.accountHolderName && !NAME.test(form.accountHolderName.trim())) errors.accountHolderName = 'Letters, spaces and . \' & ( ) - only';
-  if (needsAll && !form.accountHolderName.trim()) errors.accountHolderName = 'Required to enable bank transfer';
-  if (needsAll && !form.bankName.trim()) errors.bankName = 'Required to enable bank transfer';
+  if (form.accountHolderName && !NAME.test(form.accountHolderName.trim())) errors.accountHolderName = tr('Letters, spaces and . \' & ( ) - only');
+  if (needsAll && !form.accountHolderName.trim()) errors.accountHolderName = tr('Required to enable bank transfer');
+  if (needsAll && !form.bankName.trim()) errors.bankName = tr('Required to enable bank transfer');
   const ifsc = form.ifscCode.trim().toUpperCase();
   if (ifsc && !IFSC.test(ifsc)) errors.ifscCode = '11 characters: 4 letters, 0, then 6 letters/digits';
-  if (needsAll && !ifsc) errors.ifscCode = 'Required to enable bank transfer';
+  if (needsAll && !ifsc) errors.ifscCode = tr('Required to enable bank transfer');
   if (form.changeAccount) {
     const account = form.accountNumber.replace(/\s/g, '');
     if (account && !ACCOUNT.test(account)) errors.accountNumber = '9 to 18 digits';
-    if (needsAll && !account && !setting.accountNumber) errors.accountNumber = 'Required to enable bank transfer';
-    if (account && account !== form.confirmAccountNumber.replace(/\s/g, '')) errors.confirmAccountNumber = 'Account numbers do not match';
+    if (needsAll && !account && !setting.accountNumber) errors.accountNumber = tr('Required to enable bank transfer');
+    if (account && account !== form.confirmAccountNumber.replace(/\s/g, '')) errors.confirmAccountNumber = tr('Account numbers do not match');
   }
   return errors;
 }
@@ -121,19 +123,19 @@ const MethodCard: React.FC<{ setting: PaymentSetting; onSaved: (setting: Payment
         </span>
       }
       subtitle={DESCRIPTIONS[method]}
-      actions={<StatusPill tone={form.enabled ? 'success' : 'neutral'}>{form.enabled ? 'Enabled' : 'Disabled'}</StatusPill>}
+      actions={<StatusPill tone={form.enabled ? 'success' : 'neutral'}>{form.enabled ? tr('Enabled') : tr('Disabled')}</StatusPill>}
     >
       <div className="space-y-4">
         {error && <Banner tone="danger" onClose={() => setError(null)}>{error}</Banner>}
-        <Toggle checked={form.enabled} onChange={(enabled) => set({ enabled })} label="Accept this method" description="Disabled methods are hidden from the entry and exit consoles." />
+        <Toggle checked={form.enabled} onChange={(enabled) => set({ enabled })} label={tr('Accept this method')} description={tr('Disabled methods are hidden from the entry and exit consoles.')} />
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <Field label="Label shown to staff">
+          <Field label={tr('Label shown to staff')}>
             {(id) => <Input id={id} maxLength={60} value={form.displayLabel} onChange={(e) => set({ displayLabel: e.target.value })} placeholder={METHOD_LABELS[method]} />}
           </Field>
           {(method === 'UPI' || method === 'BANK_TRANSFER') && (
-            <Field label="UPI ID" hint="Optional" error={show('upiId')}>
-              {(id) => <Input id={id} maxLength={100} value={form.upiId} onChange={(e) => set({ upiId: e.target.value })} placeholder="parking@okhdfcbank" invalid={!!show('upiId')} />}
+            <Field label={tr('UPI ID')} hint={tr('Optional')} error={show('upiId')}>
+              {(id) => <Input id={id} maxLength={100} value={form.upiId} onChange={(e) => set({ upiId: e.target.value })} placeholder={tr('parking@okhdfcbank')} invalid={!!show('upiId')} />}
             </Field>
           )}
         </div>
@@ -141,52 +143,52 @@ const MethodCard: React.FC<{ setting: PaymentSetting; onSaved: (setting: Payment
         {method === 'BANK_TRANSFER' && (
           <div className="space-y-4 rounded-xl border border-slate-200 bg-slate-50/60 p-4">
             <p className="flex items-center gap-1.5 text-xs font-semibold text-slate-700">
-              <Lock className="h-3.5 w-3.5" aria-hidden /> Bank account — stored encrypted, visible only to administrators and to staff when a customer pays by transfer
+              <Lock className="h-3.5 w-3.5" aria-hidden />{' '}{tr('Bank account — stored encrypted, visible only to administrators and to staff when a customer pays by transfer')}
             </p>
             <div className="grid gap-4 sm:grid-cols-2">
-              <Field label="Account holder name" required={form.enabled} error={show('accountHolderName')}>
-                {(id) => <Input id={id} maxLength={120} value={form.accountHolderName} onChange={(e) => set({ accountHolderName: e.target.value })} placeholder="As per bank records" invalid={!!show('accountHolderName')} />}
+              <Field label={tr('Account holder name')} required={form.enabled} error={show('accountHolderName')}>
+                {(id) => <Input id={id} maxLength={120} value={form.accountHolderName} onChange={(e) => set({ accountHolderName: e.target.value })} placeholder={tr('As per bank records')} invalid={!!show('accountHolderName')} />}
               </Field>
-              <Field label="Bank name" required={form.enabled} error={show('bankName')}>
-                {(id) => <Input id={id} maxLength={120} value={form.bankName} onChange={(e) => set({ bankName: e.target.value })} placeholder="HDFC Bank" invalid={!!show('bankName')} />}
+              <Field label={tr('Bank name')} required={form.enabled} error={show('bankName')}>
+                {(id) => <Input id={id} maxLength={120} value={form.bankName} onChange={(e) => set({ bankName: e.target.value })} placeholder={tr('HDFC Bank')} invalid={!!show('bankName')} />}
               </Field>
               {form.changeAccount ? (
                 <>
-                  <Field label="Account number" required={form.enabled && !setting.accountNumber} error={show('accountNumber')}>
-                    {(id) => <Input id={id} inputMode="numeric" autoComplete="off" maxLength={22} value={form.accountNumber} onChange={(e) => set({ accountNumber: e.target.value.replace(/[^0-9 ]/g, '') })} placeholder="9–18 digits" invalid={!!show('accountNumber')} className="font-mono" />}
+                  <Field label={tr('Account number')} required={form.enabled && !setting.accountNumber} error={show('accountNumber')}>
+                    {(id) => <Input id={id} inputMode="numeric" autoComplete="off" maxLength={22} value={form.accountNumber} onChange={(e) => set({ accountNumber: e.target.value.replace(/[^0-9 ]/g, '') })} placeholder={tr('9–18 digits')} invalid={!!show('accountNumber')} className="font-mono" />}
                   </Field>
-                  <Field label="Confirm account number" required={!!form.accountNumber} error={show('confirmAccountNumber')}>
-                    {(id) => <Input id={id} inputMode="numeric" autoComplete="off" maxLength={22} value={form.confirmAccountNumber} onChange={(e) => set({ confirmAccountNumber: e.target.value.replace(/[^0-9 ]/g, '') })} onPaste={(e) => e.preventDefault()} placeholder="Re-type to confirm" invalid={!!show('confirmAccountNumber')} className="font-mono" />}
+                  <Field label={tr('Confirm account number')} required={!!form.accountNumber} error={show('confirmAccountNumber')}>
+                    {(id) => <Input id={id} inputMode="numeric" autoComplete="off" maxLength={22} value={form.confirmAccountNumber} onChange={(e) => set({ confirmAccountNumber: e.target.value.replace(/[^0-9 ]/g, '') })} onPaste={(e) => e.preventDefault()} placeholder={tr('Re-type to confirm')} invalid={!!show('confirmAccountNumber')} className="font-mono" />}
                   </Field>
                 </>
               ) : (
                 <div className="sm:col-span-2">
-                  <p className="mb-1.5 text-xs font-semibold text-slate-700">Account number</p>
+                  <p className="mb-1.5 text-xs font-semibold text-slate-700">{tr('Account number')}</p>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-lg border border-slate-200 bg-white px-3 py-2 font-mono text-sm">
                       {reveal ? setting.accountNumber : setting.accountNumberMasked}
                     </span>
                     <Button size="sm" variant="ghost" icon={reveal ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />} onClick={() => setReveal(!reveal)}>
-                      {reveal ? 'Hide' : 'Show'}
+                      {reveal ? tr('Hide') : tr('Show')}
                     </Button>
-                    <Button size="sm" variant="secondary" onClick={() => set({ changeAccount: true })}>Change</Button>
+                    <Button size="sm" variant="secondary" onClick={() => set({ changeAccount: true })}>{tr('Change')}</Button>
                   </div>
                 </div>
               )}
               {setting.accountNumberUnreadable && (
-                <Banner tone="warning" className="sm:col-span-2">The stored account number can no longer be decrypted (the encryption key changed). Enter it again.</Banner>
+                <Banner tone="warning" className="sm:col-span-2">{tr('The stored account number can no longer be decrypted (the encryption key changed). Enter it again.')}</Banner>
               )}
-              <Field label="IFSC code" required={form.enabled} error={show('ifscCode')}>
-                {(id) => <Input id={id} maxLength={11} value={form.ifscCode} onChange={(e) => set({ ifscCode: e.target.value.toUpperCase() })} placeholder="HDFC0001234" invalid={!!show('ifscCode')} className="font-mono uppercase" />}
+              <Field label={tr('IFSC code')} required={form.enabled} error={show('ifscCode')}>
+                {(id) => <Input id={id} maxLength={11} value={form.ifscCode} onChange={(e) => set({ ifscCode: e.target.value.toUpperCase() })} placeholder={tr('HDFC0001234')} invalid={!!show('ifscCode')} className="font-mono uppercase" />}
               </Field>
-              <Field label="Branch" hint="Optional">
-                {(id) => <Input id={id} maxLength={120} value={form.branchName} onChange={(e) => set({ branchName: e.target.value })} placeholder="Baner, Pune" />}
+              <Field label={tr('Branch')} hint={tr('Optional')}>
+                {(id) => <Input id={id} maxLength={120} value={form.branchName} onChange={(e) => set({ branchName: e.target.value })} placeholder={tr('Baner, Pune')} />}
               </Field>
             </div>
           </div>
         )}
 
-        <Field label="Instructions for customers" hint="Shown to staff when this method is selected.">
+        <Field label={tr('Instructions for customers')} hint={tr('Shown to staff when this method is selected.')}>
           {(id) => (
             <Textarea
               id={id}
@@ -194,18 +196,18 @@ const MethodCard: React.FC<{ setting: PaymentSetting; onSaved: (setting: Payment
               maxLength={500}
               value={form.instructions}
               onChange={(e) => set({ instructions: e.target.value })}
-              placeholder={method === 'BANK_TRANSFER' ? 'Transfer the exact amount and show the UTR number to the exit operator.' : 'Optional'}
+              placeholder={method === 'BANK_TRANSFER' ? tr('Transfer the exact amount and show the UTR number to the exit operator.') : tr('Optional')}
             />
           )}
         </Field>
 
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-xs text-slate-500">
-            {setting.updatedAt ? `Last updated ${dateTime(setting.updatedAt)}${setting.updatedBy ? ` by ${setting.updatedBy}` : ''}` : 'Using default settings'}
+            {setting.updatedAt ? tr('Last updated {0}{1}', { 0: dateTime(setting.updatedAt), 1: setting.updatedBy ? ` by ${setting.updatedBy}` : '' }) : tr('Using default settings')}
           </p>
           <div className="flex items-center gap-2">
-            {saved && <StatusPill tone="success">Saved</StatusPill>}
-            <Button loading={saving} onClick={save}>Save</Button>
+            {saved && <StatusPill tone="success">{tr('Saved')}</StatusPill>}
+            <Button loading={saving} onClick={save}>{tr('Save')}</Button>
           </div>
         </div>
       </div>
@@ -240,7 +242,7 @@ export const PaymentSettingsTab: React.FC = () => {
     setWorking(true);
     try {
       await paymentApi.verify(payment.id, approved, note);
-      setNotice(`Transfer ${payment.transactionReference} ${approved ? 'confirmed' : 'rejected'}.`);
+      setNotice(tr('Transfer {0} {1}.', { 0: payment.transactionReference, 1: approved ? 'confirmed' : 'rejected' }));
       setRejecting(null);
       setReason('');
       setPending(await paymentApi.pending());
@@ -256,28 +258,28 @@ export const PaymentSettingsTab: React.FC = () => {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-lg font-semibold text-slate-900">Payments</h2>
-        <p className="text-sm text-slate-500">Choose which payment methods this facility accepts and where bank transfers should be sent.</p>
+        <h2 className="text-lg font-semibold text-slate-900">{tr('Payments')}</h2>
+        <p className="text-sm text-slate-500">{tr('Choose which payment methods this facility accepts and where bank transfers should be sent.')}</p>
       </div>
       {error && <Banner tone="danger" onClose={() => setError(null)}>{error}</Banner>}
       {notice && <Banner tone="success" onClose={() => setNotice(null)}>{notice}</Banner>}
 
       <Card
-        title={<span className="flex items-center gap-2"><Hourglass className="h-4 w-4 text-amber-600" aria-hidden /> Transfers awaiting verification</span>}
-        subtitle="Vehicles with a pending transfer cannot exit until it is confirmed or an administrator authorises the exit."
+        title={<span className="flex items-center gap-2"><Hourglass className="h-4 w-4 text-amber-600" aria-hidden />{' '}{tr('Transfers awaiting verification')}</span>}
+        subtitle={tr('Vehicles with a pending transfer cannot exit until it is confirmed or an administrator authorises the exit.')}
         bodyClassName="p-0"
       >
         {pending.length === 0 ? (
-          <p className="px-5 py-5 text-sm text-slate-500">No pending transfers.</p>
+          <p className="px-5 py-5 text-sm text-slate-500">{tr('No pending transfers.')}</p>
         ) : (
           <div className="overflow-x-auto">
-            <table className="w-full text-sm">
-              <thead className="bg-slate-50 text-left text-xs text-slate-500">
+            <table className="data-table w-full text-sm">
+              <thead>
                 <tr>
-                  <th className="px-5 py-2 font-medium">Vehicle</th>
-                  <th className="px-5 py-2 font-medium">Reference</th>
-                  <th className="px-5 py-2 text-right font-medium">Amount</th>
-                  <th className="px-5 py-2 font-medium">Recorded</th>
+                  <th className="px-5 py-2 font-medium">{tr('Vehicle')}</th>
+                  <th className="px-5 py-2 font-medium">{tr('Reference')}</th>
+                  <th className="px-5 py-2 text-right font-medium">{tr('Amount')}</th>
+                  <th className="px-5 py-2 font-medium">{tr('Recorded')}</th>
                   <th className="px-5 py-2" />
                 </tr>
               </thead>
@@ -287,11 +289,11 @@ export const PaymentSettingsTab: React.FC = () => {
                     <td className="px-5 py-2.5"><span className="font-mono font-semibold">{payment.licensePlate}</span><span className="block text-xs text-slate-500">{payment.ticketNumber}</span></td>
                     <td className="px-5 py-2.5 font-mono">{payment.transactionReference}</td>
                     <td className="px-5 py-2.5 text-right font-semibold tabular-nums">{money(payment.amount)}</td>
-                    <td className="px-5 py-2.5 text-slate-600">{dateTime(payment.paymentTime)}{payment.recordedBy && <span className="block text-xs text-slate-500">by {payment.recordedBy}</span>}</td>
+                    <td className="px-5 py-2.5 text-slate-600">{dateTime(payment.paymentTime)}{payment.recordedBy && <span className="block text-xs text-slate-500">{trNode('by {0}', { 0: payment.recordedBy })}</span>}</td>
                     <td className="px-5 py-2.5">
                       <div className="flex justify-end gap-2">
-                        <Button size="sm" variant="success" icon={<ShieldCheck className="h-4 w-4" />} disabled={working} onClick={() => verify(payment, true)}>Confirm</Button>
-                        <Button size="sm" variant="secondary" disabled={working} onClick={() => setRejecting(payment)}>Reject</Button>
+                        <Button size="sm" variant="success" icon={<ShieldCheck className="h-4 w-4" />} disabled={working} onClick={() => verify(payment, true)}>{tr('Confirm')}</Button>
+                        <Button size="sm" variant="secondary" disabled={working} onClick={() => setRejecting(payment)}>{tr('Reject')}</Button>
                       </div>
                     </td>
                   </tr>
@@ -319,17 +321,17 @@ export const PaymentSettingsTab: React.FC = () => {
 
       <Dialog
         open={!!rejecting}
-        title="Reject bank transfer"
+        title={tr('Reject bank transfer')}
         onClose={() => setRejecting(null)}
         footer={
           <>
-            <Button variant="secondary" onClick={() => setRejecting(null)}>Cancel</Button>
-            <Button variant="danger" loading={working} disabled={reason.trim().length < 3} onClick={() => rejecting && verify(rejecting, false, reason.trim())}>Reject</Button>
+            <Button variant="secondary" onClick={() => setRejecting(null)}>{tr('Cancel')}</Button>
+            <Button variant="danger" loading={working} disabled={reason.trim().length < 3} onClick={() => rejecting && verify(rejecting, false, reason.trim())}>{tr('Reject')}</Button>
           </>
         }
       >
-        <Field label="Reason" required hint="Recorded in the audit log.">
-          {(id) => <Textarea id={id} rows={3} value={reason} onChange={(e) => setReason(e.target.value)} placeholder="No matching credit in the statement" />}
+        <Field label={tr('Reason')} required hint={tr('Recorded in the audit log.')}>
+          {(id) => <Textarea id={id} rows={3} value={reason} onChange={(e) => setReason(e.target.value)} placeholder={tr('No matching credit in the statement')} />}
         </Field>
       </Dialog>
     </div>

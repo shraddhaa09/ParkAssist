@@ -4,7 +4,32 @@
 
 @layer base {
   body {
-    @apply bg-slate-50 text-slate-900 antialiased min-h-screen font-sans;
+    @apply text-slate-900 antialiased min-h-screen font-sans;
+    background-color: #f5f7ff;
+    background-image:
+      radial-gradient(60rem 30rem at 0% -10%, rgba(99, 102, 241, 0.10), transparent 60%),
+      radial-gradient(50rem 28rem at 100% 0%, rgba(14, 165, 233, 0.10), transparent 60%),
+      radial-gradient(40rem 24rem at 50% 110%, rgba(236, 72, 153, 0.06), transparent 60%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-brand-200 text-brand-950;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Shared table look used across admin and platform pages. */
+  .data-table thead {
+    @apply bg-gradient-to-r from-brand-50 via-indigo-50/70 to-sky-50/60 text-left text-[11px] font-semibold uppercase tracking-wide text-indigo-900/70;
+  }
+  .data-table tbody tr {
+    @apply transition-colors hover:bg-brand-50/50;
   }
 }
 
