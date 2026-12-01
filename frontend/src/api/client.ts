@@ -12,9 +12,12 @@ export const apiClient = axios.create({
   },
 });
 
+/** Sign-in, refresh, registration and public calls never carry a token (a stale one would only get them rejected). */
+const PUBLIC_PATH = /^\/(auth\/(login|super-admin\/login|refresh|onboarding|mfa\/verify|password-reset)|public\/|availability\/public\/)/;
+
 apiClient.interceptors.request.use((config) => {
   const token = localStorage.getItem('parkassist_jwt');
-  if (token) {
+  if (token && !PUBLIC_PATH.test(config.url ?? '')) {
     config.headers.Authorization = `Bearer ${token}`;
   }
   return config;
@@ -62,7 +65,7 @@ apiClient.interceptors.response.use(
   async (error: AxiosError<ApiError>) => {
     const original = error.config as (typeof error.config & { _retried?: boolean }) | undefined;
     const url = original?.url ?? '';
-    const isAuthCall = /\/auth\/(login|refresh|onboarding|mfa\/verify)/.test(url);
+    const isAuthCall = PUBLIC_PATH.test(url);
     if (error.response?.status === 401 && original && !isAuthCall && localStorage.getItem(SESSION_KEYS.token)) {
       const code = error.response.data?.code;
       if (!REVOKED_CODES.has(code ?? '') && !original._retried) {

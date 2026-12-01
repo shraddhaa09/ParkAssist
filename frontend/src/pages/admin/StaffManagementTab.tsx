@@ -232,7 +232,7 @@ export const StaffManagementTab: React.FC = () => {
               {tr('Full Name')}
             </label>
             <div className="relative rounded-xl shadow-xs">
-              <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+              <div className="absolute inset-y-0 left-0 z-10 pl-3 flex items-center pointer-events-none text-slate-400">
                 <User className="w-4 h-4" />
               </div>
               <input
@@ -265,7 +265,7 @@ export const StaffManagementTab: React.FC = () => {
               {tr('Password')}
             </label>
             <div className="relative rounded-xl shadow-xs">
-              <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+              <div className="absolute inset-y-0 left-0 z-10 pl-3 flex items-center pointer-events-none text-slate-400">
                 <Lock className="w-4 h-4" />
               </div>
               <PasswordInput

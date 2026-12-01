@@ -1,0 +1,154 @@
+# Faculty demo guide: ParkAssist mall parking
+
+This guide fills **ParkAssist Demo Facility** with realistic shopping-mall data and walks through every feature, role by role.
+
+## 1. Load the demo data (once, on your computer)
+
+**Option A: SQL script (no code changes needed).** Run `database/mall-demo-data.sql` with psql:
+
+```bat
+psql -U postgres -d parkassist -f database\mall-demo-data.sql
+```
+
+It adds the same data, except that bank transfer is not switched on, because the app encrypts the account number. Enable it once in Admin → Payments.
+
+**Option B: backend profile**, described below.
+
+Back up the database first. This is optional but recommended:
+
+```bat
+pg_dump -U postgres -d parkassist -f parkassist-before-demo.sql
+```
+
+Start the backend once with the `mall-demo` profile. Use the same values you normally use for the password and secret.
+
+```bat
+cd backend
+set PARKASSIST_DB_PASSWORD=your-db-password
+set PARKASSIST_JWT_SECRET=your-existing-jwt-secret
+set SPRING_PROFILES_ACTIVE=mall-demo
+mvnw.cmd spring-boot:run
+```
+
+The first run takes a minute or two. The console ends with `Mall demo ready`. From then on the backend runs normally.
+
+- **Running it again is safe.** Each later run (for example on the morning of the demo) only:
+  - adds today's activity if there is little of it;
+  - parks again any demo vehicle you already let out.
+- **To start the backend without the demo step,** run `set SPRING_PROFILES_ACTIVE=` first.
+
+### What it adds, and what it never touches
+
+- **Never changed:**
+  - accounts and passwords: `admin`, `roshani1010`, `manas1010`;
+  - the facility name;
+  - existing areas, slots, prices, records and bank details.
+- **Facility profile:**
+  - type set to **Mall**;
+  - city, contact details and opening hours filled in only where they were empty.
+- **Layout:** two basements, a ground-floor two-wheeler area and a loading dock.
+  - If the facility already has areas, only **EV Charging Zone** and **Premium Valet** are added.
+- **Pricing:**
+  - hourly rates per vehicle type, plus EV rates;
+  - an EV-zone rate;
+  - Premium Valet at **₹200 flat, paid at entry**;
+  - Basement B2 uses **slab pricing**.
+- **Features with locations:**
+  - EV chargers (one in use, one out of service), accessible bays, covered parking, CCTV;
+  - mall lifts, restrooms, car wash and valet service.
+- **Blocked bays:** 2 bays blocked with reasons, and one bay that was blocked and reopened (for status history).
+- **Payment methods:**
+  - cash, card and UPI (`parkassistmall@okhdfcbank`);
+  - bank transfer, with a demo account ending **6789** (your own bank details are kept if you already entered them).
+- **History:**
+  - about 90 days of visits, every entry by **roshani1010** and every exit by **manas1010**;
+  - payments of every type, verified transfers, and a few exits authorised by the admin with the fee waived.
+- **Audit trail:** recent entries, exits, verifications, overrides, bay blocks and payment-settings changes.
+- **Super Admin data:**
+  - three more demo malls: Riverside, Skyline Plaza, and Lakeview (suspended);
+  - registration requests and invitation codes;
+  - `admin` also manages **Skyline Plaza Mall Parking**, so the facility switcher appears.
+
+New demo accounts use the password **`Demo@2026`**. To change it, set `PARKASSIST_DEMO_PASSWORD` before the first run.
+
+## 2. Demo vehicles parked right now
+
+Use these registration numbers at the exit desk. Typing them with spaces or hyphens also works.
+
+| Plate | Where | What it shows |
+|---|---|---|
+| `MH12DE1001` | Basement B1 | Normal exit: fee from parked time, pay by UPI/cash/card, bay released |
+| `MH12EV1002` | EV Charging Zone | Electric vehicle with EV pricing |
+| `MH12VP1003` | Premium Valet | Paid ₹200 at entry; exit shows it already paid |
+| `MH12LS1004` | Basement B2 | Parked overnight (27 h): slab pricing, then **admin override exit** |
+| `MH14TW1005` | Ground · Two-Wheelers | Capacity-based area (no bay number) |
+| `MH12BT1006` | Basement B1 | Bank transfer **DMUTR600601** waiting: **verify** it, then exit |
+| `MH12BT1007` | Basement B1 | Bank transfer **DMUTR600702** waiting: **reject** it ("No matching credit") |
+| `MH04CV1008` | Loading Dock | Commercial vehicle pricing |
+
+## 3. Suggested demo script (about 15 minutes)
+
+**Before you start:** show the language switcher (EN / हिं / म) at the top of any page. Switching it changes every page.
+
+### Entry desk: sign in as `roshani1010`
+
+1. **Issue a ticket.** Enter a new plate, e.g. `MH12AB4321`, choose a four-wheeler and press issue. The system picks the best bay and stamps the entry time.
+2. **Validation.** Try an invalid plate such as `12`, or leave it empty, to show the clear error messages.
+3. **Feature-based allocation.** Request a feature (EV charging or accessible parking): the bay changes, and the directions to the feature are shown.
+4. **Prepaid valet.** Choose **Premium Valet**: the ₹200 entry fee is collected at entry.
+5. **Duplicate prevention.** Try to issue a ticket for `MH12DE1001`: it is refused because that car is already parked.
+
+### Exit desk: sign in as `manas1010`
+
+1. **Normal exit.** Look up `MH12DE1001`: the duration and fee are calculated. Take UPI and complete the exit.
+2. **Verify a transfer.** Open *Transfers to verify*. Verify `DMUTR600601` (MH12BT1006), then exit that car.
+3. **Reject a transfer.** Reject `DMUTR600702` (MH12BT1007) with a reason. The customer must pay another way.
+4. **Lost ticket.** Search by plate, e.g. `mh 12 vp 1003`: it shows the ₹200 already paid.
+
+### Facility admin: sign in as `admin`
+
+1. **Reports & analytics.**
+   - Change the period (7/30/90 days).
+   - Show revenue, peak hours, the weekday heatmap, payment mix and area performance.
+   - Export CSV.
+2. **Override exit.** On the Exit console tab, look up `MH12LS1004` and **authorise the exit** with a reason. The waived amount is recorded.
+3. **Parking areas.**
+   - Show occupancy per area.
+   - In Basement B2, open a blocked bay to show its reason and status history.
+   - Block or reopen a bay.
+4. **Parking features.** Show the chargers with connector and power, and a charger that is out of service.
+5. **Pricing rules.** Show the hourly, EV, slab (B2) and flat pay-at-entry (valet) rules.
+6. **Payments.** Show payment-method settings; the bank account number is masked.
+7. **Staff.** Show the staff accounts (create one to show the form validation).
+8. **Audit logs.** Every action is listed with who did it and when.
+9. **Facility switcher.** Use it in the header to move to **Skyline Plaza Mall Parking**.
+
+### Super Admin: `/super-admin/login`
+
+1. **Overview.** KPIs across all malls; one mall is suspended and approvals are pending.
+2. **Facilities.**
+   - Filter by status or city.
+   - Open a facility to see its areas, staff, pricing, payments and activity.
+   - Suspend and reactivate a facility (a reason is required).
+3. **Registrations.**
+   - **Approve "Orchid Mall Parking"**, then sign in on the normal login page as `orchid.admin` / `Demo@2026` to show the new mall works.
+   - Reject "Harbour Point Mall Parking" with a reason.
+4. **Invitations.** Show active, used, expired and revoked codes. For a live registration, open the facility login page → *Onboard facility* and register with code **`PA-DEMO-GALAXY`**. The new request appears in Registrations.
+5. **Facility admins.** Assign facilities, and activate or deactivate an admin.
+6. **Analytics.** Compare malls; export CSV.
+7. **Audit log.** Platform actions; entries cannot be edited or deleted.
+
+### Public
+
+Open `/find-parking` to show live free spaces at the active malls. A suspended mall does not appear.
+
+## 4. Demo accounts created
+
+| Username | Role | Password |
+|---|---|---|
+| `riverside.admin` | Admin, Riverside Mall Parking | `Demo@2026` |
+| `skyline.admin` | Admin, Skyline Plaza Mall Parking | `Demo@2026` |
+| `lakeview.admin` | Admin, Lakeview Mall Parking (suspended: sign-in is refused, by design) | `Demo@2026` |
+| `orchid.admin`, `harbour.admin` | Created when you approve their registration | `Demo@2026` |
+
+Your own accounts (`admin`, `roshani1010`, `manas1010` and the Super Admin) keep their existing passwords.

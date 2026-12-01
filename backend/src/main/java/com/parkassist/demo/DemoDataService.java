@@ -470,7 +470,7 @@ public class DemoDataService {
                     String unique = username;
                     int suffix = 1;
                     while (userRepository.findByUsername(unique).isPresent()) unique = username + "_" + (++suffix);
-                    User user = new User(facility, unique, passwordEncoder.encode(UUID.randomUUID() + "!" + UUID.randomUUID()),
+                    User user = new User(facility, unique, passwordEncoder.encode(UUID.randomUUID() + "!Aa1"),
                             role, name, role == UserRole.STAFF_ENTRY ? "Entry Gate" : "Exit Gate");
                     user.setActive(false);
                     return userRepository.save(user);

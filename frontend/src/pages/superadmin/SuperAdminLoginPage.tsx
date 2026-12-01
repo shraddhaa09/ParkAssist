@@ -1,4 +1,5 @@
 import { LanguageSwitcher } from '../../components/common/LanguageSwitcher';
+import { AuthBackground } from '../../components/common/AuthBackground';
 import React, { useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { KeyRound, Lock, ShieldCheck, User } from 'lucide-react';
@@ -69,17 +70,16 @@ export const SuperAdminLoginPage: React.FC = () => {
   };
 
   return (
-    <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-violet-950 px-4 py-12">
-      <div className="pointer-events-none absolute -left-32 -top-32 h-96 w-96 rounded-full bg-brand-600/30 blur-3xl" aria-hidden />
-      <div className="pointer-events-none absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-violet-600/30 blur-3xl" aria-hidden />
+    <div className="relative isolate flex min-h-screen items-center justify-center overflow-hidden px-4 py-12">
+      <AuthBackground />
       <div className="fixed right-4 top-4 z-40"><LanguageSwitcher variant="dark" /></div>
       <div className="relative w-full max-w-md animate-fade-in-up">
         <div className="mb-8 text-center">
           <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-400 via-brand-500 to-violet-500 text-white shadow-xl shadow-brand-900/50">
             <ShieldCheck className="h-6 w-6" aria-hidden />
           </span>
-          <h1 className="mt-4 text-2xl font-semibold tracking-tight text-white">{tr('ParkAssist Platform')}</h1>
-          <p className="mt-1 text-sm text-indigo-200">{tr('Super Admin sign-in')}</p>
+          <h1 className="mt-4 text-2xl font-semibold tracking-tight text-white drop-shadow-lg">{tr('ParkAssist Platform')}</h1>
+          <p className="mt-1 text-sm text-white/85 drop-shadow">{tr('Super Admin sign-in')}</p>
         </div>
         <form onSubmit={submit} className="space-y-4 rounded-2xl border border-white/10 bg-white p-6 shadow-2xl shadow-indigo-950/50" noValidate>
           {notice && <Banner tone="info">{notice}</Banner>}
@@ -97,7 +97,7 @@ export const SuperAdminLoginPage: React.FC = () => {
               <Field label={tr('Password')} required>
                 {(id) => (
                   <div className="relative">
-                    <Lock className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden />
+                    <Lock className="pointer-events-none absolute left-3 top-1/2 z-10 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden />
                     <Input id={id} type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} className="pl-9" required />
                   </div>
                 )}

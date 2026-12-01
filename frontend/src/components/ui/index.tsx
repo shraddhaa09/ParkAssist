@@ -142,7 +142,8 @@ const controlState = (invalid?: boolean) =>
 
 export const Input = React.forwardRef<HTMLInputElement, React.InputHTMLAttributes<HTMLInputElement> & { invalid?: boolean }>(
   ({ invalid, className, type, ...rest }, ref) => {
-    if (type === 'password') return <PasswordInput ref={ref} invalid={invalid} className={className} {...rest} />;
+    // Extra classes style the field itself (e.g. left padding for an icon), as for any other input.
+    if (type === 'password') return <PasswordInput ref={ref} invalid={invalid} inputClassName={cx(CONTROL, 'h-10 pr-10', controlState(invalid), className)} {...rest} />;
     return <input ref={ref} type={type} aria-invalid={invalid || undefined} className={cx(CONTROL, 'h-10', controlState(invalid), className)} {...rest} />;
   },
 );

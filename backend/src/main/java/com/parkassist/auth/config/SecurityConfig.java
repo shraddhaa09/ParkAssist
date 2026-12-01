@@ -7,6 +7,8 @@ import org.springframework.core.convert.converter.Converter;
 import org.springframework.security.authentication.AbstractAuthenticationToken;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.security.oauth2.server.resource.InvalidBearerTokenException;
+import org.springframework.security.oauth2.server.resource.web.BearerTokenResolver;
+import org.springframework.security.oauth2.server.resource.web.DefaultBearerTokenResolver;
 import org.springframework.security.web.AuthenticationEntryPoint;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
@@ -79,6 +81,7 @@ public class SecurityConfig {
                         .requestMatchers("/platform/**").hasRole("SUPER_ADMIN")
                         .anyRequest().authenticated())
                 .oauth2ResourceServer(resourceServer -> resourceServer
+                        .bearerTokenResolver(publicEndpointAwareTokenResolver())
                         .authenticationEntryPoint(entryPoint)
                         .jwt(jwt -> jwt.jwtAuthenticationConverter(converter)))
                 .exceptionHandling(exceptions -> exceptions
@@ -91,6 +94,25 @@ public class SecurityConfig {
                         }))
                 .build();
     }
+
+    /**
+     * Sign-in, token refresh, registration and public endpoints ignore any bearer token the browser still holds.
+     * Otherwise an expired or stale token (for example after the signing key changed) would make even a correct
+     * sign-in fail with 401 before the credentials are checked.
+     */
+    static BearerTokenResolver publicEndpointAwareTokenResolver() {
+        DefaultBearerTokenResolver delegate = new DefaultBearerTokenResolver();
+        return request -> {
+            String path = request.getRequestURI().substring(request.getContextPath().length());
+            boolean publicAuth = "POST".equals(request.getMethod()) && PUBLIC_AUTH_POSTS.contains(path);
+            boolean publicRead = path.equals("/auth/onboarding/status") || path.startsWith("/public/") || path.startsWith("/availability/public/");
+            return publicAuth || publicRead ? null : delegate.resolve(request);
+        };
+    }
+
+    private static final java.util.Set<String> PUBLIC_AUTH_POSTS = java.util.Set.of(
+            "/auth/onboarding", "/auth/login", "/auth/super-admin/login", "/auth/refresh", "/auth/password-reset/request",
+            "/auth/password-reset/confirm", "/auth/mfa/verify", "/auth/admin-recovery");
 
     @Bean
     CorsConfigurationSource corsConfigurationSource(@Value("${app.cors.allowed-origins:http://localhost:5173}") String allowedOrigins) {

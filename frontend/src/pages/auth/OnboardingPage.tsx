@@ -1,4 +1,5 @@
 import { LanguageSwitcher } from '../../components/common/LanguageSwitcher';
+import { AuthBackground } from '../../components/common/AuthBackground';
 import React, { useEffect, useState } from 'react';
 import { ArrowLeft, Building2, CheckCircle2, Clock3 } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
@@ -63,13 +64,14 @@ export const OnboardingPage: React.FC<OnboardingPageProps> = ({ onNavigateToLogi
   const show = (key: string) => (touched ? errors[key] ?? null : null);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-indigo-950 to-brand-900 px-4 py-10">
+    <div className="relative isolate min-h-screen px-4 py-10">
+      <AuthBackground />
       <div className="fixed right-4 top-4 z-40"><LanguageSwitcher variant="dark" /></div>
       <div className="mx-auto max-w-3xl">
         <div className="mb-6 flex flex-col items-center text-center">
           <span className="rounded-2xl bg-brand-600 p-3.5 text-white shadow-xl ring-4 ring-brand-500/30"><Building2 className="h-8 w-8" /></span>
-          <h1 className="mt-4 text-2xl font-bold tracking-tight text-white sm:text-3xl">{t('onboardTitle')}</h1>
-          <p className="mt-1 text-sm text-slate-300">
+          <h1 className="mt-4 text-2xl font-bold tracking-tight text-white drop-shadow-lg sm:text-3xl">{t('onboardTitle')}</h1>
+          <p className="mt-1 text-sm text-white/85 drop-shadow">
             {initialSetup ? tr('First-time setup: this creates the first facility and its administrator.') : tr('Register your facility with the invitation code you received.')}
           </p>
         </div>

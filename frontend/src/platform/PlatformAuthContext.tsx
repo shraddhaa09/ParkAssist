@@ -42,7 +42,11 @@ export const PlatformAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
           setUser(null);
         }
       })
-      .catch(() => setUser(null))
+      .catch(() => {
+        // The stored session is no longer valid (expired, or the server's signing key changed): start clean.
+        clearPlatformSession();
+        setUser(null);
+      })
       .finally(() => setReady(true));
   }, []);
 

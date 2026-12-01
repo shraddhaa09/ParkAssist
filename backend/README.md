@@ -76,6 +76,23 @@ Existing data is preserved on upgrade: existing facilities get a code (`FAC-0000
 
 Main API groups (all require `SUPER_ADMIN`): `/platform/overview`, `/platform/facilities`, `/platform/registrations`, `/platform/invitations`, `/platform/admins`, `/platform/analytics`, `/platform/audit-logs`, `/platform/settings`. Public, unauthenticated: `GET /public/facilities?q=` (active facilities with live free spaces). Facility administrators assigned to several facilities use `GET /auth/facilities` and `POST /auth/switch-facility`. See `Docs/super-admin.md`.
 
+### Mall demo for presentations
+
+The opt-in `mall-demo` profile prepares "ParkAssist Demo Facility" as a shopping-mall car park for a full walkthrough. It adds:
+- the mall layout, pricing, features and payment methods;
+- about 90 days of history, credited to the facility's own entry and exit staff;
+- eight demo vehicles that are parked now, each showing a different exit scenario;
+- other demo malls, registrations and invitation codes for the Super Admin screens.
+
+It is additive and safe to run again: it never changes existing accounts, passwords or records. Step-by-step instructions and a demo script are in `Docs/demo-guide.md`.
+
+```bat
+set SPRING_PROFILES_ACTIVE=mall-demo
+mvnw.cmd spring-boot:run
+```
+
+New demo accounts use `PARKASSIST_DEMO_PASSWORD` (default `Demo@2026`). Set `PARKASSIST_DEMO_PLATFORM=false` to skip the extra malls.
+
 ## First use
 
 1. `POST /auth/onboarding` creates the first facility and its ADMIN user atomically.

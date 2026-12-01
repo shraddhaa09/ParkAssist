@@ -21,9 +21,12 @@ export const PLATFORM_KEYS = {
 const base = import.meta.env.VITE_API_URL || '';
 export const platformClient = axios.create({ baseURL: base, headers: { 'Content-Type': 'application/json' } });
 
+/** Sign-in, refresh, registration and public calls never carry a token (a stale one would only get them rejected). */
+export const PUBLIC_AUTH_PATH = /^\/(auth\/(login|super-admin\/login|refresh|onboarding|mfa\/verify|password-reset)|public\/|availability\/public\/)/;
+
 platformClient.interceptors.request.use((config) => {
   const token = localStorage.getItem(PLATFORM_KEYS.token);
-  if (token) config.headers.Authorization = `Bearer ${token}`;
+  if (token && !PUBLIC_AUTH_PATH.test(config.url ?? '')) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });
 
@@ -54,7 +57,7 @@ platformClient.interceptors.response.use(
   (response) => response,
   async (error: AxiosError<ApiError>) => {
     const original = error.config as (InternalAxiosRequestConfig & { _retried?: boolean }) | undefined;
-    const isAuthCall = original?.url?.startsWith('/auth/');
+    const isAuthCall = PUBLIC_AUTH_PATH.test(original?.url ?? '');
     if (error.response?.status === 401 && original && !original._retried && !isAuthCall) {
       original._retried = true;
       refreshing = refreshing ?? refreshAccessToken().finally(() => { refreshing = null; });
