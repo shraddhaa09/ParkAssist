@@ -1,0 +1,5 @@
+doc_id,sent_id,subject_text,predicate_norm,object_text,evidence_text,annotator
+D001,0,Google LLC,PARTNER_OF,Samsung Electronics,Google LLC partnered with Samsung Electronics to supply Tensor chips in 2024.,toy
+D001,1,Google Inc.,SUBSIDIARY_OF,Alphabet Inc.,Alphabet Inc. is the parent company of Google Inc. and Waymo LLC.,toy
+D002,0,TSMC,SUPPLIES,Apple Inc.,TSMC manufactures advanced semiconductors for Apple Inc. and Nvidia Corporation.,toy
+D003,0,Microsoft Corporation,ACQUIRED,Activision Blizzard,Microsoft Corporation acquired Activision Blizzard in October 2023.,toy

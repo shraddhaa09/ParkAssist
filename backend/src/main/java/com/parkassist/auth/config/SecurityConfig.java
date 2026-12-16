@@ -73,7 +73,7 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.POST, "/auth/onboarding", "/auth/login", "/auth/super-admin/login", "/auth/refresh",
                                 "/auth/password-reset/request", "/auth/password-reset/confirm", "/auth/mfa/verify",
                                 "/auth/admin-recovery").permitAll()
-                        .requestMatchers(HttpMethod.GET, "/auth/onboarding/status").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/auth/onboarding/status", "/health").permitAll()
                         .requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll()
                         .requestMatchers("/ws/**").permitAll()
                         .requestMatchers("/availability/public/**", "/public/**").permitAll()
@@ -105,7 +105,7 @@ public class SecurityConfig {
         return request -> {
             String path = request.getRequestURI().substring(request.getContextPath().length());
             boolean publicAuth = "POST".equals(request.getMethod()) && PUBLIC_AUTH_POSTS.contains(path);
-            boolean publicRead = path.equals("/auth/onboarding/status") || path.startsWith("/public/") || path.startsWith("/availability/public/");
+            boolean publicRead = path.equals("/auth/onboarding/status") || path.equals("/health") || path.startsWith("/public/") || path.startsWith("/availability/public/");
             return publicAuth || publicRead ? null : delegate.resolve(request);
         };
     }

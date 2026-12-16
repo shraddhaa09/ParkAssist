@@ -1,0 +1,8 @@
+docred_type,our_type,gliner_label
+ORG,ORG,organization
+PER,PER,person
+LOC,LOC,location
+TIME,DATE,date
+MISC,OTHER,
+,PRODUCT,product
+,EVENT,event

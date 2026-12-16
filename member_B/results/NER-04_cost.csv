@@ -1,0 +1,3 @@
+exp_id,method,dataset,split,n,precision,recall,f1,notes,model,device,sec_per_100_sents,peak_rss_mb
+NER-04,spacy_en_core_web_sm,docred_dev_100,dev,100,0.0,0.0,0.0,device=cpu | mean_sec_per_100=0.452 | peak_rss_mb=1290.8,en_core_web_sm,cpu,0.452,1290.8
+NER-04,gliner_small_v2.1,docred_dev_100,dev,100,0.0,0.0,0.0,device=cpu | mean_sec_per_100=19.745 | peak_rss_mb=1290.7,urchade/gliner_small-v2.1,cpu,19.745,1290.7

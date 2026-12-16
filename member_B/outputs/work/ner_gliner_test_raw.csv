@@ -1,0 +1,2056 @@
+mention_id,doc_id,sent_id,char_start,char_end,text,type,confidence,model,split
+doc0100_m0000,doc0100,0,0,8,Die Haut,ORG,0.8449,urchade/gliner_small-v2.1,test
+doc0100_m0001,doc0100,0,130,136,Berlin,LOC,0.9387,urchade/gliner_small-v2.1,test
+doc0100_m0002,doc0100,0,191,200,Nick Cave,PER,0.9536,urchade/gliner_small-v2.1,test
+doc0100_m0003,doc0100,1,29,45,Christoph Dreher,PER,0.9693,urchade/gliner_small-v2.1,test
+doc0100_m0004,doc0100,2,13,38,instrumental rock quartet,ORG,0.7403,urchade/gliner_small-v2.1,test
+doc0100_m0005,doc0100,3,48,52,1997,DATE,0.9326,urchade/gliner_small-v2.1,test
+doc0100_m0006,doc0100,3,103,107,1998,DATE,0.9172,urchade/gliner_small-v2.1,test
+doc0100_m0007,doc0100,4,43,52,Remo Park,PER,0.9555,urchade/gliner_small-v2.1,test
+doc0100_m0008,doc0100,4,57,73,Christoph Dreher,PER,0.9733,urchade/gliner_small-v2.1,test
+doc0100_m0009,doc0100,4,120,133,Jochen Arbeit,PER,0.966,urchade/gliner_small-v2.1,test
+doc0100_m0010,doc0100,4,139,149,Rudi Moser,PER,0.9479,urchade/gliner_small-v2.1,test
+doc0100_m0011,doc0100,4,161,167,Berlin,LOC,0.8475,urchade/gliner_small-v2.1,test
+doc0100_m0012,doc0100,4,195,217,Einstürzende Neubauten,ORG,0.906,urchade/gliner_small-v2.1,test
+doc0101_m0000,doc0101,0,36,40,1717,DATE,0.8617,urchade/gliner_small-v2.1,test
+doc0101_m0001,doc0101,0,43,47,1720,DATE,0.6952,urchade/gliner_small-v2.1,test
+doc0101_m0002,doc0101,0,127,144,Elisabeth Farnese,PER,0.9362,urchade/gliner_small-v2.1,test
+doc0101_m0003,doc0101,0,170,185,Giulio Alberoni,PER,0.9364,urchade/gliner_small-v2.1,test
+doc0101_m0004,doc0101,0,211,216,Italy,LOC,0.6976,urchade/gliner_small-v2.1,test
+doc0101_m0005,doc0101,0,229,238,Habsburgs,ORG,0.7906,urchade/gliner_small-v2.1,test
+doc0101_m0006,doc0101,0,242,248,Vienna,LOC,0.9148,urchade/gliner_small-v2.1,test
+doc0101_m0007,doc0101,1,21,26,Spain,LOC,0.9327,urchade/gliner_small-v2.1,test
+doc0101_m0008,doc0101,1,45,52,Britain,LOC,0.8718,urchade/gliner_small-v2.1,test
+doc0101_m0009,doc0101,1,55,61,France,LOC,0.8706,urchade/gliner_small-v2.1,test
+doc0101_m0010,doc0101,1,64,71,Austria,LOC,0.8828,urchade/gliner_small-v2.1,test
+doc0101_m0011,doc0101,1,94,111,Holy Roman Empire,ORG,0.7933,urchade/gliner_small-v2.1,test
+doc0101_m0012,doc0101,1,124,138,Dutch Republic,ORG,0.7237,urchade/gliner_small-v2.1,test
+doc0101_m0013,doc0101,2,0,5,Savoy,PER,0.9267,urchade/gliner_small-v2.1,test
+doc0101_m0014,doc0101,2,23,32,coalition,ORG,0.9279,urchade/gliner_small-v2.1,test
+doc0101_m0015,doc0101,3,36,40,1717,DATE,0.8341,urchade/gliner_small-v2.1,test
+doc0101_m0016,doc0101,3,79,92,December 1718,DATE,0.9536,urchade/gliner_small-v2.1,test
+doc0101_m0017,doc0101,4,42,51,The Hague,LOC,0.9054,urchade/gliner_small-v2.1,test
+doc0101_m0018,doc0101,4,55,59,1720,DATE,0.9574,urchade/gliner_small-v2.1,test
+doc0102_m0000,doc0102,0,0,17,David Low Hackett,PER,0.9752,urchade/gliner_small-v2.1,test
+doc0102_m0001,doc0102,0,20,38,"November 12 , 1926",DATE,0.9424,urchade/gliner_small-v2.1,test
+doc0102_m0002,doc0102,0,41,56,"April 23 , 2011",DATE,0.9556,urchade/gliner_small-v2.1,test
+doc0102_m0003,doc0102,1,8,14,Dedham,LOC,0.8615,urchade/gliner_small-v2.1,test
+doc0102_m0004,doc0102,1,17,30,Massachusetts,LOC,0.902,urchade/gliner_small-v2.1,test
+doc0102_m0005,doc0102,1,33,40,Hackett,PER,0.8032,urchade/gliner_small-v2.1,test
+doc0102_m0006,doc0102,1,68,83,John F. Kennedy,PER,0.8582,urchade/gliner_small-v2.1,test
+doc0102_m0007,doc0102,1,109,158,Committee on Juvenile Delinquency and Youth Crime,ORG,0.816,urchade/gliner_small-v2.1,test
+doc0102_m0008,doc0102,2,0,5,Later,DATE,0.6728,urchade/gliner_small-v2.1,test
+doc0102_m0009,doc0102,2,8,15,Hackett,PER,0.9606,urchade/gliner_small-v2.1,test
+doc0102_m0010,doc0102,2,110,126,AmeriCorps Vista,ORG,0.9567,urchade/gliner_small-v2.1,test
+doc0102_m0011,doc0102,3,12,29,Robert F. Kennedy,PER,0.9126,urchade/gliner_small-v2.1,test
+doc0102_m0012,doc0102,3,88,92,1968,DATE,0.952,urchade/gliner_small-v2.1,test
+doc0102_m0013,doc0102,4,0,2,He,PER,0.8765,urchade/gliner_small-v2.1,test
+doc0102_m0014,doc0102,4,17,35,United States Army,ORG,0.9685,urchade/gliner_small-v2.1,test
+doc0102_m0015,doc0102,4,39,45,Europe,LOC,0.9208,urchade/gliner_small-v2.1,test
+doc0102_m0016,doc0102,4,85,102,McGill University,ORG,0.7692,urchade/gliner_small-v2.1,test
+doc0102_m0017,doc0102,5,0,7,Hackett,PER,0.973,urchade/gliner_small-v2.1,test
+doc0102_m0018,doc0102,5,17,25,Bethesda,LOC,0.8875,urchade/gliner_small-v2.1,test
+doc0102_m0019,doc0102,5,28,36,Maryland,LOC,0.8994,urchade/gliner_small-v2.1,test
+doc0102_m0020,doc0102,6,47,54,Phineas,PER,0.879,urchade/gliner_small-v2.1,test
+doc0102_m0021,doc0102,6,78,90,John Knowles,PER,0.7151,urchade/gliner_small-v2.1,test
+doc0102_m0022,doc0102,7,19,26,Phineas,PER,0.9712,urchade/gliner_small-v2.1,test
+doc0102_m0023,doc0102,7,39,54,848 High Street,LOC,0.9422,urchade/gliner_small-v2.1,test
+doc0102_m0024,doc0102,7,75,88,Dedham Common,LOC,0.9198,urchade/gliner_small-v2.1,test
+doc0103_m0000,doc0103,0,54,83,Michel Pignolet de Montéclair,PER,0.8352,urchade/gliner_small-v2.1,test
+doc0103_m0001,doc0103,3,40,66,Académie royale de musique,ORG,0.9652,urchade/gliner_small-v2.1,test
+doc0103_m0002,doc0103,3,69,74,Paris,LOC,0.9479,urchade/gliner_small-v2.1,test
+doc0103_m0003,doc0103,3,78,94,28 February 1732,DATE,0.9558,urchade/gliner_small-v2.1,test
+doc0103_m0004,doc0103,4,26,32,France,LOC,0.8887,urchade/gliner_small-v2.1,test
+doc0103_m0005,doc0103,5,18,38,Cardinal de Noailles,PER,0.8266,urchade/gliner_small-v2.1,test
+doc0103_m0006,doc0103,6,0,10,Montéclair,ORG,0.8456,urchade/gliner_small-v2.1,test
+doc0103_m0007,doc0103,6,54,64,March 1732,DATE,0.9518,urchade/gliner_small-v2.1,test
+doc0103_m0008,doc0103,6,69,79,April 1737,DATE,0.9113,urchade/gliner_small-v2.1,test
+doc0103_m0009,doc0103,7,3,7,1735,DATE,0.7409,urchade/gliner_small-v2.1,test
+doc0103_m0010,doc0103,7,49,75,Catherine - Nicole Lemaure,PER,0.8985,urchade/gliner_small-v2.1,test
+doc0103_m0011,doc0103,8,0,3,She,PER,0.9476,urchade/gliner_small-v2.1,test
+doc0103_m0012,doc0103,8,30,44,For - l'Évêque,ORG,0.7798,urchade/gliner_small-v2.1,test
+doc0103_m0013,doc0103,8,49,64,Parisian prison,LOC,0.7759,urchade/gliner_small-v2.1,test
+doc0103_m0014,doc0103,8,73,76,she,PER,0.9309,urchade/gliner_small-v2.1,test
+doc0104_m0000,doc0104,0,0,15,Alex Hardcastle,PER,0.9802,urchade/gliner_small-v2.1,test
+doc0104_m0001,doc0104,0,120,122,UK,LOC,0.7993,urchade/gliner_small-v2.1,test
+doc0104_m0002,doc0104,0,131,144,United States,LOC,0.8328,urchade/gliner_small-v2.1,test
+doc0104_m0003,doc0104,1,0,2,He,PER,0.6565,urchade/gliner_small-v2.1,test
+doc0104_m0004,doc0104,1,192,200,Jon Hamm,PER,0.9469,urchade/gliner_small-v2.1,test
+doc0104_m0005,doc0104,1,205,221,Daniel Radcliffe,PER,0.9454,urchade/gliner_small-v2.1,test
+doc0104_m0006,doc0104,2,0,10,Hardcastle,PER,0.8929,urchade/gliner_small-v2.1,test
+doc0104_m0007,doc0104,2,86,92,the CW,ORG,0.7215,urchade/gliner_small-v2.1,test
+doc0104_m0008,doc0104,2,115,122,Netflix,ORG,0.9318,urchade/gliner_small-v2.1,test
+doc0104_m0009,doc0104,2,166,168,FX,ORG,0.9223,urchade/gliner_small-v2.1,test
+doc0104_m0010,doc0104,3,16,51,Warner Brothers / Paramount Network,ORG,0.9407,urchade/gliner_small-v2.1,test
+doc0104_m0011,doc0104,3,89,107,Alicia Silverstone,PER,0.959,urchade/gliner_small-v2.1,test
+doc0104_m0012,doc0104,3,110,121,Mena Suvari,PER,0.9614,urchade/gliner_small-v2.1,test
+doc0104_m0013,doc0104,3,126,142,Cheyenne Jackson,PER,0.949,urchade/gliner_small-v2.1,test
+doc0104_m0014,doc0104,3,164,177,Kyle Richards,PER,0.7752,urchade/gliner_small-v2.1,test
+doc0104_m0015,doc0104,4,22,31,June 2018,DATE,0.965,urchade/gliner_small-v2.1,test
+doc0104_m0016,doc0104,4,39,56,Paramount Network,ORG,0.94,urchade/gliner_small-v2.1,test
+doc0105_m0000,doc0105,0,86,104,Traveller 's Tales,ORG,0.7443,urchade/gliner_small-v2.1,test
+doc0105_m0001,doc0105,0,122,160,Warner Bros. Interactive Entertainment,ORG,0.7978,urchade/gliner_small-v2.1,test
+doc0105_m0002,doc0105,1,24,35,Lego Marvel,ORG,0.8364,urchade/gliner_small-v2.1,test
+doc0105_m0003,doc0105,1,83,94,Lego Marvel,ORG,0.81,urchade/gliner_small-v2.1,test
+doc0105_m0004,doc0105,2,29,41,The Avengers,ORG,0.9708,urchade/gliner_small-v2.1,test
+doc0105_m0005,doc0105,2,59,69,Iron Man 3,PER,0.6902,urchade/gliner_small-v2.1,test
+doc0105_m0006,doc0105,3,38,63,Marvel Cinematic Universe,ORG,0.7398,urchade/gliner_small-v2.1,test
+doc0105_m0007,doc0105,4,19,27,Iron Man,PER,0.9523,urchade/gliner_small-v2.1,test
+doc0105_m0008,doc0105,4,30,45,Captain America,PER,0.9443,urchade/gliner_small-v2.1,test
+doc0105_m0009,doc0105,4,48,52,Hulk,PER,0.9364,urchade/gliner_small-v2.1,test
+doc0105_m0010,doc0105,4,55,66,Black Widow,PER,0.9225,urchade/gliner_small-v2.1,test
+doc0105_m0011,doc0105,4,69,76,Hawkeye,PER,0.9227,urchade/gliner_small-v2.1,test
+doc0105_m0012,doc0105,4,79,92,Scarlet Witch,PER,0.8901,urchade/gliner_small-v2.1,test
+doc0105_m0013,doc0105,4,95,106,Quicksilver,PER,0.8326,urchade/gliner_small-v2.1,test
+doc0105_m0014,doc0105,4,109,113,Thor,PER,0.9009,urchade/gliner_small-v2.1,test
+doc0105_m0015,doc0105,4,116,122,Ultron,PER,0.8874,urchade/gliner_small-v2.1,test
+doc0105_m0016,doc0105,4,125,129,Loki,PER,0.9273,urchade/gliner_small-v2.1,test
+doc0105_m0017,doc0105,4,132,146,Winter Soldier,PER,0.8666,urchade/gliner_small-v2.1,test
+doc0105_m0018,doc0105,4,149,155,Falcon,PER,0.8961,urchade/gliner_small-v2.1,test
+doc0105_m0019,doc0105,4,158,164,Vision,PER,0.895,urchade/gliner_small-v2.1,test
+doc0105_m0020,doc0105,4,169,180,War Machine,PER,0.8514,urchade/gliner_small-v2.1,test
+doc0105_m0021,doc0105,4,222,236,Devil Dinosaur,PER,0.7289,urchade/gliner_small-v2.1,test
+doc0105_m0022,doc0105,4,241,254,Fin Fang Foom,PER,0.8228,urchade/gliner_small-v2.1,test
+doc0105_m0023,doc0105,5,34,47,Avengers team,ORG,0.6699,urchade/gliner_small-v2.1,test
+doc0105_m0024,doc0105,6,25,40,26 January 2016,DATE,0.956,urchade/gliner_small-v2.1,test
+doc0106_m0000,doc0106,0,0,5,Pskhu,LOC,0.9356,urchade/gliner_small-v2.1,test
+doc0106_m0001,doc0106,0,10,15,Pskhu,LOC,0.7335,urchade/gliner_small-v2.1,test
+doc0106_m0002,doc0106,0,31,36,Pskhu,LOC,0.8161,urchade/gliner_small-v2.1,test
+doc0106_m0003,doc0106,0,59,75,Sukhumi district,LOC,0.9282,urchade/gliner_small-v2.1,test
+doc0106_m0004,doc0106,0,79,87,Abkhazia,LOC,0.8289,urchade/gliner_small-v2.1,test
+doc0106_m0005,doc0106,0,115,130,Black Sea coast,LOC,0.6964,urchade/gliner_small-v2.1,test
+doc0106_m0006,doc0106,1,37,41,2005,DATE,0.7453,urchade/gliner_small-v2.1,test
+doc0106_m0007,doc0106,2,31,47,eponymous valley,LOC,0.6593,urchade/gliner_small-v2.1,test
+doc0106_m0008,doc0106,2,60,76,Greater Caucasus,LOC,0.8893,urchade/gliner_small-v2.1,test
+doc0106_m0009,doc0106,2,81,92,Bzyb ranges,LOC,0.7646,urchade/gliner_small-v2.1,test
+doc0106_m0010,doc0106,3,10,14,Bzyb,LOC,0.7061,urchade/gliner_small-v2.1,test
+doc0106_m0011,doc0106,4,32,45,Abazins tribe,ORG,0.8639,urchade/gliner_small-v2.1,test
+doc0106_m0012,doc0106,4,87,95,Caucasus,LOC,0.8045,urchade/gliner_small-v2.1,test
+doc0106_m0013,doc0106,5,26,30,1864,DATE,0.9664,urchade/gliner_small-v2.1,test
+doc0106_m0014,doc0106,5,91,106,Black sea coast,LOC,0.9456,urchade/gliner_small-v2.1,test
+doc0106_m0015,doc0106,5,162,176,Ottoman Empire,ORG,0.9031,urchade/gliner_small-v2.1,test
+doc0106_m0016,doc0106,6,0,5,Pskhu,LOC,0.9035,urchade/gliner_small-v2.1,test
+doc0106_m0017,doc0106,6,37,50,Transcaucasia,LOC,0.8008,urchade/gliner_small-v2.1,test
+doc0106_m0018,doc0106,6,69,78,Wehrmacht,ORG,0.9671,urchade/gliner_small-v2.1,test
+doc0106_m0019,doc0106,6,136,150,autumn of 1942,DATE,0.8843,urchade/gliner_small-v2.1,test
+doc0106_m0020,doc0106,7,0,40,The small hydro - electric power station,ORG,0.8024,urchade/gliner_small-v2.1,test
+doc0106_m0021,doc0106,7,68,75,village,LOC,0.7938,urchade/gliner_small-v2.1,test
+doc0106_m0022,doc0106,8,0,5,Pskhu,LOC,0.8578,urchade/gliner_small-v2.1,test
+doc0106_m0023,doc0106,8,18,25,airport,LOC,0.6793,urchade/gliner_small-v2.1,test
+doc0106_m0024,doc0106,9,71,79,tourists,PER,0.6541,urchade/gliner_small-v2.1,test
+doc0106_m0025,doc0106,10,70,75,Pskhu,LOC,0.9095,urchade/gliner_small-v2.1,test
+doc0106_m0026,doc0106,11,11,22,Inal - kuba,LOC,0.8319,urchade/gliner_small-v2.1,test
+doc0106_m0027,doc0106,11,96,109,Abkhaz people,ORG,0.8662,urchade/gliner_small-v2.1,test
+doc0107_m0000,doc0107,0,0,17,Michael Claassens,PER,0.9895,urchade/gliner_small-v2.1,test
+doc0107_m0001,doc0107,0,25,40,28 October 1982,DATE,0.9239,urchade/gliner_small-v2.1,test
+doc0107_m0002,doc0107,0,44,53,Kroonstad,LOC,0.9415,urchade/gliner_small-v2.1,test
+doc0107_m0003,doc0107,0,56,66,Free State,LOC,0.9444,urchade/gliner_small-v2.1,test
+doc0107_m0004,doc0107,1,0,2,He,PER,0.7957,urchade/gliner_small-v2.1,test
+doc0107_m0005,doc0107,1,83,109,South Africa national team,ORG,0.9504,urchade/gliner_small-v2.1,test
+doc0107_m0006,doc0107,2,0,2,He,PER,0.8671,urchade/gliner_small-v2.1,test
+doc0107_m0007,doc0107,2,33,37,2003,DATE,0.9556,urchade/gliner_small-v2.1,test
+doc0107_m0008,doc0107,2,78,90,Bloemfontein,LOC,0.7232,urchade/gliner_small-v2.1,test
+doc0107_m0009,doc0107,2,112,116,2003,DATE,0.9003,urchade/gliner_small-v2.1,test
+doc0107_m0010,doc0107,3,0,2,He,PER,0.8815,urchade/gliner_small-v2.1,test
+doc0107_m0011,doc0107,3,15,26,Super Rugby,ORG,0.7726,urchade/gliner_small-v2.1,test
+doc0107_m0012,doc0107,3,38,42,2005,DATE,0.9314,urchade/gliner_small-v2.1,test
+doc0107_m0013,doc0107,3,54,58,2006,DATE,0.7457,urchade/gliner_small-v2.1,test
+doc0107_m0014,doc0107,3,63,67,2007,DATE,0.7595,urchade/gliner_small-v2.1,test
+doc0107_m0015,doc0107,4,0,2,He,PER,0.9058,urchade/gliner_small-v2.1,test
+doc0107_m0016,doc0107,4,10,14,Bath,ORG,0.7388,urchade/gliner_small-v2.1,test
+doc0107_m0017,doc0107,4,22,33,Premiership,ORG,0.9222,urchade/gliner_small-v2.1,test
+doc0107_m0018,doc0107,4,37,44,England,LOC,0.9127,urchade/gliner_small-v2.1,test
+doc0107_m0019,doc0107,4,53,60,2007–08,DATE,0.7159,urchade/gliner_small-v2.1,test
+doc0107_m0020,doc0107,4,76,78,he,PER,0.7326,urchade/gliner_small-v2.1,test
+doc0107_m0021,doc0107,5,0,2,He,PER,0.8722,urchade/gliner_small-v2.1,test
+doc0107_m0022,doc0107,5,34,40,Top 14,ORG,0.7634,urchade/gliner_small-v2.1,test
+doc0107_m0023,doc0107,5,61,73,South Africa,LOC,0.7449,urchade/gliner_small-v2.1,test
+doc0107_m0024,doc0107,5,102,108,Durban,LOC,0.6586,urchade/gliner_small-v2.1,test
+doc0107_m0025,doc0107,6,21,36,Errie Claassens,PER,0.9463,urchade/gliner_small-v2.1,test
+doc0108_m0000,doc0108,0,4,18,Truth in Music,ORG,0.7054,urchade/gliner_small-v2.1,test
+doc0108_m0001,doc0108,2,115,124,musicians,PER,0.7558,urchade/gliner_small-v2.1,test
+doc0108_m0002,doc0108,2,137,158,famous musical groups,ORG,0.8196,urchade/gliner_small-v2.1,test
+doc0108_m0003,doc0108,3,59,80,"Jon "" Bowzer "" Bauman",PER,0.7495,urchade/gliner_small-v2.1,test
+doc0108_m0004,doc0108,3,105,116,Mary Wilson,PER,0.9045,urchade/gliner_small-v2.1,test
+doc0108_m0005,doc0108,3,124,132,Supremes,ORG,0.851,urchade/gliner_small-v2.1,test
+doc0108_m0006,doc0108,3,157,170,U.S. Congress,ORG,0.8842,urchade/gliner_small-v2.1,test
+doc0108_m0007,doc0108,4,39,82,U.S. Court of Appeals for the Third Circuit,ORG,0.6716,urchade/gliner_small-v2.1,test
+doc0109_m0000,doc0109,0,0,14,Louis Lombardi,PER,0.9819,urchade/gliner_small-v2.1,test
+doc0109_m0001,doc0109,0,22,39,"January 17 , 1968",DATE,0.9233,urchade/gliner_small-v2.1,test
+doc0109_m0002,doc0109,1,0,8,Lombardi,PER,0.8707,urchade/gliner_small-v2.1,test
+doc0109_m0003,doc0109,1,21,30,The Bronx,LOC,0.92,urchade/gliner_small-v2.1,test
+doc0109_m0004,doc0109,1,33,46,New York City,LOC,0.9096,urchade/gliner_small-v2.1,test
+doc0109_m0005,doc0109,1,60,74,Louis Lombardi,PER,0.9578,urchade/gliner_small-v2.1,test
+doc0109_m0006,doc0109,1,98,106,Lombardi,PER,0.7498,urchade/gliner_small-v2.1,test
+doc0109_m0007,doc0109,1,131,143,The Sopranos,ORG,0.7083,urchade/gliner_small-v2.1,test
+doc0109_m0008,doc0109,1,202,211,Entourage,ORG,0.7423,urchade/gliner_small-v2.1,test
+doc0109_m0009,doc0109,1,214,220,Heroes,ORG,0.6887,urchade/gliner_small-v2.1,test
+doc0109_m0010,doc0109,2,43,57,Fantasy Island,ORG,0.7751,urchade/gliner_small-v2.1,test
+doc0109_m0011,doc0109,2,69,81,Edgar Stiles,PER,0.9648,urchade/gliner_small-v2.1,test
+doc0109_m0012,doc0109,2,85,87,24,DATE,0.8519,urchade/gliner_small-v2.1,test
+doc0109_m0013,doc0109,3,15,26,Stucky Fein,PER,0.927,urchade/gliner_small-v2.1,test
+doc0109_m0014,doc0109,4,36,47,Beer League,ORG,0.7448,urchade/gliner_small-v2.1,test
+doc0109_m0015,doc0109,4,190,198,The Crew,ORG,0.7597,urchade/gliner_small-v2.1,test
+doc0109_m0016,doc0109,5,0,2,He,PER,0.8866,urchade/gliner_small-v2.1,test
+doc0109_m0017,doc0109,5,61,65,2008,DATE,0.9511,urchade/gliner_small-v2.1,test
+doc0110_m0000,doc0110,0,25,47,Louis II de Luxembourg,PER,0.7477,urchade/gliner_small-v2.1,test
+doc0110_m0001,doc0110,0,55,59,1443,DATE,0.7992,urchade/gliner_small-v2.1,test
+doc0110_m0002,doc0110,0,83,88,Rouen,LOC,0.7358,urchade/gliner_small-v2.1,test
+doc0110_m0003,doc0110,2,0,5,Lewis,PER,0.9742,urchade/gliner_small-v2.1,test
+doc0110_m0004,doc0110,2,32,37,Rouen,LOC,0.9207,urchade/gliner_small-v2.1,test
+doc0110_m0005,doc0110,2,41,45,1436,DATE,0.8662,urchade/gliner_small-v2.1,test
+doc0110_m0006,doc0110,3,0,2,He,PER,0.905,urchade/gliner_small-v2.1,test
+doc0110_m0007,doc0110,3,64,82,Lancastrian regime,ORG,0.9272,urchade/gliner_small-v2.1,test
+doc0110_m0008,doc0110,3,86,92,France,LOC,0.9558,urchade/gliner_small-v2.1,test
+doc0110_m0009,doc0110,5,21,26,Rouen,LOC,0.8592,urchade/gliner_small-v2.1,test
+doc0110_m0010,doc0110,5,43,54,Charles VII,PER,0.9105,urchade/gliner_small-v2.1,test
+doc0110_m0011,doc0110,5,71,80,late 1449,DATE,0.7333,urchade/gliner_small-v2.1,test
+doc0110_m0012,doc0110,5,94,104,Luxembourg,LOC,0.8745,urchade/gliner_small-v2.1,test
+doc0110_m0013,doc0110,5,116,124,Henry VI,PER,0.9727,urchade/gliner_small-v2.1,test
+doc0110_m0014,doc0110,5,128,138,government,ORG,0.7461,urchade/gliner_small-v2.1,test
+doc0110_m0015,doc0110,5,230,237,England,LOC,0.8061,urchade/gliner_small-v2.1,test
+doc0110_m0016,doc0110,6,24,27,Ely,LOC,0.8735,urchade/gliner_small-v2.1,test
+doc0110_m0017,doc0110,6,33,42,commendam,LOC,0.6848,urchade/gliner_small-v2.1,test
+doc0110_m0018,doc0110,6,48,65,27 September 1437,DATE,0.9291,urchade/gliner_small-v2.1,test
+doc0110_m0019,doc0110,7,37,44,England,LOC,0.935,urchade/gliner_small-v2.1,test
+doc0110_m0020,doc0110,8,0,2,He,PER,0.8814,urchade/gliner_small-v2.1,test
+doc0110_m0021,doc0110,9,0,2,He,PER,0.8944,urchade/gliner_small-v2.1,test
+doc0110_m0022,doc0110,9,11,28,18 September 1443,DATE,0.9126,urchade/gliner_small-v2.1,test
+doc0111_m0000,doc0111,0,47,63,Microsoft Mobile,ORG,0.9455,urchade/gliner_small-v2.1,test
+doc0111_m0001,doc0111,0,80,85,Nokia,ORG,0.9179,urchade/gliner_small-v2.1,test
+doc0111_m0002,doc0111,0,198,203,Nokia,ORG,0.9183,urchade/gliner_small-v2.1,test
+doc0111_m0003,doc0111,1,63,68,Nokia,ORG,0.9638,urchade/gliner_small-v2.1,test
+doc0111_m0004,doc0111,1,107,116,Microsoft,ORG,0.953,urchade/gliner_small-v2.1,test
+doc0111_m0005,doc0111,1,126,131,Nokia,ORG,0.9587,urchade/gliner_small-v2.1,test
+doc0111_m0006,doc0111,1,169,174,Nokia,ORG,0.9466,urchade/gliner_small-v2.1,test
+doc0111_m0007,doc0111,2,54,77,Microsoft Lund division,ORG,0.8563,urchade/gliner_small-v2.1,test
+doc0111_m0008,doc0111,3,194,206,October 2015,DATE,0.9809,urchade/gliner_small-v2.1,test
+doc0112_m0000,doc0112,0,0,20,The Irish Experiment,ORG,0.8251,urchade/gliner_small-v2.1,test
+doc0112_m0001,doc0112,0,75,90,VFL / AFL clubs,ORG,0.7721,urchade/gliner_small-v2.1,test
+doc0112_m0002,doc0112,0,138,147,Australia,LOC,0.9278,urchade/gliner_small-v2.1,test
+doc0112_m0003,doc0112,1,0,7,The AFL,ORG,0.9467,urchade/gliner_small-v2.1,test
+doc0112_m0004,doc0112,2,34,43,mid-1980s,DATE,0.8772,urchade/gliner_small-v2.1,test
+doc0112_m0005,doc0112,2,74,97,Melbourne Football Club,ORG,0.9363,urchade/gliner_small-v2.1,test
+doc0112_m0006,doc0112,3,74,79,2000s,DATE,0.7106,urchade/gliner_small-v2.1,test
+doc0112_m0007,doc0112,4,63,94,Medal of the Order of Australia,ORG,0.8967,urchade/gliner_small-v2.1,test
+doc0112_m0008,doc0112,4,124,134,Jim Stynes,PER,0.9821,urchade/gliner_small-v2.1,test
+doc0112_m0009,doc0112,5,9,23,Tadhg Kennelly,PER,0.9174,urchade/gliner_small-v2.1,test
+doc0112_m0010,doc0112,5,48,60,Sydney Swans,ORG,0.8996,urchade/gliner_small-v2.1,test
+doc0112_m0011,doc0112,6,49,52,AFL,ORG,0.8751,urchade/gliner_small-v2.1,test
+doc0112_m0012,doc0112,6,65,76,Tommy Walsh,PER,0.9804,urchade/gliner_small-v2.1,test
+doc0112_m0013,doc0112,7,50,55,media,ORG,0.7717,urchade/gliner_small-v2.1,test
+doc0112_m0014,doc0112,7,84,91,Ireland,LOC,0.9241,urchade/gliner_small-v2.1,test
+doc0112_m0015,doc0112,7,96,105,Australia,LOC,0.9012,urchade/gliner_small-v2.1,test
+doc0113_m0000,doc0113,0,0,35,The Ecuadorian Constituent Assembly,ORG,0.9215,urchade/gliner_small-v2.1,test
+doc0113_m0001,doc0113,0,81,88,Ecuador,LOC,0.9655,urchade/gliner_small-v2.1,test
+doc0113_m0002,doc0113,0,109,113,2008,DATE,0.8798,urchade/gliner_small-v2.1,test
+doc0113_m0003,doc0113,0,130,137,Ecuador,LOC,0.9342,urchade/gliner_small-v2.1,test
+doc0113_m0004,doc0113,0,196,200,2008,DATE,0.9102,urchade/gliner_small-v2.1,test
+doc0113_m0005,doc0113,1,3,20,30 September 2007,DATE,0.8602,urchade/gliner_small-v2.1,test
+doc0113_m0006,doc0113,1,39,59,constituent assembly,ORG,0.9069,urchade/gliner_small-v2.1,test
+doc0113_m0007,doc0113,1,72,79,Ecuador,LOC,0.944,urchade/gliner_small-v2.1,test
+doc0113_m0008,doc0113,1,127,140,15 April 2007,DATE,0.9247,urchade/gliner_small-v2.1,test
+doc0113_m0009,doc0113,2,45,59,national lists,ORG,0.8631,urchade/gliner_small-v2.1,test
+doc0113_m0010,doc0113,2,130,137,Ecuador,LOC,0.8556,urchade/gliner_small-v2.1,test
+doc0113_m0011,doc0113,3,10,23,Rafael Correa,PER,0.9192,urchade/gliner_small-v2.1,test
+doc0113_m0012,doc0113,3,27,40,PAIS Alliance,ORG,0.9502,urchade/gliner_small-v2.1,test
+doc0113_m0013,doc0113,4,0,12,The assembly,ORG,0.8333,urchade/gliner_small-v2.1,test
+doc0113_m0014,doc0113,4,31,49,"November 29 , 2007",DATE,0.9731,urchade/gliner_small-v2.1,test
+doc0113_m0015,doc0113,4,53,64,Montecristi,LOC,0.9583,urchade/gliner_small-v2.1,test
+doc0113_m0016,doc0113,5,138,145,Ecuador,LOC,0.8497,urchade/gliner_small-v2.1,test
+doc0113_m0017,doc0113,5,149,163,September 2008,DATE,0.9393,urchade/gliner_small-v2.1,test
+doc0114_m0000,doc0114,0,0,7,Han Lei,PER,0.9848,urchade/gliner_small-v2.1,test
+doc0114_m0001,doc0114,0,16,34,"February 23 , 1968",DATE,0.9278,urchade/gliner_small-v2.1,test
+doc0114_m0002,doc0114,1,0,3,Han,PER,0.9609,urchade/gliner_small-v2.1,test
+doc0114_m0003,doc0114,1,27,33,Hohhot,LOC,0.9508,urchade/gliner_small-v2.1,test
+doc0114_m0004,doc0114,1,36,50,Inner Mongolia,LOC,0.9366,urchade/gliner_small-v2.1,test
+doc0114_m0005,doc0114,2,0,2,He,PER,0.9229,urchade/gliner_small-v2.1,test
+doc0114_m0006,doc0114,2,32,42,his mother,PER,0.6812,urchade/gliner_small-v2.1,test
+doc0114_m0007,doc0114,2,77,87,his father,PER,0.6836,urchade/gliner_small-v2.1,test
+doc0114_m0008,doc0114,3,0,3,Han,PER,0.9672,urchade/gliner_small-v2.1,test
+doc0114_m0009,doc0114,3,26,30,1997,DATE,0.9577,urchade/gliner_small-v2.1,test
+doc0114_m0010,doc0114,3,38,42,CCTV,ORG,0.9494,urchade/gliner_small-v2.1,test
+doc0114_m0011,doc0114,3,89,93,1997,DATE,0.8683,urchade/gliner_small-v2.1,test
+doc0114_m0012,doc0114,3,119,123,1998,DATE,0.8612,urchade/gliner_small-v2.1,test
+doc0114_m0013,doc0114,4,0,2,He,PER,0.9332,urchade/gliner_small-v2.1,test
+doc0114_m0014,doc0114,4,86,90,2014,DATE,0.7513,urchade/gliner_small-v2.1,test
+doc0114_m0015,doc0114,6,0,2,He,PER,0.7502,urchade/gliner_small-v2.1,test
+doc0114_m0016,doc0114,6,98,109,Zhang Yimou,PER,0.8725,urchade/gliner_small-v2.1,test
+doc0114_m0017,doc0114,7,0,3,Han,PER,0.9517,urchade/gliner_small-v2.1,test
+doc0114_m0018,doc0114,7,48,64,Hunan Television,ORG,0.9101,urchade/gliner_small-v2.1,test
+doc0115_m0000,doc0115,0,0,18,Ali Abdullah Ahmed,PER,0.9227,urchade/gliner_small-v2.1,test
+doc0115_m0001,doc0115,0,35,58,Salah Ahmed al - Salami,PER,0.8101,urchade/gliner_small-v2.1,test
+doc0115_m0002,doc0115,0,91,106,"August 1 , 1979",DATE,0.9741,urchade/gliner_small-v2.1,test
+doc0115_m0003,doc0115,0,109,123,"June 10 , 2006",DATE,0.9533,urchade/gliner_small-v2.1,test
+doc0115_m0004,doc0115,0,221,235,Guantanamo Bay,LOC,0.8152,urchade/gliner_small-v2.1,test
+doc0115_m0005,doc0115,0,258,262,Cuba,LOC,0.8256,urchade/gliner_small-v2.1,test
+doc0115_m0006,doc0115,1,4,14,Guantanamo,LOC,0.8131,urchade/gliner_small-v2.1,test
+doc0115_m0007,doc0115,2,0,16,Joint Task Force,ORG,0.9492,urchade/gliner_small-v2.1,test
+doc0115_m0008,doc0115,2,17,53,Guantanamo counter - terror analysts,ORG,0.6657,urchade/gliner_small-v2.1,test
+doc0115_m0009,doc0115,2,79,83,1977,DATE,0.9191,urchade/gliner_small-v2.1,test
+doc0115_m0010,doc0115,2,89,91,Ib,LOC,0.8981,urchade/gliner_small-v2.1,test
+doc0115_m0011,doc0115,2,94,99,Yemen,LOC,0.9261,urchade/gliner_small-v2.1,test
+doc0115_m0012,doc0115,3,0,18,Ali Abdullah Ahmed,PER,0.9627,urchade/gliner_small-v2.1,test
+doc0115_m0013,doc0115,3,27,34,custody,LOC,0.6826,urchade/gliner_small-v2.1,test
+doc0115_m0014,doc0115,3,38,52,"June 10 , 2006",DATE,0.9731,urchade/gliner_small-v2.1,test
+doc0115_m0015,doc0115,4,31,52,Department of Defense,ORG,0.9771,urchade/gliner_small-v2.1,test
+doc0115_m0016,doc0115,5,43,48,media,ORG,0.7258,urchade/gliner_small-v2.1,test
+doc0115_m0017,doc0115,6,22,49,Muhammaed Yasir Ahmed Taher,PER,0.867,urchade/gliner_small-v2.1,test
+doc0115_m0018,doc0115,6,66,82,Yasir al - Simli,PER,0.7353,urchade/gliner_small-v2.1,test
+doc0115_m0019,doc0115,6,102,112,Guantanamo,LOC,0.9409,urchade/gliner_small-v2.1,test
+doc0115_m0020,doc0115,6,121,125,2009,DATE,0.751,urchade/gliner_small-v2.1,test
+doc0115_m0021,doc0115,7,0,2,He,PER,0.898,urchade/gliner_small-v2.1,test
+doc0115_m0022,doc0115,7,56,70,"March 2 , 2017",DATE,0.9667,urchade/gliner_small-v2.1,test
+doc0116_m0000,doc0116,0,0,25,Los Alerces National Park,ORG,0.7245,urchade/gliner_small-v2.1,test
+doc0116_m0001,doc0116,0,48,53,Andes,LOC,0.784,urchade/gliner_small-v2.1,test
+doc0116_m0002,doc0116,0,57,72,Chubut Province,LOC,0.9286,urchade/gliner_small-v2.1,test
+doc0116_m0003,doc0116,0,80,97,Patagonian region,LOC,0.8632,urchade/gliner_small-v2.1,test
+doc0116_m0004,doc0116,0,101,110,Argentina,LOC,0.8746,urchade/gliner_small-v2.1,test
+doc0116_m0005,doc0116,1,40,54,Chilean border,LOC,0.8936,urchade/gliner_small-v2.1,test
+doc0116_m0006,doc0116,3,110,128,rocky Andean peaks,LOC,0.7937,urchade/gliner_small-v2.1,test
+doc0116_m0007,doc0116,4,51,64,alerce forest,LOC,0.7021,urchade/gliner_small-v2.1,test
+doc0116_m0008,doc0116,5,4,18,alerce forests,LOC,0.7741,urchade/gliner_small-v2.1,test
+doc0116_m0009,doc0116,5,22,30,the park,LOC,0.7475,urchade/gliner_small-v2.1,test
+doc0116_m0010,doc0116,6,84,101,Patagonian Forest,LOC,0.8427,urchade/gliner_small-v2.1,test
+doc0117_m0000,doc0117,0,79,89,al - Qaeda,ORG,0.9494,urchade/gliner_small-v2.1,test
+doc0117_m0001,doc0117,0,113,142,eastern Afghanistan provinces,LOC,0.8322,urchade/gliner_small-v2.1,test
+doc0117_m0002,doc0117,1,12,24,23 June 2003,DATE,0.9557,urchade/gliner_small-v2.1,test
+doc0117_m0003,doc0117,1,27,52,Operation Unified Resolve,ORG,0.9479,urchade/gliner_small-v2.1,test
+doc0117_m0004,doc0117,1,82,90,Pakistan,LOC,0.9488,urchade/gliner_small-v2.1,test
+doc0117_m0005,doc0117,1,93,106,United States,LOC,0.9316,urchade/gliner_small-v2.1,test
+doc0117_m0006,doc0117,1,113,124,Afghanistan,LOC,0.9444,urchade/gliner_small-v2.1,test
+doc0117_m0007,doc0117,2,39,61,82nd Airborne Division,ORG,0.7183,urchade/gliner_small-v2.1,test
+doc0117_m0008,doc0117,2,82,89,Taliban,ORG,0.9157,urchade/gliner_small-v2.1,test
+doc0117_m0009,doc0117,2,94,104,al - Qaeda,ORG,0.8782,urchade/gliner_small-v2.1,test
+doc0117_m0010,doc0117,2,134,143,Nangarhar,LOC,0.8556,urchade/gliner_small-v2.1,test
+doc0117_m0011,doc0117,2,148,153,Kunar,LOC,0.9233,urchade/gliner_small-v2.1,test
+doc0117_m0012,doc0117,2,157,168,Afghanistan,LOC,0.8177,urchade/gliner_small-v2.1,test
+doc0117_m0013,doc0117,3,43,60,city of Jalalabad,LOC,0.8121,urchade/gliner_small-v2.1,test
+doc0117_m0014,doc0117,3,71,81,al - Qaeda,ORG,0.8943,urchade/gliner_small-v2.1,test
+doc0117_m0015,doc0117,3,160,165,Kabul,LOC,0.867,urchade/gliner_small-v2.1,test
+doc0117_m0016,doc0117,3,187,195,Peshawar,LOC,0.7933,urchade/gliner_small-v2.1,test
+doc0117_m0017,doc0117,4,0,23,Anti - coalition forces,ORG,0.9213,urchade/gliner_small-v2.1,test
+doc0117_m0018,doc0117,4,62,81,Gulbuddin Hekmatyar,PER,0.9789,urchade/gliner_small-v2.1,test
+doc0117_m0019,doc0117,4,98,114,coalition forces,ORG,0.8464,urchade/gliner_small-v2.1,test
+doc0117_m0020,doc0117,5,0,9,Hekmatyar,PER,0.9693,urchade/gliner_small-v2.1,test
+doc0117_m0021,doc0117,5,62,85,anti - coalition forces,ORG,0.6662,urchade/gliner_small-v2.1,test
+doc0117_m0022,doc0117,5,93,97,area,LOC,0.661,urchade/gliner_small-v2.1,test
+doc0117_m0023,doc0117,6,27,34,Taliban,ORG,0.8364,urchade/gliner_small-v2.1,test
+doc0117_m0024,doc0117,6,39,49,al - Qaeda,ORG,0.7482,urchade/gliner_small-v2.1,test
+doc0117_m0025,doc0117,6,61,86,Operation Unified Resolve,ORG,0.8764,urchade/gliner_small-v2.1,test
+doc0117_m0026,doc0117,6,156,170,nearby valleys,LOC,0.7311,urchade/gliner_small-v2.1,test
+doc0118_m0000,doc0118,1,51,63,Taylor Swift,PER,0.9833,urchade/gliner_small-v2.1,test
+doc0118_m0001,doc0118,1,100,104,2012,DATE,0.6636,urchade/gliner_small-v2.1,test
+doc0118_m0002,doc0118,2,19,35,"October 9 , 2012",DATE,0.9725,urchade/gliner_small-v2.1,test
+doc0118_m0003,doc0118,2,45,58,United States,LOC,0.9062,urchade/gliner_small-v2.1,test
+doc0118_m0004,doc0118,2,62,81,Big Machine Records,ORG,0.9634,urchade/gliner_small-v2.1,test
+doc0118_m0005,doc0118,3,74,77,Red,ORG,0.8659,urchade/gliner_small-v2.1,test
+doc0118_m0006,doc0118,3,81,99,"November 27 , 2012",DATE,0.9719,urchade/gliner_small-v2.1,test
+doc0118_m0007,doc0118,3,109,122,United States,LOC,0.9372,urchade/gliner_small-v2.1,test
+doc0118_m0008,doc0118,4,18,23,Swift,PER,0.9239,urchade/gliner_small-v2.1,test
+doc0118_m0009,doc0118,4,26,36,Max Martin,PER,0.938,urchade/gliner_small-v2.1,test
+doc0118_m0010,doc0118,4,41,50,Shellback,PER,0.9347,urchade/gliner_small-v2.1,test
+doc0118_m0011,doc0118,5,69,82,music critics,ORG,0.9095,urchade/gliner_small-v2.1,test
+doc0118_m0012,doc0118,5,131,136,Swift,PER,0.972,urchade/gliner_small-v2.1,test
+doc0118_m0013,doc0118,6,70,93,Billboard Hot 100 chart,ORG,0.6637,urchade/gliner_small-v2.1,test
+doc0118_m0014,doc0118,6,101,114,United States,LOC,0.8765,urchade/gliner_small-v2.1,test
+doc0118_m0015,doc0118,6,209,221,January 2013,DATE,0.9653,urchade/gliner_small-v2.1,test
+doc0118_m0016,doc0118,6,253,264,Bruno Marss,PER,0.9828,urchade/gliner_small-v2.1,test
+doc0118_m0017,doc0118,7,17,24,YouTube,ORG,0.9407,urchade/gliner_small-v2.1,test
+doc0118_m0018,doc0118,7,41,45,2013,DATE,0.8998,urchade/gliner_small-v2.1,test
+doc0118_m0019,doc0118,7,50,73,I Knew You Were Trouble,PER,0.6662,urchade/gliner_small-v2.1,test
+doc0118_m0020,doc0118,7,94,101,YouTube,ORG,0.8567,urchade/gliner_small-v2.1,test
+doc0118_m0021,doc0118,8,55,96,Recording Industry Association of America,ORG,0.9011,urchade/gliner_small-v2.1,test
+doc0118_m0022,doc0118,9,42,55,United States,LOC,0.886,urchade/gliner_small-v2.1,test
+doc0118_m0023,doc0118,9,65,69,2014,DATE,0.9196,urchade/gliner_small-v2.1,test
+doc0119_m0000,doc0119,0,0,21,Adolfo Nicolás Pachón,PER,0.9842,urchade/gliner_small-v2.1,test
+doc0119_m0001,doc0119,0,29,42,29 April 1936,DATE,0.9319,urchade/gliner_small-v2.1,test
+doc0119_m0002,doc0119,0,74,95,Roman Catholic Church,ORG,0.9723,urchade/gliner_small-v2.1,test
+doc0119_m0003,doc0119,1,0,2,He,PER,0.8243,urchade/gliner_small-v2.1,test
+doc0119_m0004,doc0119,1,45,61,Society of Jesus,ORG,0.9073,urchade/gliner_small-v2.1,test
+doc0119_m0005,doc0119,1,99,120,Roman Catholic Church,ORG,0.8301,urchade/gliner_small-v2.1,test
+doc0119_m0006,doc0119,2,0,7,Nicolás,PER,0.9582,urchade/gliner_small-v2.1,test
+doc0119_m0007,doc0119,2,32,44,Pope Francis,PER,0.9048,urchade/gliner_small-v2.1,test
+doc0119_m0008,doc0119,2,133,160,Jesuit General Congregation,ORG,0.9327,urchade/gliner_small-v2.1,test
+doc0119_m0009,doc0119,3,43,64,Peter Hans Kolvenbach,PER,0.8919,urchade/gliner_small-v2.1,test
+doc0119_m0010,doc0119,3,182,194,Benedict XVI,PER,0.9111,urchade/gliner_small-v2.1,test
+doc0119_m0011,doc0119,4,14,34,Jesuit constitutions,ORG,0.7655,urchade/gliner_small-v2.1,test
+doc0119_m0012,doc0119,5,3,15,October 2016,DATE,0.9654,urchade/gliner_small-v2.1,test
+doc0119_m0013,doc0119,5,106,117,Arturo Sosa,PER,0.9825,urchade/gliner_small-v2.1,test
+doc0119_m0014,doc0119,5,123,132,Venezuela,LOC,0.9196,urchade/gliner_small-v2.1,test
+doc0120_m0000,doc0120,0,0,14,Eleazar Lipsky,PER,0.9868,urchade/gliner_small-v2.1,test
+doc0120_m0001,doc0120,0,17,35,"September 6 , 1911",DATE,0.943,urchade/gliner_small-v2.1,test
+doc0120_m0002,doc0120,0,38,56,"February 14 , 1993",DATE,0.952,urchade/gliner_small-v2.1,test
+doc0120_m0003,doc0120,0,123,128,Bronx,LOC,0.8621,urchade/gliner_small-v2.1,test
+doc0120_m0004,doc0120,0,131,139,New York,LOC,0.8587,urchade/gliner_small-v2.1,test
+doc0120_m0005,doc0120,0,142,155,United States,LOC,0.8303,urchade/gliner_small-v2.1,test
+doc0120_m0006,doc0120,1,0,2,He,PER,0.7441,urchade/gliner_small-v2.1,test
+doc0120_m0007,doc0120,2,21,37,Lincoln McKeever,PER,0.9646,urchade/gliner_small-v2.1,test
+doc0120_m0008,doc0120,2,40,44,1953,DATE,0.9019,urchade/gliner_small-v2.1,test
+doc0120_m0009,doc0120,2,73,87,Meredith Press,ORG,0.9583,urchade/gliner_small-v2.1,test
+doc0120_m0010,doc0120,2,90,94,1969,DATE,0.8635,urchade/gliner_small-v2.1,test
+doc0120_m0011,doc0120,2,128,142,William Sharon,PER,0.908,urchade/gliner_small-v2.1,test
+doc0120_m0012,doc0120,2,166,170,1959,DATE,0.8556,urchade/gliner_small-v2.1,test
+doc0120_m0013,doc0120,3,0,6,Lipsky,PER,0.9672,urchade/gliner_small-v2.1,test
+doc0120_m0014,doc0120,3,103,112,Manhattan,LOC,0.9676,urchade/gliner_small-v2.1,test
+doc0120_m0015,doc0120,3,120,125,1940s,DATE,0.6897,urchade/gliner_small-v2.1,test
+doc0120_m0016,doc0120,3,170,179,Manhattan,LOC,0.9625,urchade/gliner_small-v2.1,test
+doc0120_m0017,doc0120,3,215,241,Mystery Writers of America,ORG,0.9622,urchade/gliner_small-v2.1,test
+doc0120_m0018,doc0120,4,0,6,Lipsky,PER,0.9663,urchade/gliner_small-v2.1,test
+doc0120_m0019,doc0120,4,26,46,Jewish organizations,ORG,0.8979,urchade/gliner_small-v2.1,test
+doc0121_m0000,doc0121,0,3,7,2009,DATE,0.9379,urchade/gliner_small-v2.1,test
+doc0121_m0001,doc0121,0,10,16,Brazil,LOC,0.9389,urchade/gliner_small-v2.1,test
+doc0121_m0002,doc0121,0,77,85,Pakistan,LOC,0.8792,urchade/gliner_small-v2.1,test
+doc0121_m0003,doc0121,0,94,99,India,LOC,0.7309,urchade/gliner_small-v2.1,test
+doc0121_m0004,doc0121,0,115,121,Brazil,LOC,0.9328,urchade/gliner_small-v2.1,test
+doc0121_m0005,doc0121,1,0,6,Brazil,LOC,0.7932,urchade/gliner_small-v2.1,test
+doc0121_m0006,doc0121,1,27,39,Nelson Jobim,PER,0.933,urchade/gliner_small-v2.1,test
+doc0121_m0007,doc0121,1,148,156,Pakistan,LOC,0.8419,urchade/gliner_small-v2.1,test
+doc0121_m0008,doc0121,2,0,2,He,PER,0.8847,urchade/gliner_small-v2.1,test
+doc0121_m0009,doc0121,2,25,30,India,LOC,0.869,urchade/gliner_small-v2.1,test
+doc0121_m0010,doc0121,3,2,8,Brazil,LOC,0.9064,urchade/gliner_small-v2.1,test
+doc0121_m0011,doc0121,3,25,33,Pakistan,LOC,0.8977,urchade/gliner_small-v2.1,test
+doc0121_m0012,doc0121,3,45,55,terrorists,ORG,0.7077,urchade/gliner_small-v2.1,test
+doc0121_m0013,doc0121,3,60,68,Mr Jobim,PER,0.9444,urchade/gliner_small-v2.1,test
+doc0121_m0014,doc0121,4,72,92,Pakistani Government,ORG,0.9123,urchade/gliner_small-v2.1,test
+doc0121_m0015,doc0121,5,7,21,United Nations,ORG,0.9539,urchade/gliner_small-v2.1,test
+doc0121_m0016,doc0121,5,24,29,India,LOC,0.8933,urchade/gliner_small-v2.1,test
+doc0121_m0017,doc0121,5,141,149,Pakistan,LOC,0.8718,urchade/gliner_small-v2.1,test
+doc0121_m0018,doc0121,6,0,6,Brazil,LOC,0.922,urchade/gliner_small-v2.1,test
+doc0121_m0019,doc0121,6,9,16,Germany,LOC,0.8991,urchade/gliner_small-v2.1,test
+doc0121_m0020,doc0121,6,21,26,Japan,LOC,0.9,urchade/gliner_small-v2.1,test
+doc0121_m0021,doc0121,6,42,50,Pakistan,LOC,0.9222,urchade/gliner_small-v2.1,test
+doc0121_m0022,doc0121,7,34,42,Pakistan,LOC,0.8713,urchade/gliner_small-v2.1,test
+doc0121_m0023,doc0121,7,47,53,Brazil,LOC,0.8839,urchade/gliner_small-v2.1,test
+doc0121_m0024,doc0121,7,76,80,1982,DATE,0.9606,urchade/gliner_small-v2.1,test
+doc0121_m0025,doc0121,8,0,6,Brazil,LOC,0.9239,urchade/gliner_small-v2.1,test
+doc0121_m0026,doc0121,8,50,58,Pakistan,LOC,0.8368,urchade/gliner_small-v2.1,test
+doc0121_m0027,doc0121,9,57,89,Pak - Brazil Chamber of Commerce,ORG,0.9242,urchade/gliner_small-v2.1,test
+doc0121_m0028,doc0121,10,0,6,Brazil,LOC,0.8297,urchade/gliner_small-v2.1,test
+doc0121_m0029,doc0121,10,34,42,Pakistan,LOC,0.8964,urchade/gliner_small-v2.1,test
+doc0121_m0030,doc0121,11,0,6,Brazil,LOC,0.9281,urchade/gliner_small-v2.1,test
+doc0121_m0031,doc0121,11,59,67,Pakistan,LOC,0.9502,urchade/gliner_small-v2.1,test
+doc0121_m0032,doc0121,12,0,18,Pakistani students,PER,0.7603,urchade/gliner_small-v2.1,test
+doc0121_m0033,doc0121,12,124,130,Brazil,LOC,0.9024,urchade/gliner_small-v2.1,test
+doc0121_m0034,doc0121,12,167,187,Brazilian Government,ORG,0.8969,urchade/gliner_small-v2.1,test
+doc0121_m0035,doc0121,12,202,259,Program for Exchange Students – Undergraduate ( PEC - G ),ORG,0.7182,urchade/gliner_small-v2.1,test
+doc0121_m0036,doc0121,13,0,12,This Program,ORG,0.6902,urchade/gliner_small-v2.1,test
+doc0121_m0037,doc0121,13,37,41,2012,DATE,0.9458,urchade/gliner_small-v2.1,test
+doc0121_m0038,doc0121,14,0,6,Brazil,LOC,0.8622,urchade/gliner_small-v2.1,test
+doc0121_m0039,doc0121,15,0,8,Pakistan,LOC,0.9205,urchade/gliner_small-v2.1,test
+doc0121_m0040,doc0121,15,48,52,2014,DATE,0.9555,urchade/gliner_small-v2.1,test
+doc0121_m0041,doc0121,16,45,66,Brazilian Soccer Team,ORG,0.9724,urchade/gliner_small-v2.1,test
+doc0122_m0000,doc0122,0,105,111,Warsaw,LOC,0.9065,urchade/gliner_small-v2.1,test
+doc0122_m0001,doc0122,0,118,122,2005,DATE,0.6976,urchade/gliner_small-v2.1,test
+doc0122_m0002,doc0122,0,130,155,Fryderyk Chopin Institute,ORG,0.8743,urchade/gliner_small-v2.1,test
+doc0122_m0003,doc0122,0,284,299,Fryderyk Chopin,PER,0.9762,urchade/gliner_small-v2.1,test
+doc0122_m0004,doc0122,0,302,306,1810,DATE,0.7021,urchade/gliner_small-v2.1,test
+doc0122_m0005,doc0122,2,57,63,Poland,LOC,0.8594,urchade/gliner_small-v2.1,test
+doc0122_m0006,doc0122,2,95,116,Stanisław Leszczyński,PER,0.9736,urchade/gliner_small-v2.1,test
+doc0122_m0007,doc0122,3,166,191,Fryderyk Chopin Institute,ORG,0.9384,urchade/gliner_small-v2.1,test
+doc0122_m0008,doc0122,3,197,202,Erard,PER,0.96,urchade/gliner_small-v2.1,test
+doc0122_m0009,doc0122,3,208,212,1849,DATE,0.87,urchade/gliner_small-v2.1,test
+doc0122_m0010,doc0122,3,217,223,Pleyel,PER,0.9255,urchade/gliner_small-v2.1,test
+doc0122_m0011,doc0122,3,229,233,1846,DATE,0.8706,urchade/gliner_small-v2.1,test
+doc0122_m0012,doc0122,3,240,244,Graf,PER,0.9455,urchade/gliner_small-v2.1,test
+doc0122_m0013,doc0122,4,52,71,Warsaw Philharmonic,ORG,0.9422,urchade/gliner_small-v2.1,test
+doc0122_m0014,doc0122,4,74,110,Teatr Wielki – Polish National Opera,ORG,0.8801,urchade/gliner_small-v2.1,test
+doc0122_m0015,doc0122,4,115,130,Polish Radio II,ORG,0.9451,urchade/gliner_small-v2.1,test
+doc0122_m0016,doc0122,5,143,157,Marta Argerich,PER,0.963,urchade/gliner_small-v2.1,test
+doc0122_m0017,doc0122,5,160,174,Nelson Goerner,PER,0.9575,urchade/gliner_small-v2.1,test
+doc0122_m0018,doc0122,5,177,187,Dina Yoffe,PER,0.9518,urchade/gliner_small-v2.1,test
+doc0122_m0019,doc0122,5,190,201,Tobias Koch,PER,0.9636,urchade/gliner_small-v2.1,test
+doc0122_m0020,doc0122,5,204,218,Ivo Pogorelich,PER,0.9719,urchade/gliner_small-v2.1,test
+doc0122_m0021,doc0122,5,221,236,Garrick Ohlsson,PER,0.9712,urchade/gliner_small-v2.1,test
+doc0122_m0022,doc0122,5,241,253,Jan Lisiecki,PER,0.9506,urchade/gliner_small-v2.1,test
+doc0122_m0023,doc0122,6,43,52,finalists,PER,0.6895,urchade/gliner_small-v2.1,test
+doc0122_m0024,doc0122,6,83,101,Chopin Competition,ORG,0.7393,urchade/gliner_small-v2.1,test
+doc0123_m0000,doc0123,0,4,12,Cambodia,LOC,0.7914,urchade/gliner_small-v2.1,test
+doc0123_m0001,doc0123,0,15,22,Vietnam,LOC,0.7211,urchade/gliner_small-v2.1,test
+doc0123_m0002,doc0123,0,46,56,Phnom Penh,LOC,0.9619,urchade/gliner_small-v2.1,test
+doc0123_m0003,doc0123,0,70,78,Cambodia,LOC,0.8859,urchade/gliner_small-v2.1,test
+doc0123_m0004,doc0123,0,164,172,Cambodia,LOC,0.7284,urchade/gliner_small-v2.1,test
+doc0123_m0005,doc0123,1,20,30,late 1970s,DATE,0.9214,urchade/gliner_small-v2.1,test
+doc0123_m0006,doc0123,1,38,54,communist regime,ORG,0.8285,urchade/gliner_small-v2.1,test
+doc0123_m0007,doc0123,1,130,148,Khmer Rouge regime,ORG,0.818,urchade/gliner_small-v2.1,test
+doc0123_m0008,doc0123,2,31,41,Botum Park,LOC,0.9525,urchade/gliner_small-v2.1,test
+doc0123_m0009,doc0123,2,61,71,Phnom Penh,LOC,0.8717,urchade/gliner_small-v2.1,test
+doc0123_m0010,doc0123,2,89,101,Royal Palace,LOC,0.7867,urchade/gliner_small-v2.1,test
+doc0123_m0011,doc0123,3,116,128,Soviet Union,LOC,0.9,urchade/gliner_small-v2.1,test
+doc0123_m0012,doc0123,3,136,141,1930s,DATE,0.9092,urchade/gliner_small-v2.1,test
+doc0123_m0013,doc0123,3,170,175,woman,PER,0.7267,urchade/gliner_small-v2.1,test
+doc0123_m0014,doc0123,4,55,59,city,LOC,0.741,urchade/gliner_small-v2.1,test
+doc0123_m0015,doc0123,5,0,12,The monument,LOC,0.6703,urchade/gliner_small-v2.1,test
+doc0123_m0016,doc0123,6,3,19,"August 30 , 1998",DATE,0.9736,urchade/gliner_small-v2.1,test
+doc0123_m0017,doc0123,6,57,71,several people,PER,0.7855,urchade/gliner_small-v2.1,test
+doc0123_m0018,doc0123,6,89,97,monument,LOC,0.7169,urchade/gliner_small-v2.1,test
+doc0123_m0019,doc0123,7,25,41,two months later,DATE,0.7316,urchade/gliner_small-v2.1,test
+doc0123_m0020,doc0123,7,49,60,authorities,ORG,0.8743,urchade/gliner_small-v2.1,test
+doc0123_m0021,doc0123,8,3,17,"July 29 , 2007",DATE,0.9721,urchade/gliner_small-v2.1,test
+doc0123_m0022,doc0123,8,43,63,base of the monument,LOC,0.6667,urchade/gliner_small-v2.1,test
+doc0124_m0000,doc0124,0,0,19,Gary Allan Anderson,PER,0.9831,urchade/gliner_small-v2.1,test
+doc0124_m0001,doc0124,0,27,39,16 July 1959,DATE,0.9582,urchade/gliner_small-v2.1,test
+doc0124_m0002,doc0124,0,54,78,National Football League,ORG,0.9456,urchade/gliner_small-v2.1,test
+doc0124_m0003,doc0124,0,81,84,NFL,ORG,0.7164,urchade/gliner_small-v2.1,test
+doc0124_m0004,doc0124,1,40,43,NFL,ORG,0.9186,urchade/gliner_small-v2.1,test
+doc0124_m0005,doc0124,1,66,74,Anderson,PER,0.9767,urchade/gliner_small-v2.1,test
+doc0124_m0006,doc0124,2,0,2,He,PER,0.7835,urchade/gliner_small-v2.1,test
+doc0124_m0007,doc0124,2,45,64,Pittsburgh Steelers,ORG,0.9728,urchade/gliner_small-v2.1,test
+doc0124_m0008,doc0124,2,109,126,Minnesota Vikings,ORG,0.9634,urchade/gliner_small-v2.1,test
+doc0124_m0009,doc0124,3,19,26,Vikings,ORG,0.9663,urchade/gliner_small-v2.1,test
+doc0124_m0010,doc0124,3,30,34,1998,DATE,0.9534,urchade/gliner_small-v2.1,test
+doc0124_m0011,doc0124,3,37,45,Anderson,PER,0.9712,urchade/gliner_small-v2.1,test
+doc0124_m0012,doc0124,3,63,66,NFL,ORG,0.8763,urchade/gliner_small-v2.1,test
+doc0124_m0013,doc0124,4,10,18,Anderson,PER,0.9417,urchade/gliner_small-v2.1,test
+doc0124_m0014,doc0124,4,105,120,Atlanta Falcons,ORG,0.9518,urchade/gliner_small-v2.1,test
+doc0124_m0015,doc0124,4,168,175,Vikings,ORG,0.8496,urchade/gliner_small-v2.1,test
+doc0124_m0016,doc0124,5,0,8,Anderson,PER,0.9707,urchade/gliner_small-v2.1,test
+doc0124_m0017,doc0124,5,34,37,NFL,ORG,0.9715,urchade/gliner_small-v2.1,test
+doc0125_m0000,doc0125,0,63,76,John Coltrane,PER,0.9687,urchade/gliner_small-v2.1,test
+doc0125_m0001,doc0125,0,91,95,1999,DATE,0.912,urchade/gliner_small-v2.1,test
+doc0125_m0002,doc0125,0,99,116,Blue Note Records,ORG,0.9521,urchade/gliner_small-v2.1,test
+doc0125_m0003,doc0125,1,42,51,Blue Note,ORG,0.9545,urchade/gliner_small-v2.1,test
+doc0125_m0004,doc0125,1,56,78,United Artists Records,ORG,0.9672,urchade/gliner_small-v2.1,test
+doc0125_m0005,doc0125,1,96,109,Paul Chambers,PER,0.9891,urchade/gliner_small-v2.1,test
+doc0125_m0006,doc0125,1,112,123,Sonny Clark,PER,0.988,urchade/gliner_small-v2.1,test
+doc0125_m0007,doc0125,1,126,140,Johnny Griffin,PER,0.9809,urchade/gliner_small-v2.1,test
+doc0125_m0008,doc0125,1,147,159,Cecil Taylor,PER,0.9865,urchade/gliner_small-v2.1,test
+doc0125_m0009,doc0125,2,24,32,Coltrane,PER,0.9493,urchade/gliner_small-v2.1,test
+doc0125_m0010,doc0125,2,40,44,1957,DATE,0.9261,urchade/gliner_small-v2.1,test
+doc0125_m0011,doc0125,3,67,71,1975,DATE,0.869,urchade/gliner_small-v2.1,test
+doc0125_m0012,doc0125,3,96,111,John Paul Jones,PER,0.9255,urchade/gliner_small-v2.1,test
+doc0125_m0013,doc0125,3,156,164,Chambers,PER,0.6698,urchade/gliner_small-v2.1,test
+doc0125_m0014,doc0125,3,183,199,Philly Joe Jones,PER,0.9388,urchade/gliner_small-v2.1,test
+doc0125_m0015,doc0125,4,5,21,Prestige Records,ORG,0.9277,urchade/gliner_small-v2.1,test
+doc0125_m0016,doc0125,4,39,47,Coltrane,PER,0.9925,urchade/gliner_small-v2.1,test
+doc0125_m0017,doc0125,4,113,122,Blue Note,ORG,0.965,urchade/gliner_small-v2.1,test
+doc0125_m0018,doc0125,4,166,174,Coltrane,PER,0.9828,urchade/gliner_small-v2.1,test
+doc0125_m0019,doc0125,4,241,249,Coltrane,PER,0.9883,urchade/gliner_small-v2.1,test
+doc0125_m0020,doc0125,5,41,44,EMI,ORG,0.913,urchade/gliner_small-v2.1,test
+doc0126_m0000,doc0126,0,15,21,Panama,LOC,0.9239,urchade/gliner_small-v2.1,test
+doc0126_m0001,doc0126,0,52,56,1939,DATE,0.9504,urchade/gliner_small-v2.1,test
+doc0126_m0002,doc0126,1,33,39,Panama,LOC,0.9412,urchade/gliner_small-v2.1,test
+doc0126_m0003,doc0126,1,89,95,Panama,LOC,0.9185,urchade/gliner_small-v2.1,test
+doc0126_m0004,doc0126,1,137,154,Allied war effort,ORG,0.9327,urchade/gliner_small-v2.1,test
+doc0126_m0005,doc0126,2,56,70,Pacific Oceans,LOC,0.6971,urchade/gliner_small-v2.1,test
+doc0126_m0006,doc0126,2,126,144,Western Hemisphere,LOC,0.8312,urchade/gliner_small-v2.1,test
+doc0126_m0007,doc0126,3,31,41,Canal Zone,LOC,0.8975,urchade/gliner_small-v2.1,test
+doc0126_m0008,doc0126,3,87,103,American Theater,ORG,0.8638,urchade/gliner_small-v2.1,test
+doc0126_m0009,doc0126,4,0,6,Panama,LOC,0.9141,urchade/gliner_small-v2.1,test
+doc0126_m0010,doc0126,4,117,137,Panamanian territory,LOC,0.7812,urchade/gliner_small-v2.1,test
+doc0126_m0011,doc0126,4,144,157,United States,ORG,0.6723,urchade/gliner_small-v2.1,test
+doc0127_m0000,doc0127,0,0,21,Robert William Taylor,PER,0.9718,urchade/gliner_small-v2.1,test
+doc0127_m0001,doc0127,0,24,42,"February 10 , 1932",DATE,0.9604,urchade/gliner_small-v2.1,test
+doc0127_m0002,doc0127,0,47,62,"April 13 , 2017",DATE,0.9556,urchade/gliner_small-v2.1,test
+doc0127_m0003,doc0127,0,76,86,Bob Taylor,PER,0.8497,urchade/gliner_small-v2.1,test
+doc0127_m0004,doc0127,1,19,23,ARPA,ORG,0.9342,urchade/gliner_small-v2.1,test
+doc0127_m0005,doc0127,1,27,67,Information Processing Techniques Office,ORG,0.8176,urchade/gliner_small-v2.1,test
+doc0127_m0006,doc0127,1,73,77,1965,DATE,0.8495,urchade/gliner_small-v2.1,test
+doc0127_m0007,doc0127,1,86,90,1969,DATE,0.7312,urchade/gliner_small-v2.1,test
+doc0127_m0008,doc0127,1,122,132,Xerox PARC,ORG,0.9307,urchade/gliner_small-v2.1,test
+doc0127_m0009,doc0127,1,169,173,1970,DATE,0.8275,urchade/gliner_small-v2.1,test
+doc0127_m0010,doc0127,1,182,186,1983,DATE,0.819,urchade/gliner_small-v2.1,test
+doc0127_m0011,doc0127,1,216,245,Digital Equipment Corporation,ORG,0.9247,urchade/gliner_small-v2.1,test
+doc0127_m0012,doc0127,1,249,272,Systems Research Center,ORG,0.7226,urchade/gliner_small-v2.1,test
+doc0127_m0013,doc0127,1,279,283,1996,DATE,0.8247,urchade/gliner_small-v2.1,test
+doc0127_m0014,doc0127,2,11,17,Taylor,PER,0.9724,urchade/gliner_small-v2.1,test
+doc0127_m0015,doc0127,2,95,110,Severo Ornstein,PER,0.9227,urchade/gliner_small-v2.1,test
+doc0127_m0016,doc0127,2,119,125,Taylor,PER,0.9124,urchade/gliner_small-v2.1,test
+doc0127_m0017,doc0127,2,206,219,Leslie Berlin,PER,0.77,urchade/gliner_small-v2.1,test
+doc0127_m0018,doc0127,2,224,230,Taylor,PER,0.8775,urchade/gliner_small-v2.1,test
+doc0127_m0019,doc0127,3,0,2,He,PER,0.8487,urchade/gliner_small-v2.1,test
+doc0127_m0020,doc0127,3,72,74,he,PER,0.9231,urchade/gliner_small-v2.1,test
+doc0127_m0021,doc0127,3,119,121,he,PER,0.8628,urchade/gliner_small-v2.1,test
+doc0127_m0022,doc0127,4,23,66,National Medal of Technology and Innovation,ORG,0.9393,urchade/gliner_small-v2.1,test
+doc0127_m0023,doc0127,5,0,6,Taylor,PER,0.9681,urchade/gliner_small-v2.1,test
+doc0127_m0024,doc0127,6,0,12,The Internet,ORG,0.7572,urchade/gliner_small-v2.1,test
+doc0128_m0000,doc0128,0,58,73,Michael Jackson,PER,0.9725,urchade/gliner_small-v2.1,test
+doc0128_m0001,doc0128,1,26,44,"November 13 , 2003",DATE,0.9683,urchade/gliner_small-v2.1,test
+doc0128_m0002,doc0128,1,55,67,Epic Records,ORG,0.9661,urchade/gliner_small-v2.1,test
+doc0128_m0003,doc0128,1,121,128,Jackson,PER,0.9781,urchade/gliner_small-v2.1,test
+doc0128_m0004,doc0128,2,19,26,Jackson,PER,0.9667,urchade/gliner_small-v2.1,test
+doc0128_m0005,doc0128,3,51,58,Jackson,PER,0.9815,urchade/gliner_small-v2.1,test
+doc0128_m0006,doc0128,3,64,68,1979,DATE,0.972,urchade/gliner_small-v2.1,test
+doc0128_m0007,doc0128,3,72,84,Off the Wall,ORG,0.6746,urchade/gliner_small-v2.1,test
+doc0128_m0008,doc0128,3,88,92,2001,DATE,0.9071,urchade/gliner_small-v2.1,test
+doc0128_m0009,doc0128,5,124,127,MTV,ORG,0.9855,urchade/gliner_small-v2.1,test
+doc0128_m0010,doc0128,5,326,329,MTV,ORG,0.9788,urchade/gliner_small-v2.1,test
+doc0128_m0011,doc0128,6,0,11,Number Ones,ORG,0.9231,urchade/gliner_small-v2.1,test
+doc0128_m0012,doc0128,6,33,59,contemporary music critics,ORG,0.7896,urchade/gliner_small-v2.1,test
+doc0128_m0013,doc0128,6,92,107,internationally,LOC,0.765,urchade/gliner_small-v2.1,test
+doc0128_m0014,doc0128,7,67,76,Australia,LOC,0.9302,urchade/gliner_small-v2.1,test
+doc0128_m0015,doc0128,8,60,69,Australia,LOC,0.951,urchade/gliner_small-v2.1,test
+doc0128_m0016,doc0128,8,77,118,Australian Recording Industry Association,ORG,0.9738,urchade/gliner_small-v2.1,test
+doc0128_m0017,doc0128,8,163,179,male solo artist,PER,0.713,urchade/gliner_small-v2.1,test
+doc0128_m0018,doc0128,8,183,192,Australia,LOC,0.9463,urchade/gliner_small-v2.1,test
+doc0128_m0019,doc0128,9,42,55,United States,LOC,0.8825,urchade/gliner_small-v2.1,test
+doc0128_m0020,doc0128,9,63,104,Recording Industry Association of America,ORG,0.9573,urchade/gliner_small-v2.1,test
+doc0129_m0000,doc0129,0,0,10,Europafilm,ORG,0.9527,urchade/gliner_small-v2.1,test
+doc0129_m0001,doc0129,0,66,70,1929,DATE,0.9415,urchade/gliner_small-v2.1,test
+doc0129_m0002,doc0129,0,74,88,Schamyl Bauman,PER,0.9636,urchade/gliner_small-v2.1,test
+doc0129_m0003,doc0129,0,93,107,Gustaf Scheutz,PER,0.9759,urchade/gliner_small-v2.1,test
+doc0129_m0004,doc0129,1,26,36,Kungsgatan,LOC,0.9619,urchade/gliner_small-v2.1,test
+doc0129_m0005,doc0129,1,48,57,Stockholm,LOC,0.7616,urchade/gliner_small-v2.1,test
+doc0129_m0006,doc0129,1,70,81,film studio,ORG,0.7534,urchade/gliner_small-v2.1,test
+doc0129_m0007,doc0129,1,97,106,Mariehäll,LOC,0.9683,urchade/gliner_small-v2.1,test
+doc0129_m0008,doc0129,1,109,115,Bromma,LOC,0.9446,urchade/gliner_small-v2.1,test
+doc0129_m0009,doc0129,1,131,145,Stockholm city,LOC,0.7442,urchade/gliner_small-v2.1,test
+doc0129_m0010,doc0129,2,19,26,Bonnier,ORG,0.9326,urchade/gliner_small-v2.1,test
+doc0129_m0011,doc0129,2,30,34,1984,DATE,0.9445,urchade/gliner_small-v2.1,test
+doc0129_m0012,doc0129,2,51,70,Svensk Filmindustri,ORG,0.9547,urchade/gliner_small-v2.1,test
+doc0129_m0013,doc0129,2,74,78,1985,DATE,0.9313,urchade/gliner_small-v2.1,test
+doc0129_m0014,doc0129,3,41,55,Edvard Persson,PER,0.9652,urchade/gliner_small-v2.1,test
+doc0129_m0015,doc0129,4,31,41,Europafilm,ORG,0.9604,urchade/gliner_small-v2.1,test
+doc0129_m0016,doc0129,5,48,63,Alpha Toolex AB,ORG,0.9289,urchade/gliner_small-v2.1,test
+doc0129_m0017,doc0129,5,67,76,Sundyberg,LOC,0.8377,urchade/gliner_small-v2.1,test
+doc0129_m0018,doc0129,6,5,15,Europafilm,ORG,0.7563,urchade/gliner_small-v2.1,test
+doc0129_m0019,doc0129,6,38,50,Alpha Toolex,ORG,0.7566,urchade/gliner_small-v2.1,test
+doc0130_m0000,doc0130,0,0,20,Oliver Gyles Longley,PER,0.779,urchade/gliner_small-v2.1,test
+doc0130_m0001,doc0130,0,30,47,30 September 1918,DATE,0.9644,urchade/gliner_small-v2.1,test
+doc0130_m0002,doc0130,0,50,61,28 May 2015,DATE,0.9432,urchade/gliner_small-v2.1,test
+doc0130_m0003,doc0130,0,70,82,British Army,ORG,0.8615,urchade/gliner_small-v2.1,test
+doc0130_m0004,doc0130,0,145,149,1943,DATE,0.7411,urchade/gliner_small-v2.1,test
+doc0130_m0005,doc0130,0,206,234,44th Reconnaissance Regiment,ORG,0.9505,urchade/gliner_small-v2.1,test
+doc0130_m0006,doc0130,0,240,251,Battipaglia,LOC,0.9247,urchade/gliner_small-v2.1,test
+doc0130_m0007,doc0130,1,0,7,Longley,PER,0.967,urchade/gliner_small-v2.1,test
+doc0130_m0008,doc0130,1,93,97,mine,LOC,0.8234,urchade/gliner_small-v2.1,test
+doc0130_m0009,doc0130,2,0,7,Longley,PER,0.9588,urchade/gliner_small-v2.1,test
+doc0130_m0010,doc0130,2,24,39,London district,LOC,0.6942,urchade/gliner_small-v2.1,test
+doc0130_m0011,doc0130,2,43,52,Streatham,LOC,0.9244,urchade/gliner_small-v2.1,test
+doc0130_m0012,doc0130,2,69,76,officer,PER,0.6566,urchade/gliner_small-v2.1,test
+doc0130_m0013,doc0130,2,84,112,Honourable Artillery Company,ORG,0.9767,urchade/gliner_small-v2.1,test
+doc0130_m0014,doc0130,3,24,28,1946,DATE,0.942,urchade/gliner_small-v2.1,test
+doc0130_m0015,doc0130,3,31,38,Longley,PER,0.9763,urchade/gliner_small-v2.1,test
+doc0130_m0016,doc0130,3,75,84,Gestetner,ORG,0.9486,urchade/gliner_small-v2.1,test
+doc0130_m0017,doc0130,4,3,7,1965,DATE,0.9383,urchade/gliner_small-v2.1,test
+doc0130_m0018,doc0130,4,10,12,he,PER,0.7385,urchade/gliner_small-v2.1,test
+doc0130_m0019,doc0130,4,41,57,Gestetner France,ORG,0.9346,urchade/gliner_small-v2.1,test
+doc0130_m0020,doc0130,4,67,71,1976,DATE,0.9105,urchade/gliner_small-v2.1,test
+doc0130_m0021,doc0130,4,98,120,Gestetner Holdings Ltd,ORG,0.9589,urchade/gliner_small-v2.1,test
+doc0130_m0022,doc0130,4,145,163,Continental Europe,LOC,0.9295,urchade/gliner_small-v2.1,test
+doc0130_m0023,doc0130,4,166,172,Africa,LOC,0.9147,urchade/gliner_small-v2.1,test
+doc0130_m0024,doc0130,4,175,183,Pakistan,LOC,0.8872,urchade/gliner_small-v2.1,test
+doc0130_m0025,doc0130,4,188,197,Sri Lanka,LOC,0.903,urchade/gliner_small-v2.1,test
+doc0131_m0000,doc0131,0,0,37,Front of Islamic Revolution Stability,ORG,0.764,urchade/gliner_small-v2.1,test
+doc0131_m0001,doc0131,0,58,75,Persevering Front,ORG,0.7902,urchade/gliner_small-v2.1,test
+doc0131_m0002,doc0131,0,78,93,Endurance Front,ORG,0.7755,urchade/gliner_small-v2.1,test
+doc0131_m0003,doc0131,0,98,113,Steadfast Front,ORG,0.8344,urchade/gliner_small-v2.1,test
+doc0131_m0004,doc0131,0,220,224,Iran,LOC,0.809,urchade/gliner_small-v2.1,test
+doc0131_m0005,doc0131,1,25,39,electoral list,ORG,0.8212,urchade/gliner_small-v2.1,test
+doc0131_m0006,doc0131,1,48,52,2012,DATE,0.8664,urchade/gliner_small-v2.1,test
+doc0131_m0007,doc0131,2,0,9,The Front,ORG,0.9058,urchade/gliner_small-v2.1,test
+doc0131_m0008,doc0131,2,51,70,Mahmoud Ahmadinejad,PER,0.9579,urchade/gliner_small-v2.1,test
+doc0131_m0009,doc0131,2,75,102,Mohammad Taghi Mesbah Yazdi,PER,0.9244,urchade/gliner_small-v2.1,test
+doc0131_m0010,doc0131,3,3,7,2013,DATE,0.9305,urchade/gliner_small-v2.1,test
+doc0131_m0011,doc0131,3,14,19,Front,ORG,0.8638,urchade/gliner_small-v2.1,test
+doc0131_m0012,doc0131,3,30,42,Saeed Jalili,PER,0.9781,urchade/gliner_small-v2.1,test
+doc0131_m0013,doc0131,3,63,87,Kamran Bagheri Lankarani,PER,0.9428,urchade/gliner_small-v2.1,test
+doc0131_m0014,doc0131,3,200,220,Mashhad City Council,LOC,0.7534,urchade/gliner_small-v2.1,test
+doc0131_m0015,doc0131,4,0,9,The front,ORG,0.8944,urchade/gliner_small-v2.1,test
+doc0131_m0016,doc0131,4,62,66,2009,DATE,0.9393,urchade/gliner_small-v2.1,test
+doc0131_m0017,doc0131,5,0,8,Rajanews,ORG,0.8943,urchade/gliner_small-v2.1,test
+doc0132_m0000,doc0132,0,0,16,Claiborne County,LOC,0.8898,urchade/gliner_small-v2.1,test
+doc0132_m0001,doc0132,0,58,69,Mississippi,LOC,0.8173,urchade/gliner_small-v2.1,test
+doc0132_m0002,doc0132,2,19,30,Port Gibson,LOC,0.9506,urchade/gliner_small-v2.1,test
+doc0132_m0003,doc0132,3,26,43,William Claiborne,PER,0.9825,urchade/gliner_small-v2.1,test
+doc0132_m0004,doc0132,3,73,94,Mississippi Territory,LOC,0.9232,urchade/gliner_small-v2.1,test
+doc0132_m0005,doc0132,4,0,16,Claiborne County,LOC,0.9236,urchade/gliner_small-v2.1,test
+doc0132_m0006,doc0132,4,106,133,"Vicksburg - Brookhaven , MS",LOC,0.7592,urchade/gliner_small-v2.1,test
+doc0132_m0007,doc0132,5,22,39,Mississippi River,LOC,0.9479,urchade/gliner_small-v2.1,test
+doc0132_m0008,doc0132,5,60,75,Big Black River,LOC,0.9278,urchade/gliner_small-v2.1,test
+doc0132_m0009,doc0132,6,17,44,United States Census Bureau,ORG,0.9345,urchade/gliner_small-v2.1,test
+doc0132_m0010,doc0132,6,52,64,small county,LOC,0.6803,urchade/gliner_small-v2.1,test
+doc0132_m0011,doc0132,7,39,56,Mississippi Delta,LOC,0.9276,urchade/gliner_small-v2.1,test
+doc0132_m0012,doc0132,9,0,16,Claiborne County,LOC,0.9567,urchade/gliner_small-v2.1,test
+doc0132_m0013,doc0132,9,103,124,civil rights movement,ORG,0.6649,urchade/gliner_small-v2.1,test
+doc0133_m0000,doc0133,0,62,74,New Rochelle,LOC,0.945,urchade/gliner_small-v2.1,test
+doc0133_m0001,doc0133,0,78,96,Westchester County,LOC,0.9332,urchade/gliner_small-v2.1,test
+doc0133_m0002,doc0133,0,99,107,New York,LOC,0.89,urchade/gliner_small-v2.1,test
+doc0133_m0003,doc0133,1,0,26,Congressman John H. Starin,PER,0.8674,urchade/gliner_small-v2.1,test
+doc0133_m0004,doc0133,1,34,44,late 1800s,DATE,0.6906,urchade/gliner_small-v2.1,test
+doc0133_m0005,doc0133,2,0,6,Starin,ORG,0.7221,urchade/gliner_small-v2.1,test
+doc0133_m0006,doc0133,2,72,96,Disneyworld on the Sound,LOC,0.6968,urchade/gliner_small-v2.1,test
+doc0133_m0007,doc0133,3,0,8,The park,ORG,0.7255,urchade/gliner_small-v2.1,test
+doc0133_m0008,doc0133,3,80,98,individual islands,LOC,0.6822,urchade/gliner_small-v2.1,test
+doc0133_m0009,doc0133,4,66,78,New Rochelle,LOC,0.9531,urchade/gliner_small-v2.1,test
+doc0133_m0010,doc0133,4,86,123,first decade of the twentieth century,DATE,0.8016,urchade/gliner_small-v2.1,test
+doc0133_m0011,doc0133,5,26,37,Glen Island,LOC,0.9632,urchade/gliner_small-v2.1,test
+doc0133_m0012,doc0133,5,43,55,New Rochelle,LOC,0.868,urchade/gliner_small-v2.1,test
+doc0133_m0013,doc0133,5,59,71,Lower Harbor,LOC,0.9406,urchade/gliner_small-v2.1,test
+doc0133_m0014,doc0133,5,86,103,Long Island Sound,LOC,0.9304,urchade/gliner_small-v2.1,test
+doc0133_m0015,doc0133,6,31,39,Davids ',LOC,0.8,urchade/gliner_small-v2.1,test
+doc0133_m0016,doc0133,6,42,49,Neptune,LOC,0.8068,urchade/gliner_small-v2.1,test
+doc0133_m0017,doc0133,6,56,71,Travers Islands,LOC,0.8397,urchade/gliner_small-v2.1,test
+doc0133_m0018,doc0133,6,75,87,New Rochelle,LOC,0.8304,urchade/gliner_small-v2.1,test
+doc0133_m0019,doc0133,6,94,107,Hunter Island,LOC,0.8969,urchade/gliner_small-v2.1,test
+doc0133_m0020,doc0133,6,118,133,Pelham Bay Park,LOC,0.9112,urchade/gliner_small-v2.1,test
+doc0133_m0021,doc0133,6,160,173,New York City,LOC,0.8929,urchade/gliner_small-v2.1,test
+doc0133_m0022,doc0133,7,175,192,low - lying flats,LOC,0.6989,urchade/gliner_small-v2.1,test
+doc0133_m0023,doc0133,7,199,211,salt marshes,LOC,0.7404,urchade/gliner_small-v2.1,test
+doc0133_m0024,doc0133,8,48,64,Glen Island Park,LOC,0.9097,urchade/gliner_small-v2.1,test
+doc0134_m0000,doc0134,0,0,10,Fedor Ozep,PER,0.6784,urchade/gliner_small-v2.1,test
+doc0134_m0001,doc0134,0,14,26,Fyodor Otsep,PER,0.8269,urchade/gliner_small-v2.1,test
+doc0134_m0002,doc0134,0,31,58,Fyodor Aleksandrovich Otsep,PER,0.7231,urchade/gliner_small-v2.1,test
+doc0134_m0003,doc0134,0,61,78,"February 9 , 1895",DATE,0.9447,urchade/gliner_small-v2.1,test
+doc0134_m0004,doc0134,0,81,95,"June 20 , 1949",DATE,0.9172,urchade/gliner_small-v2.1,test
+doc0134_m0005,doc0134,0,164,170,Moscow,LOC,0.9132,urchade/gliner_small-v2.1,test
+doc0134_m0006,doc0134,1,84,112,Mezhrabpomfilm - Rus company,ORG,0.8969,urchade/gliner_small-v2.1,test
+doc0134_m0007,doc0134,1,163,167,V.I.,PER,0.6679,urchade/gliner_small-v2.1,test
+doc0134_m0008,doc0134,2,0,8,Pudovkin,PER,0.8583,urchade/gliner_small-v2.1,test
+doc0134_m0009,doc0134,2,13,29,Yakov Protazanov,PER,0.9316,urchade/gliner_small-v2.1,test
+doc0134_m0010,doc0134,2,61,65,1926,DATE,0.936,urchade/gliner_small-v2.1,test
+doc0134_m0011,doc0134,3,46,53,Germany,LOC,0.9104,urchade/gliner_small-v2.1,test
+doc0134_m0012,doc0134,3,99,105,Europe,LOC,0.6799,urchade/gliner_small-v2.1,test
+doc0134_m0013,doc0134,3,117,122,1930s,DATE,0.6791,urchade/gliner_small-v2.1,test
+doc0134_m0014,doc0134,3,189,206,Dimitri Karamazov,PER,0.6972,urchade/gliner_small-v2.1,test
+doc0134_m0015,doc0134,4,32,34,he,PER,0.851,urchade/gliner_small-v2.1,test
+doc0134_m0016,doc0134,4,44,53,Hollywood,LOC,0.9298,urchade/gliner_small-v2.1,test
+doc0134_m0017,doc0134,5,32,38,Canada,LOC,0.925,urchade/gliner_small-v2.1,test
+doc0134_m0018,doc0134,6,0,2,He,PER,0.926,urchade/gliner_small-v2.1,test
+doc0134_m0019,doc0134,6,29,40,Los Angeles,LOC,0.9602,urchade/gliner_small-v2.1,test
+doc0134_m0020,doc0134,6,44,48,1949,DATE,0.9292,urchade/gliner_small-v2.1,test
+doc0135_m0000,doc0135,0,0,4,Jade,PER,0.9627,urchade/gliner_small-v2.1,test
+doc0135_m0001,doc0135,0,77,89,Midway Games,ORG,0.9601,urchade/gliner_small-v2.1,test
+doc0135_m0002,doc0135,1,12,16,1993,DATE,0.8772,urchade/gliner_small-v2.1,test
+doc0135_m0003,doc0135,1,103,109,Kitana,PER,0.8941,urchade/gliner_small-v2.1,test
+doc0135_m0004,doc0135,1,112,116,Jade,PER,0.9396,urchade/gliner_small-v2.1,test
+doc0135_m0005,doc0135,2,0,3,She,PER,0.9179,urchade/gliner_small-v2.1,test
+doc0135_m0006,doc0135,3,15,19,Jade,PER,0.8941,urchade/gliner_small-v2.1,test
+doc0135_m0007,doc0135,3,105,114,Shao Kahn,PER,0.8594,urchade/gliner_small-v2.1,test
+doc0135_m0008,doc0135,3,196,211,Princess Kitana,PER,0.9231,urchade/gliner_small-v2.1,test
+doc0135_m0009,doc0135,3,278,284,Edenia,LOC,0.924,urchade/gliner_small-v2.1,test
+doc0135_m0010,doc0135,4,23,27,Jade,PER,0.9655,urchade/gliner_small-v2.1,test
+doc0135_m0011,doc0135,4,116,135,Earthrealm warriors,ORG,0.8688,urchade/gliner_small-v2.1,test
+doc0135_m0012,doc0135,4,163,167,Kahn,PER,0.8769,urchade/gliner_small-v2.1,test
+doc0135_m0013,doc0135,5,0,3,She,PER,0.9255,urchade/gliner_small-v2.1,test
+doc0136_m0000,doc0136,0,0,12,Naomi van As,PER,0.9772,urchade/gliner_small-v2.1,test
+doc0136_m0001,doc0136,0,20,32,26 July 1983,DATE,0.9608,urchade/gliner_small-v2.1,test
+doc0136_m0002,doc0136,0,117,126,MHC Laren,ORG,0.972,urchade/gliner_small-v2.1,test
+doc0136_m0003,doc0136,1,0,3,She,PER,0.9232,urchade/gliner_small-v2.1,test
+doc0136_m0004,doc0136,1,27,52,Netherlands national team,ORG,0.9534,urchade/gliner_small-v2.1,test
+doc0136_m0005,doc0136,1,56,70,"June 20 , 2003",DATE,0.9771,urchade/gliner_small-v2.1,test
+doc0136_m0006,doc0136,2,0,3,She,PER,0.9023,urchade/gliner_small-v2.1,test
+doc0136_m0007,doc0136,2,22,33,Dutch squad,ORG,0.9197,urchade/gliner_small-v2.1,test
+doc0136_m0008,doc0136,2,69,73,2006,DATE,0.6861,urchade/gliner_small-v2.1,test
+doc0136_m0009,doc0136,3,20,32,South Africa,LOC,0.9291,urchade/gliner_small-v2.1,test
+doc0136_m0010,doc0136,4,0,7,In 2008,DATE,0.7185,urchade/gliner_small-v2.1,test
+doc0136_m0011,doc0136,4,8,20,Naomi van As,PER,0.9781,urchade/gliner_small-v2.1,test
+doc0136_m0012,doc0136,4,66,79,national team,ORG,0.8189,urchade/gliner_small-v2.1,test
+doc0136_m0013,doc0136,4,87,91,2008,DATE,0.7125,urchade/gliner_small-v2.1,test
+doc0136_m0014,doc0136,4,111,118,Beijing,LOC,0.9583,urchade/gliner_small-v2.1,test
+doc0136_m0015,doc0136,5,30,33,she,PER,0.9054,urchade/gliner_small-v2.1,test
+doc0136_m0016,doc0136,5,56,66,Dutch team,ORG,0.9448,urchade/gliner_small-v2.1,test
+doc0136_m0017,doc0136,6,0,3,She,PER,0.9202,urchade/gliner_small-v2.1,test
+doc0136_m0018,doc0136,6,78,92,Rio de Janeiro,LOC,0.9373,urchade/gliner_small-v2.1,test
+doc0136_m0019,doc0136,6,147,160,Great Britain,ORG,0.83,urchade/gliner_small-v2.1,test
+doc0136_m0020,doc0136,7,3,7,2009,DATE,0.8119,urchade/gliner_small-v2.1,test
+doc0136_m0021,doc0136,7,12,16,2016,DATE,0.79,urchade/gliner_small-v2.1,test
+doc0136_m0022,doc0136,7,19,22,she,PER,0.9057,urchade/gliner_small-v2.1,test
+doc0136_m0023,doc0136,7,33,36,FIH,ORG,0.9297,urchade/gliner_small-v2.1,test
+doc0136_m0024,doc0136,8,0,6,Van As,PER,0.8891,urchade/gliner_small-v2.1,test
+doc0136_m0025,doc0136,8,58,69,Sven Kramer,PER,0.9026,urchade/gliner_small-v2.1,test
+doc0137_m0000,doc0137,0,16,23,Armenia,LOC,0.8961,urchade/gliner_small-v2.1,test
+doc0137_m0001,doc0137,0,28,34,Iberia,LOC,0.9028,urchade/gliner_small-v2.1,test
+doc0137_m0002,doc0137,0,37,42,AD 51,DATE,0.9873,urchade/gliner_small-v2.1,test
+doc0137_m0003,doc0137,0,89,96,Tacitus,PER,0.9666,urchade/gliner_small-v2.1,test
+doc0137_m0004,doc0137,0,99,105,Annals,ORG,0.7551,urchade/gliner_small-v2.1,test
+doc0137_m0005,doc0137,1,62,88,Roman and Parthian empires,ORG,0.8561,urchade/gliner_small-v2.1,test
+doc0137_m0006,doc0137,1,109,117,Caucasus,LOC,0.9447,urchade/gliner_small-v2.1,test
+doc0137_m0007,doc0137,2,0,4,Rome,LOC,0.9622,urchade/gliner_small-v2.1,test
+doc0137_m0008,doc0137,2,23,31,Claudius,PER,0.9575,urchade/gliner_small-v2.1,test
+doc0137_m0009,doc0137,2,34,41,Parthia,LOC,0.9052,urchade/gliner_small-v2.1,test
+doc0137_m0010,doc0137,2,45,56,Vologases I,PER,0.9395,urchade/gliner_small-v2.1,test
+doc0137_m0011,doc0137,3,74,80,Iberia,LOC,0.9222,urchade/gliner_small-v2.1,test
+doc0137_m0012,doc0137,3,83,94,Mithridates,PER,0.9582,urchade/gliner_small-v2.1,test
+doc0137_m0013,doc0137,3,98,105,Armenia,LOC,0.9554,urchade/gliner_small-v2.1,test
+doc0137_m0014,doc0137,4,28,41,Roman support,ORG,0.799,urchade/gliner_small-v2.1,test
+doc0137_m0015,doc0137,4,64,75,Mithridates,PER,0.9712,urchade/gliner_small-v2.1,test
+doc0137_m0016,doc0137,4,83,98,Armenian throne,LOC,0.8326,urchade/gliner_small-v2.1,test
+doc0137_m0017,doc0137,4,102,107,35 AD,DATE,0.9828,urchade/gliner_small-v2.1,test
+doc0137_m0018,doc0137,5,79,86,Tacitus,PER,0.9322,urchade/gliner_small-v2.1,test
+doc0137_m0019,doc0137,5,114,125,Pharasmanes,PER,0.8325,urchade/gliner_small-v2.1,test
+doc0137_m0020,doc0137,5,132,143,Rhadamistus,PER,0.9023,urchade/gliner_small-v2.1,test
+doc0137_m0021,doc0137,6,22,33,Rhadamistus,PER,0.9531,urchade/gliner_small-v2.1,test
+doc0137_m0022,doc0137,6,102,117,Armenian throne,LOC,0.7514,urchade/gliner_small-v2.1,test
+doc0137_m0023,doc0137,7,0,12,The Iberians,ORG,0.8518,urchade/gliner_small-v2.1,test
+doc0137_m0024,doc0137,7,54,65,Mithridates,PER,0.8299,urchade/gliner_small-v2.1,test
+doc0137_m0025,doc0137,7,85,92,Gorneas,LOC,0.8331,urchade/gliner_small-v2.1,test
+doc0137_m0026,doc0137,7,95,100,Garni,LOC,0.666,urchade/gliner_small-v2.1,test
+doc0137_m0027,doc0137,7,133,139,Romans,ORG,0.6635,urchade/gliner_small-v2.1,test
+doc0137_m0028,doc0137,7,161,175,Caelius Pollio,PER,0.9733,urchade/gliner_small-v2.1,test
+doc0137_m0029,doc0137,7,194,203,Casperius,PER,0.9505,urchade/gliner_small-v2.1,test
+doc0137_m0030,doc0137,8,0,11,Rhadamistus,PER,0.9061,urchade/gliner_small-v2.1,test
+doc0137_m0031,doc0137,8,35,43,fortress,LOC,0.8855,urchade/gliner_small-v2.1,test
+doc0137_m0032,doc0137,9,0,6,Pollio,PER,0.9526,urchade/gliner_small-v2.1,test
+doc0137_m0033,doc0137,9,32,43,Rhadamistus,PER,0.9165,urchade/gliner_small-v2.1,test
+doc0137_m0034,doc0137,9,55,66,Mithridates,PER,0.9631,urchade/gliner_small-v2.1,test
+doc0137_m0035,doc0137,9,83,97,Roman soldiers,ORG,0.9129,urchade/gliner_small-v2.1,test
+doc0137_m0036,doc0137,10,20,31,Mithridates,PER,0.9736,urchade/gliner_small-v2.1,test
+doc0137_m0037,doc0137,10,41,49,fortress,LOC,0.8693,urchade/gliner_small-v2.1,test
+doc0137_m0038,doc0137,10,78,89,Rhadamistus,PER,0.9275,urchade/gliner_small-v2.1,test
+doc0137_m0039,doc0137,11,0,11,Rhadamistus,PER,0.9592,urchade/gliner_small-v2.1,test
+doc0137_m0040,doc0137,11,26,37,Mithridates,PER,0.9437,urchade/gliner_small-v2.1,test
+doc0137_m0041,doc0137,11,110,117,Armenia,LOC,0.868,urchade/gliner_small-v2.1,test
+doc0137_m0042,doc0137,12,21,28,Tacitus,PER,0.9093,urchade/gliner_small-v2.1,test
+doc0137_m0043,doc0137,12,37,48,Rhadamistus,PER,0.9575,urchade/gliner_small-v2.1,test
+doc0137_m0044,doc0137,12,147,151,Rome,LOC,0.9408,urchade/gliner_small-v2.1,test
+doc0137_m0045,doc0137,13,73,80,Armenia,LOC,0.983,urchade/gliner_small-v2.1,test
+doc0137_m0046,doc0137,13,85,91,Iberia,LOC,0.9123,urchade/gliner_small-v2.1,test
+doc0137_m0047,doc0137,13,149,160,Rhadamistus,PER,0.914,urchade/gliner_small-v2.1,test
+doc0137_m0048,doc0137,13,163,172,Tiridates,PER,0.9265,urchade/gliner_small-v2.1,test
+doc0137_m0049,doc0137,13,181,188,Armenia,LOC,0.9792,urchade/gliner_small-v2.1,test
+doc0137_m0050,doc0137,13,214,219,53 AD,DATE,0.9888,urchade/gliner_small-v2.1,test
+doc0137_m0051,doc0137,14,27,44,Armenian nobility,ORG,0.9174,urchade/gliner_small-v2.1,test
+doc0137_m0052,doc0137,14,67,78,Rhadamistus,PER,0.927,urchade/gliner_small-v2.1,test
+doc0137_m0053,doc0137,14,103,112,Tiridates,PER,0.9127,urchade/gliner_small-v2.1,test
+doc0137_m0054,doc0137,15,25,29,Rome,LOC,0.942,urchade/gliner_small-v2.1,test
+doc0137_m0055,doc0137,15,72,77,58–63,DATE,0.7099,urchade/gliner_small-v2.1,test
+doc0138_m0000,doc0138,0,0,9,Laytongku,LOC,0.7351,urchade/gliner_small-v2.1,test
+doc0138_m0001,doc0138,0,48,56,Letawkho,LOC,0.6939,urchade/gliner_small-v2.1,test
+doc0138_m0002,doc0138,0,108,135,Tambon Mae Chan Subdistrict,LOC,0.8818,urchade/gliner_small-v2.1,test
+doc0138_m0003,doc0138,0,139,155,Umphang District,LOC,0.7661,urchade/gliner_small-v2.1,test
+doc0138_m0004,doc0138,0,171,183,Tak Province,LOC,0.8407,urchade/gliner_small-v2.1,test
+doc0138_m0005,doc0138,0,223,244,Kanchanaburi Province,LOC,0.8803,urchade/gliner_small-v2.1,test
+doc0138_m0006,doc0138,1,33,44,Dawna Range,LOC,0.8968,urchade/gliner_small-v2.1,test
+doc0138_m0007,doc0138,1,66,102,Thungyai Naresuan Wildlife Sanctuary,ORG,0.9376,urchade/gliner_small-v2.1,test
+doc0138_m0008,doc0138,1,107,133,Umphang Wildlife Sanctuary,ORG,0.9515,urchade/gliner_small-v2.1,test
+doc0138_m0009,doc0138,3,0,9,Laytongku,LOC,0.812,urchade/gliner_small-v2.1,test
+doc0138_m0010,doc0138,3,34,38,2017,DATE,0.9365,urchade/gliner_small-v2.1,test
+doc0138_m0011,doc0138,4,76,96,Karen State of Burma,LOC,0.7618,urchade/gliner_small-v2.1,test
+doc0139_m0000,doc0139,0,0,9,Osaka Bay,LOC,0.9626,urchade/gliner_small-v2.1,test
+doc0139_m0001,doc0139,0,12,15,大阪湾,LOC,0.8947,urchade/gliner_small-v2.1,test
+doc0139_m0002,doc0139,1,26,36,Inland Sea,LOC,0.9569,urchade/gliner_small-v2.1,test
+doc0139_m0003,doc0139,1,64,77,Pacific Ocean,LOC,0.8656,urchade/gliner_small-v2.1,test
+doc0139_m0004,doc0139,1,85,96,Kii Channel,LOC,0.8929,urchade/gliner_small-v2.1,test
+doc0139_m0005,doc0139,1,139,149,Inland Sea,LOC,0.9661,urchade/gliner_small-v2.1,test
+doc0139_m0006,doc0139,1,157,170,Akashi Strait,LOC,0.92,urchade/gliner_small-v2.1,test
+doc0139_m0007,doc0139,2,31,43,Awaji Island,LOC,0.9587,urchade/gliner_small-v2.1,test
+doc0139_m0008,doc0139,2,98,122,Kansai metropolitan area,LOC,0.8375,urchade/gliner_small-v2.1,test
+doc0139_m0009,doc0139,3,15,20,Osaka,LOC,0.8483,urchade/gliner_small-v2.1,test
+doc0139_m0010,doc0139,3,33,38,Osaka,LOC,0.971,urchade/gliner_small-v2.1,test
+doc0139_m0011,doc0139,3,41,45,Kobe,LOC,0.9386,urchade/gliner_small-v2.1,test
+doc0139_m0012,doc0139,3,48,59,Nishinomiya,LOC,0.9296,urchade/gliner_small-v2.1,test
+doc0139_m0013,doc0139,3,62,67,Sakai,LOC,0.9538,urchade/gliner_small-v2.1,test
+doc0139_m0014,doc0139,3,70,79,Amagasaki,LOC,0.9454,urchade/gliner_small-v2.1,test
+doc0139_m0015,doc0139,3,86,92,Hannan,LOC,0.9548,urchade/gliner_small-v2.1,test
+doc0139_m0016,doc0139,4,52,61,Osaka Bay,LOC,0.8873,urchade/gliner_small-v2.1,test
+doc0139_m0017,doc0139,4,90,118,Kansai International Airport,LOC,0.8708,urchade/gliner_small-v2.1,test
+doc0139_m0018,doc0139,4,121,133,Kobe Airport,LOC,0.8087,urchade/gliner_small-v2.1,test
+doc0139_m0019,doc0139,4,136,147,Port Island,LOC,0.9048,urchade/gliner_small-v2.1,test
+doc0139_m0020,doc0139,4,154,166,Rokko Island,LOC,0.9358,urchade/gliner_small-v2.1,test
+doc0139_m0021,doc0139,5,36,45,Osaka Bay,LOC,0.9316,urchade/gliner_small-v2.1,test
+doc0139_m0022,doc0139,5,62,91,Seto Inland Sea National Park,ORG,0.9175,urchade/gliner_small-v2.1,test
+doc0139_m0023,doc0139,6,0,10,Industries,ORG,0.9165,urchade/gliner_small-v2.1,test
+doc0139_m0024,doc0139,6,25,34,Osaka Bay,LOC,0.9505,urchade/gliner_small-v2.1,test
+doc0139_m0025,doc0139,7,83,110,land reclaimed from the sea,LOC,0.6581,urchade/gliner_small-v2.1,test
+doc0139_m0026,doc0139,8,31,40,Osaka Bay,LOC,0.9623,urchade/gliner_small-v2.1,test
+doc0139_m0027,doc0139,8,78,90,Nippon Steel,ORG,0.964,urchade/gliner_small-v2.1,test
+doc0139_m0028,doc0139,8,142,145,ICT,ORG,0.958,urchade/gliner_small-v2.1,test
+doc0139_m0029,doc0139,9,55,63,research,ORG,0.8246,urchade/gliner_small-v2.1,test
+doc0139_m0030,doc0139,9,84,95,information,ORG,0.7332,urchade/gliner_small-v2.1,test
+doc0139_m0031,doc0139,10,41,54,science parks,LOC,0.7407,urchade/gliner_small-v2.1,test
+doc0139_m0032,doc0139,10,122,133,countryside,LOC,0.772,urchade/gliner_small-v2.1,test
+doc0139_m0033,doc0139,11,30,53,Osaka Aquarium Kaiyukan,ORG,0.8157,urchade/gliner_small-v2.1,test
+doc0139_m0034,doc0139,11,78,101,Tempozan Harbor Village,LOC,0.857,urchade/gliner_small-v2.1,test
+doc0139_m0035,doc0139,11,110,115,Osaka,LOC,0.7176,urchade/gliner_small-v2.1,test
+doc0140_m0000,doc0140,0,0,28,Vladimir Mitrofanovich Orlov,PER,0.9592,urchade/gliner_small-v2.1,test
+doc0140_m0001,doc0140,0,35,49,"July 15 , 1895",DATE,0.8904,urchade/gliner_small-v2.1,test
+doc0140_m0002,doc0140,0,52,66,"July 28 , 1938",DATE,0.9219,urchade/gliner_small-v2.1,test
+doc0140_m0003,doc0140,0,133,152,Soviet Naval Forces,ORG,0.9558,urchade/gliner_small-v2.1,test
+doc0140_m0004,doc0140,0,158,167,July 1931,DATE,0.8741,urchade/gliner_small-v2.1,test
+doc0140_m0005,doc0140,0,171,180,July 1937,DATE,0.9004,urchade/gliner_small-v2.1,test
+doc0140_m0006,doc0140,1,0,5,Orlov,PER,0.9813,urchade/gliner_small-v2.1,test
+doc0140_m0007,doc0140,1,18,25,Kherson,LOC,0.9515,urchade/gliner_small-v2.1,test
+doc0140_m0008,doc0140,1,55,68,Legal faculty,ORG,0.7942,urchade/gliner_small-v2.1,test
+doc0140_m0009,doc0140,1,72,96,St Petersburg University,ORG,0.901,urchade/gliner_small-v2.1,test
+doc0140_m0010,doc0140,2,0,2,He,PER,0.809,urchade/gliner_small-v2.1,test
+doc0140_m0011,doc0140,2,14,26,Baltic Fleet,ORG,0.9462,urchade/gliner_small-v2.1,test
+doc0140_m0012,doc0140,2,30,34,1916,DATE,0.9541,urchade/gliner_small-v2.1,test
+doc0140_m0013,doc0140,3,3,12,1919 - 20,DATE,0.9184,urchade/gliner_small-v2.1,test
+doc0140_m0014,doc0140,3,45,57,Baltic Fleet,ORG,0.9377,urchade/gliner_small-v2.1,test
+doc0140_m0015,doc0140,3,101,125,General Nikolai Yudenich,PER,0.8605,urchade/gliner_small-v2.1,test
+doc0140_m0016,doc0140,3,144,153,Petrograd,LOC,0.919,urchade/gliner_small-v2.1,test
+doc0140_m0017,doc0140,4,7,12,1920s,DATE,0.902,urchade/gliner_small-v2.1,test
+doc0140_m0018,doc0140,4,13,15,he,PER,0.8697,urchade/gliner_small-v2.1,test
+doc0140_m0019,doc0140,4,56,60,1923,DATE,0.9495,urchade/gliner_small-v2.1,test
+doc0140_m0020,doc0140,4,95,114,all naval academies,ORG,0.848,urchade/gliner_small-v2.1,test
+doc0140_m0021,doc0140,5,8,12,1926,DATE,0.794,urchade/gliner_small-v2.1,test
+doc0140_m0022,doc0140,5,17,21,1930,DATE,0.6888,urchade/gliner_small-v2.1,test
+doc0140_m0023,doc0140,5,22,24,he,PER,0.7566,urchade/gliner_small-v2.1,test
+doc0140_m0024,doc0140,5,39,54,Black Sea Fleet,ORG,0.9375,urchade/gliner_small-v2.1,test
+doc0140_m0025,doc0140,6,3,7,1931,DATE,0.9661,urchade/gliner_small-v2.1,test
+doc0140_m0026,doc0140,6,8,10,he,PER,0.8633,urchade/gliner_small-v2.1,test
+doc0140_m0027,doc0140,6,42,53,Soviet Navy,ORG,0.9665,urchade/gliner_small-v2.1,test
+doc0140_m0028,doc0140,6,61,65,1937,DATE,0.945,urchade/gliner_small-v2.1,test
+doc0140_m0029,doc0140,6,66,68,he,PER,0.6568,urchade/gliner_small-v2.1,test
+doc0140_m0030,doc0140,7,0,5,Orlov,PER,0.9696,urchade/gliner_small-v2.1,test
+doc0140_m0031,doc0140,7,22,34,10 July 1937,DATE,0.9051,urchade/gliner_small-v2.1,test
+doc0140_m0032,doc0140,7,65,77,28 July 1938,DATE,0.8504,urchade/gliner_small-v2.1,test
+doc0140_m0033,doc0140,8,0,2,He,PER,0.9209,urchade/gliner_small-v2.1,test
+doc0140_m0034,doc0140,8,37,41,1956,DATE,0.9207,urchade/gliner_small-v2.1,test
+doc0141_m0000,doc0141,0,0,11,Ooredoo QSC,ORG,0.8773,urchade/gliner_small-v2.1,test
+doc0141_m0001,doc0141,0,95,99,Doha,LOC,0.8791,urchade/gliner_small-v2.1,test
+doc0141_m0002,doc0141,0,102,107,Qatar,LOC,0.8647,urchade/gliner_small-v2.1,test
+doc0141_m0003,doc0141,1,0,7,Ooredoo,ORG,0.9497,urchade/gliner_small-v2.1,test
+doc0141_m0004,doc0141,1,90,142,domestic and international telecommunication markets,LOC,0.7564,urchade/gliner_small-v2.1,test
+doc0141_m0005,doc0141,1,198,217,residential markets,LOC,0.8808,urchade/gliner_small-v2.1,test
+doc0141_m0006,doc0141,2,17,22,world,LOC,0.7305,urchade/gliner_small-v2.1,test
+doc0141_m0007,doc0141,2,34,69,mobile telecommunications companies,ORG,0.6789,urchade/gliner_small-v2.1,test
+doc0141_m0008,doc0141,2,104,113,worldwide,LOC,0.7567,urchade/gliner_small-v2.1,test
+doc0141_m0009,doc0141,2,120,134,September 2015,DATE,0.967,urchade/gliner_small-v2.1,test
+doc0141_m0010,doc0141,3,8,15,Ooredoo,ORG,0.8362,urchade/gliner_small-v2.1,test
+doc0141_m0011,doc0141,4,0,7,Ooredoo,ORG,0.9417,urchade/gliner_small-v2.1,test
+doc0141_m0012,doc0141,4,30,41,Middle East,LOC,0.808,urchade/gliner_small-v2.1,test
+doc0141_m0013,doc0141,4,44,50,Europe,LOC,0.6774,urchade/gliner_small-v2.1,test
+doc0141_m0014,doc0141,4,55,59,Asia,LOC,0.6709,urchade/gliner_small-v2.1,test
+doc0141_m0015,doc0141,4,72,79,Algeria,LOC,0.8936,urchade/gliner_small-v2.1,test
+doc0141_m0016,doc0141,4,82,91,Indonesia,LOC,0.7734,urchade/gliner_small-v2.1,test
+doc0141_m0017,doc0141,4,94,98,Iraq,LOC,0.7189,urchade/gliner_small-v2.1,test
+doc0141_m0018,doc0141,4,101,107,Kuwait,LOC,0.7603,urchade/gliner_small-v2.1,test
+doc0141_m0019,doc0141,4,110,117,Myanmar,LOC,0.819,urchade/gliner_small-v2.1,test
+doc0141_m0020,doc0141,4,120,128,Maldives,LOC,0.8336,urchade/gliner_small-v2.1,test
+doc0141_m0021,doc0141,4,131,135,Oman,LOC,0.8762,urchade/gliner_small-v2.1,test
+doc0141_m0022,doc0141,4,138,147,Palestine,LOC,0.9158,urchade/gliner_small-v2.1,test
+doc0141_m0023,doc0141,4,150,155,Qatar,LOC,0.9287,urchade/gliner_small-v2.1,test
+doc0141_m0024,doc0141,4,160,167,Tunisia,LOC,0.9138,urchade/gliner_small-v2.1,test
+doc0141_m0025,doc0141,5,0,7,Ooredoo,ORG,0.6761,urchade/gliner_small-v2.1,test
+doc0141_m0026,doc0141,5,36,56,Qatar Stock Exchange,ORG,0.9015,urchade/gliner_small-v2.1,test
+doc0141_m0027,doc0141,5,65,94,Abu Dhabi Securities Exchange,ORG,0.901,urchade/gliner_small-v2.1,test
+doc0141_m0028,doc0141,6,0,7,Ooredoo,ORG,0.7811,urchade/gliner_small-v2.1,test
+doc0141_m0029,doc0141,6,86,100,September 2015,DATE,0.9287,urchade/gliner_small-v2.1,test
+doc0142_m0000,doc0142,0,0,23,Delia Buckley Gallagher,PER,0.979,urchade/gliner_small-v2.1,test
+doc0142_m0001,doc0142,0,31,44,11 March 1970,DATE,0.9525,urchade/gliner_small-v2.1,test
+doc0142_m0002,doc0142,0,82,86,Rome,LOC,0.9353,urchade/gliner_small-v2.1,test
+doc0142_m0003,doc0142,0,133,160,Inside the Vatican magazine,ORG,0.8265,urchade/gliner_small-v2.1,test
+doc0142_m0004,doc0142,1,0,3,She,PER,0.9143,urchade/gliner_small-v2.1,test
+doc0142_m0005,doc0142,1,23,26,CNN,ORG,0.9598,urchade/gliner_small-v2.1,test
+doc0142_m0006,doc0142,2,9,17,New York,LOC,0.9403,urchade/gliner_small-v2.1,test
+doc0142_m0007,doc0142,2,20,29,Gallagher,PER,0.9613,urchade/gliner_small-v2.1,test
+doc0142_m0008,doc0142,2,46,49,CNN,ORG,0.9208,urchade/gliner_small-v2.1,test
+doc0142_m0009,doc0142,2,50,65,Vatican Analyst,PER,0.6748,urchade/gliner_small-v2.1,test
+doc0142_m0010,doc0142,3,17,20,CNN,ORG,0.9597,urchade/gliner_small-v2.1,test
+doc0142_m0011,doc0142,3,33,36,she,PER,0.9173,urchade/gliner_small-v2.1,test
+doc0142_m0012,doc0142,3,46,50,Rome,LOC,0.9547,urchade/gliner_small-v2.1,test
+doc0142_m0013,doc0142,4,3,7,Rome,LOC,0.9092,urchade/gliner_small-v2.1,test
+doc0142_m0014,doc0142,4,10,13,she,PER,0.8678,urchade/gliner_small-v2.1,test
+doc0142_m0015,doc0142,4,40,57,Zenit News Agency,ORG,0.9479,urchade/gliner_small-v2.1,test
+doc0142_m0016,doc0142,5,0,19,The History Channel,ORG,0.7927,urchade/gliner_small-v2.1,test
+doc0142_m0017,doc0142,5,76,101,A & E Television Networks,ORG,0.8569,urchade/gliner_small-v2.1,test
+doc0142_m0018,doc0142,5,111,120,Gallagher,PER,0.945,urchade/gliner_small-v2.1,test
+doc0142_m0019,doc0142,5,135,144,Dan Brown,PER,0.9352,urchade/gliner_small-v2.1,test
+doc0142_m0020,doc0142,6,15,24,Gallagher,PER,0.6791,urchade/gliner_small-v2.1,test
+doc0142_m0021,doc0142,6,39,56,Angels and Demons,ORG,0.9373,urchade/gliner_small-v2.1,test
+doc0142_m0022,doc0142,6,94,98,Rome,LOC,0.8974,urchade/gliner_small-v2.1,test
+doc0142_m0023,doc0142,6,113,122,Tom Hanks,PER,0.9794,urchade/gliner_small-v2.1,test
+doc0142_m0024,doc0142,6,125,135,Ron Howard,PER,0.9711,urchade/gliner_small-v2.1,test
+doc0142_m0025,doc0142,6,140,149,Dan Brown,PER,0.9711,urchade/gliner_small-v2.1,test
+doc0142_m0026,doc0142,7,10,27,Pope Benedict XVI,PER,0.8984,urchade/gliner_small-v2.1,test
+doc0142_m0027,doc0142,7,70,82,John Paul II,PER,0.9647,urchade/gliner_small-v2.1,test
+doc0142_m0028,doc0142,7,112,118,Poland,LOC,0.9005,urchade/gliner_small-v2.1,test
+doc0142_m0029,doc0142,8,18,35,Pope John Paul II,PER,0.903,urchade/gliner_small-v2.1,test
+doc0142_m0030,doc0142,8,70,83,CNN Worldwide,ORG,0.9479,urchade/gliner_small-v2.1,test
+doc0143_m0000,doc0143,0,0,16,Saint John Eudes,PER,0.979,urchade/gliner_small-v2.1,test
+doc0143_m0001,doc0143,0,23,39,14 November 1601,DATE,0.9486,urchade/gliner_small-v2.1,test
+doc0143_m0002,doc0143,0,42,56,19 August 1680,DATE,0.8995,urchade/gliner_small-v2.1,test
+doc0143_m0003,doc0143,0,122,129,Eudists,ORG,0.8147,urchade/gliner_small-v2.1,test
+doc0143_m0004,doc0143,0,138,166,Order of Our Lady of Charity,ORG,0.9292,urchade/gliner_small-v2.1,test
+doc0143_m0005,doc0143,1,40,56,Oratory of Jesus,ORG,0.681,urchade/gliner_small-v2.1,test
+doc0143_m0006,doc0143,2,0,5,Eudes,PER,0.9792,urchade/gliner_small-v2.1,test
+doc0143_m0007,doc0143,2,37,50,Sacred Hearts,ORG,0.9559,urchade/gliner_small-v2.1,test
+doc0143_m0008,doc0143,2,140,153,Sacred Hearts,ORG,0.9102,urchade/gliner_small-v2.1,test
+doc0143_m0009,doc0143,3,0,2,He,PER,0.8517,urchade/gliner_small-v2.1,test
+doc0143_m0010,doc0143,3,28,34,France,LOC,0.866,urchade/gliner_small-v2.1,test
+doc0143_m0011,doc0143,3,45,50,Paris,LOC,0.9132,urchade/gliner_small-v2.1,test
+doc0143_m0012,doc0143,3,55,65,Versailles,LOC,0.9137,urchade/gliner_small-v2.1,test
+doc0143_m0013,doc0143,4,0,12,Father Eudes,PER,0.9784,urchade/gliner_small-v2.1,test
+doc0143_m0014,doc0143,4,57,70,Sacred Hearts,ORG,0.8634,urchade/gliner_small-v2.1,test
+doc0143_m0015,doc0143,4,97,107,Jansenists,ORG,0.7778,urchade/gliner_small-v2.1,test
+doc0143_m0016,doc0143,5,0,5,Eudes,PER,0.9776,urchade/gliner_small-v2.1,test
+doc0143_m0017,doc0143,5,34,42,mid-1925,DATE,0.7998,urchade/gliner_small-v2.1,test
+doc0144_m0000,doc0144,0,2,13,Three Lions,ORG,0.7042,urchade/gliner_small-v2.1,test
+doc0144_m0001,doc0144,0,107,111,1996,DATE,0.7921,urchade/gliner_small-v2.1,test
+doc0144_m0002,doc0144,0,140,159,The Lightning Seeds,ORG,0.868,urchade/gliner_small-v2.1,test
+doc0144_m0003,doc0144,0,172,193,England football team,ORG,0.7323,urchade/gliner_small-v2.1,test
+doc0144_m0004,doc0144,1,29,44,Lightning Seeds,ORG,0.7713,urchade/gliner_small-v2.1,test
+doc0144_m0005,doc0144,1,47,58,Ian Broudie,PER,0.955,urchade/gliner_small-v2.1,test
+doc0144_m0006,doc0144,1,76,89,David Baddiel,PER,0.9566,urchade/gliner_small-v2.1,test
+doc0144_m0007,doc0144,1,94,107,Frank Skinner,PER,0.9679,urchade/gliner_small-v2.1,test
+doc0144_m0008,doc0144,1,154,177,Fantasy Football League,ORG,0.6812,urchade/gliner_small-v2.1,test
+doc0144_m0009,doc0144,2,39,60,England football team,ORG,0.8361,urchade/gliner_small-v2.1,test
+doc0144_m0010,doc0144,2,97,118,Royal Arms of England,ORG,0.7409,urchade/gliner_small-v2.1,test
+doc0144_m0011,doc0144,3,48,62,British charts,LOC,0.6689,urchade/gliner_small-v2.1,test
+doc0144_m0012,doc0144,4,21,29,Lou Bega,PER,0.9529,urchade/gliner_small-v2.1,test
+doc0144_m0013,doc0144,5,5,13,Band Aid,ORG,0.9425,urchade/gliner_small-v2.1,test
+doc0144_m0014,doc0144,5,16,24,Band Aid,ORG,0.9503,urchade/gliner_small-v2.1,test
+doc0144_m0015,doc0144,5,32,40,Band Aid,ORG,0.9438,urchade/gliner_small-v2.1,test
+doc0144_m0016,doc0144,6,35,37,UK,LOC,0.7803,urchade/gliner_small-v2.1,test
+doc0144_m0017,doc0144,6,100,112,England team,ORG,0.9218,urchade/gliner_small-v2.1,test
+doc0144_m0018,doc0144,7,58,74,English football,ORG,0.7512,urchade/gliner_small-v2.1,test
+doc0144_m0019,doc0144,7,81,85,1996,DATE,0.9111,urchade/gliner_small-v2.1,test
+doc0144_m0020,doc0144,8,93,100,England,LOC,0.8498,urchade/gliner_small-v2.1,test
+doc0145_m0000,doc0145,0,16,20,2007,DATE,0.8711,urchade/gliner_small-v2.1,test
+doc0145_m0001,doc0145,0,87,98,Ash Brannon,PER,0.9706,urchade/gliner_small-v2.1,test
+doc0145_m0002,doc0145,0,103,113,Chris Buck,PER,0.9598,urchade/gliner_small-v2.1,test
+doc0145_m0003,doc0145,1,26,38,Shia LaBeouf,PER,0.9837,urchade/gliner_small-v2.1,test
+doc0145_m0004,doc0145,1,41,53,Jeff Bridges,PER,0.9559,urchade/gliner_small-v2.1,test
+doc0145_m0005,doc0145,1,56,71,Zooey Deschanel,PER,0.9484,urchade/gliner_small-v2.1,test
+doc0145_m0006,doc0145,1,74,85,James Woods,PER,0.9572,urchade/gliner_small-v2.1,test
+doc0145_m0007,doc0145,1,92,101,Jon Heder,PER,0.9562,urchade/gliner_small-v2.1,test
+doc0145_m0008,doc0145,2,20,24,2002,DATE,0.8658,urchade/gliner_small-v2.1,test
+doc0145_m0009,doc0145,2,28,51,Sony Pictures Animation,ORG,0.9594,urchade/gliner_small-v2.1,test
+doc0145_m0010,doc0145,3,26,39,United States,LOC,0.8645,urchade/gliner_small-v2.1,test
+doc0145_m0011,doc0145,3,43,56,"June 8 , 2007",DATE,0.9604,urchade/gliner_small-v2.1,test
+doc0145_m0012,doc0145,3,82,99,Columbia Pictures,ORG,0.9837,urchade/gliner_small-v2.1,test
+doc0145_m0013,doc0145,4,122,133,North Shore,LOC,0.9204,urchade/gliner_small-v2.1,test
+doc0145_m0014,doc0145,5,20,32,Kelly Slater,PER,0.9801,urchade/gliner_small-v2.1,test
+doc0145_m0015,doc0145,5,37,48,Rob Machado,PER,0.9778,urchade/gliner_small-v2.1,test
+doc0145_m0016,doc0145,7,56,73,"January 17 , 2017",DATE,0.9606,urchade/gliner_small-v2.1,test
+doc0146_m0000,doc0146,0,16,34,indigenous peoples,ORG,0.8341,urchade/gliner_small-v2.1,test
+doc0146_m0001,doc0146,0,84,102,indigenous peoples,ORG,0.8582,urchade/gliner_small-v2.1,test
+doc0146_m0002,doc0146,1,0,18,Indigenous peoples,ORG,0.704,urchade/gliner_small-v2.1,test
+doc0146_m0003,doc0146,1,188,202,colonial power,ORG,0.9055,urchade/gliner_small-v2.1,test
+doc0146_m0004,doc0146,2,48,62,Raphael Lemkin,PER,0.9881,urchade/gliner_small-v2.1,test
+doc0146_m0005,doc0146,2,70,86,mid-20th century,DATE,0.9666,urchade/gliner_small-v2.1,test
+doc0146_m0006,doc0146,2,159,186,Spanish and British empires,ORG,0.8667,urchade/gliner_small-v2.1,test
+doc0146_m0007,doc0146,2,237,257,indigenous territory,LOC,0.6722,urchade/gliner_small-v2.1,test
+doc0146_m0008,doc0146,2,315,332,indigenous groups,ORG,0.7327,urchade/gliner_small-v2.1,test
+doc0146_m0009,doc0146,2,340,348,Americas,LOC,0.9196,urchade/gliner_small-v2.1,test
+doc0146_m0010,doc0146,2,351,360,Australia,LOC,0.9205,urchade/gliner_small-v2.1,test
+doc0146_m0011,doc0146,2,363,369,Africa,LOC,0.8873,urchade/gliner_small-v2.1,test
+doc0146_m0012,doc0146,2,374,378,Asia,LOC,0.8841,urchade/gliner_small-v2.1,test
+doc0146_m0013,doc0146,3,13,19,Lemkin,PER,0.9545,urchade/gliner_small-v2.1,test
+doc0146_m0014,doc0146,4,0,2,He,PER,0.8791,urchade/gliner_small-v2.1,test
+doc0146_m0015,doc0146,4,87,108,indigenous population,ORG,0.695,urchade/gliner_small-v2.1,test
+doc0146_m0016,doc0146,5,68,84,indigenous group,ORG,0.8426,urchade/gliner_small-v2.1,test
+doc0146_m0017,doc0146,6,13,34,David Maybury - Lewis,PER,0.9178,urchade/gliner_small-v2.1,test
+doc0146_m0018,doc0146,8,27,33,Lemkin,PER,0.9776,urchade/gliner_small-v2.1,test
+doc0146_m0019,doc0146,10,50,68,Chinese government,ORG,0.9605,urchade/gliner_small-v2.1,test
+doc0146_m0020,doc0146,10,97,110,US government,ORG,0.9657,urchade/gliner_small-v2.1,test
+doc0147_m0000,doc0147,0,0,7,Kalinga,LOC,0.9514,urchade/gliner_small-v2.1,test
+doc0147_m0001,doc0147,1,31,45,Kalinga region,LOC,0.8308,urchade/gliner_small-v2.1,test
+doc0147_m0002,doc0147,1,63,69,Odisha,LOC,0.741,urchade/gliner_small-v2.1,test
+doc0147_m0003,doc0147,1,74,88,Andhra Pradesh,LOC,0.8846,urchade/gliner_small-v2.1,test
+doc0147_m0004,doc0147,2,12,22,Duryodhana,PER,0.8932,urchade/gliner_small-v2.1,test
+doc0147_m0005,doc0147,2,31,40,Bhanumati,PER,0.9052,urchade/gliner_small-v2.1,test
+doc0147_m0006,doc0147,2,50,57,Kalinga,LOC,0.9559,urchade/gliner_small-v2.1,test
+doc0147_m0007,doc0147,3,0,8,Kalingas,PER,0.6898,urchade/gliner_small-v2.1,test
+doc0147_m0008,doc0147,3,20,30,Duryodhana,PER,0.9388,urchade/gliner_small-v2.1,test
+doc0147_m0009,doc0147,3,38,49,Kurukshetra,LOC,0.7248,urchade/gliner_small-v2.1,test
+doc0147_m0010,doc0147,4,57,62,Angas,LOC,0.9001,urchade/gliner_small-v2.1,test
+doc0147_m0011,doc0147,4,90,96,Vangas,LOC,0.7328,urchade/gliner_small-v2.1,test
+doc0147_m0012,doc0147,4,108,119,West Bengal,LOC,0.8306,urchade/gliner_small-v2.1,test
+doc0147_m0013,doc0147,4,124,134,Bangladesh,LOC,0.6509,urchade/gliner_small-v2.1,test
+doc0147_m0014,doc0147,4,139,147,Kalingas,LOC,0.7854,urchade/gliner_small-v2.1,test
+doc0147_m0015,doc0147,4,174,181,Pundras,LOC,0.7484,urchade/gliner_small-v2.1,test
+doc0147_m0016,doc0147,4,192,202,Bangladesh,LOC,0.7328,urchade/gliner_small-v2.1,test
+doc0147_m0017,doc0147,4,207,218,West Bengal,LOC,0.8822,urchade/gliner_small-v2.1,test
+doc0147_m0018,doc0147,4,231,237,Suhmas,PER,0.8903,urchade/gliner_small-v2.1,test
+doc0147_m0019,doc0147,4,271,282,West Bengal,LOC,0.8467,urchade/gliner_small-v2.1,test
+doc0147_m0020,doc0147,5,15,24,Dantapura,LOC,0.9368,urchade/gliner_small-v2.1,test
+doc0147_m0021,doc0147,5,29,37,Rajapura,LOC,0.9329,urchade/gliner_small-v2.1,test
+doc0147_m0022,doc0147,5,43,50,Kalinga,LOC,0.9682,urchade/gliner_small-v2.1,test
+doc0147_m0023,doc0147,5,108,115,Kalinga,LOC,0.9389,urchade/gliner_small-v2.1,test
+doc0147_m0024,doc0147,5,156,163,Kalinga,LOC,0.9477,urchade/gliner_small-v2.1,test
+doc0148_m0000,doc0148,0,0,12,Lappeenranta,LOC,0.9192,urchade/gliner_small-v2.1,test
+doc0148_m0001,doc0148,0,78,84,Saimaa,LOC,0.8316,urchade/gliner_small-v2.1,test
+doc0148_m0002,doc0148,1,28,41,South Karelia,LOC,0.917,urchade/gliner_small-v2.1,test
+doc0148_m0003,doc0148,2,35,47,Lappeenranta,LOC,0.9795,urchade/gliner_small-v2.1,test
+doc0148_m0004,doc0148,2,71,78,Finland,LOC,0.7488,urchade/gliner_small-v2.1,test
+doc0148_m0005,doc0148,3,32,40,Joutseno,LOC,0.9435,urchade/gliner_small-v2.1,test
+doc0148_m0006,doc0148,3,63,75,Lappeenranta,LOC,0.9212,urchade/gliner_small-v2.1,test
+doc0148_m0007,doc0148,3,79,95,"January 1 , 2009",DATE,0.9569,urchade/gliner_small-v2.1,test
+doc0148_m0008,doc0148,3,134,140,Ylämaa,LOC,0.936,urchade/gliner_small-v2.1,test
+doc0148_m0009,doc0148,3,144,160,"January 1 , 2010",DATE,0.9707,urchade/gliner_small-v2.1,test
+doc0148_m0010,doc0148,4,0,12,Lappeenranta,LOC,0.9869,urchade/gliner_small-v2.1,test
+doc0148_m0011,doc0148,4,61,68,Finland,LOC,0.7867,urchade/gliner_small-v2.1,test
+doc0148_m0012,doc0148,4,74,86,Lappeenranta,LOC,0.9616,urchade/gliner_small-v2.1,test
+doc0148_m0013,doc0148,4,116,153,Saimaa University of Applied Sciences,ORG,0.9545,urchade/gliner_small-v2.1,test
+doc0148_m0014,doc0148,5,0,12,Lappeenranta,LOC,0.9632,urchade/gliner_small-v2.1,test
+doc0148_m0015,doc0148,5,44,64,South - East Finland,LOC,0.6924,urchade/gliner_small-v2.1,test
+doc0148_m0016,doc0148,5,94,96,EU,ORG,0.9076,urchade/gliner_small-v2.1,test
+doc0148_m0017,doc0148,5,129,137,Helsinki,LOC,0.8517,urchade/gliner_small-v2.1,test
+doc0148_m0018,doc0148,5,142,156,St. Petersburg,LOC,0.7757,urchade/gliner_small-v2.1,test
+doc0148_m0019,doc0148,6,34,45,Lake Saimaa,LOC,0.9162,urchade/gliner_small-v2.1,test
+doc0148_m0020,doc0148,7,0,12,Lappeenranta,LOC,0.9693,urchade/gliner_small-v2.1,test
+doc0148_m0021,doc0148,7,82,90,Helsinki,LOC,0.9739,urchade/gliner_small-v2.1,test
+doc0148_m0022,doc0148,7,112,120,Helsinki,LOC,0.975,urchade/gliner_small-v2.1,test
+doc0148_m0023,doc0148,8,0,12,Lappeenranta,LOC,0.9451,urchade/gliner_small-v2.1,test
+doc0148_m0024,doc0148,9,0,12,Lappeenranta,LOC,0.9589,urchade/gliner_small-v2.1,test
+doc0148_m0025,doc0148,9,129,132,WWF,ORG,0.9633,urchade/gliner_small-v2.1,test
+doc0149_m0000,doc0149,0,0,14,Pierre Seghers,PER,0.99,urchade/gliner_small-v2.1,test
+doc0149_m0001,doc0149,0,17,31,5 January 1906,DATE,0.9403,urchade/gliner_small-v2.1,test
+doc0149_m0002,doc0149,0,34,39,Paris,LOC,0.9642,urchade/gliner_small-v2.1,test
+doc0149_m0003,doc0149,0,42,57,4 November 1987,DATE,0.9484,urchade/gliner_small-v2.1,test
+doc0149_m0004,doc0149,0,60,67,Créteil,LOC,0.9431,urchade/gliner_small-v2.1,test
+doc0149_m0005,doc0149,1,28,30,he,PER,0.7696,urchade/gliner_small-v2.1,test
+doc0149_m0006,doc0149,1,48,74,French Resistance movement,ORG,0.9595,urchade/gliner_small-v2.1,test
+doc0149_m0007,doc0149,2,0,2,He,PER,0.7824,urchade/gliner_small-v2.1,test
+doc0149_m0008,doc0149,2,59,79,Poètes d’aujourd’hui,ORG,0.8098,urchade/gliner_small-v2.1,test
+doc0149_m0009,doc0149,2,82,100,Contemporary poets,ORG,0.7924,urchade/gliner_small-v2.1,test
+doc0149_m0010,doc0149,2,106,110,1944,DATE,0.9397,urchade/gliner_small-v2.1,test
+doc0149_m0011,doc0149,2,223,227,1972,DATE,0.6891,urchade/gliner_small-v2.1,test
+doc0149_m0012,doc0149,3,9,26,François Lachenal,PER,0.9777,urchade/gliner_small-v2.1,test
+doc0149_m0013,doc0149,3,29,40,Paul Eluard,PER,0.976,urchade/gliner_small-v2.1,test
+doc0149_m0014,doc0149,3,45,57,Jean Lescure,PER,0.9839,urchade/gliner_small-v2.1,test
+doc0149_m0015,doc0149,3,74,78,1943,DATE,0.941,urchade/gliner_small-v2.1,test
+doc0149_m0016,doc0149,3,111,128,French Resistance,ORG,0.9708,urchade/gliner_small-v2.1,test
+doc0149_m0017,doc0149,4,42,44,he,PER,0.771,urchade/gliner_small-v2.1,test
+doc0149_m0018,doc0149,4,73,89,Légion d'honneur,ORG,0.8484,urchade/gliner_small-v2.1,test
+doc0149_m0019,doc0149,4,97,101,1976,DATE,0.9175,urchade/gliner_small-v2.1,test
+doc0149_m0020,doc0149,5,0,2,He,PER,0.7582,urchade/gliner_small-v2.1,test
+doc0149_m0021,doc0149,5,31,55,Saint Andrews University,ORG,0.9533,urchade/gliner_small-v2.1,test
+doc0149_m0022,doc0149,5,58,66,Scotland,LOC,0.9314,urchade/gliner_small-v2.1,test
+doc0149_m0023,doc0149,6,0,2,He,PER,0.9089,urchade/gliner_small-v2.1,test
+doc0149_m0024,doc0149,6,20,41,Montparnasse Cemetery,LOC,0.9474,urchade/gliner_small-v2.1,test
+doc0149_m0025,doc0149,7,53,74,Musée du Montparnasse,ORG,0.8946,urchade/gliner_small-v2.1,test
+doc0149_m0026,doc0149,7,78,83,Paris,LOC,0.9416,urchade/gliner_small-v2.1,test
+doc0149_m0027,doc0149,7,87,91,2011,DATE,0.9565,urchade/gliner_small-v2.1,test
+doc0150_m0000,doc0150,0,0,12,Aramis Ayala,PER,0.9853,urchade/gliner_small-v2.1,test
+doc0150_m0001,doc0150,0,20,37,"February 2 , 1975",DATE,0.9295,urchade/gliner_small-v2.1,test
+doc0150_m0002,doc0150,0,70,109,Ninth Judicial Circuit Court of Florida,ORG,0.7274,urchade/gliner_small-v2.1,test
+doc0150_m0003,doc0150,1,0,5,Ayala,PER,0.9678,urchade/gliner_small-v2.1,test
+doc0150_m0004,doc0150,1,21,34,November 2016,DATE,0.9667,urchade/gliner_small-v2.1,test
+doc0150_m0005,doc0150,2,0,5,Ayala,PER,0.972,urchade/gliner_small-v2.1,test
+doc0150_m0006,doc0150,2,18,25,Saginaw,LOC,0.9213,urchade/gliner_small-v2.1,test
+doc0150_m0007,doc0150,2,28,36,Michigan,LOC,0.9495,urchade/gliner_small-v2.1,test
+doc0150_m0008,doc0150,2,62,84,University of Michigan,ORG,0.9328,urchade/gliner_small-v2.1,test
+doc0150_m0009,doc0150,3,0,3,She,PER,0.9072,urchade/gliner_small-v2.1,test
+doc0150_m0010,doc0150,3,42,63,University of Detroit,ORG,0.8562,urchade/gliner_small-v2.1,test
+doc0150_m0011,doc0150,4,98,117,Governor Rick Scott,PER,0.8915,urchade/gliner_small-v2.1,test
+doc0150_m0012,doc0150,5,54,78,Supreme Court of Florida,ORG,0.8292,urchade/gliner_small-v2.1,test
+doc0150_m0013,doc0150,5,88,101,federal court,LOC,0.8008,urchade/gliner_small-v2.1,test
+doc0150_m0014,doc0150,6,0,5,Ayala,PER,0.8907,urchade/gliner_small-v2.1,test
+doc0150_m0015,doc0150,6,15,28,Supreme Court,ORG,0.9105,urchade/gliner_small-v2.1,test
+doc0150_m0016,doc0150,6,42,56,Gov Rick Scott,PER,0.7712,urchade/gliner_small-v2.1,test
+doc0150_m0017,doc0150,7,4,25,Florida Supreme Court,ORG,0.9039,urchade/gliner_small-v2.1,test
+doc0150_m0018,doc0150,7,40,45,Ayala,PER,0.9542,urchade/gliner_small-v2.1,test
+doc0150_m0019,doc0150,7,57,65,Governor,PER,0.8958,urchade/gliner_small-v2.1,test
+doc0150_m0020,doc0150,7,111,116,Ayala,PER,0.9497,urchade/gliner_small-v2.1,test
+doc0151_m0000,doc0151,0,4,38,Berlin - Hohenschönhausen Memorial,ORG,0.8462,urchade/gliner_small-v2.1,test
+doc0151_m0001,doc0151,0,79,85,Berlin,LOC,0.7582,urchade/gliner_small-v2.1,test
+doc0151_m0002,doc0151,0,105,125,Lichtenberg district,LOC,0.7563,urchade/gliner_small-v2.1,test
+doc0151_m0003,doc0151,0,145,167,Alt - Hohenschönhausen,LOC,0.9017,urchade/gliner_small-v2.1,test
+doc0151_m0004,doc0151,0,200,216,Hohenschönhausen,LOC,0.7354,urchade/gliner_small-v2.1,test
+doc0151_m0005,doc0151,1,17,21,1994,DATE,0.9499,urchade/gliner_small-v2.1,test
+doc0151_m0006,doc0151,1,132,137,Stasi,ORG,0.9282,urchade/gliner_small-v2.1,test
+doc0151_m0007,doc0151,2,73,96,Hohenschönhausen prison,LOC,0.8845,urchade/gliner_small-v2.1,test
+doc0151_m0008,doc0151,2,116,129,demonstrators,PER,0.7133,urchade/gliner_small-v2.1,test
+doc0151_m0009,doc0151,2,152,163,Berlin Wall,LOC,0.69,urchade/gliner_small-v2.1,test
+doc0151_m0010,doc0151,2,175,193,prison authorities,ORG,0.8452,urchade/gliner_small-v2.1,test
+doc0151_m0011,doc0151,3,63,69,prison,LOC,0.6769,urchade/gliner_small-v2.1,test
+doc0151_m0012,doc0151,3,144,168,East German institutions,ORG,0.7078,urchade/gliner_small-v2.1,test
+doc0151_m0013,doc0151,4,0,10,The prison,LOC,0.7465,urchade/gliner_small-v2.1,test
+doc0151_m0014,doc0151,4,31,35,2006,DATE,0.9041,urchade/gliner_small-v2.1,test
+doc0151_m0015,doc0151,4,70,74,2017,DATE,0.8858,urchade/gliner_small-v2.1,test
+doc0151_m0016,doc0151,5,35,77,Platform of European Memory and Conscience,ORG,0.932,urchade/gliner_small-v2.1,test
+doc0152_m0000,doc0152,0,95,113,Tokugawa Shogunate,ORG,0.8466,urchade/gliner_small-v2.1,test
+doc0152_m0001,doc0152,0,116,131,Tokugawa Ieyasu,PER,0.9479,urchade/gliner_small-v2.1,test
+doc0152_m0002,doc0152,1,28,36,Tokugawa,PER,0.8927,urchade/gliner_small-v2.1,test
+doc0152_m0003,doc0152,1,111,140,Tokyo Metropolitan Government,ORG,0.8835,urchade/gliner_small-v2.1,test
+doc0152_m0004,doc0152,2,15,25,Shiba Park,LOC,0.9431,urchade/gliner_small-v2.1,test
+doc0152_m0005,doc0152,2,60,69,Zōjō - ji,LOC,0.8736,urchade/gliner_small-v2.1,test
+doc0152_m0006,doc0152,2,141,152,Tokyo Tower,LOC,0.9326,urchade/gliner_small-v2.1,test
+doc0152_m0007,doc0152,2,155,171,Shiba Tōshō - gū,LOC,0.8382,urchade/gliner_small-v2.1,test
+doc0152_m0008,doc0152,3,0,16,Shiba Tōshō - gū,LOC,0.8408,urchade/gliner_small-v2.1,test
+doc0152_m0009,doc0152,3,78,83,Tokyo,LOC,0.8192,urchade/gliner_small-v2.1,test
+doc0152_m0010,doc0152,3,166,182,Tokugawa Iemitsu,PER,0.9816,urchade/gliner_small-v2.1,test
+doc0152_m0011,doc0152,3,282,286,1641,DATE,0.9529,urchade/gliner_small-v2.1,test
+doc0152_m0012,doc0152,4,87,103,Natural Monument,LOC,0.721,urchade/gliner_small-v2.1,test
+doc0152_m0013,doc0152,4,107,111,1956,DATE,0.9605,urchade/gliner_small-v2.1,test
+doc0152_m0014,doc0152,5,56,61,Tokyo,LOC,0.6724,urchade/gliner_small-v2.1,test
+doc0152_m0015,doc0152,5,91,101,Oji Shrine,LOC,0.8038,urchade/gliner_small-v2.1,test
+doc0153_m0000,doc0153,0,0,44,Shihlin Electric and Engineering Corporation,ORG,0.9766,urchade/gliner_small-v2.1,test
+doc0153_m0001,doc0153,0,67,73,Taipei,LOC,0.9478,urchade/gliner_small-v2.1,test
+doc0153_m0002,doc0153,0,76,82,Taiwan,LOC,0.8905,urchade/gliner_small-v2.1,test
+doc0153_m0003,doc0153,1,83,102,Mitsubishi Electric,ORG,0.9386,urchade/gliner_small-v2.1,test
+doc0153_m0004,doc0153,1,117,131,France Transfo,ORG,0.8335,urchade/gliner_small-v2.1,test
+doc0153_m0005,doc0153,1,136,162,Schneider Electric Company,ORG,0.7963,urchade/gliner_small-v2.1,test
+doc0153_m0006,doc0153,2,0,16,Shihlin Electric,ORG,0.9728,urchade/gliner_small-v2.1,test
+doc0153_m0007,doc0153,2,32,36,1955,DATE,0.9472,urchade/gliner_small-v2.1,test
+doc0153_m0008,doc0153,3,70,89,Mitsubishi Electric,ORG,0.9126,urchade/gliner_small-v2.1,test
+doc0153_m0009,doc0153,4,0,16,Shihlin Electric,ORG,0.9741,urchade/gliner_small-v2.1,test
+doc0153_m0010,doc0153,4,22,29,Q1 2009,DATE,0.9501,urchade/gliner_small-v2.1,test
+doc0153_m0011,doc0153,5,15,31,Shihlin Electric,ORG,0.9408,urchade/gliner_small-v2.1,test
+doc0153_m0012,doc0153,5,68,74,Taiwan,LOC,0.8866,urchade/gliner_small-v2.1,test
+doc0153_m0013,doc0153,5,82,89,Hsinchu,LOC,0.8635,urchade/gliner_small-v2.1,test
+doc0153_m0014,doc0153,5,94,108,Mainland China,LOC,0.7927,urchade/gliner_small-v2.1,test
+doc0153_m0015,doc0153,5,117,123,Xiamen,LOC,0.8862,urchade/gliner_small-v2.1,test
+doc0153_m0016,doc0153,5,126,132,Suzhou,LOC,0.7445,urchade/gliner_small-v2.1,test
+doc0153_m0017,doc0153,5,135,139,Wuxi,LOC,0.8743,urchade/gliner_small-v2.1,test
+doc0153_m0018,doc0153,5,142,151,Changzhou,LOC,0.9384,urchade/gliner_small-v2.1,test
+doc0153_m0019,doc0153,5,154,160,Fuzhou,LOC,0.9474,urchade/gliner_small-v2.1,test
+doc0153_m0020,doc0153,5,165,170,Wuhan,LOC,0.9476,urchade/gliner_small-v2.1,test
+doc0153_m0021,doc0153,5,177,184,Vietnam,LOC,0.7499,urchade/gliner_small-v2.1,test
+doc0153_m0022,doc0153,5,201,208,Vietnam,LOC,0.8017,urchade/gliner_small-v2.1,test
+doc0154_m0000,doc0154,0,15,22,Orontes,LOC,0.795,urchade/gliner_small-v2.1,test
+doc0154_m0001,doc0154,0,103,110,Orontes,LOC,0.928,urchade/gliner_small-v2.1,test
+doc0154_m0002,doc0154,1,38,45,Antakya,LOC,0.9357,urchade/gliner_small-v2.1,test
+doc0154_m0003,doc0154,1,48,54,Turkey,LOC,0.7998,urchade/gliner_small-v2.1,test
+doc0154_m0004,doc0154,2,0,7,Antioch,LOC,0.8977,urchade/gliner_small-v2.1,test
+doc0154_m0005,doc0154,2,40,57,fourth century BC,DATE,0.8059,urchade/gliner_small-v2.1,test
+doc0154_m0006,doc0154,2,61,79,Seleucus I Nicator,PER,0.9466,urchade/gliner_small-v2.1,test
+doc0154_m0007,doc0154,2,89,108,Alexander the Great,PER,0.9292,urchade/gliner_small-v2.1,test
+doc0154_m0008,doc0154,3,138,147,Silk Road,LOC,0.8425,urchade/gliner_small-v2.1,test
+doc0154_m0009,doc0154,3,158,168,Royal Road,LOC,0.7982,urchade/gliner_small-v2.1,test
+doc0154_m0010,doc0154,4,22,32,Alexandria,LOC,0.9207,urchade/gliner_small-v2.1,test
+doc0154_m0011,doc0154,5,31,50,Hellenistic Judaism,ORG,0.8757,urchade/gliner_small-v2.1,test
+doc0154_m0012,doc0154,6,33,40,Antioch,LOC,0.9123,urchade/gliner_small-v2.1,test
+doc0154_m0013,doc0154,6,61,73,Roman Empire,ORG,0.823,urchade/gliner_small-v2.1,test
+doc0154_m0014,doc0154,6,157,161,Rome,LOC,0.7185,urchade/gliner_small-v2.1,test
+doc0154_m0015,doc0154,7,0,7,Antioch,LOC,0.9637,urchade/gliner_small-v2.1,test
+doc0154_m0016,doc0154,7,140,159,Hellenistic Judaism,ORG,0.8523,urchade/gliner_small-v2.1,test
+doc0154_m0017,doc0154,8,0,27,The Christian New Testament,ORG,0.7761,urchade/gliner_small-v2.1,test
+doc0154_m0018,doc0154,8,52,61,Christian,PER,0.7964,urchade/gliner_small-v2.1,test
+doc0154_m0019,doc0154,8,81,88,Antioch,LOC,0.9355,urchade/gliner_small-v2.1,test
+doc0154_m0020,doc0154,9,89,100,Antiochenes,LOC,0.7748,urchade/gliner_small-v2.1,test
+doc0154_m0021,doc0154,10,247,254,Antioch,LOC,0.9383,urchade/gliner_small-v2.1,test
+doc0155_m0000,doc0155,0,0,17,Myra Clark Gaines,PER,0.9764,urchade/gliner_small-v2.1,test
+doc0155_m0001,doc0155,0,151,177,United States court system,ORG,0.8453,urchade/gliner_small-v2.1,test
+doc0155_m0002,doc0155,1,5,9,1834,DATE,0.6964,urchade/gliner_small-v2.1,test
+doc0155_m0003,doc0155,1,13,17,1891,DATE,0.7074,urchade/gliner_small-v2.1,test
+doc0155_m0004,doc0155,1,20,26,Gaines,PER,0.9572,urchade/gliner_small-v2.1,test
+doc0155_m0005,doc0155,1,172,183,New Orleans,LOC,0.968,urchade/gliner_small-v2.1,test
+doc0155_m0006,doc0155,2,50,56,Gaines,PER,0.8739,urchade/gliner_small-v2.1,test
+doc0155_m0007,doc0155,2,83,96,Supreme Court,ORG,0.96,urchade/gliner_small-v2.1,test
+doc0155_m0008,doc0155,2,117,150,Louisiana state and federal court,ORG,0.8626,urchade/gliner_small-v2.1,test
+doc0155_m0009,doc0155,3,137,154,Myra Clark Gaines,PER,0.9219,urchade/gliner_small-v2.1,test
+doc0156_m0000,doc0156,0,0,4,Zevs,PER,0.9541,urchade/gliner_small-v2.1,test
+doc0156_m0001,doc0156,0,12,38,Christophe Aguirre Schwarz,PER,0.9032,urchade/gliner_small-v2.1,test
+doc0156_m0002,doc0156,0,42,58,17 November 1977,DATE,0.9822,urchade/gliner_small-v2.1,test
+doc0156_m0003,doc0156,0,62,69,Saverne,LOC,0.9332,urchade/gliner_small-v2.1,test
+doc0156_m0004,doc0156,0,72,78,France,LOC,0.7682,urchade/gliner_small-v2.1,test
+doc0156_m0005,doc0156,1,0,2,He,PER,0.9281,urchade/gliner_small-v2.1,test
+doc0156_m0006,doc0156,1,74,79,Paris,LOC,0.9374,urchade/gliner_small-v2.1,test
+doc0156_m0007,doc0156,1,87,92,1990s,DATE,0.8666,urchade/gliner_small-v2.1,test
+doc0156_m0008,doc0156,2,0,2,He,PER,0.678,urchade/gliner_small-v2.1,test
+doc0156_m0009,doc0156,2,37,41,Zeus,PER,0.9593,urchade/gliner_small-v2.1,test
+doc0156_m0010,doc0156,3,71,76,André,PER,0.9326,urchade/gliner_small-v2.1,test
+doc0156_m0011,doc0156,3,81,88,Invader,PER,0.902,urchade/gliner_small-v2.1,test
+doc0156_m0012,doc0156,3,91,95,Zevs,PER,0.9409,urchade/gliner_small-v2.1,test
+doc0156_m0013,doc0156,4,78,83,Paris,LOC,0.9635,urchade/gliner_small-v2.1,test
+doc0156_m0014,doc0156,4,117,132,Facundo Newbery,PER,0.9652,urchade/gliner_small-v2.1,test
+doc0156_m0015,doc0156,4,138,143,Paris,LOC,0.9532,urchade/gliner_small-v2.1,test
+doc0156_m0016,doc0156,5,0,5,Later,DATE,0.7598,urchade/gliner_small-v2.1,test
+doc0156_m0017,doc0156,5,6,8,he,PER,0.7883,urchade/gliner_small-v2.1,test
+doc0156_m0018,doc0156,5,34,44,billboards,LOC,0.7329,urchade/gliner_small-v2.1,test
+doc0156_m0019,doc0156,6,75,81,France,LOC,0.9065,urchade/gliner_small-v2.1,test
+doc0156_m0020,doc0156,7,3,7,2008,DATE,0.8569,urchade/gliner_small-v2.1,test
+doc0156_m0021,doc0156,7,8,12,Zevs,PER,0.9532,urchade/gliner_small-v2.1,test
+doc0156_m0022,doc0156,7,83,105,Ny Carlsberg Glyptotek,ORG,0.6973,urchade/gliner_small-v2.1,test
+doc0156_m0023,doc0156,7,109,119,Copenhagen,LOC,0.9043,urchade/gliner_small-v2.1,test
+doc0156_m0024,doc0156,7,122,129,Denmark,LOC,0.7973,urchade/gliner_small-v2.1,test
+doc0156_m0025,doc0156,8,119,125,museum,ORG,0.6928,urchade/gliner_small-v2.1,test
+doc0156_m0026,doc0156,8,159,172,Édouard Manet,PER,0.9804,urchade/gliner_small-v2.1,test
+doc0156_m0027,doc0156,8,201,214,Auguste Rodin,PER,0.9881,urchade/gliner_small-v2.1,test
+doc0157_m0000,doc0157,0,78,93,P. G. Wodehouse,PER,0.9086,urchade/gliner_small-v2.1,test
+doc0157_m0001,doc0157,0,154,165,Drones Club,ORG,0.8438,urchade/gliner_small-v2.1,test
+doc0157_m0002,doc0157,1,12,30,Archibald Mulliner,PER,0.9471,urchade/gliner_small-v2.1,test
+doc0157_m0003,doc0157,1,101,120,Aurelia Cammarleigh,PER,0.9471,urchade/gliner_small-v2.1,test
+doc0157_m0004,doc0157,2,30,41,August 1928,DATE,0.9608,urchade/gliner_small-v2.1,test
+doc0157_m0005,doc0157,2,51,65,United Kingdom,LOC,0.797,urchade/gliner_small-v2.1,test
+doc0157_m0006,doc0157,2,84,90,Strand,ORG,0.8211,urchade/gliner_small-v2.1,test
+doc0157_m0007,doc0157,2,119,132,United States,LOC,0.8662,urchade/gliner_small-v2.1,test
+doc0157_m0008,doc0157,2,140,154,September 1928,DATE,0.9217,urchade/gliner_small-v2.1,test
+doc0157_m0009,doc0157,2,164,176,Cosmopolitan,ORG,0.8702,urchade/gliner_small-v2.1,test
+doc0157_m0010,doc0157,3,24,28,1929,DATE,0.8928,urchade/gliner_small-v2.1,test
+doc0157_m0011,doc0157,3,34,45,Mr Mulliner,PER,0.8003,urchade/gliner_small-v2.1,test
+doc0157_m0012,doc0157,4,58,65,BBC One,ORG,0.9481,urchade/gliner_small-v2.1,test
+doc0157_m0013,doc0157,4,142,153,9 July 1974,DATE,0.9033,urchade/gliner_small-v2.1,test
+doc0158_m0000,doc0158,0,32,67,Victorian regional railway stations,LOC,0.783,urchade/gliner_small-v2.1,test
+doc0158_m0001,doc0158,0,80,88,V / Line,ORG,0.7975,urchade/gliner_small-v2.1,test
+doc0158_m0002,doc0158,1,81,103,Southern Cross station,LOC,0.9001,urchade/gliner_small-v2.1,test
+doc0158_m0003,doc0158,1,107,116,Melbourne,LOC,0.9203,urchade/gliner_small-v2.1,test
+doc0158_m0004,doc0158,1,119,128,Australia,LOC,0.8389,urchade/gliner_small-v2.1,test
+doc0158_m0005,doc0158,1,181,213,V / Line passenger rail services,ORG,0.7426,urchade/gliner_small-v2.1,test
+doc0158_m0006,doc0158,2,28,45,terminus stations,LOC,0.7503,urchade/gliner_small-v2.1,test
+doc0158_m0007,doc0158,3,58,66,Ballarat,LOC,0.9822,urchade/gliner_small-v2.1,test
+doc0158_m0008,doc0158,3,69,76,Bendigo,LOC,0.9485,urchade/gliner_small-v2.1,test
+doc0158_m0009,doc0158,3,79,86,Geelong,LOC,0.9573,urchade/gliner_small-v2.1,test
+doc0158_m0010,doc0158,3,89,96,Seymour,LOC,0.9535,urchade/gliner_small-v2.1,test
+doc0158_m0011,doc0158,3,107,121,Latrobe Valley,LOC,0.9498,urchade/gliner_small-v2.1,test
+doc0158_m0012,doc0158,4,12,20,Ballarat,LOC,0.974,urchade/gliner_small-v2.1,test
+doc0158_m0013,doc0158,4,23,30,Bendigo,LOC,0.9556,urchade/gliner_small-v2.1,test
+doc0158_m0014,doc0158,4,33,40,Geelong,LOC,0.9618,urchade/gliner_small-v2.1,test
+doc0158_m0015,doc0158,4,51,65,Latrobe Valley,LOC,0.9513,urchade/gliner_small-v2.1,test
+doc0158_m0016,doc0158,4,135,139,2006,DATE,0.9237,urchade/gliner_small-v2.1,test
+doc0158_m0017,doc0158,5,62,68,Ararat,LOC,0.9797,urchade/gliner_small-v2.1,test
+doc0158_m0018,doc0158,5,71,81,Bairnsdale,LOC,0.9386,urchade/gliner_small-v2.1,test
+doc0158_m0019,doc0158,5,84,93,Leongatha,LOC,0.9543,urchade/gliner_small-v2.1,test
+doc0158_m0020,doc0158,5,98,105,Mildura,LOC,0.9649,urchade/gliner_small-v2.1,test
+doc0158_m0021,doc0158,6,41,45,2004,DATE,0.8752,urchade/gliner_small-v2.1,test
+doc0158_m0022,doc0158,6,57,63,Ararat,LOC,0.9118,urchade/gliner_small-v2.1,test
+doc0158_m0023,doc0158,6,68,78,Bairnsdale,LOC,0.8446,urchade/gliner_small-v2.1,test
+doc0158_m0024,doc0158,6,115,124,Leongatha,LOC,0.8826,urchade/gliner_small-v2.1,test
+doc0158_m0025,doc0158,6,129,136,Mildura,LOC,0.7111,urchade/gliner_small-v2.1,test
+doc0159_m0000,doc0159,0,0,23,The Pittsburgh Catholic,ORG,0.7811,urchade/gliner_small-v2.1,test
+doc0159_m0001,doc0159,0,65,79,Roman Catholic,ORG,0.6685,urchade/gliner_small-v2.1,test
+doc0159_m0002,doc0159,0,91,101,Pittsburgh,LOC,0.7888,urchade/gliner_small-v2.1,test
+doc0159_m0003,doc0159,0,133,140,priests,PER,0.8314,urchade/gliner_small-v2.1,test
+doc0159_m0004,doc0159,1,31,49,Catholic newspaper,ORG,0.6682,urchade/gliner_small-v2.1,test
+doc0159_m0005,doc0159,2,0,13,The newspaper,ORG,0.8066,urchade/gliner_small-v2.1,test
+doc0159_m0006,doc0159,2,33,37,1844,DATE,0.946,urchade/gliner_small-v2.1,test
+doc0159_m0007,doc0159,2,41,51,Pittsburgh,LOC,0.9544,urchade/gliner_small-v2.1,test
+doc0159_m0008,doc0159,2,70,86,Michael O'Connor,PER,0.9599,urchade/gliner_small-v2.1,test
+doc0159_m0009,doc0159,3,31,39,Catholic,ORG,0.8486,urchade/gliner_small-v2.1,test
+doc0159_m0010,doc0159,4,0,12,The Catholic,ORG,0.8817,urchade/gliner_small-v2.1,test
+doc0159_m0011,doc0159,4,91,112,Diocese of Pittsburgh,LOC,0.849,urchade/gliner_small-v2.1,test
+doc0159_m0012,doc0159,5,60,67,diocese,LOC,0.8221,urchade/gliner_small-v2.1,test
+doc0159_m0013,doc0159,5,166,194,local Catholic organizations,ORG,0.8577,urchade/gliner_small-v2.1,test
+doc0159_m0014,doc0159,5,278,285,priests,PER,0.7462,urchade/gliner_small-v2.1,test
+doc0159_m0015,doc0159,6,21,31,Pittsburgh,LOC,0.839,urchade/gliner_small-v2.1,test
+doc0159_m0016,doc0159,6,34,46,Donald Wuerl,PER,0.9826,urchade/gliner_small-v2.1,test
+doc0159_m0017,doc0159,7,18,37,Pittsburgh Catholic,ORG,0.8729,urchade/gliner_small-v2.1,test
+doc0159_m0018,doc0159,8,22,31,newspaper,ORG,0.8042,urchade/gliner_small-v2.1,test
+doc0159_m0019,doc0159,8,56,68,local region,LOC,0.8756,urchade/gliner_small-v2.1,test
+doc0159_m0020,doc0159,9,17,42,Pittsburgh Business Times,ORG,0.7911,urchade/gliner_small-v2.1,test
+doc0159_m0021,doc0159,9,63,82,Pittsburgh Catholic,ORG,0.8953,urchade/gliner_small-v2.1,test
+doc0159_m0022,doc0159,9,120,140,western Pennsylvania,LOC,0.9525,urchade/gliner_small-v2.1,test
+doc0159_m0023,doc0159,9,179,199,western Pennsylvania,LOC,0.9635,urchade/gliner_small-v2.1,test
+doc0159_m0024,doc0159,10,0,23,The Pittsburgh Catholic,ORG,0.9391,urchade/gliner_small-v2.1,test
+doc0159_m0025,doc0159,10,43,69,Catholic Press Association,ORG,0.9014,urchade/gliner_small-v2.1,test
+doc0159_m0026,doc0159,11,22,40,Robert P. Lockwood,PER,0.9713,urchade/gliner_small-v2.1,test
+doc0160_m0000,doc0160,0,0,9,The Colts,ORG,0.9467,urchade/gliner_small-v2.1,test
+doc0160_m0001,doc0160,0,28,38,Four Colts,ORG,0.691,urchade/gliner_small-v2.1,test
+doc0160_m0002,doc0160,0,85,96,Bakersfield,LOC,0.8173,urchade/gliner_small-v2.1,test
+doc0160_m0003,doc0160,0,99,109,California,LOC,0.8318,urchade/gliner_small-v2.1,test
+doc0160_m0004,doc0160,1,80,92,Ruben Grundy,PER,0.9452,urchade/gliner_small-v2.1,test
+doc0160_m0005,doc0160,1,107,117,Joe Grundy,PER,0.9005,urchade/gliner_small-v2.1,test
+doc0160_m0006,doc0160,1,120,131,Carl Moland,PER,0.9372,urchade/gliner_small-v2.1,test
+doc0160_m0007,doc0160,2,3,7,1955,DATE,0.909,urchade/gliner_small-v2.1,test
+doc0160_m0008,doc0160,2,26,43,L.A. City College,ORG,0.7986,urchade/gliner_small-v2.1,test
+doc0160_m0009,doc0160,2,49,60,Los Angeles,LOC,0.9235,urchade/gliner_small-v2.1,test
+doc0160_m0010,doc0160,2,81,92,Leroy Smith,PER,0.9899,urchade/gliner_small-v2.1,test
+doc0160_m0011,doc0160,3,31,36,Colts,ORG,0.805,urchade/gliner_small-v2.1,test
+doc0160_m0012,doc0160,3,56,68,Mel Williams,PER,0.9379,urchade/gliner_small-v2.1,test
+doc0160_m0013,doc0160,3,76,87,Mickey Lynn,PER,0.9411,urchade/gliner_small-v2.1,test
+doc0160_m0014,doc0160,3,146,151,Colts,ORG,0.6585,urchade/gliner_small-v2.1,test
+doc0160_m0015,doc0160,4,0,9,The Colts,ORG,0.9705,urchade/gliner_small-v2.1,test
+doc0160_m0016,doc0160,5,0,9,The Colts,ORG,0.9669,urchade/gliner_small-v2.1,test
+doc0160_m0017,doc0160,5,80,98,San Joaquin Valley,LOC,0.9385,urchade/gliner_small-v2.1,test
+doc0160_m0018,doc0160,5,104,115,Kern county,LOC,0.9268,urchade/gliner_small-v2.1,test
+doc0161_m0000,doc0161,2,0,8,Orangina,LOC,0.6876,urchade/gliner_small-v2.1,test
+doc0161_m0001,doc0161,2,41,48,Algeria,LOC,0.9382,urchade/gliner_small-v2.1,test
+doc0161_m0002,doc0161,2,64,87,Augustin Trigo Mirallès,PER,0.9732,urchade/gliner_small-v2.1,test
+doc0161_m0003,doc0161,2,93,98,Spain,LOC,0.6786,urchade/gliner_small-v2.1,test
+doc0161_m0004,doc0161,2,119,126,Algeria,LOC,0.9293,urchade/gliner_small-v2.1,test
+doc0161_m0005,doc0161,2,130,140,Léon Beton,PER,0.9776,urchade/gliner_small-v2.1,test
+doc0161_m0006,doc0161,2,144,148,1935,DATE,0.9468,urchade/gliner_small-v2.1,test
+doc0161_m0007,doc0161,3,34,40,Europe,LOC,0.9594,urchade/gliner_small-v2.1,test
+doc0161_m0008,doc0161,3,43,48,Japan,LOC,0.9416,urchade/gliner_small-v2.1,test
+doc0161_m0009,doc0161,3,51,66,northern Africa,LOC,0.9058,urchade/gliner_small-v2.1,test
+doc0161_m0010,doc0161,3,95,108,North America,LOC,0.9099,urchade/gliner_small-v2.1,test
+doc0161_m0011,doc0161,4,6,19,November 2009,DATE,0.9529,urchade/gliner_small-v2.1,test
+doc0161_m0012,doc0161,4,22,30,Orangina,LOC,0.8342,urchade/gliner_small-v2.1,test
+doc0161_m0013,doc0161,4,49,56,Suntory,ORG,0.9564,urchade/gliner_small-v2.1,test
+doc0161_m0014,doc0161,5,7,20,United States,LOC,0.8342,urchade/gliner_small-v2.1,test
+doc0161_m0015,doc0161,5,55,78,Dr Pepper Snapple Group,ORG,0.8939,urchade/gliner_small-v2.1,test
+doc0161_m0016,doc0161,5,110,114,2006,DATE,0.8924,urchade/gliner_small-v2.1,test
+doc0161_m0017,doc0161,6,3,9,Canada,LOC,0.8482,urchade/gliner_small-v2.1,test
+doc0161_m0018,doc0161,6,34,54,Canada Dry Motts Inc,ORG,0.92,urchade/gliner_small-v2.1,test
+doc0162_m0000,doc0162,0,0,18,Justinian Tamusuza,PER,0.9798,urchade/gliner_small-v2.1,test
+doc0162_m0001,doc0162,0,26,30,1951,DATE,0.819,urchade/gliner_small-v2.1,test
+doc0162_m0002,doc0162,0,38,45,Ugandan,LOC,0.741,urchade/gliner_small-v2.1,test
+doc0162_m0003,doc0162,2,0,2,He,PER,0.851,urchade/gliner_small-v2.1,test
+doc0162_m0004,doc0162,2,74,88,Kronos Quartet,ORG,0.9819,urchade/gliner_small-v2.1,test
+doc0162_m0005,doc0162,2,98,102,1992,DATE,0.8868,urchade/gliner_small-v2.1,test
+doc0162_m0006,doc0162,3,41,52,Imani Winds,ORG,0.9382,urchade/gliner_small-v2.1,test
+doc0162_m0007,doc0162,4,0,8,Tamusuza,PER,0.9755,urchade/gliner_small-v2.1,test
+doc0162_m0008,doc0162,4,21,27,Kibisi,LOC,0.94,urchade/gliner_small-v2.1,test
+doc0162_m0009,doc0162,5,26,51,Baganda traditional music,ORG,0.7764,urchade/gliner_small-v2.1,test
+doc0162_m0010,doc0162,6,35,57,Reverend Anthony Okelo,PER,0.9477,urchade/gliner_small-v2.1,test
+doc0162_m0011,doc0162,6,62,74,Kevin Volans,PER,0.9707,urchade/gliner_small-v2.1,test
+doc0162_m0012,doc0162,6,98,105,Belfast,LOC,0.7363,urchade/gliner_small-v2.1,test
+doc0162_m0013,doc0162,6,109,116,Belfast,LOC,0.9357,urchade/gliner_small-v2.1,test
+doc0162_m0014,doc0162,6,119,135,Northern Ireland,LOC,0.9078,urchade/gliner_small-v2.1,test
+doc0162_m0015,doc0162,7,0,2,He,PER,0.8295,urchade/gliner_small-v2.1,test
+doc0162_m0016,doc0162,7,44,67,Northwestern University,ORG,0.8524,urchade/gliner_small-v2.1,test
+doc0162_m0017,doc0162,7,92,102,Alan Stout,PER,0.9682,urchade/gliner_small-v2.1,test
+doc0162_m0018,doc0162,8,0,2,He,PER,0.869,urchade/gliner_small-v2.1,test
+doc0162_m0019,doc0162,8,17,36,Makerere University,ORG,0.9547,urchade/gliner_small-v2.1,test
+doc0162_m0020,doc0162,8,40,47,Kampala,LOC,0.91,urchade/gliner_small-v2.1,test
+doc0162_m0021,doc0162,8,50,56,Uganda,LOC,0.8712,urchade/gliner_small-v2.1,test
+doc0162_m0022,doc0162,8,73,96,Northwestern University,ORG,0.9339,urchade/gliner_small-v2.1,test
+doc0162_m0023,doc0162,9,26,44,International Opus,ORG,0.9618,urchade/gliner_small-v2.1,test
+doc0163_m0000,doc0163,0,0,7,Bohumín,LOC,0.9386,urchade/gliner_small-v2.1,test
+doc0163_m0001,doc0163,0,30,46,Karviná District,LOC,0.9468,urchade/gliner_small-v2.1,test
+doc0163_m0002,doc0163,0,49,75,Moravian - Silesian Region,LOC,0.833,urchade/gliner_small-v2.1,test
+doc0163_m0003,doc0163,0,78,92,Czech Republic,LOC,0.8993,urchade/gliner_small-v2.1,test
+doc0163_m0004,doc0163,0,112,118,Poland,LOC,0.7401,urchade/gliner_small-v2.1,test
+doc0163_m0005,doc0163,1,40,44,Olza,LOC,0.7745,urchade/gliner_small-v2.1,test
+doc0163_m0006,doc0163,2,42,57,Cieszyn Silesia,LOC,0.9365,urchade/gliner_small-v2.1,test
+doc0163_m0007,doc0163,3,0,7,Bohumín,LOC,0.9232,urchade/gliner_small-v2.1,test
+doc0163_m0008,doc0163,3,20,31,Old Bohumín,LOC,0.9527,urchade/gliner_small-v2.1,test
+doc0163_m0009,doc0163,3,47,58,New Bohumín,LOC,0.9424,urchade/gliner_small-v2.1,test
+doc0163_m0010,doc0163,4,42,50,citizens,PER,0.6893,urchade/gliner_small-v2.1,test
+doc0163_m0011,doc0163,4,106,113,Bohumín,LOC,0.8781,urchade/gliner_small-v2.1,test
+doc0163_m0012,doc0163,5,0,19,Before World War II,DATE,0.6858,urchade/gliner_small-v2.1,test
+doc0163_m0013,doc0163,5,26,30,town,LOC,0.8016,urchade/gliner_small-v2.1,test
+doc0163_m0014,doc0163,5,56,72,German community,ORG,0.8552,urchade/gliner_small-v2.1,test
+doc0163_m0015,doc0163,6,13,17,city,LOC,0.7891,urchade/gliner_small-v2.1,test
+doc0163_m0016,doc0163,6,92,106,Czech Republic,LOC,0.8396,urchade/gliner_small-v2.1,test
+doc0164_m0000,doc0164,0,70,83,The Residents,ORG,0.9277,urchade/gliner_small-v2.1,test
+doc0164_m0001,doc0164,0,121,125,1977,DATE,0.7931,urchade/gliner_small-v2.1,test
+doc0164_m0002,doc0164,1,106,118,Monty Python,PER,0.9481,urchade/gliner_small-v2.1,test
+doc0164_m0003,doc0164,1,262,275,November 1977,DATE,0.8999,urchade/gliner_small-v2.1,test
+doc0164_m0004,doc0164,1,353,367,September 1977,DATE,0.923,urchade/gliner_small-v2.1,test
+doc0164_m0005,doc0164,2,117,121,1979,DATE,0.9315,urchade/gliner_small-v2.1,test
+doc0164_m0006,doc0164,3,46,56,W.E.I.R.D.,ORG,0.7706,urchade/gliner_small-v2.1,test
+doc0164_m0007,doc0164,4,0,8,fan club,ORG,0.928,urchade/gliner_small-v2.1,test
+doc0164_m0008,doc0164,4,12,16,1981,DATE,0.9073,urchade/gliner_small-v2.1,test
+doc0164_m0009,doc0164,4,60,64,1985,DATE,0.8844,urchade/gliner_small-v2.1,test
+doc0164_m0010,doc0164,5,50,62,Fingerprince,ORG,0.8607,urchade/gliner_small-v2.1,test
+doc0164_m0011,doc0164,5,78,82,1988,DATE,0.8986,urchade/gliner_small-v2.1,test
+doc0165_m0000,doc0165,0,0,28,The First Gallagher Ministry,ORG,0.8271,urchade/gliner_small-v2.1,test
+doc0165_m0001,doc0165,0,79,107,Australian Capital Territory,LOC,0.9059,urchade/gliner_small-v2.1,test
+doc0165_m0002,doc0165,0,145,159,Katy Gallagher,PER,0.8844,urchade/gliner_small-v2.1,test
+doc0165_m0003,doc0165,0,175,186,Andrew Barr,PER,0.9488,urchade/gliner_small-v2.1,test
+doc0165_m0004,doc0165,1,47,58,16 May 2011,DATE,0.9792,urchade/gliner_small-v2.1,test
+doc0165_m0005,doc0165,1,88,100,Jon Stanhope,PER,0.9787,urchade/gliner_small-v2.1,test
+doc0165_m0006,doc0165,1,150,164,Katy Gallagher,PER,0.9784,urchade/gliner_small-v2.1,test
+doc0165_m0007,doc0165,1,191,240,Australian Capital Territory Legislative Assembly,ORG,0.9116,urchade/gliner_small-v2.1,test
+doc0165_m0008,doc0165,2,63,71,Stanhope,PER,0.8071,urchade/gliner_small-v2.1,test
+doc0165_m0009,doc0165,3,5,13,Stanhope,PER,0.9505,urchade/gliner_small-v2.1,test
+doc0165_m0010,doc0165,3,52,59,cabinet,ORG,0.9555,urchade/gliner_small-v2.1,test
+doc0165_m0011,doc0165,4,107,110,ACT,LOC,0.9262,urchade/gliner_small-v2.1,test
+doc0165_m0012,doc0165,5,66,83,Stanhope ministry,ORG,0.8758,urchade/gliner_small-v2.1,test
+doc0165_m0013,doc0165,6,0,14,Katy Gallagher,PER,0.9729,urchade/gliner_small-v2.1,test
+doc0165_m0014,doc0165,6,80,88,assembly,ORG,0.7847,urchade/gliner_small-v2.1,test
+doc0165_m0015,doc0165,6,119,130,Andrew Barr,PER,0.9721,urchade/gliner_small-v2.1,test
+doc0166_m0000,doc0166,0,29,46,Western Australia,LOC,0.9189,urchade/gliner_small-v2.1,test
+doc0166_m0001,doc0166,1,45,49,cays,LOC,0.8422,urchade/gliner_small-v2.1,test
+doc0166_m0002,doc0166,1,52,57,isles,LOC,0.7863,urchade/gliner_small-v2.1,test
+doc0166_m0003,doc0166,1,62,68,islets,LOC,0.8172,urchade/gliner_small-v2.1,test
+doc0166_m0004,doc0166,2,39,51,archipelagos,LOC,0.7861,urchade/gliner_small-v2.1,test
+doc0166_m0005,doc0166,3,42,46,1996,DATE,0.8383,urchade/gliner_small-v2.1,test
+doc0166_m0006,doc0166,4,51,55,2004,DATE,0.7836,urchade/gliner_small-v2.1,test
+doc0166_m0007,doc0166,5,61,65,1996,DATE,0.9212,urchade/gliner_small-v2.1,test
+doc0167_m0000,doc0167,0,0,13,Louis Chollet,PER,0.9897,urchade/gliner_small-v2.1,test
+doc0167_m0001,doc0167,0,16,28,5 April 1815,DATE,0.9159,urchade/gliner_small-v2.1,test
+doc0167_m0002,doc0167,0,32,37,Paris,LOC,0.9639,urchade/gliner_small-v2.1,test
+doc0167_m0003,doc0167,0,40,53,21 March 1851,DATE,0.9478,urchade/gliner_small-v2.1,test
+doc0167_m0004,doc0167,0,56,61,Paris,LOC,0.9684,urchade/gliner_small-v2.1,test
+doc0167_m0005,doc0167,0,121,130,orchestra,ORG,0.7021,urchade/gliner_small-v2.1,test
+doc0167_m0006,doc0167,1,19,36,Pierre Zimmermann,PER,0.9737,urchade/gliner_small-v2.1,test
+doc0167_m0007,doc0167,1,59,81,Conservatoire de Paris,ORG,0.8728,urchade/gliner_small-v2.1,test
+doc0167_m0008,doc0167,1,94,98,1826,DATE,0.923,urchade/gliner_small-v2.1,test
+doc0167_m0009,doc0167,2,3,7,1834,DATE,0.9389,urchade/gliner_small-v2.1,test
+doc0167_m0010,doc0167,2,21,45,Jean - Nicolas Marrigues,PER,0.9603,urchade/gliner_small-v2.1,test
+doc0167_m0011,doc0167,2,65,97,church of Saint - Thomas d’Aquin,ORG,0.6531,urchade/gliner_small-v2.1,test
+doc0167_m0012,doc0167,2,101,106,Paris,LOC,0.9375,urchade/gliner_small-v2.1,test
+doc0167_m0013,doc0167,2,165,189,Pierre - Edmond Hocmelle,PER,0.9475,urchade/gliner_small-v2.1,test
+doc0167_m0014,doc0167,3,3,7,1837,DATE,0.9537,urchade/gliner_small-v2.1,test
+doc0167_m0015,doc0167,3,8,10,he,PER,0.7719,urchade/gliner_small-v2.1,test
+doc0167_m0016,doc0167,3,53,65,Prix de Rome,ORG,0.6993,urchade/gliner_small-v2.1,test
+doc0167_m0017,doc0167,4,41,57,François Benoist,PER,0.9305,urchade/gliner_small-v2.1,test
+doc0167_m0018,doc0167,4,61,65,1838,DATE,0.9414,urchade/gliner_small-v2.1,test
+doc0168_m0000,doc0168,0,40,44,1920,DATE,0.8288,urchade/gliner_small-v2.1,test
+doc0168_m0001,doc0168,0,108,117,Petrograd,LOC,0.9487,urchade/gliner_small-v2.1,test
+doc0168_m0002,doc0168,0,129,133,1917,DATE,0.8651,urchade/gliner_small-v2.1,test
+doc0168_m0003,doc0168,1,77,93,Nikolai Evreinov,PER,0.9832,urchade/gliner_small-v2.1,test
+doc0168_m0004,doc0168,2,26,39,Yuri Annenkov,PER,0.9683,urchade/gliner_small-v2.1,test
+doc0168_m0005,doc0168,3,37,65,former Tsarist Winter Palace,LOC,0.8148,urchade/gliner_small-v2.1,test
+doc0168_m0006,doc0168,3,76,98,Provisional Government,ORG,0.9457,urchade/gliner_small-v2.1,test
+doc0168_m0007,doc0168,4,24,42,125 ballet dancers,PER,0.7927,urchade/gliner_small-v2.1,test
+doc0168_m0008,doc0168,4,45,62,100 circus people,PER,0.7157,urchade/gliner_small-v2.1,test
+doc0168_m0009,doc0168,4,106,111,women,PER,0.7554,urchade/gliner_small-v2.1,test
+doc0168_m0010,doc0168,4,145,155,assistants,PER,0.7709,urchade/gliner_small-v2.1,test
+doc0168_m0011,doc0168,6,207,218,proletariat,ORG,0.7777,urchade/gliner_small-v2.1,test
+doc0168_m0012,doc0168,7,13,23,7 November,DATE,0.9398,urchade/gliner_small-v2.1,test
+doc0168_m0013,doc0168,7,156,165,red stage,LOC,0.792,urchade/gliner_small-v2.1,test
+doc0168_m0014,doc0168,7,185,193,Kerensky,PER,0.9366,urchade/gliner_small-v2.1,test
+doc0168_m0015,doc0168,7,202,224,Provisional Government,ORG,0.8243,urchade/gliner_small-v2.1,test
+doc0168_m0016,doc0168,7,230,241,white stage,LOC,0.7963,urchade/gliner_small-v2.1,test
+doc0168_m0017,doc0168,7,323,328,Lenin,PER,0.959,urchade/gliner_small-v2.1,test
+doc0168_m0018,doc0168,7,331,336,Lenin,PER,0.9459,urchade/gliner_small-v2.1,test
+doc0168_m0019,doc0168,8,0,8,Kerensky,PER,0.94,urchade/gliner_small-v2.1,test
+doc0168_m0020,doc0168,8,133,142,Red Guard,ORG,0.9329,urchade/gliner_small-v2.1,test
+doc0168_m0021,doc0168,8,168,174,Palace,LOC,0.8617,urchade/gliner_small-v2.1,test
+doc0168_m0022,doc0168,9,43,49,Palace,LOC,0.8812,urchade/gliner_small-v2.1,test
+doc0168_m0023,doc0168,9,62,70,Red Army,ORG,0.9557,urchade/gliner_small-v2.1,test
+doc0169_m0000,doc0169,0,0,16,Agustin Perdices,PER,0.986,urchade/gliner_small-v2.1,test
+doc0169_m0001,doc0169,0,19,23,1934,DATE,0.6588,urchade/gliner_small-v2.1,test
+doc0169_m0002,doc0169,0,26,42,"January 5 , 2011",DATE,0.9527,urchade/gliner_small-v2.1,test
+doc0169_m0003,doc0169,1,0,8,Perdices,PER,0.9697,urchade/gliner_small-v2.1,test
+doc0169_m0004,doc0169,1,44,53,Dumaguete,LOC,0.8602,urchade/gliner_small-v2.1,test
+doc0169_m0005,doc0169,1,160,168,May 2010,DATE,0.969,urchade/gliner_small-v2.1,test
+doc0169_m0006,doc0169,2,10,18,Perdices,PER,0.9341,urchade/gliner_small-v2.1,test
+doc0169_m0007,doc0169,2,82,97,Negros Oriental,LOC,0.9652,urchade/gliner_small-v2.1,test
+doc0169_m0008,doc0169,2,140,156,Emilio Macias II,PER,0.9392,urchade/gliner_small-v2.1,test
+doc0169_m0009,doc0169,2,172,186,"June 13 , 2010",DATE,0.9752,urchade/gliner_small-v2.1,test
+doc0169_m0010,doc0169,3,0,2,He,PER,0.8667,urchade/gliner_small-v2.1,test
+doc0169_m0011,doc0169,3,36,44,governor,PER,0.6646,urchade/gliner_small-v2.1,test
+doc0169_m0012,doc0169,3,48,62,"June 30 , 2010",DATE,0.9658,urchade/gliner_small-v2.1,test
+doc0169_m0013,doc0169,4,3,16,November 2010,DATE,0.9674,urchade/gliner_small-v2.1,test
+doc0169_m0014,doc0169,4,19,36,Governor Perdices,PER,0.9558,urchade/gliner_small-v2.1,test
+doc0169_m0015,doc0169,5,0,8,Perdices,PER,0.9789,urchade/gliner_small-v2.1,test
+doc0169_m0016,doc0169,5,17,49,St. Luke 's Global City hospital,ORG,0.687,urchade/gliner_small-v2.1,test
+doc0169_m0017,doc0169,5,53,64,Taguig City,LOC,0.9427,urchade/gliner_small-v2.1,test
+doc0169_m0018,doc0169,5,80,96,"January 5 , 2011",DATE,0.9766,urchade/gliner_small-v2.1,test
+doc0170_m0000,doc0170,0,116,136,Angelli Nesma Medina,PER,0.9601,urchade/gliner_small-v2.1,test
+doc0170_m0001,doc0170,0,141,149,Televisa,ORG,0.952,urchade/gliner_small-v2.1,test
+doc0170_m0002,doc0170,0,153,157,1995,DATE,0.9274,urchade/gliner_small-v2.1,test
+doc0170_m0003,doc0170,2,0,19,María la del barrio,ORG,0.8407,urchade/gliner_small-v2.1,test
+doc0170_m0004,doc0170,3,27,49,Trilogía de las Marías,ORG,0.6613,urchade/gliner_small-v2.1,test
+doc0170_m0005,doc0170,4,26,32,Thalía,PER,0.9282,urchade/gliner_small-v2.1,test
+doc0170_m0006,doc0170,4,37,53,Fernando Colunga,PER,0.9515,urchade/gliner_small-v2.1,test
+doc0170_m0007,doc0170,5,5,19,Ludwika Paleta,PER,0.9409,urchade/gliner_small-v2.1,test
+doc0170_m0008,doc0170,5,24,41,Osvaldo Benavides,PER,0.9665,urchade/gliner_small-v2.1,test
+doc0170_m0009,doc0170,5,72,86,Itatí Cantoral,PER,0.947,urchade/gliner_small-v2.1,test
+doc0170_m0010,doc0170,6,34,51,Ana Patricia Rojo,PER,0.9331,urchade/gliner_small-v2.1,test
+doc0170_m0011,doc0170,6,54,71,Sebastián Ligarde,PER,0.9595,urchade/gliner_small-v2.1,test
+doc0170_m0012,doc0170,6,74,93,Ariel López Padilla,PER,0.9471,urchade/gliner_small-v2.1,test
+doc0170_m0013,doc0170,6,96,109,Mauricio Aspe,PER,0.963,urchade/gliner_small-v2.1,test
+doc0170_m0014,doc0170,6,112,127,Yuliana Peniche,PER,0.9499,urchade/gliner_small-v2.1,test
+doc0170_m0015,doc0170,6,147,160,Ricardo Blume,PER,0.96,urchade/gliner_small-v2.1,test
+doc0170_m0016,doc0170,6,163,172,Irán Eory,PER,0.8857,urchade/gliner_small-v2.1,test
+doc0170_m0017,doc0170,6,175,189,Carmen Salinas,PER,0.9537,urchade/gliner_small-v2.1,test
+doc0170_m0018,doc0170,6,192,203,Meche Barba,PER,0.9573,urchade/gliner_small-v2.1,test
+doc0170_m0019,doc0170,6,208,218,René Muñoz,PER,0.955,urchade/gliner_small-v2.1,test
+doc0170_m0020,doc0170,7,34,47,Aurora Molina,PER,0.9671,urchade/gliner_small-v2.1,test
+doc0170_m0021,doc0170,7,52,64,Manuel Saval,PER,0.9418,urchade/gliner_small-v2.1,test
+doc0171_m0000,doc0171,0,18,26,Mindanao,LOC,0.8905,urchade/gliner_small-v2.1,test
+doc0171_m0001,doc0171,0,47,55,Mindanao,LOC,0.8979,urchade/gliner_small-v2.1,test
+doc0171_m0002,doc0171,0,106,117,Philippines,LOC,0.7002,urchade/gliner_small-v2.1,test
+doc0171_m0003,doc0171,0,154,162,Mindanao,LOC,0.9264,urchade/gliner_small-v2.1,test
+doc0171_m0004,doc0171,2,48,54,island,LOC,0.7307,urchade/gliner_small-v2.1,test
+doc0171_m0005,doc0171,3,39,49,Impasugong,LOC,0.9329,urchade/gliner_small-v2.1,test
+doc0171_m0006,doc0171,3,52,60,Bukidnon,LOC,0.9299,urchade/gliner_small-v2.1,test
+doc0171_m0007,doc0171,3,72,84,Gingoog City,LOC,0.8698,urchade/gliner_small-v2.1,test
+doc0171_m0008,doc0171,3,88,104,Misamis Oriental,LOC,0.9296,urchade/gliner_small-v2.1,test
+doc0171_m0009,doc0171,3,130,143,Pulangi River,LOC,0.8414,urchade/gliner_small-v2.1,test
+doc0171_m0010,doc0171,4,12,25,Kabacan River,LOC,0.9534,urchade/gliner_small-v2.1,test
+doc0171_m0011,doc0171,4,43,57,Mindanao River,LOC,0.9331,urchade/gliner_small-v2.1,test
+doc0171_m0012,doc0171,6,24,34,Illana Bay,LOC,0.9084,urchade/gliner_small-v2.1,test
+doc0171_m0013,doc0171,6,80,88,Cotabato,LOC,0.8632,urchade/gliner_small-v2.1,test
+doc0171_m0014,doc0171,6,93,102,Tamontaka,LOC,0.8459,urchade/gliner_small-v2.1,test
+doc0171_m0015,doc0171,7,43,56,Cotabato City,LOC,0.9832,urchade/gliner_small-v2.1,test
+doc0171_m0016,doc0171,7,59,69,Datu Piang,LOC,0.9521,urchade/gliner_small-v2.1,test
+doc0171_m0017,doc0171,7,76,84,Midsayap,LOC,0.9376,urchade/gliner_small-v2.1,test
+doc0172_m0000,doc0172,0,0,28,Gennadii Vladimirovich Belyi,PER,0.9454,urchade/gliner_small-v2.1,test
+doc0172_m0001,doc0172,0,31,35,1951,DATE,0.885,urchade/gliner_small-v2.1,test
+doc0172_m0002,doc0172,0,38,42,2001,DATE,0.7207,urchade/gliner_small-v2.1,test
+doc0172_m0003,doc0172,1,0,5,Belyi,PER,0.9762,urchade/gliner_small-v2.1,test
+doc0172_m0004,doc0172,1,18,35,"February 2 , 1951",DATE,0.963,urchade/gliner_small-v2.1,test
+doc0172_m0005,doc0172,1,41,53,Magnitogorsk,LOC,0.9296,urchade/gliner_small-v2.1,test
+doc0172_m0006,doc0172,1,56,62,Russia,LOC,0.8487,urchade/gliner_small-v2.1,test
+doc0172_m0007,doc0172,1,82,94,Soviet Union,ORG,0.8995,urchade/gliner_small-v2.1,test
+doc0172_m0008,doc0172,2,31,38,Ukraine,LOC,0.8902,urchade/gliner_small-v2.1,test
+doc0172_m0009,doc0172,2,45,47,he,PER,0.8653,urchade/gliner_small-v2.1,test
+doc0172_m0010,doc0172,2,73,108,Kiev Physics and Mathematics School,ORG,0.9064,urchade/gliner_small-v2.1,test
+doc0172_m0011,doc0172,2,133,156,Moscow State University,ORG,0.9465,urchade/gliner_small-v2.1,test
+doc0172_m0012,doc0172,3,32,36,1973,DATE,0.9396,urchade/gliner_small-v2.1,test
+doc0172_m0013,doc0172,3,37,39,he,PER,0.8895,urchade/gliner_small-v2.1,test
+doc0172_m0014,doc0172,3,52,59,Ukraine,LOC,0.8136,urchade/gliner_small-v2.1,test
+doc0172_m0015,doc0172,3,73,77,Kiev,LOC,0.937,urchade/gliner_small-v2.1,test
+doc0172_m0016,doc0172,3,87,91,Lviv,LOC,0.9256,urchade/gliner_small-v2.1,test
+doc0172_m0017,doc0172,4,36,68,Steklov Institute of Mathematics,ORG,0.9473,urchade/gliner_small-v2.1,test
+doc0172_m0018,doc0172,4,72,78,Moscow,LOC,0.9563,urchade/gliner_small-v2.1,test
+doc0172_m0019,doc0172,4,82,86,1975,DATE,0.956,urchade/gliner_small-v2.1,test
+doc0172_m0020,doc0172,4,132,148,Igor Shafarevich,PER,0.9793,urchade/gliner_small-v2.1,test
+doc0172_m0021,doc0172,4,181,185,1979,DATE,0.9244,urchade/gliner_small-v2.1,test
+doc0172_m0022,doc0172,5,0,2,He,PER,0.9177,urchade/gliner_small-v2.1,test
+doc0172_m0023,doc0172,5,35,60,Vladimir State University,ORG,0.9503,urchade/gliner_small-v2.1,test
+doc0172_m0024,doc0172,5,66,74,Vladimir,LOC,0.8803,urchade/gliner_small-v2.1,test
+doc0172_m0025,doc0172,5,77,83,Russia,LOC,0.8505,urchade/gliner_small-v2.1,test
+doc0172_m0026,doc0172,5,92,94,he,PER,0.7337,urchade/gliner_small-v2.1,test
+doc0172_m0027,doc0172,6,0,2,He,PER,0.9044,urchade/gliner_small-v2.1,test
+doc0172_m0028,doc0172,6,11,28,"January 29 , 2001",DATE,0.9709,urchade/gliner_small-v2.1,test
+doc0172_m0029,doc0172,6,34,42,Vladimir,LOC,0.9209,urchade/gliner_small-v2.1,test
+doc0172_m0030,doc0172,7,0,5,Belyi,PER,0.9704,urchade/gliner_small-v2.1,test
+doc0172_m0031,doc0172,7,25,52,Moscow Mathematical Society,ORG,0.9594,urchade/gliner_small-v2.1,test
+doc0172_m0032,doc0172,7,56,60,1981,DATE,0.9209,urchade/gliner_small-v2.1,test
+doc0172_m0033,doc0172,7,97,137,International Congress of Mathematicians,ORG,0.8787,urchade/gliner_small-v2.1,test
+doc0172_m0034,doc0172,7,141,145,1986,DATE,0.9008,urchade/gliner_small-v2.1,test
+doc0173_m0000,doc0173,0,77,95,United States Navy,ORG,0.9675,urchade/gliner_small-v2.1,test
+doc0173_m0001,doc0173,1,41,56,Bath Iron Works,ORG,0.9415,urchade/gliner_small-v2.1,test
+doc0173_m0002,doc0173,1,68,72,Bath,LOC,0.8484,urchade/gliner_small-v2.1,test
+doc0173_m0003,doc0173,1,75,80,Maine,LOC,0.8735,urchade/gliner_small-v2.1,test
+doc0173_m0004,doc0173,1,86,103,15 September 2011,DATE,0.9772,urchade/gliner_small-v2.1,test
+doc0173_m0005,doc0173,3,3,16,16 April 2012,DATE,0.849,urchade/gliner_small-v2.1,test
+doc0173_m0006,doc0173,3,41,50,Ray Mabus,PER,0.9362,urchade/gliner_small-v2.1,test
+doc0173_m0007,doc0173,3,85,102,Lyndon B. Johnson,PER,0.9784,urchade/gliner_small-v2.1,test
+doc0173_m0008,doc0173,3,115,132,Lyndon B. Johnson,PER,0.9806,urchade/gliner_small-v2.1,test
+doc0173_m0009,doc0173,4,0,7,Johnson,PER,0.9726,urchade/gliner_small-v2.1,test
+doc0173_m0010,doc0173,4,22,26,Navy,ORG,0.8999,urchade/gliner_small-v2.1,test
+doc0173_m0011,doc0173,4,114,118,U.S.,LOC,0.8155,urchade/gliner_small-v2.1,test
+doc0173_m0012,doc0173,5,0,13,Naval Reserve,ORG,0.7144,urchade/gliner_small-v2.1,test
+doc0173_m0013,doc0173,6,39,43,Navy,ORG,0.8961,urchade/gliner_small-v2.1,test
+doc0173_m0014,doc0173,6,52,56,U.S.,LOC,0.6656,urchade/gliner_small-v2.1,test
+doc0174_m0000,doc0174,0,92,99,Réunion,LOC,0.9402,urchade/gliner_small-v2.1,test
+doc0174_m0001,doc0174,0,144,165,Mascarene Archipelago,LOC,0.9271,urchade/gliner_small-v2.1,test
+doc0174_m0002,doc0174,1,28,38,Madagascar,LOC,0.8361,urchade/gliner_small-v2.1,test
+doc0174_m0003,doc0174,2,0,16,Piton des Neiges,LOC,0.9468,urchade/gliner_small-v2.1,test
+doc0174_m0004,doc0174,2,41,48,Réunion,LOC,0.8636,urchade/gliner_small-v2.1,test
+doc0174_m0005,doc0174,3,30,45,Réunion hotspot,LOC,0.8359,urchade/gliner_small-v2.1,test
+doc0174_m0006,doc0174,3,77,98,two million years ago,DATE,0.8237,urchade/gliner_small-v2.1,test
+doc0174_m0007,doc0174,4,125,132,Cirques,LOC,0.8728,urchade/gliner_small-v2.1,test
+doc0174_m0008,doc0174,5,0,16,Piton des Neiges,LOC,0.9131,urchade/gliner_small-v2.1,test
+doc0174_m0009,doc0174,5,54,61,Réunion,LOC,0.8618,urchade/gliner_small-v2.1,test
+doc0174_m0010,doc0174,5,85,106,Piton de la Fournaise,LOC,0.8108,urchade/gliner_small-v2.1,test
+doc0174_m0011,doc0174,6,55,61,summit,LOC,0.6658,urchade/gliner_small-v2.1,test
+doc0174_m0012,doc0174,7,72,80,Pliocene,DATE,0.9369,urchade/gliner_small-v2.1,test
+doc0174_m0013,doc0174,7,128,137,Mauritius,LOC,0.9584,urchade/gliner_small-v2.1,test
+doc0174_m0014,doc0174,7,142,151,Rodrigues,LOC,0.9595,urchade/gliner_small-v2.1,test
+doc0174_m0015,doc0174,7,200,211,Pleistocene,DATE,0.708,urchade/gliner_small-v2.1,test
+doc0174_m0016,doc0174,8,156,172,Piton des Neiges,LOC,0.9029,urchade/gliner_small-v2.1,test
+doc0175_m0000,doc0175,0,0,20,The Atlantic Charter,ORG,0.74,urchade/gliner_small-v2.1,test
+doc0175_m0001,doc0175,0,82,96,14 August 1941,DATE,0.9811,urchade/gliner_small-v2.1,test
+doc0175_m0002,doc0175,1,19,33,United Kingdom,LOC,0.9036,urchade/gliner_small-v2.1,test
+doc0175_m0003,doc0175,1,42,55,United States,LOC,0.9034,urchade/gliner_small-v2.1,test
+doc0175_m0004,doc0175,2,261,279,global cooperation,ORG,0.7481,urchade/gliner_small-v2.1,test
+doc0175_m0005,doc0175,3,60,74,United Nations,ORG,0.9858,urchade/gliner_small-v2.1,test
+doc0175_m0006,doc0175,3,78,92,1 January 1942,DATE,0.9694,urchade/gliner_small-v2.1,test
+doc0175_m0007,doc0175,3,133,147,United Nations,ORG,0.9835,urchade/gliner_small-v2.1,test
+doc0175_m0008,doc0175,4,0,20,The Atlantic Charter,ORG,0.9515,urchade/gliner_small-v2.1,test
+doc0175_m0009,doc0175,4,39,52,postwar world,LOC,0.7116,urchade/gliner_small-v2.1,test
+doc0175_m0010,doc0175,5,0,42,The General Agreement on Tariffs and Trade,ORG,0.6817,urchade/gliner_small-v2.1,test
+doc0175_m0011,doc0175,5,45,49,GATT,ORG,0.8372,urchade/gliner_small-v2.1,test
+doc0175_m0012,doc0175,5,82,99,European colonies,LOC,0.8861,urchade/gliner_small-v2.1,test
+doc0175_m0013,doc0175,5,137,153,Atlantic Charter,ORG,0.6665,urchade/gliner_small-v2.1,test
+doc0176_m0000,doc0176,0,77,81,Asus,ORG,0.9025,urchade/gliner_small-v2.1,test
+doc0176_m0001,doc0176,1,43,47,Asus,ORG,0.8683,urchade/gliner_small-v2.1,test
+doc0176_m0002,doc0176,2,69,73,Asus,ORG,0.7577,urchade/gliner_small-v2.1,test
+doc0176_m0003,doc0176,2,168,177,Microsoft,ORG,0.6914,urchade/gliner_small-v2.1,test
+doc0176_m0004,doc0176,4,98,113,Asus WebStorage,ORG,0.8498,urchade/gliner_small-v2.1,test
+doc0177_m0000,doc0177,0,0,8,Leonessa,LOC,0.9486,urchade/gliner_small-v2.1,test
+doc0177_m0001,doc0177,0,66,83,Province of Rieti,LOC,0.7702,urchade/gliner_small-v2.1,test
+doc0177_m0002,doc0177,0,91,103,Lazio region,LOC,0.879,urchade/gliner_small-v2.1,test
+doc0177_m0003,doc0177,1,18,22,2008,DATE,0.9157,urchade/gliner_small-v2.1,test
+doc0177_m0004,doc0177,2,41,44,Mt.,LOC,0.7411,urchade/gliner_small-v2.1,test
+doc0177_m0005,doc0177,3,0,10,Terminillo,LOC,0.9938,urchade/gliner_small-v2.1,test
+doc0177_m0006,doc0177,3,49,63,Apennine range,LOC,0.8299,urchade/gliner_small-v2.1,test
+doc0177_m0007,doc0177,3,80,88,Leonessa,LOC,0.8579,urchade/gliner_small-v2.1,test
+doc0177_m0008,doc0177,3,161,171,Terminillo,LOC,0.9846,urchade/gliner_small-v2.1,test
+doc0177_m0009,doc0177,3,251,257,Romans,PER,0.6832,urchade/gliner_small-v2.1,test
+doc0177_m0010,doc0177,5,6,10,1927,DATE,0.7912,urchade/gliner_small-v2.1,test
+doc0177_m0011,doc0177,5,42,50,L'Aquila,LOC,0.8558,urchade/gliner_small-v2.1,test
+doc0177_m0012,doc0177,6,0,8,The town,LOC,0.7655,urchade/gliner_small-v2.1,test
+doc0177_m0013,doc0177,6,81,90,Wehrmacht,ORG,0.9753,urchade/gliner_small-v2.1,test
+doc0177_m0014,doc0177,6,99,101,SS,ORG,0.928,urchade/gliner_small-v2.1,test
+doc0177_m0015,doc0177,6,127,143,early April 1944,DATE,0.9016,urchade/gliner_small-v2.1,test
+doc0177_m0016,doc0177,7,48,52,1959,DATE,0.9712,urchade/gliner_small-v2.1,test
+doc0177_m0017,doc0177,9,0,8,Leonessa,LOC,0.938,urchade/gliner_small-v2.1,test
+doc0177_m0018,doc0177,9,44,51,Gonesse,LOC,0.9263,urchade/gliner_small-v2.1,test
+doc0178_m0000,doc0178,0,0,20,Joseph Reid Anderson,PER,0.9842,urchade/gliner_small-v2.1,test
+doc0178_m0001,doc0178,0,23,41,"February 16 , 1813",DATE,0.9577,urchade/gliner_small-v2.1,test
+doc0178_m0002,doc0178,0,44,62,"September 7 , 1892",DATE,0.9477,urchade/gliner_small-v2.1,test
+doc0178_m0003,doc0178,1,45,64,Confederate general,PER,0.7155,urchade/gliner_small-v2.1,test
+doc0178_m0004,doc0178,1,75,96,Tredegar Iron Company,ORG,0.7202,urchade/gliner_small-v2.1,test
+doc0178_m0005,doc0178,1,150,173,Confederate States Army,ORG,0.9759,urchade/gliner_small-v2.1,test
+doc0178_m0006,doc0178,2,98,102,1843,DATE,0.9596,urchade/gliner_small-v2.1,test
+doc0178_m0007,doc0178,2,108,110,he,PER,0.7811,urchade/gliner_small-v2.1,test
+doc0178_m0008,doc0178,3,0,2,He,PER,0.8769,urchade/gliner_small-v2.1,test
+doc0178_m0009,doc0178,3,45,49,1848,DATE,0.9519,urchade/gliner_small-v2.1,test
+doc0178_m0010,doc0178,3,88,107,Tredegar Iron Works,ORG,0.7946,urchade/gliner_small-v2.1,test
+doc0178_m0011,doc0178,4,29,31,he,PER,0.7518,urchade/gliner_small-v2.1,test
+doc0178_m0012,doc0178,4,44,48,Army,ORG,0.9242,urchade/gliner_small-v2.1,test
+doc0178_m0013,doc0178,4,54,71,Brigadier General,PER,0.9097,urchade/gliner_small-v2.1,test
+doc0178_m0014,doc0178,4,75,79,1861,DATE,0.9785,urchade/gliner_small-v2.1,test
+doc0178_m0015,doc0178,5,14,16,he,PER,0.8171,urchade/gliner_small-v2.1,test
+doc0178_m0016,doc0178,5,56,60,Army,ORG,0.9515,urchade/gliner_small-v2.1,test
+doc0178_m0017,doc0178,5,78,88,iron works,LOC,0.8972,urchade/gliner_small-v2.1,test
+doc0178_m0018,doc0178,6,11,22,Confederacy,ORG,0.9258,urchade/gliner_small-v2.1,test
+doc0178_m0019,doc0178,6,146,152,slaves,PER,0.7782,urchade/gliner_small-v2.1,test
+doc0178_m0020,doc0178,7,33,43,Union army,ORG,0.9688,urchade/gliner_small-v2.1,test
+doc0178_m0021,doc0178,7,91,95,1867,DATE,0.9615,urchade/gliner_small-v2.1,test
+doc0178_m0022,doc0178,7,100,102,he,PER,0.8063,urchade/gliner_small-v2.1,test
+doc0178_m0023,doc0178,8,0,8,Anderson,PER,0.9712,urchade/gliner_small-v2.1,test
+doc0178_m0024,doc0178,8,28,61,local civic and political affairs,ORG,0.6664,urchade/gliner_small-v2.1,test
+doc0179_m0000,doc0179,0,2,16,The Archbishop,PER,0.8229,urchade/gliner_small-v2.1,test
+doc0179_m0001,doc0179,0,67,70,BBC,ORG,0.9233,urchade/gliner_small-v2.1,test
+doc0179_m0002,doc0179,1,13,20,England,LOC,0.8899,urchade/gliner_small-v2.1,test
+doc0179_m0003,doc0179,1,28,45,late 15th century,DATE,0.9481,urchade/gliner_small-v2.1,test
+doc0179_m0004,doc0179,1,91,104,Prince Edmund,PER,0.9135,urchade/gliner_small-v2.1,test
+doc0179_m0005,doc0179,1,184,188,King,PER,0.7657,urchade/gliner_small-v2.1,test
+doc0179_m0006,doc0179,1,215,230,Catholic Church,ORG,0.9529,urchade/gliner_small-v2.1,test
+doc0179_m0007,doc0179,3,43,55,12th century,DATE,0.7777,urchade/gliner_small-v2.1,test
+doc0179_m0008,doc0179,3,70,80,Canterbury,LOC,0.6715,urchade/gliner_small-v2.1,test
+doc0179_m0009,doc0179,3,83,96,Thomas Becket,PER,0.9849,urchade/gliner_small-v2.1,test
+doc0179_m0010,doc0179,4,0,6,Edmund,PER,0.9178,urchade/gliner_small-v2.1,test
+doc0179_m0011,doc0179,4,72,78,France,LOC,0.8851,urchade/gliner_small-v2.1,test
+doc0179_m0012,doc0179,4,157,172,King Richard IV,PER,0.8115,urchade/gliner_small-v2.1,test
+doc0179_m0013,doc0179,5,28,41,King Henry II,PER,0.9015,urchade/gliner_small-v2.1,test
+doc0179_m0014,doc0179,5,55,61,Becket,PER,0.9431,urchade/gliner_small-v2.1,test
+doc0179_m0015,doc0179,5,74,78,1170,DATE,0.9607,urchade/gliner_small-v2.1,test
+doc0179_m0016,doc0179,5,115,121,Edmund,PER,0.8567,urchade/gliner_small-v2.1,test
+doc0179_m0017,doc0179,6,2,16,The Archbishop,ORG,0.7091,urchade/gliner_small-v2.1,test
+doc0179_m0018,doc0179,6,54,58,1983,DATE,0.9312,urchade/gliner_small-v2.1,test
+doc0179_m0019,doc0179,7,0,19,The Catholic Church,ORG,0.9402,urchade/gliner_small-v2.1,test
+doc0179_m0020,doc0179,7,92,96,1986,DATE,0.7584,urchade/gliner_small-v2.1,test
+doc0180_m0000,doc0180,0,73,78,girls,PER,0.7383,urchade/gliner_small-v2.1,test
+doc0180_m0001,doc0180,0,82,94,ancient Rome,LOC,0.8465,urchade/gliner_small-v2.1,test
+doc0180_m0002,doc0180,1,0,5,Girls,PER,0.6915,urchade/gliner_small-v2.1,test
+doc0180_m0003,doc0180,1,72,75,boy,PER,0.6937,urchade/gliner_small-v2.1,test
+doc0180_m0004,doc0180,2,26,32,Romans,ORG,0.6868,urchade/gliner_small-v2.1,test
+doc0180_m0005,doc0180,3,20,28,Epidicus,PER,0.812,urchade/gliner_small-v2.1,test
+doc0180_m0006,doc0180,3,49,57,Telestis,PER,0.9413,urchade/gliner_small-v2.1,test
+doc0180_m0007,doc0180,4,38,56,Isidore of Seville,PER,0.9679,urchade/gliner_small-v2.1,test
+doc0180_m0008,doc0180,5,31,40,Palaestra,PER,0.9505,urchade/gliner_small-v2.1,test
+doc0180_m0009,doc0180,6,35,41,babies,PER,0.6571,urchade/gliner_small-v2.1,test
+doc0181_m0000,doc0181,0,0,43,Lieutenant - General Arthur Ernest Percival,PER,0.8861,urchade/gliner_small-v2.1,test
+doc0181_m0001,doc0181,0,48,64,26 December 1887,DATE,0.9667,urchade/gliner_small-v2.1,test
+doc0181_m0002,doc0181,0,67,82,31 January 1966,DATE,0.9116,urchade/gliner_small-v2.1,test
+doc0181_m0003,doc0181,0,98,110,British Army,ORG,0.9339,urchade/gliner_small-v2.1,test
+doc0181_m0004,doc0181,1,0,2,He,PER,0.8479,urchade/gliner_small-v2.1,test
+doc0181_m0005,doc0181,1,181,208,British Commonwealth forces,ORG,0.9544,urchade/gliner_small-v2.1,test
+doc0181_m0006,doc0181,2,0,8,Percival,PER,0.9722,urchade/gliner_small-v2.1,test
+doc0181_m0007,doc0181,2,38,60,Imperial Japanese Army,ORG,0.89,urchade/gliner_small-v2.1,test
+doc0181_m0008,doc0181,2,132,139,Britain,LOC,0.8708,urchade/gliner_small-v2.1,test
+doc0181_m0009,doc0181,2,176,185,East Asia,LOC,0.909,urchade/gliner_small-v2.1,test
+doc0181_m0010,doc0181,3,24,38,Sir John Smyth,PER,0.9162,urchade/gliner_small-v2.1,test
+doc0181_m0011,doc0181,3,77,83,Malaya,LOC,0.961,urchade/gliner_small-v2.1,test
+doc0181_m0012,doc0181,3,151,168,Commonwealth army,ORG,0.9413,urchade/gliner_small-v2.1,test
+doc0182_m0000,doc0182,0,0,14,Pierre Le Gros,PER,0.9869,urchade/gliner_small-v2.1,test
+doc0182_m0001,doc0182,0,17,30,12 April 1666,DATE,0.9287,urchade/gliner_small-v2.1,test
+doc0182_m0002,doc0182,0,33,43,3 May 1719,DATE,0.9093,urchade/gliner_small-v2.1,test
+doc0182_m0003,doc0182,0,99,111,Baroque Rome,LOC,0.8183,urchade/gliner_small-v2.1,test
+doc0182_m0004,doc0182,1,0,8,Nowadays,DATE,0.7023,urchade/gliner_small-v2.1,test
+doc0182_m0005,doc0182,1,83,90,Le Gros,PER,0.7281,urchade/gliner_small-v2.1,test
+doc0182_m0006,doc0182,1,202,216,Pierre Le Gros,PER,0.9035,urchade/gliner_small-v2.1,test
+doc0182_m0007,doc0182,2,41,57,Italian location,LOC,0.8695,urchade/gliner_small-v2.1,test
+doc0182_m0008,doc0182,2,101,109,sculptor,PER,0.7566,urchade/gliner_small-v2.1,test
+doc0182_m0009,doc0182,3,99,103,Rome,LOC,0.9411,urchade/gliner_small-v2.1,test
+doc0182_m0010,doc0182,3,209,224,Camillo Rusconi,PER,0.944,urchade/gliner_small-v2.1,test
+doc0183_m0000,doc0183,0,0,9,Bajofondo,ORG,0.9443,urchade/gliner_small-v2.1,test
+doc0183_m0001,doc0183,0,15,30,Río de la Plata,LOC,0.9524,urchade/gliner_small-v2.1,test
+doc0183_m0002,doc0183,0,99,106,Uruguay,LOC,0.7612,urchade/gliner_small-v2.1,test
+doc0183_m0003,doc0183,0,199,214,Río de la Plata,LOC,0.9554,urchade/gliner_small-v2.1,test
+doc0183_m0004,doc0183,1,22,33,early 2000s,DATE,0.847,urchade/gliner_small-v2.1,test
+doc0183_m0005,doc0183,1,102,122,Bajofondo Tango Club,ORG,0.7948,urchade/gliner_small-v2.1,test
+doc0183_m0006,doc0183,3,0,9,Bajofondo,LOC,0.7645,urchade/gliner_small-v2.1,test
+doc0183_m0007,doc0183,4,0,9,The group,ORG,0.8346,urchade/gliner_small-v2.1,test
+doc0183_m0008,doc0183,4,56,69,Latin America,LOC,0.9589,urchade/gliner_small-v2.1,test
+doc0183_m0009,doc0183,4,76,89,United States,LOC,0.8942,urchade/gliner_small-v2.1,test
+doc0183_m0010,doc0183,4,92,98,Europe,LOC,0.9485,urchade/gliner_small-v2.1,test
+doc0183_m0011,doc0183,4,112,116,Asia,LOC,0.7962,urchade/gliner_small-v2.1,test
+doc0184_m0000,doc0184,0,31,40,Jan Smuts,PER,0.8347,urchade/gliner_small-v2.1,test
+doc0184_m0001,doc0184,0,63,76,Jacob Epstein,PER,0.6891,urchade/gliner_small-v2.1,test
+doc0184_m0002,doc0184,0,105,122,Parliament Square,LOC,0.928,urchade/gliner_small-v2.1,test
+doc0184_m0003,doc0184,0,126,132,London,LOC,0.8908,urchade/gliner_small-v2.1,test
+doc0184_m0004,doc0184,0,135,149,United Kingdom,LOC,0.836,urchade/gliner_small-v2.1,test
+doc0184_m0005,doc0184,0,172,187,Lord Palmerston,PER,0.9583,urchade/gliner_small-v2.1,test
+doc0184_m0006,doc0184,0,204,222,David Lloyd George,PER,0.9253,urchade/gliner_small-v2.1,test
+doc0184_m0007,doc0184,1,0,5,Smuts,PER,0.9714,urchade/gliner_small-v2.1,test
+doc0184_m0008,doc0184,1,55,75,Imperial War Cabinet,ORG,0.9592,urchade/gliner_small-v2.1,test
+doc0184_m0009,doc0184,1,138,150,South Africa,LOC,0.8472,urchade/gliner_small-v2.1,test
+doc0184_m0010,doc0184,1,164,168,1919,DATE,0.8168,urchade/gliner_small-v2.1,test
+doc0184_m0011,doc0184,1,172,176,1924,DATE,0.7203,urchade/gliner_small-v2.1,test
+doc0184_m0012,doc0184,1,191,195,1939,DATE,0.7806,urchade/gliner_small-v2.1,test
+doc0184_m0013,doc0184,1,199,203,1948,DATE,0.7011,urchade/gliner_small-v2.1,test
+doc0184_m0014,doc0184,2,52,65,field marshal,PER,0.8195,urchade/gliner_small-v2.1,test
+doc0184_m0015,doc0184,3,48,60,South Africa,LOC,0.9069,urchade/gliner_small-v2.1,test
+doc0184_m0016,doc0184,4,6,23,Winston Churchill,PER,0.9692,urchade/gliner_small-v2.1,test
+doc0184_m0017,doc0184,4,60,72,October 1951,DATE,0.9304,urchade/gliner_small-v2.1,test
+doc0184_m0018,doc0184,4,108,125,Parliament Square,LOC,0.96,urchade/gliner_small-v2.1,test
+doc0184_m0019,doc0184,4,143,148,Smuts,PER,0.8889,urchade/gliner_small-v2.1,test
+doc0184_m0020,doc0184,4,167,181,September 1950,DATE,0.896,urchade/gliner_small-v2.1,test
+doc0184_m0021,doc0184,5,0,9,Churchill,PER,0.9125,urchade/gliner_small-v2.1,test
+doc0184_m0022,doc0184,5,39,43,1955,DATE,0.7324,urchade/gliner_small-v2.1,test
+doc0184_m0023,doc0184,5,90,103,November 1956,DATE,0.9103,urchade/gliner_small-v2.1,test
+doc0184_m0024,doc0184,5,171,187,William Morrison,PER,0.9329,urchade/gliner_small-v2.1,test
+doc0184_m0025,doc0184,6,48,52,1970,DATE,0.9625,urchade/gliner_small-v2.1,test
+doc0185_m0000,doc0185,0,0,15,Lucien L'Allier,PER,0.97,urchade/gliner_small-v2.1,test
+doc0185_m0001,doc0185,0,18,22,1909,DATE,0.8649,urchade/gliner_small-v2.1,test
+doc0185_m0002,doc0185,0,25,29,1978,DATE,0.8151,urchade/gliner_small-v2.1,test
+doc0185_m0003,doc0185,0,95,109,Montreal Metro,ORG,0.8121,urchade/gliner_small-v2.1,test
+doc0185_m0004,doc0185,1,22,37,Saint - Laurent,LOC,0.8562,urchade/gliner_small-v2.1,test
+doc0185_m0005,doc0185,1,40,46,Quebec,LOC,0.9137,urchade/gliner_small-v2.1,test
+doc0185_m0006,doc0185,1,67,96,Frères des écoles chrétiennes,ORG,0.9144,urchade/gliner_small-v2.1,test
+doc0185_m0007,doc0185,1,99,133,Collège Sainte - Marie de Montréal,ORG,0.883,urchade/gliner_small-v2.1,test
+doc0185_m0008,doc0185,1,138,155,McGill University,ORG,0.9614,urchade/gliner_small-v2.1,test
+doc0185_m0009,doc0185,2,3,7,1935,DATE,0.9487,urchade/gliner_small-v2.1,test
+doc0185_m0010,doc0185,2,10,12,he,PER,0.7046,urchade/gliner_small-v2.1,test
+doc0185_m0011,doc0185,2,86,97,Bell Canada,ORG,0.9317,urchade/gliner_small-v2.1,test
+doc0185_m0012,doc0185,2,125,158,Canadian Broadcasting Corporation,ORG,0.971,urchade/gliner_small-v2.1,test
+doc0185_m0013,doc0185,2,186,190,1946,DATE,0.9225,urchade/gliner_small-v2.1,test
+doc0185_m0014,doc0185,3,3,7,1946,DATE,0.9365,urchade/gliner_small-v2.1,test
+doc0185_m0015,doc0185,3,10,12,he,PER,0.6811,urchade/gliner_small-v2.1,test
+doc0185_m0016,doc0185,3,45,53,Montreal,LOC,0.8773,urchade/gliner_small-v2.1,test
+doc0185_m0017,doc0185,3,103,107,1954,DATE,0.947,urchade/gliner_small-v2.1,test
+doc0185_m0018,doc0185,4,3,7,1961,DATE,0.9362,urchade/gliner_small-v2.1,test
+doc0185_m0019,doc0185,4,32,46,Montreal Metro,ORG,0.8527,urchade/gliner_small-v2.1,test
+doc0185_m0020,doc0185,5,0,2,He,PER,0.9264,urchade/gliner_small-v2.1,test
+doc0185_m0021,doc0185,6,0,17,McGill University,ORG,0.9417,urchade/gliner_small-v2.1,test
+doc0185_m0022,doc0185,6,55,59,1964,DATE,0.9184,urchade/gliner_small-v2.1,test
+doc0185_m0023,doc0185,7,16,18,he,PER,0.8321,urchade/gliner_small-v2.1,test
+doc0185_m0024,doc0185,7,49,76,Montreal Transit Commission,ORG,0.9204,urchade/gliner_small-v2.1,test
+doc0185_m0025,doc0185,7,122,126,1974,DATE,0.8545,urchade/gliner_small-v2.1,test
+doc0185_m0026,doc0185,8,19,23,1978,DATE,0.9617,urchade/gliner_small-v2.1,test
+doc0185_m0027,doc0185,8,28,41,Metro station,LOC,0.874,urchade/gliner_small-v2.1,test
+doc0185_m0028,doc0185,9,0,16,Rue de l'Aqueduc,LOC,0.9273,urchade/gliner_small-v2.1,test
+doc0185_m0029,doc0185,9,28,47,rue Saint - Jacques,LOC,0.9005,urchade/gliner_small-v2.1,test
+doc0185_m0030,doc0185,9,57,78,rue Lucien - L'Allier,LOC,0.9039,urchade/gliner_small-v2.1,test
+doc0185_m0031,doc0185,9,82,86,1979,DATE,0.948,urchade/gliner_small-v2.1,test
+doc0185_m0032,doc0185,10,3,7,2001,DATE,0.9532,urchade/gliner_small-v2.1,test
+doc0185_m0033,doc0185,10,14,55,Réseau de transport métropolitain railway,ORG,0.8218,urchade/gliner_small-v2.1,test
+doc0185_m0034,doc0185,10,56,81,Lucien - L'Allier station,LOC,0.8907,urchade/gliner_small-v2.1,test
+doc0186_m0000,doc0186,0,0,21,Christian Atsu Twasam,PER,0.9682,urchade/gliner_small-v2.1,test
+doc0186_m0001,doc0186,0,29,44,10 January 1992,DATE,0.9575,urchade/gliner_small-v2.1,test
+doc0186_m0002,doc0186,0,119,135,Newcastle United,ORG,0.9579,urchade/gliner_small-v2.1,test
+doc0186_m0003,doc0186,0,146,168,Ghanaian national team,ORG,0.9151,urchade/gliner_small-v2.1,test
+doc0186_m0004,doc0186,1,0,2,He,PER,0.8698,urchade/gliner_small-v2.1,test
+doc0186_m0005,doc0186,1,24,30,winger,PER,0.7608,urchade/gliner_small-v2.1,test
+doc0186_m0006,doc0186,1,42,44,he,PER,0.6551,urchade/gliner_small-v2.1,test
+doc0186_m0007,doc0186,2,0,2,He,PER,0.9104,urchade/gliner_small-v2.1,test
+doc0186_m0008,doc0186,2,25,30,Porto,ORG,0.6957,urchade/gliner_small-v2.1,test
+doc0186_m0009,doc0186,2,67,74,Rio Ave,LOC,0.9482,urchade/gliner_small-v2.1,test
+doc0186_m0010,doc0186,3,3,7,2013,DATE,0.8969,urchade/gliner_small-v2.1,test
+doc0186_m0011,doc0186,3,10,12,he,PER,0.7105,urchade/gliner_small-v2.1,test
+doc0186_m0012,doc0186,3,27,34,Chelsea,ORG,0.962,urchade/gliner_small-v2.1,test
+doc0186_m0013,doc0186,3,86,100,Vitesse Arnhem,ORG,0.9207,urchade/gliner_small-v2.1,test
+doc0186_m0014,doc0186,3,103,110,Everton,ORG,0.9504,urchade/gliner_small-v2.1,test
+doc0186_m0015,doc0186,3,113,128,AFC Bournemouth,ORG,0.9325,urchade/gliner_small-v2.1,test
+doc0186_m0016,doc0186,3,133,139,Málaga,ORG,0.9335,urchade/gliner_small-v2.1,test
+doc0186_m0017,doc0186,4,45,61,Newcastle United,ORG,0.9754,urchade/gliner_small-v2.1,test
+doc0186_m0018,doc0186,4,64,66,he,PER,0.7634,urchade/gliner_small-v2.1,test
+doc0186_m0019,doc0186,4,113,121,May 2017,DATE,0.9844,urchade/gliner_small-v2.1,test
+doc0186_m0020,doc0186,5,58,62,2012,DATE,0.8405,urchade/gliner_small-v2.1,test
+doc0186_m0021,doc0186,5,65,69,Atsu,PER,0.9802,urchade/gliner_small-v2.1,test
+doc0186_m0022,doc0186,5,86,91,Ghana,LOC,0.9416,urchade/gliner_small-v2.1,test
+doc0186_m0023,doc0186,5,99,103,2014,DATE,0.6617,urchade/gliner_small-v2.1,test
+doc0186_m0024,doc0186,6,0,2,He,PER,0.9306,urchade/gliner_small-v2.1,test
+doc0186_m0025,doc0186,6,87,89,he,PER,0.84,urchade/gliner_small-v2.1,test
+doc0187_m0000,doc0187,0,17,21,1988,DATE,0.9115,urchade/gliner_small-v2.1,test
+doc0187_m0001,doc0187,0,69,83,Harlan Ellison,PER,0.9755,urchade/gliner_small-v2.1,test
+doc0187_m0002,doc0187,1,98,112,E. E. Cummings,PER,0.9699,urchade/gliner_small-v2.1,test
+doc0187_m0003,doc0187,2,69,73,1989,DATE,0.8614,urchade/gliner_small-v2.1,test
+doc0187_m0004,doc0187,2,74,79,Locus,ORG,0.7179,urchade/gliner_small-v2.1,test
+doc0187_m0005,doc0187,3,127,134,Ellison,PER,0.9892,urchade/gliner_small-v2.1,test
+doc0187_m0006,doc0187,3,255,262,Ellison,PER,0.9889,urchade/gliner_small-v2.1,test
+doc0187_m0007,doc0187,3,291,295,1988,DATE,0.9052,urchade/gliner_small-v2.1,test
+doc0188_m0000,doc0188,0,0,27,Cornelis or Cornelius Ketel,PER,0.959,urchade/gliner_small-v2.1,test
+doc0188_m0001,doc0188,0,30,43,18 March 1548,DATE,0.8973,urchade/gliner_small-v2.1,test
+doc0188_m0002,doc0188,0,46,59,8 August 1616,DATE,0.8363,urchade/gliner_small-v2.1,test
+doc0188_m0003,doc0188,0,104,122,Elizabethan London,LOC,0.8821,urchade/gliner_small-v2.1,test
+doc0188_m0004,doc0188,0,150,159,Amsterdam,LOC,0.9427,urchade/gliner_small-v2.1,test
+doc0188_m0005,doc0188,1,13,18,Ketel,PER,0.885,urchade/gliner_small-v2.1,test
+doc0188_m0006,doc0188,1,62,78,Karel van Mander,PER,0.9349,urchade/gliner_small-v2.1,test
+doc0188_m0007,doc0188,1,249,255,France,LOC,0.8637,urchade/gliner_small-v2.1,test
+doc0188_m0008,doc0188,2,8,15,England,LOC,0.921,urchade/gliner_small-v2.1,test
+doc0188_m0009,doc0188,2,20,27,Holland,LOC,0.9223,urchade/gliner_small-v2.1,test
+doc0188_m0010,doc0188,2,106,111,Ketel,PER,0.9384,urchade/gliner_small-v2.1,test
+doc0188_m0011,doc0188,3,0,2,He,PER,0.8369,urchade/gliner_small-v2.1,test
+doc0188_m0012,doc0188,3,112,128,United Provinces,LOC,0.8713,urchade/gliner_small-v2.1,test
+doc0189_m0000,doc0189,0,0,25,Sir Trevor David Brooking,PER,0.9559,urchade/gliner_small-v2.1,test
+doc0189_m0001,doc0189,0,39,53,2 October 1948,DATE,0.9632,urchade/gliner_small-v2.1,test
+doc0189_m0002,doc0189,0,68,75,England,LOC,0.7749,urchade/gliner_small-v2.1,test
+doc0189_m0003,doc0189,0,201,208,England,LOC,0.8839,urchade/gliner_small-v2.1,test
+doc0189_m0004,doc0189,1,0,2,He,PER,0.8051,urchade/gliner_small-v2.1,test
+doc0189_m0005,doc0189,1,33,48,West Ham United,ORG,0.9748,urchade/gliner_small-v2.1,test
+doc0189_m0006,doc0189,2,0,2,He,PER,0.9481,urchade/gliner_small-v2.1,test
+doc0189_m0007,doc0189,2,11,15,1975,DATE,0.6957,urchade/gliner_small-v2.1,test
+doc0189_m0008,doc0189,2,52,54,he,PER,0.8716,urchade/gliner_small-v2.1,test
+doc0189_m0009,doc0189,3,0,2,He,PER,0.8862,urchade/gliner_small-v2.1,test
+doc0189_m0010,doc0189,3,16,20,club,ORG,0.7366,urchade/gliner_small-v2.1,test
+doc0189_m0011,doc0189,3,67,84,caretaker manager,PER,0.7307,urchade/gliner_small-v2.1,test
+doc0189_m0012,doc0189,3,105,109,2003,DATE,0.9295,urchade/gliner_small-v2.1,test
+doc0189_m0013,doc0189,4,0,8,Brooking,ORG,0.947,urchade/gliner_small-v2.1,test
+doc0189_m0014,doc0189,4,29,36,England,LOC,0.748,urchade/gliner_small-v2.1,test
+doc0189_m0015,doc0189,5,0,2,He,PER,0.715,urchade/gliner_small-v2.1,test
+doc0189_m0016,doc0189,5,33,60,Order of the British Empire,ORG,0.9605,urchade/gliner_small-v2.1,test
+doc0189_m0017,doc0189,5,63,66,MBE,PER,0.8818,urchade/gliner_small-v2.1,test
+doc0189_m0018,doc0189,5,72,76,1981,DATE,0.9337,urchade/gliner_small-v2.1,test
+doc0189_m0019,doc0189,5,117,120,CBE,PER,0.6748,urchade/gliner_small-v2.1,test
+doc0189_m0020,doc0189,5,126,130,1999,DATE,0.9321,urchade/gliner_small-v2.1,test
+doc0189_m0021,doc0189,5,149,153,2004,DATE,0.8771,urchade/gliner_small-v2.1,test
+doc0189_m0022,doc0189,6,3,7,2009,DATE,0.9286,urchade/gliner_small-v2.1,test
+doc0189_m0023,doc0189,6,19,29,Upton Park,LOC,0.9622,urchade/gliner_small-v2.1,test
+doc0189_m0024,doc0189,6,46,54,Brooking,PER,0.9182,urchade/gliner_small-v2.1,test
+doc0189_m0025,doc0189,7,30,32,he,PER,0.8568,urchade/gliner_small-v2.1,test
+doc0189_m0026,doc0189,7,71,83,broadcasting,ORG,0.777,urchade/gliner_small-v2.1,test
+doc0189_m0027,doc0189,7,114,148,football and sports administration,ORG,0.6571,urchade/gliner_small-v2.1,test
+doc0190_m0000,doc0190,0,0,12,Panlongcheng,LOC,0.9657,urchade/gliner_small-v2.1,test
+doc0190_m0001,doc0190,0,20,32,Panlong City,LOC,0.9161,urchade/gliner_small-v2.1,test
+doc0190_m0002,doc0190,0,79,95,Erligang culture,ORG,0.8491,urchade/gliner_small-v2.1,test
+doc0190_m0003,doc0190,1,38,51,Yangtze river,LOC,0.8383,urchade/gliner_small-v2.1,test
+doc0190_m0004,doc0190,1,55,62,Huangpi,LOC,0.9228,urchade/gliner_small-v2.1,test
+doc0190_m0005,doc0190,1,65,70,Wuhan,LOC,0.9288,urchade/gliner_small-v2.1,test
+doc0190_m0006,doc0190,1,73,78,Hubei,LOC,0.9446,urchade/gliner_small-v2.1,test
+doc0190_m0007,doc0190,1,81,86,China,LOC,0.9428,urchade/gliner_small-v2.1,test
+doc0190_m0008,doc0190,2,0,12,Panlongcheng,LOC,0.9661,urchade/gliner_small-v2.1,test
+doc0190_m0009,doc0190,2,116,132,Erligang culture,ORG,0.7557,urchade/gliner_small-v2.1,test
+doc0190_m0010,doc0190,3,21,25,1954,DATE,0.927,urchade/gliner_small-v2.1,test
+doc0190_m0011,doc0190,3,45,49,1974,DATE,0.8453,urchade/gliner_small-v2.1,test
+doc0190_m0012,doc0190,3,54,58,1976,DATE,0.8852,urchade/gliner_small-v2.1,test
+doc0190_m0013,doc0190,4,12,24,Panlongcheng,LOC,0.9307,urchade/gliner_small-v2.1,test
+doc0190_m0014,doc0190,6,0,12,Panlongcheng,LOC,0.9565,urchade/gliner_small-v2.1,test
+doc0190_m0015,doc0190,6,30,46,Erligang outpost,ORG,0.7244,urchade/gliner_small-v2.1,test
+doc0190_m0016,doc0190,7,50,62,Panlongcheng,LOC,0.9194,urchade/gliner_small-v2.1,test
+doc0190_m0017,doc0190,7,109,117,Erligang,LOC,0.8529,urchade/gliner_small-v2.1,test
+doc0190_m0018,doc0190,7,122,131,Zhengzhou,LOC,0.8544,urchade/gliner_small-v2.1,test
+doc0190_m0019,doc0190,8,81,90,Zhengzhou,LOC,0.931,urchade/gliner_small-v2.1,test
+doc0190_m0020,doc0190,9,70,86,Erligang culture,LOC,0.6876,urchade/gliner_small-v2.1,test
+doc0190_m0021,doc0190,10,0,12,Panlongcheng,LOC,0.9198,urchade/gliner_small-v2.1,test
+doc0190_m0022,doc0190,10,84,91,Wucheng,LOC,0.8616,urchade/gliner_small-v2.1,test
+doc0190_m0023,doc0190,11,3,17,Hubei Province,LOC,0.9236,urchade/gliner_small-v2.1,test
+doc0190_m0024,doc0190,11,40,49,Jingnansi,LOC,0.8915,urchade/gliner_small-v2.1,test
+doc0190_m0025,doc0190,11,54,64,Baimiaozhu,LOC,0.8492,urchade/gliner_small-v2.1,test
+doc0190_m0026,doc0190,11,78,85,Erlitou,PER,0.7728,urchade/gliner_small-v2.1,test
+doc0190_m0027,doc0190,11,94,101,Erlitou,PER,0.6564,urchade/gliner_small-v2.1,test
+doc0191_m0000,doc0191,0,100,105,Sofia,LOC,0.8991,urchade/gliner_small-v2.1,test
+doc0191_m0001,doc0191,0,108,116,Bulgaria,LOC,0.7592,urchade/gliner_small-v2.1,test
+doc0191_m0002,doc0191,0,124,128,1949,DATE,0.8429,urchade/gliner_small-v2.1,test
+doc0191_m0003,doc0191,0,132,136,1999,DATE,0.7973,urchade/gliner_small-v2.1,test
+doc0191_m0004,doc0191,1,40,44,1949,DATE,0.9607,urchade/gliner_small-v2.1,test
+doc0191_m0005,doc0191,1,114,129,Georgi Dimitrov,PER,0.9912,urchade/gliner_small-v2.1,test
+doc0191_m0006,doc0191,1,132,136,1882,DATE,0.7878,urchade/gliner_small-v2.1,test
+doc0191_m0007,doc0191,1,139,143,1949,DATE,0.8978,urchade/gliner_small-v2.1,test
+doc0191_m0008,doc0191,2,53,61,Dimitrov,PER,0.9701,urchade/gliner_small-v2.1,test
+doc0191_m0009,doc0191,2,88,93,Sofia,LOC,0.9163,urchade/gliner_small-v2.1,test
+doc0191_m0010,doc0191,3,0,8,Dimitrov,PER,0.9896,urchade/gliner_small-v2.1,test
+doc0191_m0011,doc0191,3,49,60,August 1990,DATE,0.9702,urchade/gliner_small-v2.1,test
+doc0191_m0012,doc0191,3,68,76,Dimitrov,PER,0.9763,urchade/gliner_small-v2.1,test
+doc0191_m0013,doc0191,3,130,135,Sofia,LOC,0.7765,urchade/gliner_small-v2.1,test
+doc0191_m0014,doc0191,3,139,155,Central Cemetery,LOC,0.8503,urchade/gliner_small-v2.1,test
+doc0191_m0015,doc0191,4,38,64,Prime Minister Ivan Kostov,PER,0.9172,urchade/gliner_small-v2.1,test
+doc0191_m0016,doc0191,4,68,82,UDF government,ORG,0.8621,urchade/gliner_small-v2.1,test
+doc0191_m0017,doc0191,4,86,90,1999,DATE,0.9491,urchade/gliner_small-v2.1,test
+doc0191_m0018,doc0191,5,0,18,The prime minister,PER,0.8793,urchade/gliner_small-v2.1,test
+doc0191_m0019,doc0191,5,60,69,mausoleum,LOC,0.6576,urchade/gliner_small-v2.1,test
+doc0191_m0020,doc0191,5,110,119,Communism,ORG,0.8258,urchade/gliner_small-v2.1,test
+doc0191_m0021,doc0191,5,123,127,1989,DATE,0.9468,urchade/gliner_small-v2.1,test
+doc0191_m0022,doc0191,5,151,159,Bulgaria,LOC,0.9085,urchade/gliner_small-v2.1,test
+doc0191_m0023,doc0191,6,16,26,government,ORG,0.8072,urchade/gliner_small-v2.1,test
+doc0191_m0024,doc0191,7,59,70,art gallery,ORG,0.6769,urchade/gliner_small-v2.1,test
+doc0191_m0025,doc0191,7,126,138,capital city,LOC,0.8921,urchade/gliner_small-v2.1,test
+doc0191_m0026,doc0191,8,3,14,August 1999,DATE,0.975,urchade/gliner_small-v2.1,test
+doc0191_m0027,doc0191,8,17,31,the government,ORG,0.9184,urchade/gliner_small-v2.1,test
+doc0191_m0028,doc0191,10,0,12,The building,LOC,0.6655,urchade/gliner_small-v2.1,test
+doc0192_m0000,doc0192,0,4,11,Beijing,LOC,0.9329,urchade/gliner_small-v2.1,test
+doc0192_m0001,doc0192,0,77,84,Beijing,LOC,0.9414,urchade/gliner_small-v2.1,test
+doc0192_m0002,doc0192,0,97,104,Beijing,LOC,0.9229,urchade/gliner_small-v2.1,test
+doc0192_m0003,doc0192,0,157,164,Beijing,LOC,0.9164,urchade/gliner_small-v2.1,test
+doc0192_m0004,doc0192,0,167,172,China,LOC,0.7512,urchade/gliner_small-v2.1,test
+doc0192_m0005,doc0192,0,216,246,Chinese Basketball Association,ORG,0.7714,urchade/gliner_small-v2.1,test
+doc0192_m0006,doc0192,1,0,24,The Shougang Corporation,ORG,0.9454,urchade/gliner_small-v2.1,test
+doc0192_m0007,doc0192,2,35,42,Beijing,LOC,0.8171,urchade/gliner_small-v2.1,test
+doc0192_m0008,doc0192,2,58,65,Beijing,LOC,0.7406,urchade/gliner_small-v2.1,test
+doc0192_m0009,doc0192,4,50,67,Beijing Olympians,ORG,0.7861,urchade/gliner_small-v2.1,test
+doc0192_m0010,doc0192,4,110,114,1955,DATE,0.9591,urchade/gliner_small-v2.1,test
+doc0192_m0011,doc0192,5,25,32,2003–04,DATE,0.6781,urchade/gliner_small-v2.1,test
+doc0192_m0012,doc0192,5,50,55,Ducks,ORG,0.8389,urchade/gliner_small-v2.1,test
+doc0192_m0013,doc0192,6,47,77,"Beijing Jinyu Group Co. , Ltd.",ORG,0.844,urchade/gliner_small-v2.1,test
+doc0192_m0014,doc0192,6,133,138,China,LOC,0.8173,urchade/gliner_small-v2.1,test
+doc0193_m0000,doc0193,0,0,11,Foots Creek,LOC,0.971,urchade/gliner_small-v2.1,test
+doc0193_m0001,doc0193,0,84,98,Jackson County,LOC,0.9516,urchade/gliner_small-v2.1,test
+doc0193_m0002,doc0193,0,122,128,Oregon,LOC,0.8524,urchade/gliner_small-v2.1,test
+doc0193_m0003,doc0193,1,14,29,Oregon Route 99,LOC,0.8845,urchade/gliner_small-v2.1,test
+doc0193_m0004,doc0193,1,48,59,Foots Creek,LOC,0.9375,urchade/gliner_small-v2.1,test
+doc0193_m0005,doc0193,1,88,99,Rogue River,LOC,0.9416,urchade/gliner_small-v2.1,test
+doc0193_m0006,doc0193,2,0,12,Interstate 5,ORG,0.7255,urchade/gliner_small-v2.1,test
+doc0193_m0007,doc0193,2,17,47,Valley of the Rogue State Park,ORG,0.7884,urchade/gliner_small-v2.1,test
+doc0193_m0008,doc0193,2,86,97,Foots Creek,LOC,0.9052,urchade/gliner_small-v2.1,test
+doc0193_m0009,doc0193,3,31,58,United States Census Bureau,ORG,0.9607,urchade/gliner_small-v2.1,test
+doc0193_m0010,doc0193,3,71,82,Foots Creek,LOC,0.9449,urchade/gliner_small-v2.1,test
+doc0193_m0011,doc0193,7,0,10,The stream,LOC,0.6642,urchade/gliner_small-v2.1,test
+doc0193_m0012,doc0193,7,31,41,O. G. Foot,PER,0.9565,urchade/gliner_small-v2.1,test
+doc0193_m0013,doc0193,7,91,103,19th century,DATE,0.9122,urchade/gliner_small-v2.1,test
+doc0193_m0014,doc0193,8,20,31,Foots Creek,LOC,0.949,urchade/gliner_small-v2.1,test
+doc0193_m0015,doc0193,8,74,83,1878 – 79,DATE,0.948,urchade/gliner_small-v2.1,test
+doc0193_m0016,doc0193,9,0,12,Silas Draper,PER,0.9627,urchade/gliner_small-v2.1,test
+doc0194_m0000,doc0194,0,26,33,Belgium,LOC,0.8532,urchade/gliner_small-v2.1,test
+doc0194_m0001,doc0194,0,90,105,Zivilverwaltung,ORG,0.8724,urchade/gliner_small-v2.1,test
+doc0194_m0002,doc0194,0,141,148,Belgium,LOC,0.9151,urchade/gliner_small-v2.1,test
+doc0194_m0003,doc0194,1,4,22,Reichskommissariat,ORG,0.8591,urchade/gliner_small-v2.1,test
+doc0194_m0004,doc0194,1,69,92,Military Administration,ORG,0.7676,urchade/gliner_small-v2.1,test
+doc0194_m0005,doc0194,1,96,103,Belgium,LOC,0.8049,urchade/gliner_small-v2.1,test
+doc0194_m0006,doc0194,1,108,123,Northern France,LOC,0.8625,urchade/gliner_small-v2.1,test
+doc0194_m0007,doc0194,1,163,167,1940,DATE,0.9795,urchade/gliner_small-v2.1,test
+doc0194_m0008,doc0194,2,3,15,18 July 1944,DATE,0.9738,urchade/gliner_small-v2.1,test
+doc0194_m0009,doc0194,2,40,51,Josef Grohé,PER,0.9879,urchade/gliner_small-v2.1,test
+doc0194_m0010,doc0194,2,141,167,Belgien und Nordfrankreich,LOC,0.842,urchade/gliner_small-v2.1,test
+doc0194_m0011,doc0194,2,220,246,Belgien und Nordfrankreich,LOC,0.8639,urchade/gliner_small-v2.1,test
+doc0194_m0012,doc0194,3,0,13,The territory,LOC,0.7917,urchade/gliner_small-v2.1,test
+doc0194_m0013,doc0194,3,42,48,Allies,ORG,0.9405,urchade/gliner_small-v2.1,test
+doc0194_m0014,doc0194,3,52,66,September 1944,DATE,0.9838,urchade/gliner_small-v2.1,test
+doc0194_m0015,doc0194,4,175,193,Reichsgau Flandern,LOC,0.9612,urchade/gliner_small-v2.1,test
+doc0194_m0016,doc0194,4,196,205,Wallonien,LOC,0.9265,urchade/gliner_small-v2.1,test
+doc0194_m0017,doc0194,4,214,231,Brussels district,LOC,0.9067,urchade/gliner_small-v2.1,test
+doc0195_m0000,doc0195,0,10,21,Falcon Lake,LOC,0.9739,urchade/gliner_small-v2.1,test
+doc0195_m0001,doc0195,0,107,118,Falcon Lake,LOC,0.9813,urchade/gliner_small-v2.1,test
+doc0195_m0002,doc0195,1,36,46,Rio Grande,LOC,0.9565,urchade/gliner_small-v2.1,test
+doc0195_m0003,doc0195,1,71,75,1954,DATE,0.9696,urchade/gliner_small-v2.1,test
+doc0195_m0004,doc0195,2,19,37,rival drug cartels,ORG,0.7598,urchade/gliner_small-v2.1,test
+doc0195_m0005,doc0195,2,57,61,lake,LOC,0.853,urchade/gliner_small-v2.1,test
+doc0195_m0006,doc0195,2,71,81,March 2010,DATE,0.9802,urchade/gliner_small-v2.1,test
+doc0195_m0007,doc0195,3,40,56,Los Zetas cartel,ORG,0.8153,urchade/gliner_small-v2.1,test
+doc0195_m0008,doc0195,3,141,152,Texas coast,LOC,0.8601,urchade/gliner_small-v2.1,test
+doc0195_m0009,doc0195,4,16,23,pirates,ORG,0.6696,urchade/gliner_small-v2.1,test
+doc0195_m0010,doc0195,4,76,85,fisherman,PER,0.849,urchade/gliner_small-v2.1,test
+doc0195_m0011,doc0195,5,82,93,Falcon Lake,LOC,0.9209,urchade/gliner_small-v2.1,test
+doc0196_m0000,doc0196,0,0,13,The White Sea,LOC,0.8876,urchade/gliner_small-v2.1,test
+doc0196_m0001,doc0196,0,18,29,Béloye móre,LOC,0.7396,urchade/gliner_small-v2.1,test
+doc0196_m0002,doc0196,1,0,9,Dvina Sea,LOC,0.9636,urchade/gliner_small-v2.1,test
+doc0196_m0003,doc0196,1,54,65,Barents Sea,LOC,0.9665,urchade/gliner_small-v2.1,test
+doc0196_m0004,doc0196,2,20,27,Karelia,LOC,0.9447,urchade/gliner_small-v2.1,test
+doc0196_m0005,doc0196,2,46,60,Kola Peninsula,LOC,0.9633,urchade/gliner_small-v2.1,test
+doc0196_m0006,doc0196,2,84,99,Kanin Peninsula,LOC,0.9543,urchade/gliner_small-v2.1,test
+doc0196_m0007,doc0196,3,17,26,White Sea,LOC,0.9203,urchade/gliner_small-v2.1,test
+doc0196_m0008,doc0196,4,41,52,Arkhangelsk,LOC,0.9087,urchade/gliner_small-v2.1,test
+doc0196_m0009,doc0196,4,57,73,Murmansk Oblasts,LOC,0.9216,urchade/gliner_small-v2.1,test
+doc0196_m0010,doc0196,4,82,101,Republic of Karelia,LOC,0.803,urchade/gliner_small-v2.1,test
+doc0196_m0011,doc0196,5,18,29,Arkhangelsk,LOC,0.9289,urchade/gliner_small-v2.1,test
+doc0196_m0012,doc0196,5,48,57,White Sea,LOC,0.8824,urchade/gliner_small-v2.1,test
+doc0196_m0013,doc0196,6,112,118,Pomors,ORG,0.7968,urchade/gliner_small-v2.1,test
+doc0196_m0014,doc0196,6,149,159,Kholmogory,LOC,0.919,urchade/gliner_small-v2.1,test
+doc0196_m0015,doc0196,7,41,72,Soviet naval and submarine base,LOC,0.7573,urchade/gliner_small-v2.1,test
+doc0196_m0016,doc0196,8,4,13,White Sea,LOC,0.9753,urchade/gliner_small-v2.1,test
+doc0196_m0017,doc0196,8,16,28,Baltic Canal,ORG,0.8005,urchade/gliner_small-v2.1,test
+doc0196_m0018,doc0196,8,42,51,White Sea,LOC,0.9697,urchade/gliner_small-v2.1,test
+doc0196_m0019,doc0196,8,61,71,Baltic Sea,LOC,0.9702,urchade/gliner_small-v2.1,test
+doc0196_m0020,doc0196,9,0,13,The White Sea,LOC,0.9408,urchade/gliner_small-v2.1,test
+doc0196_m0021,doc0196,9,148,157,Black Sea,LOC,0.9517,urchade/gliner_small-v2.1,test
+doc0196_m0022,doc0196,9,160,171,the Red Sea,LOC,0.9529,urchade/gliner_small-v2.1,test
+doc0196_m0023,doc0196,9,182,192,Yellow Sea,LOC,0.9138,urchade/gliner_small-v2.1,test
+doc0197_m0000,doc0197,0,0,37,The Church of Saint Francis of Assisi,ORG,0.8742,urchade/gliner_small-v2.1,test
+doc0197_m0001,doc0197,0,69,79,Ouro Preto,LOC,0.9561,urchade/gliner_small-v2.1,test
+doc0197_m0002,doc0197,0,82,88,Brazil,LOC,0.8835,urchade/gliner_small-v2.1,test
+doc0197_m0003,doc0197,1,22,26,1766,DATE,0.8507,urchade/gliner_small-v2.1,test
+doc0197_m0004,doc0197,1,82,106,Antônio Francisco Lisboa,PER,0.9576,urchade/gliner_small-v2.1,test
+doc0197_m0005,doc0197,2,0,6,Lisboa,LOC,0.8555,urchade/gliner_small-v2.1,test
+doc0197_m0006,doc0197,2,142,154,19th century,DATE,0.7981,urchade/gliner_small-v2.1,test
+doc0197_m0007,doc0197,3,124,130,Brazil,LOC,0.9218,urchade/gliner_small-v2.1,test
+doc0197_m0008,doc0197,4,94,107,Saint Francis,PER,0.9565,urchade/gliner_small-v2.1,test
+doc0197_m0009,doc0197,5,126,148,Manuel da Costa Ataíde,PER,0.9697,urchade/gliner_small-v2.1,test
+doc0197_m0010,doc0197,6,62,80,eighteenth century,DATE,0.8275,urchade/gliner_small-v2.1,test
+doc0197_m0011,doc0197,6,128,154,UNESCO World Heritage List,ORG,0.9386,urchade/gliner_small-v2.1,test
+doc0198_m0000,doc0198,0,0,13,Iwo Byczewski,PER,0.9699,urchade/gliner_small-v2.1,test
+doc0198_m0001,doc0198,0,21,37,29 February 1948,DATE,0.9181,urchade/gliner_small-v2.1,test
+doc0198_m0002,doc0198,1,0,2,He,PER,0.7766,urchade/gliner_small-v2.1,test
+doc0198_m0003,doc0198,1,13,36,Deputy Foreign Minister,PER,0.746,urchade/gliner_small-v2.1,test
+doc0198_m0004,doc0198,1,39,43,1991,DATE,0.7574,urchade/gliner_small-v2.1,test
+doc0198_m0005,doc0198,1,46,50,1995,DATE,0.6594,urchade/gliner_small-v2.1,test
+doc0198_m0006,doc0198,1,113,127,European Union,ORG,0.9296,urchade/gliner_small-v2.1,test
+doc0198_m0007,doc0198,2,30,56,Adam Mickiewicz University,ORG,0.9514,urchade/gliner_small-v2.1,test
+doc0198_m0008,doc0198,2,60,66,Poznań,LOC,0.9248,urchade/gliner_small-v2.1,test
+doc0198_m0009,doc0198,2,86,103,College of Europe,ORG,0.9579,urchade/gliner_small-v2.1,test
+doc0198_m0010,doc0198,2,106,117,1971 - 1972,DATE,0.8876,urchade/gliner_small-v2.1,test
+doc0198_m0011,doc0198,2,120,135,Dante Alighieri,PER,0.926,urchade/gliner_small-v2.1,test
+doc0198_m0012,doc0198,2,151,157,Bruges,LOC,0.9226,urchade/gliner_small-v2.1,test
+doc0198_m0013,doc0198,3,0,2,He,PER,0.8993,urchade/gliner_small-v2.1,test
+doc0198_m0014,doc0198,3,28,54,Institute of State and Law,ORG,0.6909,urchade/gliner_small-v2.1,test
+doc0198_m0015,doc0198,3,62,88,Polish Academy of Sciences,ORG,0.9202,urchade/gliner_small-v2.1,test
+doc0198_m0016,doc0198,3,92,96,1972,DATE,0.9405,urchade/gliner_small-v2.1,test
+doc0198_m0017,doc0198,4,0,2,He,PER,0.9183,urchade/gliner_small-v2.1,test
+doc0198_m0018,doc0198,4,14,30,foreign ministry,ORG,0.9564,urchade/gliner_small-v2.1,test
+doc0198_m0019,doc0198,4,34,38,1990,DATE,0.9539,urchade/gliner_small-v2.1,test
+doc0198_m0020,doc0198,4,44,50,Poland,LOC,0.9508,urchade/gliner_small-v2.1,test
+doc0198_m0021,doc0198,5,3,7,2001,DATE,0.9329,urchade/gliner_small-v2.1,test
+doc0198_m0022,doc0198,5,10,12,he,PER,0.8741,urchade/gliner_small-v2.1,test
+doc0198_m0023,doc0198,5,55,61,Poland,LOC,0.748,urchade/gliner_small-v2.1,test
+doc0198_m0024,doc0198,5,69,83,European Union,ORG,0.9787,urchade/gliner_small-v2.1,test
+doc0198_m0025,doc0198,6,5,9,2002,DATE,0.7138,urchade/gliner_small-v2.1,test
+doc0198_m0026,doc0198,6,20,22,he,PER,0.736,urchade/gliner_small-v2.1,test
+doc0198_m0027,doc0198,6,47,54,Belgium,LOC,0.7627,urchade/gliner_small-v2.1,test
+doc0199_m0000,doc0199,0,51,63,Gavin DeGraw,PER,0.9721,urchade/gliner_small-v2.1,test
+doc0199_m0001,doc0199,1,25,37,iTunes Store,ORG,0.9188,urchade/gliner_small-v2.1,test
+doc0199_m0002,doc0199,1,41,59,"September 6 , 2011",DATE,0.9695,urchade/gliner_small-v2.1,test
+doc0199_m0003,doc0199,2,68,81,United States,LOC,0.9021,urchade/gliner_small-v2.1,test
+doc0199_m0004,doc0199,2,87,106,"September 24 , 2012",DATE,0.9643,urchade/gliner_small-v2.1,test
+doc0199_m0005,doc0199,3,24,30,DeGraw,PER,0.9224,urchade/gliner_small-v2.1,test
+doc0199_m0006,doc0199,3,47,59,Butch Walker,PER,0.9109,urchade/gliner_small-v2.1,test
+doc0199_m0007,doc0199,4,15,21,DeGraw,PER,0.9596,urchade/gliner_small-v2.1,test
+doc0199_m0008,doc0199,5,51,62,Dutch chart,ORG,0.7537,urchade/gliner_small-v2.1,test
+doc0199_m0009,doc0199,5,91,107,UK Singles Chart,ORG,0.8515,urchade/gliner_small-v2.1,test
+doc0199_m0010,doc0199,5,116,137,Adult Pop Songs chart,ORG,0.8492,urchade/gliner_small-v2.1,test
+doc0199_m0011,doc0199,6,0,6,DeGraw,PER,0.9605,urchade/gliner_small-v2.1,test

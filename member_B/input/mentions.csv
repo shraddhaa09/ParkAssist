@@ -1,0 +1,1214 @@
+wikidata_id,mention,source,alias_type,canonical_label,shared_mention
+Q95,Google,label,canonical,Google,False
+Q312,Apple Inc.,label,canonical,Apple Inc.,False
+Q2283,Microsoft,label,canonical,Microsoft,False
+Q53268,Toyota,label,canonical,Toyota,False
+Q907311,Netflix,label,canonical,Netflix,False
+Q7414,The Walt Disney Company,label,canonical,The Walt Disney Company,False
+Q38076,McDonald's,label,canonical,McDonald's,False
+Q37312,IMDb,label,canonical,IMDb,False
+Q1422,Juventus FC,label,canonical,Juventus FC,False
+Q8093,Nintendo,label,canonical,Nintendo,False
+Q3884,Amazon,label,canonical,Amazon,False
+Q36008,Mercedes-Benz,label,canonical,Mercedes-Benz,False
+Q26678,BMW,label,canonical,BMW,False
+Q193701,SpaceX,label,canonical,SpaceX,False
+Q584601,Baskin-Robbins,label,canonical,Baskin-Robbins,False
+Q23317,Audi AG,label,canonical,Audi AG,False
+Q41187,Sony Group,label,canonical,Sony Group,False
+Q44294,Ford Motor Company,label,canonical,Ford Motor Company,False
+Q37156,IBM,label,canonical,IBM,False
+Q1418,Nokia,label,canonical,Nokia,False
+Q478214,Tesla,label,canonical,Tesla,False
+Q81888,AFC Ajax,label,canonical,AFC Ajax,False
+Q3895,Adidas AG,label,canonical,Adidas AG,False
+Q66,Boeing,label,canonical,Boeing,False
+Q47099,Grupo Televisa,label,canonical,Grupo Televisa,False
+Q9584,Honda,label,canonical,Honda,False
+Q248,Intel,label,canonical,Intel,False
+Q9325,Lufthansa,label,canonical,Lufthansa,False
+Q67,Airbus Commercial Aircraft,label,canonical,Airbus Commercial Aircraft,False
+Q524757,KFC,label,canonical,KFC,False
+Q21708200,OpenAI,label,canonical,OpenAI,False
+Q27586,Ferrari,label,canonical,Ferrari,False
+Q160120,Huawei,label,canonical,Huawei,False
+Q83164,East India Company,label,canonical,East India Company,True
+Q158888,Yamaha Motor Company,label,canonical,Yamaha Motor Company,False
+Q127552,Pixar,label,canonical,Pixar,False
+Q35339,WWE,label,canonical,WWE,False
+Q160746,Nestlé,label,canonical,Nestlé,False
+Q40993,Porsche,label,canonical,Porsche,False
+Q81965,General Motors,label,canonical,General Motors,False
+Q130879,Reuters,label,canonical,Reuters,False
+Q20165,Nissan,label,canonical,Nissan,False
+Q4548,Turkish Airlines,label,canonical,Turkish Airlines,False
+Q159766,Dutch East India Company,label,canonical,Dutch East India Company,False
+Q483915,Nike,label,canonical,Nike,False
+Q1636958,Xiaomi,label,canonical,Xiaomi,False
+Q380,Meta Platforms,label,canonical,Meta Platforms,False
+Q11463,Adobe,label,canonical,Adobe,False
+Q27597,Fiat,label,canonical,Fiat,False
+Q35886,Lamborghini,label,canonical,Lamborghini,False
+Q80978,Hewlett-Packard,label,canonical,Hewlett-Packard,False
+Q1281055,TV Azteca,label,canonical,TV Azteca,False
+Q181642,Suzuki Motor Corporation,label,canonical,Suzuki Motor Corporation,False
+Q8766,British Airways,label,canonical,British Airways,False
+Q14799,Lenovo,label,canonical,Lenovo,False
+Q35996,Mazda,label,canonical,Mazda,False
+Q30873,Dell,label,canonical,Dell,False
+Q182477,Nvidia,label,canonical,Nvidia,False
+Q101859,VfL Wolfsburg,label,canonical,VfL Wolfsburg,False
+Q29637,Škoda Auto,label,canonical,Škoda Auto,False
+Q35349,Kia,label,canonical,Kia,False
+Q53247,Panasonic Holdings Corporation,label,canonical,Panasonic Holdings Corporation,False
+Q81230,Siemens,label,canonical,Siemens,False
+Q174769,United Airlines,label,canonical,United Airlines,False
+Q128896,AMD,label,canonical,AMD,False
+Q19900,Oracle Corporation,label,canonical,Oracle Corporation,False
+Q213271,Baku Metro,label,canonical,Baku Metro,False
+Q102673,Gazprom,label,canonical,Gazprom,False
+Q179200,Metro-Goldwyn-Mayer,label,canonical,Metro-Goldwyn-Mayer,False
+Q170416,Koninklijke Philips NV,label,canonical,Koninklijke Philips NV,False
+Q154950,Shell,label,canonical,Shell,False
+Q26921,Alfa Romeo,label,canonical,Alfa Romeo,False
+Q55931,Hyundai Motor Company,label,canonical,Hyundai Motor Company,False
+Q206921,Pfizer,label,canonical,Pfizer,False
+Q105584,Rotten Tomatoes,label,canonical,Rotten Tomatoes,False
+Q170614,Ryanair,label,canonical,Ryanair,False
+Q183231,Bank of England,label,canonical,Bank of England,False
+Q49125,Toshiba,label,canonical,Toshiba,False
+Q58707,Aeroflot,label,canonical,Aeroflot,False
+Q178516,Gucci,label,canonical,Gucci,False
+Q20800404,Alphabet Inc.,label,canonical,Alphabet Inc.,False
+Q14647,Sun Microsystems,label,canonical,Sun Microsystems,False
+Q188920,Delta Air Lines,label,canonical,Delta Air Lines,False
+Q188822,Asian Development Bank,label,canonical,Asian Development Bank,False
+Q230051,Alexa Internet,label,canonical,Alexa Internet,False
+Q27530,Mercedes-Benz Group,label,canonical,Mercedes-Benz Group,False
+Q3295867,The Coca-Cola Company,label,canonical,The Coca-Cola Company,False
+Q780442,Uber,label,canonical,Uber,False
+Q163810,AB Volvo,label,canonical,AB Volvo,False
+Q5281,Yandex,label,canonical,Yandex,False
+Q35476,AT&T,label,canonical,AT&T,False
+Q6039733,Togg,label,canonical,Togg,False
+Q156238,ExxonMobil,label,canonical,ExxonMobil,False
+Q18543,Major League Soccer,label,canonical,Major League Soccer,False
+Q14772,Baidu,label,canonical,Baidu,False
+Q173941,Electronic Arts,label,canonical,Electronic Arts,False
+Q62621,Canon Inc.,label,canonical,Canon Inc.,False
+Q32396,American Airlines,label,canonical,American Airlines,False
+Q51779763,Bamboo Airways,label,canonical,Bamboo Airways,False
+Q152864,ASUS,label,canonical,ASUS,False
+Q66048,Deutsche Bank,label,canonical,Deutsche Bank,False
+Q188326,H&M,label,canonical,H&M,False
+Q32491,Qantas Airways,label,canonical,Qantas Airways,False
+Q54173,General Electric,label,canonical,General Electric,False
+Q7240,Lockheed Martin,label,canonical,Lockheed Martin,False
+Q183275,Mitsubishi,label,canonical,Mitsubishi,False
+Q188514,Tata Motors Limited,label,canonical,Tata Motors Limited,False
+Q1359568,Alibaba Group,label,canonical,Alibaba Group,False
+Q157064,Puma,label,canonical,Puma,False
+Q928831,Seoul Broadcasting System,label,canonical,Seoul Broadcasting System,False
+Q156578,Volkswagen Group,label,canonical,Volkswagen Group,False
+Q173395,Cisco,label,canonical,Cisco,False
+Q185339,Air Canada,label,canonical,Air Canada,False
+Q308952,Malaysia Airlines,label,canonical,Malaysia Airlines,False
+Q27074,Aston Martin Lagonda,label,canonical,Aston Martin Lagonda,False
+Q30113,Jeep,label,canonical,Jeep,False
+Q1218180,Nikon,label,canonical,Nikon,False
+Q193136,Prada,label,canonical,Prada,False
+Q4923294,GMM Grammy,label,canonical,GMM Grammy,False
+Q499962,Coursera,label,canonical,Coursera,False
+Q35907,Land Rover,label,canonical,Land Rover,False
+Q234021,Robert Bosch,label,canonical,Robert Bosch,False
+Q32245,Singapore Airlines,label,canonical,Singapore Airlines,False
+Q152057,BP,label,canonical,BP,False
+Q152051,Bayer,label,canonical,Bayer,False
+Q334800,PepsiCo,label,canonical,PepsiCo,False
+Q62288,Rolex,label,canonical,Rolex,False
+Q328840,Visa Inc.,label,canonical,Visa Inc.,False
+Q679322,Saudi Aramco,label,canonical,Saudi Aramco,False
+Q157062,Unilever,label,canonical,Unilever,False
+Q38903,Universal Music Group,label,canonical,Universal Music Group,False
+Q376692,Sony Mobile Communications,label,canonical,Sony Mobile Communications,False
+Q26070,Uniqlo,label,canonical,Uniqlo,False
+Q486269,Kodak,label,canonical,Kodak,False
+Q2084900,Oppo,label,canonical,Oppo,False
+Q187854,Scandinavian Airlines,label,canonical,Scandinavian Airlines,False
+Q218115,Chanel,label,canonical,Chanel,False
+Q181114,Stellantis North America,label,canonical,Stellantis North America,False
+Q56760250,Sony Music,label,canonical,Sony Music,False
+Q552581,SAP,label,canonical,SAP,False
+Q186471,Ultimate Fighting Championship,label,canonical,Ultimate Fighting Championship,False
+Q1538507,Jack in the Box,label,canonical,Jack in the Box,False
+Q212405,Procter & Gamble,label,canonical,Procter & Gamble,False
+Q190464,HSBC,label,canonical,HSBC,False
+Q489921,Mastercard,label,canonical,Mastercard,False
+Q234803,Rolls-Royce Motor Cars,label,canonical,Rolls-Royce Motor Cars,False
+Q105557,Embraer,label,canonical,Embraer,False
+Q213140,Japan Airlines,label,canonical,Japan Airlines,False
+Q35962,Maserati,label,canonical,Maserati,False
+Q188710,Thai Airways,label,canonical,Thai Airways,False
+Q194297,Guinness,label,canonical,Guinness,False
+Q36033,Mitsubishi Motors,label,canonical,Mitsubishi Motors,False
+Q481778,Acer,label,canonical,Acer,False
+Q52618,Ericsson,label,canonical,Ericsson,False
+Q191551,easyJet,label,canonical,easyJet,False
+Q122141,Vodafone,label,canonical,Vodafone,False
+Q233929,NASCAR,label,canonical,NASCAR,False
+Q223142,Box Office Mojo,label,canonical,Box Office Mojo,False
+Q27224,Bentley,label,canonical,Bentley,False
+Q319642,Chevron Corporation,label,canonical,Chevron Corporation,False
+Q219400,United Artists,label,canonical,United Artists,False
+Q485593,Red Hat,label,canonical,Red Hat,False
+Q487907,Bank of America,label,canonical,Bank of America,False
+Q1043486,Carl's Jr.,label,canonical,Carl's Jr.,False
+Q53238,Hitachi,label,canonical,Hitachi,False
+Q35896,Lancia,label,canonical,Lancia,False
+Q156077,L'Oréal,label,canonical,L'Oréal,False
+Q332477,Victoria’s Secret,label,canonical,Victoria’s Secret,False
+Q20718,Samsung Electronics,label,canonical,Samsung Electronics,False
+Q9401,BASF,label,canonical,BASF,False
+Q153364,White Rose,label,canonical,White Rose,False
+Q191715,WarnerMedia,label,canonical,WarnerMedia,False
+Q29043471,Neuralink,label,canonical,Neuralink,False
+Q860580,Tencent,label,canonical,Tencent,False
+Q843887,Hermès,label,canonical,Hermès,False
+Q193326,Goldman Sachs,label,canonical,Goldman Sachs,False
+Q201821,Finnair,label,canonical,Finnair,False
+Q51747,Air China,label,canonical,Air China,False
+Q188454,Yamaha,label,canonical,Yamaha,False
+Q14428,Capcom,label,canonical,Capcom,False
+Q192653,Czech Airlines,label,canonical,Czech Airlines,False
+Q244457,Subway,label,canonical,Subway,False
+Q204284,All Nippon Airways,label,canonical,All Nippon Airways,False
+Q45700,Konami,label,canonical,Konami,False
+Q188217,SEAT,label,canonical,SEAT,False
+Q53227,Sharp Corporation,label,canonical,Sharp Corporation,False
+Q192314,JPMorgan Chase,label,canonical,JPMorgan Chase,False
+Q116758847,Anthropic,label,canonical,Anthropic,False
+Q500088,DreamWorks Animation,label,canonical,DreamWorks Animation,False
+Q107074885,Warner Bros. Discovery,label,canonical,Warner Bros. Discovery,False
+Q194393,SK Slavia Prague,label,canonical,SK Slavia Prague,False
+Q151954,Lidl,label,canonical,Lidl,False
+Q839466,Domino's Pizza,label,canonical,Domino's Pizza,False
+Q15733006,Google DeepMind,label,canonical,Google DeepMind,False
+Q32141,Cathay Pacific,label,canonical,Cathay Pacific,False
+Q542767,Christian Dior,label,canonical,Christian Dior,False
+Q127955,Belgrade Nikola Tesla Airport,label,canonical,Belgrade Nikola Tesla Airport,False
+Q193199,UBS,label,canonical,UBS,False
+Q219635,BlackRock,label,canonical,BlackRock,False
+Q217338,Casio,label,canonical,Casio,False
+Q156376,Vimeo,label,canonical,Vimeo,False
+Q544847,Qualcomm,label,canonical,Qualcomm,False
+Q183412,EMI,label,canonical,EMI,False
+Q487494,Tesco,label,canonical,Tesco,False
+Q190238,Norwegian Broadcasting Corporation,label,canonical,Norwegian Broadcasting Corporation,False
+Q194360,American Express,label,canonical,American Express,False
+Q193481,AC Sparta Prague,label,canonical,AC Sparta Prague,False
+Q847743,Dunkin',label,canonical,Dunkin',False
+Q204296,Air New Zealand,label,canonical,Air New Zealand,False
+Q171335,Sauber Motorsport,label,canonical,Sauber Motorsport,False
+Q504998,LVMH,label,canonical,LVMH,False
+Q217583,Berkshire Hathaway,label,canonical,Berkshire Hathaway,False
+Q291796,China Eastern Airlines,label,canonical,China Eastern Airlines,False
+Q731938,AstraZeneca,label,canonical,AstraZeneca,False
+Q8681,Pan Am,label,canonical,Pan Am,False
+Q407448,Air Liquide,label,canonical,Air Liquide,False
+Q489815,DHL,label,canonical,DHL,False
+Q212322,GSK,label,canonical,GSK,False
+Q32277,Virgin Atlantic,label,canonical,Virgin Atlantic,False
+Q162345,LG Electronics,label,canonical,LG Electronics,False
+Q113215,Carlsberg Group,label,canonical,Carlsberg Group,False
+Q193412,Texas Instruments,label,canonical,Texas Instruments,False
+Q658192,Vilnius University,label,canonical,Vilnius University,False
+Q503308,Southwest Airlines,label,canonical,Southwest Airlines,False
+Q215293,Volvo Cars,label,canonical,Volvo Cars,False
+Q217673,Vespa,label,canonical,Vespa,False
+Q51711,Quora,label,canonical,Quora,False
+Q713418,TSMC,label,canonical,TSMC,False
+Q245343,Barclays,label,canonical,Barclays,False
+Q152433,Xerox,label,canonical,Xerox,False
+Q27564,Dodge,label,canonical,Dodge,False
+Q26463,Industrial and Commercial Bank of China,label,canonical,Industrial and Commercial Bank of China,False
+Q488048,PricewaterhouseCoopers,label,canonical,PricewaterhouseCoopers,False
+Q207770,Pirelli,label,canonical,Pirelli,False
+Q63327,Airbnb,label,canonical,Airbnb,False
+Q1323594,Walt Disney Studios Motion Pictures,label,canonical,Walt Disney Studios Motion Pictures,False
+Q736464,Hanna-Barbera,label,canonical,Hanna-Barbera,False
+Q83716,Aer Lingus,label,canonical,Aer Lingus,False
+Q211906,Brøndby IF,label,canonical,Brøndby IF,False
+Q27460,Dacia,label,canonical,Dacia,False
+Q335147,Wizz Air,label,canonical,Wizz Air,False
+Q27415,Buick,label,canonical,Buick,False
+Q212282,SkyTeam,label,canonical,SkyTeam,False
+Q29803,Isuzu,label,canonical,Isuzu,False
+Q1113804,Comcast,label,canonical,Comcast,False
+Q390107,Burberry,label,canonical,Burberry,False
+Q18594,Sony Interactive Entertainment,label,canonical,Sony Interactive Entertainment,False
+Q186394,Fujitsu,label,canonical,Fujitsu,False
+Q180855,Heineken International,label,canonical,Heineken International,False
+Q27585,AOL,label,canonical,AOL,False
+Q51756,China Airlines,label,canonical,China Airlines,False
+Q329347,Lukoil,label,canonical,Lukoil,False
+Q412826,Ajinomoto,label,canonical,Ajinomoto,False
+Q219203,NEC,label,canonical,NEC,False
+Q589757,MyHeritage,label,canonical,MyHeritage,False
+Q179433,Bridgestone,label,canonical,Bridgestone,False
+Q1438774,Supercell,label,canonical,Supercell,False
+Q275623,Groupe PSA,label,canonical,Groupe PSA,False
+Q466183,Reebok,label,canonical,Reebok,False
+Q214346,Viacom,label,canonical,Viacom,False
+Q55606242,ByteDance,label,canonical,ByteDance,False
+Q338825,Accenture,label,canonical,Accenture,False
+Q219501,Saab Group,label,canonical,Saab Group,False
+Q372657,Credit Suisse,label,canonical,Credit Suisse,False
+Q291090,China Southern Airlines,label,canonical,China Southern Airlines,False
+Q210047,Petrobras,label,canonical,Petrobras,False
+Q1630304,Hulu,label,canonical,Hulu,False
+Q127962,Levi Strauss & Co.,label,canonical,Levi Strauss & Co.,False
+Q259340,7-Eleven,label,canonical,7-Eleven,False
+Q461761,Canadian Broadcasting Corporation,label,canonical,Canadian Broadcasting Corporation,False
+Q56275466,Realme,label,canonical,Realme,False
+Q459965,Caterpillar Inc.,label,canonical,Caterpillar Inc.,False
+Q333718,Johnson & Johnson,label,canonical,Johnson & Johnson,False
+Q207983,Monsanto,label,canonical,Monsanto,False
+Q380580,Aegean Airlines,label,canonical,Aegean Airlines,False
+Q207922,Atari,label,canonical,Atari,False
+Q744800,Fuji Television,label,canonical,Fuji Television,False
+Q1431486,Orange,label,canonical,Orange,False
+Q185278,News Corporation,label,canonical,News Corporation,False
+Q156829,Air Berlin,label,canonical,Air Berlin,False
+Q211165,Asiana Airlines,label,canonical,Asiana Airlines,False
+Q9396,Deutsche Telekom,label,canonical,Deutsche Telekom,False
+Q1127887,Vivendi,label,canonical,Vivendi,False
+Q467752,Verizon,label,canonical,Verizon,False
+Q136484,ZTE,label,canonical,ZTE,False
+Q207784,Square Enix,label,canonical,Square Enix,False
+Q29913,Iveco,label,canonical,Iveco,False
+Q219508,Citigroup,label,canonical,Citigroup,False
+Q39064,Canonical Ltd.,label,canonical,Canonical Ltd.,False
+Q21077,Warner Music Group,label,canonical,Warner Music Group,False
+Q202585,RCA Records,label,canonical,RCA Records,False
+Q212900,Lehman Brothers,label,canonical,Lehman Brothers,False
+Q487292,Allianz SE,label,canonical,Allianz SE,False
+Q2309,AvtoVAZ,label,canonical,AvtoVAZ,False
+Q29904317,AliExpress,label,canonical,AliExpress,False
+Q208489,EL AL Israel Airlines Ltd.,label,canonical,EL AL Israel Airlines Ltd.,False
+Q97439162,Stellantis,label,canonical,Stellantis,False
+Q321772,Daewoo,label,canonical,Daewoo,False
+Q18224,Maersk,label,canonical,Maersk,False
+Q215363,Sveriges Television,label,canonical,Sveriges Television,False
+Q66,"The Boeing Company (Chicago, IL)",alias,name_variant,Boeing,False
+Q66,United Aircraft and Transport Corp,alias,name_variant,Boeing,False
+Q67,Airbus,alias,name_variant,Airbus Commercial Aircraft,False
+Q67,Airbus GIE,alias,name_variant,Airbus Commercial Aircraft,False
+Q67,Airbus Integrated Company SAS,alias,name_variant,Airbus Commercial Aircraft,False
+Q67,Airbus SAS,alias,name_variant,Airbus Commercial Aircraft,False
+Q67,Airbus SNC,alias,name_variant,Airbus Commercial Aircraft,False
+Q248,INTC,alias,acronym_or_ticker,Intel,False
+Q248,Intel Corporation,alias,name_variant,Intel,False
+Q248,N M Electronics,alias,name_variant,Intel,False
+Q248,Intel Corp,alias,name_variant,Intel,False
+Q248,Intel Corp.,alias,name_variant,Intel,False
+Q248,intel.com,alias,url_like,Intel,False
+Q312,Apple (company),alias,name_variant,Apple Inc.,False
+Q1418,Euronext: NOKIA,alias,name_variant,Nokia,False
+Q1418,Oy Nokia Ab,alias,name_variant,Nokia,False
+Q1422,J.F.C.,alias,acronym_or_ticker,Juventus FC,False
+Q1422,Juventus F.C.,alias,name_variant,Juventus FC,False
+Q1422,Juventus of Turin,alias,name_variant,Juventus FC,False
+Q1422,Juventus Turin,alias,name_variant,Juventus FC,False
+Q1422,JuventusF.C.,alias,name_variant,Juventus FC,False
+Q1422,JuventusFC,alias,name_variant,Juventus FC,False
+Q1422,JuventusFootballClub,alias,name_variant,Juventus FC,False
+Q4548,DHY,alias,acronym_or_ticker,Turkish Airlines,False
+Q4548,THY,alias,acronym_or_ticker,Turkish Airlines,False
+Q4548,Türk Hava Yolları,alias,name_variant,Turkish Airlines,False
+Q4548,Türkiye Devlet Hava Yolları,alias,name_variant,Turkish Airlines,False
+Q2283,microsoft.com,alias,url_like,Microsoft,False
+Q3884,"Amazon.com, Inc.",alias,url_like,Amazon,False
+Q4548,TK,alias,acronym_or_ticker,Turkish Airlines,False
+Q7414,The Walt Disney Studio,alias,name_variant,The Walt Disney Company,False
+Q11463,ADBE,alias,acronym_or_ticker,Adobe,False
+Q11463,"ADOBE INC. (San Jose, CA)",alias,name_variant,Adobe,False
+Q11463,Adobe Systems,alias,name_variant,Adobe,False
+Q11463,"Adobe Systems Software(Beijing)Co.,Ltd.",alias,name_variant,Adobe,False
+Q11463,"Adobe Systems, Inc.",alias,name_variant,Adobe,False
+Q11463,adobe.com,alias,url_like,Adobe,False
+Q20165,Nissan Motor Company,alias,name_variant,Nissan,False
+Q20165,Nissan Jidōsha Kabushiki-gaisha,alias,name_variant,Nissan,False
+Q20165,Nissan Motor Co. Ltd.,alias,name_variant,Nissan,False
+Q20165,"Nissan Motor Co., Ltd.",alias,name_variant,Nissan,False
+Q20165,Nissan Motor Company Ltd,alias,name_variant,Nissan,False
+Q20165,Nissan Motors,alias,name_variant,Nissan,False
+Q8093,Nintendō kabushiki-gaisha,alias,name_variant,Nintendo,False
+Q9325,DLH,alias,acronym_or_ticker,Lufthansa,False
+Q9325,LH,alias,acronym_or_ticker,Lufthansa,False
+Q9325,Deutsche Lufthansa,alias,name_variant,Lufthansa,False
+Q9325,Deutsche Lufthansa AG,alias,name_variant,Lufthansa,False
+Q9325,Deutsche Lufthansa Aktiengesellschaft,alias,name_variant,Lufthansa,False
+Q9325,Lufthansa German Airlines,alias,name_variant,Lufthansa,False
+Q9584,Honda Giken Kōgyō,alias,name_variant,Honda,False
+Q9584,Honda Giken Kogyo K.K.,alias,name_variant,Honda,False
+Q9584,"Honda Motor Co., Ltd.",alias,name_variant,Honda,False
+Q9584,"Honda Motor Co., Ltd. (Tokyo)",alias,name_variant,Honda,False
+Q9584,"Honda Motor Company, Ltd.",alias,name_variant,Honda,False
+Q20165,Nissan Motor Co.,alias,name_variant,Nissan,False
+Q23317,Audi,alias,name_variant,Audi AG,False
+Q23317,Audi AG (Ingolstadt),alias,name_variant,Audi AG,False
+Q26678,B.M.W.,alias,acronym_or_ticker,BMW,False
+Q26678,Bavarian Motor Works,alias,name_variant,BMW,False
+Q26678,Bayerische Motorenwerke,alias,name_variant,BMW,False
+Q26678,Bayrische Motoren Werke,alias,name_variant,BMW,False
+Q27597,Fabbrica Italiana Automobili Torino,alias,name_variant,Fiat,False
+Q35886,Automobili Lamborghini S.p.A.,alias,name_variant,Lamborghini,False
+Q35886,Lamborghini S.p.A.,alias,name_variant,Lamborghini,False
+Q36008,Mercedes Benz,alias,name_variant,Mercedes-Benz,False
+Q37156,18M,alias,acronym_or_ticker,IBM,False
+Q37156,IBM Corp.,alias,name_variant,IBM,False
+Q37156,ibm.com,alias,url_like,IBM,False
+Q37156,"International Business Machines Corporation (Armonk, NY)",alias,name_variant,IBM,False
+Q38076,Macca's,alias,name_variant,McDonald's,False
+Q38076,Maccas,alias,name_variant,McDonald's,False
+Q38076,McDo,alias,name_variant,McDonald's,False
+Q38076,McDonald's Restaurant,alias,name_variant,McDonald's,False
+Q38076,Mickey D's,alias,name_variant,McDonald's,False
+Q37312,IMDb.com,alias,url_like,IMDb,False
+Q37312,Internet Movie Database,alias,name_variant,IMDb,False
+Q37312,The Internet Movie Database,alias,name_variant,IMDb,False
+Q40993,Dr. Ing. h.c. F. Porsche AG,alias,name_variant,Porsche,False
+Q40993,Porsche AG,alias,name_variant,Porsche,False
+Q41187,Tokyo Telecommunications Engineering Corporation,alias,name_variant,Sony Group,False
+Q41187,Totsuko,alias,name_variant,Sony Group,False
+Q44294,Ford,alias,name_variant,Ford Motor Company,False
+Q44294,FoMoCo,alias,name_variant,Ford Motor Company,False
+Q44294,Ford Motor Corporation,alias,name_variant,Ford Motor Company,False
+Q44294,Ford Motors,alias,name_variant,Ford Motor Company,False
+Q47099,Televisa S de RL de CV,alias,name_variant,Grupo Televisa,False
+Q47099,Televisa SA de CV,alias,name_variant,Grupo Televisa,False
+Q47099,"Televisa, S de R.L. de C.V.",alias,name_variant,Grupo Televisa,False
+Q81965,GM,alias,acronym_or_ticker,General Motors,False
+Q53268,TOYOTA JIDOSHA KABUSHIKI KAISHA,alias,name_variant,Toyota,False
+Q53268,TOYOTA JIDOSHA KABUSHIKI KAISHA (Toyota),alias,name_variant,Toyota,False
+Q53268,Toyota Motor,alias,name_variant,Toyota,False
+Q53268,Toyota Motor Corporation,alias,name_variant,Toyota,False
+Q81888,Ajax,alias,name_variant,AFC Ajax,False
+Q81888,Ajax Amsterdam,alias,name_variant,AFC Ajax,False
+Q81888,Amsterdamsche Football Club Ajax,alias,name_variant,AFC Ajax,False
+Q81965,General Motors Corporation,alias,name_variant,General Motors,False
+Q83164,EIC,alias,acronym_or_ticker,East India Company,False
+Q83164,John Company,alias,name_variant,East India Company,False
+Q83164,English East India Company,alias,name_variant,East India Company,False
+Q83164,"United Company of Merchants of England, Trading to the East Indies",alias,name_variant,East India Company,False
+Q127552,Graphics Group,alias,name_variant,Pixar,False
+Q127552,Pixar Studios,alias,name_variant,Pixar,False
+Q158888,Yamaha Motor,alias,name_variant,Yamaha Motor Company,False
+Q159766,VOC,alias,acronym_or_ticker,Dutch East India Company,False
+Q159766,East India Company,alias,name_variant,Dutch East India Company,True
+Q159766,Oost-Indië Compagnie,alias,name_variant,Dutch East India Company,False
+Q159766,Oost-Indische Compagnie,alias,name_variant,Dutch East India Company,False
+Q159766,United East India Company,alias,name_variant,Dutch East India Company,False
+Q159766,Verenigte Ostindische Compagnie,alias,name_variant,Dutch East India Company,False
+Q160120,Huawei Technologies,alias,name_variant,Huawei,False
+Q160120,"Huawei Technologies Co., Ltd.",alias,name_variant,Huawei,False
+Q160120,"Huawei Technologies Co., Ltd. (Guangdong)",alias,name_variant,Huawei,False
+Q160746,Nestlé S.A.,alias,name_variant,Nestlé,False
+Q483915,Nike Inc.,alias,name_variant,Nike,False
+Q483915,"Nike, Inc.",alias,name_variant,Nike,False
+Q483915,耐克,alias,acronym_or_ticker,Nike,False
+Q524757,Kentucky Fried Chicken,alias,name_variant,KFC,False
+Q524757,KFC Corporation,alias,name_variant,KFC,False
+Q524757,KFC Restaurant,alias,name_variant,KFC,False
+Q1636958,"Beijing Xiaomi Technology Co., Ltd",alias,name_variant,Xiaomi,False
+Q1636958,Xiaomi (China),alias,name_variant,Xiaomi,False
+Q1636958,Xiaomi Tech,alias,name_variant,Xiaomi,False
+Q1636958,"Xiaomi Technology Co., Ltd",alias,name_variant,Xiaomi,False
+Q21708200,openai.com,alias,url_like,OpenAI,False
+Q584601,Baskin Robbins,alias,name_variant,Baskin-Robbins,False
+Q584601,Burton's Ice Cream Shop,alias,name_variant,Baskin-Robbins,False
+Q5281,ya.ru,alias,name_variant,Yandex,False
+Q5281,Yandex LLC,alias,name_variant,Yandex,False
+Q5281,yandex.ru,alias,name_variant,Yandex,False
+Q5281,"ООО ""Яндекс""",alias,name_variant,Yandex,False
+Q8766,BA,alias,acronym_or_ticker,British Airways,False
+Q8766,British Airways plc,alias,name_variant,British Airways,False
+Q14647,Sun,alias,name_variant,Sun Microsystems,False
+Q14647,Stanford University Network,alias,name_variant,Sun Microsystems,False
+Q14647,"Sun Microsystems, Inc.",alias,name_variant,Sun Microsystems,False
+Q14772,Bǎidù,alias,name_variant,Baidu,False
+Q14772,"Baidu, Inc.",alias,name_variant,Baidu,False
+Q14772,baidu.com,alias,url_like,Baidu,False
+Q14772,"BEIJING BAIDU NETCOM SCIENCE AND TECHNOLOGY CO., LTD. (Beijing)",alias,name_variant,Baidu,False
+Q14772,BIDU,alias,acronym_or_ticker,Baidu,False
+Q14772,Baidu Group,alias,name_variant,Baidu,False
+Q14799,Lenovo Group,alias,name_variant,Lenovo,False
+Q14799,Lenovo Group Limited,alias,name_variant,Lenovo,False
+Q14799,Lenovo Group Ltd.,alias,name_variant,Lenovo,False
+Q14799,Lenovo Mobile Communication Technology Ltd.,alias,name_variant,Lenovo,False
+Q14799,Liánxiǎng,alias,name_variant,Lenovo,False
+Q18543,MLS,alias,acronym_or_ticker,Major League Soccer,False
+Q18543,Major League Professional Soccer,alias,name_variant,Major League Soccer,False
+Q19900,Oracle,alias,name_variant,Oracle Corporation,False
+Q19900,Big Red,alias,name_variant,Oracle Corporation,False
+Q19900,ORCL,alias,acronym_or_ticker,Oracle Corporation,False
+Q19900,"Oracle International Corporation (Redwood Shores, CA)",alias,name_variant,Oracle Corporation,False
+Q19900,oracle.com,alias,url_like,Oracle Corporation,False
+Q26921,Alfa,alias,name_variant,Alfa Romeo,False
+Q26921,Anonima Lombarda Fabbrica Automobili,alias,name_variant,Alfa Romeo,False
+Q27530,Daimler,alias,name_variant,Mercedes-Benz Group,False
+Q27530,MBG,alias,acronym_or_ticker,Mercedes-Benz Group,False
+Q27530,Daimler AG,alias,name_variant,Mercedes-Benz Group,False
+Q27530,Daimler Benz,alias,name_variant,Mercedes-Benz Group,False
+Q27530,Daimler Chrysler,alias,name_variant,Mercedes-Benz Group,False
+Q27530,Daimler-Benz,alias,name_variant,Mercedes-Benz Group,False
+Q27530,DaimlerChrysler,alias,name_variant,Mercedes-Benz Group,False
+Q29637,Škoda,alias,name_variant,Škoda Auto,False
+Q29637,Skoda,alias,name_variant,Škoda Auto,False
+Q29637,Automobilový koncern ŠKODA a.s.,alias,name_variant,Škoda Auto,False
+Q29637,SKODA,alias,acronym_or_ticker,Škoda Auto,False
+Q29637,Skoda Auto,alias,name_variant,Škoda Auto,False
+Q29637,Škoda Auto a.s.,alias,name_variant,Škoda Auto,False
+Q29637,ŠKODA AUTO a.s.,alias,name_variant,Škoda Auto,False
+Q29637,"ŠKODA, automobilová a.s.",alias,name_variant,Škoda Auto,False
+Q35476,ATT,alias,acronym_or_ticker,AT&T,False
+Q35996,Matsuda Kabushiki-gaisha,alias,name_variant,Mazda,False
+Q35996,Mazda Motor,alias,name_variant,Mazda,False
+Q35996,Mazda Motor Corporation,alias,name_variant,Mazda,False
+Q32396,AA,alias,acronym_or_ticker,American Airlines,False
+Q32396,AAL,alias,acronym_or_ticker,American Airlines,False
+Q32396,AMR Corporation,alias,name_variant,American Airlines,False
+Q32396,American Air Lines,alias,name_variant,American Airlines,False
+Q32396,American Airlines Group,alias,name_variant,American Airlines,False
+Q32396,"American Airlines, Inc.",alias,name_variant,American Airlines,False
+Q32396,American Airways,alias,name_variant,American Airlines,False
+Q35349,KN,alias,acronym_or_ticker,Kia,False
+Q35349,Kia Corp,alias,name_variant,Kia,False
+Q35349,Kia Corporation,alias,name_variant,Kia,False
+Q35349,Kia motors,alias,name_variant,Kia,False
+Q35349,Kia Motors,alias,name_variant,Kia,False
+Q35349,Kia Motors Corporation (Seoul),alias,name_variant,Kia,False
+Q35349,Kyungsung Precision Industry,alias,name_variant,Kia,False
+Q58707,PJSC Aeroflot – Russian Airlines,alias,name_variant,Aeroflot,False
+Q62621,Canon,alias,name_variant,Canon Inc.,False
+Q62621,Canon K.K.,alias,name_variant,Canon Inc.,False
+Q62621,Canon Kabushiki Kaisha,alias,name_variant,Canon Inc.,False
+Q62621,CANON KABUSHIKI KAISHA (Tokyo),alias,name_variant,Canon Inc.,False
+Q62621,Johann von Straschiripka,alias,name_variant,Canon Inc.,False
+Q62621,Seikikōgaku kenkyūsho,alias,name_variant,Canon Inc.,False
+Q80978,HP,alias,acronym_or_ticker,Hewlett-Packard,False
+Q49125,Toshiba Corporation,alias,name_variant,Toshiba,False
+Q49125,Kabushiki-gaisha Tōshiba,alias,name_variant,Toshiba,False
+Q49125,Kabushiki Kaisha Toshiba (Tokyo),alias,name_variant,Toshiba,False
+Q49125,Tokyo Shibaura Electric K.K.,alias,name_variant,Toshiba,False
+Q53247,Panasonic,alias,name_variant,Panasonic Holdings Corporation,False
+Q53247,Panasonic Holdings,alias,name_variant,Panasonic Holdings Corporation,False
+Q53247,"Matsushita Electric Industrial Co., Ltd.",alias,name_variant,Panasonic Holdings Corporation,False
+Q55931,Hyundai,alias,name_variant,Hyundai Motor Company,False
+Q55931,Hyeondae,alias,name_variant,Hyundai Motor Company,False
+Q55931,Hyŏndae,alias,name_variant,Hyundai Motor Company,False
+Q55931,Hyundai Motor,alias,name_variant,Hyundai Motor Company,False
+Q58707,Aeroflot - Russian Airlines,alias,name_variant,Aeroflot,False
+Q58707,Aeroflot - Russian International Airlines,alias,name_variant,Aeroflot,False
+Q58707,PJSC Aeroflot,alias,name_variant,Aeroflot,False
+Q101859,Wolfsburg,alias,name_variant,VfL Wolfsburg,False
+Q101859,Die Wölfe,alias,name_variant,VfL Wolfsburg,False
+Q101859,The Wolves,alias,name_variant,VfL Wolfsburg,False
+Q102673,PAO Gazprom,alias,name_variant,Gazprom,False
+Q102673,Public Joint Stock Company Gazprom,alias,name_variant,Gazprom,False
+Q128896,Advanced Micro Devices,alias,name_variant,AMD,False
+Q81230,SAG,alias,acronym_or_ticker,Siemens,False
+Q81230,Siemens & Halske,alias,name_variant,Siemens,False
+Q81230,Siemens AG,alias,name_variant,Siemens,False
+Q81230,SIEMENS AG,alias,name_variant,Siemens,False
+Q81230,Siemens Aktiengesellschaft,alias,name_variant,Siemens,False
+Q81230,Siemens Aktiengesellschaft (Munich),alias,name_variant,Siemens,False
+Q152864,ASUSTeK,alias,name_variant,ASUS,False
+Q154950,RDS,alias,acronym_or_ticker,Shell,False
+Q154950,Royal Dutch Shell,alias,name_variant,Shell,False
+Q163810,Volvo Trucks,alias,name_variant,AB Volvo,False
+Q163810,Aktiebolaget Volvo,alias,name_variant,AB Volvo,False
+Q163810,Volvo Group,alias,name_variant,AB Volvo,False
+Q170416,Philips,alias,name_variant,Koninklijke Philips NV,False
+Q170416,Firma Philips,alias,name_variant,Koninklijke Philips NV,False
+Q170416,"Firma Philips, Eindhoven",alias,name_variant,Koninklijke Philips NV,False
+Q170416,Koninklijke Philips Electronics N.V.,alias,name_variant,Koninklijke Philips NV,False
+Q170416,PHILIPS,alias,name_variant,Koninklijke Philips NV,False
+Q170416,Philips Electronics N.V.,alias,name_variant,Koninklijke Philips NV,False
+Q170416,Royal Philips,alias,name_variant,Koninklijke Philips NV,False
+Q170416,Royal Philips Electronics,alias,name_variant,Koninklijke Philips NV,False
+Q156238,Exxon Mobil Corp.,alias,name_variant,ExxonMobil,False
+Q173941,EA,alias,acronym_or_ticker,Electronic Arts,False
+Q173941,EA Games,alias,name_variant,Electronic Arts,False
+Q173941,Electronic Arts Inc.,alias,name_variant,Electronic Arts,False
+Q173941,"Electronic Arts, Inc.",alias,name_variant,Electronic Arts,False
+Q179200,Metro Goldwyn Mayer,alias,name_variant,Metro-Goldwyn-Mayer,False
+Q174769,United,alias,name_variant,United Airlines,False
+Q174769,Continental,alias,name_variant,United Airlines,False
+Q174769,UA,alias,acronym_or_ticker,United Airlines,True
+Q174769,Boeing Air Transport,alias,name_variant,United Airlines,False
+Q174769,UAL,alias,acronym_or_ticker,United Airlines,False
+Q174769,"United Air Lines, Inc.",alias,name_variant,United Airlines,False
+Q174769,"United Airlines, Inc.",alias,name_variant,United Airlines,False
+Q174769,Varney Air Lines,alias,name_variant,United Airlines,False
+Q178516,Guccio Gucci S.p.A.,alias,name_variant,Gucci,False
+Q179200,MGM,alias,acronym_or_ticker,Metro-Goldwyn-Mayer,False
+Q179200,Metro-Goldwyn-Mayer Studios,alias,name_variant,Metro-Goldwyn-Mayer,False
+Q183231,Governor and Company of the Bank of England,alias,name_variant,Bank of England,False
+Q188822,ADB,alias,acronym_or_ticker,Asian Development Bank,False
+Q188920,Delta,alias,name_variant,Delta Air Lines,False
+Q188920,DL,alias,acronym_or_ticker,Delta Air Lines,False
+Q188920,DAL,alias,acronym_or_ticker,Delta Air Lines,False
+Q188920,"Delta Air Lines, Inc.",alias,name_variant,Delta Air Lines,False
+Q188920,Delta Airlines,alias,name_variant,Delta Air Lines,False
+Q206921,PFE,alias,acronym_or_ticker,Pfizer,False
+Q206921,Pfizer Inc.,alias,name_variant,Pfizer,False
+Q230051,Alexa,alias,name_variant,Alexa Internet,False
+Q230051,"Alexa Internet, Inc.",alias,name_variant,Alexa Internet,False
+Q230051,alexa.com,alias,url_like,Alexa Internet,False
+Q780442,"Uber Technologies, Inc. (San Francisco, CA)",alias,name_variant,Uber,False
+Q780442,Uber Technology,alias,name_variant,Uber,False
+Q780442,UberCab,alias,name_variant,Uber,False
+Q1281055,Television Azteca,alias,name_variant,TV Azteca,False
+Q1281055,Televisión Azteca,alias,name_variant,TV Azteca,False
+Q1281055,TV Azteca SAB de CV,alias,name_variant,TV Azteca,False
+Q1281055,"TV Azteca, S.A.B. de C.V.",alias,name_variant,TV Azteca,False
+Q3295867,Coca-Cola,alias,name_variant,The Coca-Cola Company,False
+Q6039733,Turkey's Automobile Joint Venture Group Inc.,alias,name_variant,Togg,False
+Q20800404,Alphabet,alias,name_variant,Alphabet Inc.,False
+Q20800404,Alphabet company,alias,name_variant,Alphabet Inc.,False
+Q20800404,Alphabet Inc,alias,name_variant,Alphabet Inc.,False
+Q20800404,Alphabet Incorporated,alias,name_variant,Alphabet Inc.,False
+Q20800404,"Alphabet, Inc",alias,name_variant,Alphabet Inc.,False
+Q20800404,"Alphabet, Inc.",alias,name_variant,Alphabet Inc.,False
+Q20800404,Google holding,alias,name_variant,Alphabet Inc.,False
+Q7240,Lockheed,alias,name_variant,Lockheed Martin,False
+Q7240,Lockheed-Martin,alias,name_variant,Lockheed Martin,False
+Q7240,LockMart,alias,name_variant,Lockheed Martin,False
+Q26070,Kabushiki-gaisha Yunikuro,alias,name_variant,Uniqlo,False
+Q26070,"Uniqlo Co., Ltd.",alias,name_variant,Uniqlo,False
+Q26070,ユニクロ,alias,acronym_or_ticker,Uniqlo,False
+Q26070,株式会社ユニクロ,alias,name_variant,Uniqlo,False
+Q26070,Yunikuro,alias,name_variant,Uniqlo,False
+Q27074,Aston Martin,alias,name_variant,Aston Martin Lagonda,False
+Q27074,Aston Martin Holdings,alias,name_variant,Aston Martin Lagonda,False
+Q27074,Aston Martin Lagonda Global Holdings,alias,name_variant,Aston Martin Lagonda,False
+Q27074,Aston Martin Lagonda Holdings,alias,name_variant,Aston Martin Lagonda,False
+Q27074,Aston Martin Lagonda Holdings plc,alias,name_variant,Aston Martin Lagonda,False
+Q27074,Aston Martin Lagonda Limited,alias,name_variant,Aston Martin Lagonda,False
+Q32245,SQ,alias,acronym_or_ticker,Singapore Airlines,False
+Q32245,SIA,alias,acronym_or_ticker,Singapore Airlines,False
+Q32245,Singapore Airlines Group,alias,name_variant,Singapore Airlines,False
+Q32245,Singapore Airlines Limited,alias,name_variant,Singapore Airlines,False
+Q32245,Singapore Airlines Ltd.,alias,name_variant,Singapore Airlines,False
+Q32491,QF,alias,acronym_or_ticker,Qantas Airways,False
+Q32491,QFA,alias,acronym_or_ticker,Qantas Airways,False
+Q32491,Qantas Airways Limited,alias,name_variant,Qantas Airways,False
+Q32491,QANTAS AIRWAYS LIMITED,alias,name_variant,Qantas Airways,False
+Q32491,Qantas Airways Ltd,alias,name_variant,Qantas Airways,False
+Q32491,Queensland and Northern Territory Aerial Services,alias,name_variant,Qantas Airways,False
+Q35907,Land Rover Ltd.,alias,name_variant,Land Rover,False
+Q38903,"UMG Recordings, Inc.",alias,name_variant,Universal Music Group,False
+Q38903,Universal Music,alias,name_variant,Universal Music Group,False
+Q54173,GE,alias,acronym_or_ticker,General Electric,False
+Q54173,General Electric Company,alias,name_variant,General Electric,False
+Q54173,General Electric Co.,alias,name_variant,General Electric,False
+Q62288,Rolex SA,alias,name_variant,Rolex,False
+Q66048,DB,alias,acronym_or_ticker,Deutsche Bank,False
+Q66048,German Bank,alias,name_variant,Deutsche Bank,False
+Q156578,Volkswagen,alias,name_variant,Volkswagen Group,False
+Q156578,VOLKSWAGEN AG,alias,name_variant,Volkswagen Group,False
+Q156578,Volkswagen Aktiengesellschaft,alias,name_variant,Volkswagen Group,False
+Q156578,VOLKSWAGEN AKTIENGESELLSCHAFT,alias,name_variant,Volkswagen Group,False
+Q156578,VW AG,alias,name_variant,Volkswagen Group,False
+Q105557,Embraer S.A.,alias,name_variant,Embraer,False
+Q152051,Bayer AG,alias,name_variant,Bayer,False
+Q152051,Bayer Research Laboratories,alias,name_variant,Bayer,False
+Q152057,BP Connect,alias,name_variant,BP,False
+Q152057,BP P.L.C.,alias,name_variant,BP,False
+Q152057,BP 2go,alias,name_variant,BP,False
+Q152057,BP plc,alias,name_variant,BP,False
+Q156578,VW,alias,acronym_or_ticker,Volkswagen Group,False
+Q173395,Cisco Systems,alias,name_variant,Cisco,False
+Q173395,cisco.com,alias,url_like,Cisco,False
+Q183275,Mitsubishi Companies,alias,name_variant,Mitsubishi,False
+Q183275,Mitsubishi Group of Companies,alias,name_variant,Mitsubishi,False
+Q157064,Puma AG,alias,name_variant,Puma,False
+Q157064,Puma company,alias,name_variant,Puma,False
+Q187854,SAS Scandinavian Airlines,alias,name_variant,Scandinavian Airlines,False
+Q187854,Scandinavian Airlines System,alias,name_variant,Scandinavian Airlines,False
+Q187854,Scandinavian Airlines System Denmark-Norway-Sweden,alias,name_variant,Scandinavian Airlines,False
+Q187854,"Scandinavian Airlines, SAS",alias,name_variant,Scandinavian Airlines,False
+Q188326,H & M,alias,name_variant,H&M,False
+Q188326,H & M Hennes & Mauritz AB,alias,name_variant,H&M,False
+Q188326,H and M,alias,name_variant,H&M,False
+Q188326,Hennes & Mauritz,alias,name_variant,H&M,False
+Q188514,Tata Motors,alias,name_variant,Tata Motors Limited,False
+Q188514,TML Commercial Vehicles,alias,name_variant,Tata Motors Limited,False
+Q188710,THA,alias,acronym_or_ticker,Thai Airways,False
+Q188710,TG,alias,acronym_or_ticker,Thai Airways,False
+Q188710,THAI,alias,acronym_or_ticker,Thai Airways,False
+Q188710,Thai Airways International,alias,name_variant,Thai Airways,False
+Q188710,Thai Airways International Public Company Limited,alias,name_variant,Thai Airways,False
+Q188710,"Thai Airways International Public Co., Ltd.",alias,name_variant,Thai Airways,False
+Q190464,Bital,alias,name_variant,HSBC,False
+Q190464,Hong Kong and Shanghai Banking Corporation,alias,name_variant,HSBC,False
+Q190464,Hongkong and Shanghai Banking Corporation Limited,alias,name_variant,HSBC,False
+Q190464,HSBC Bank USA,alias,name_variant,HSBC,False
+Q190464,HSBC Holdings plc,alias,name_variant,HSBC,False
+Q185339,AC,alias,acronym_or_ticker,Air Canada,False
+Q185339,Trans-Canada Air Lines,alias,name_variant,Air Canada,False
+Q186471,UFC,alias,acronym_or_ticker,Ultimate Fighting Championship,False
+Q187854,SAS,alias,acronym_or_ticker,Scandinavian Airlines,False
+Q187854,SK,alias,acronym_or_ticker,Scandinavian Airlines,False
+Q193136,Prada Group,alias,name_variant,Prada,False
+Q193136,Prada S.p.A.,alias,name_variant,Prada,False
+Q193136,Prada SpA,alias,name_variant,Prada,False
+Q212405,Rejoice,alias,name_variant,Procter & Gamble,False
+Q212405,P&G,alias,acronym_or_ticker,Procter & Gamble,False
+Q212405,Procter & Gamble Co.,alias,name_variant,Procter & Gamble,False
+Q212405,Proctor and Gamble,alias,name_variant,Procter & Gamble,False
+Q212405,"The Procter & Gamble Company (Cincinnati, OH)",alias,name_variant,Procter & Gamble,False
+Q213140,JAL,alias,acronym_or_ticker,Japan Airlines,False
+Q218115,Chanel (firma),alias,name_variant,Chanel,False
+Q218115,Chanel S.A.,alias,name_variant,Chanel,False
+Q218115,Chanel SA,alias,name_variant,Chanel,False
+Q218115,House of Chanel,alias,name_variant,Chanel,False
+Q218115,Modehuis Chanel,alias,name_variant,Chanel,False
+Q234803,Rolls-Royce,alias,name_variant,Rolls-Royce Motor Cars,False
+Q234803,Rolls-Royce Motor Cars Limited,alias,name_variant,Rolls-Royce Motor Cars,False
+Q308952,MAS,alias,acronym_or_ticker,Malaysia Airlines,False
+Q308952,Malaysia Airlines Berhad,alias,name_variant,Malaysia Airlines,False
+Q308952,Malaysian Airline System Berhad,alias,name_variant,Malaysia Airlines,False
+Q328840,Visa,alias,name_variant,Visa Inc.,False
+Q328840,Visa Inc,alias,name_variant,Visa Inc.,False
+Q234021,Bosch,alias,name_variant,Robert Bosch,False
+Q234021,Robert Bosch GmbH,alias,name_variant,Robert Bosch,False
+Q328840,visa.com,alias,url_like,Visa Inc.,False
+Q334800,Pepsi,alias,name_variant,PepsiCo,False
+Q334800,bebsi,alias,name_variant,PepsiCo,False
+Q334800,PepsiCo Inc.,alias,name_variant,PepsiCo,False
+Q334800,"PepsiCo, Inc. (Purchase, NY)",alias,name_variant,PepsiCo,False
+Q376692,Sony Ericsson,alias,name_variant,Sony Mobile Communications,False
+Q489921,MasterCard Incorporated,alias,name_variant,Mastercard,False
+Q489921,"MASTERCARD INTERNATIONAL INCORPORATED (Purchase, NY)",alias,name_variant,Mastercard,False
+Q499962,coursera.org,alias,url_like,Coursera,False
+Q552581,SAP SE,alias,name_variant,SAP,False
+Q552581,SAP SE (Walldorf),alias,name_variant,SAP,False
+Q552581,sap.com,alias,url_like,SAP,False
+Q679322,Arabian-American Oil Company,alias,name_variant,Saudi Aramco,False
+Q679322,Aramco,alias,name_variant,Saudi Aramco,False
+Q679322,Saudi Arabian Oil Company,alias,name_variant,Saudi Aramco,False
+Q1359568,Alibaba,alias,name_variant,Alibaba Group,False
+Q1359568,1688.com,alias,url_like,Alibaba Group,False
+Q1359568,Alibaba Group (Cayman Islands),alias,name_variant,Alibaba Group,False
+Q1359568,ALIBABA GROUP HOLDING,alias,name_variant,Alibaba Group,False
+Q1359568,Alibaba Group Holding Limited,alias,name_variant,Alibaba Group,False
+Q1359568,Alibaba Group Holding Limited (Grand Cayman),alias,name_variant,Alibaba Group,False
+Q1359568,Alibaba.com,alias,url_like,Alibaba Group,False
+Q1538507,JITB,alias,acronym_or_ticker,Jack in the Box,False
+Q679322,Saudi Arabian Oil Company (Dhahran),alias,name_variant,Saudi Aramco,False
+Q679322,Saudi Arabian Oil Group,alias,name_variant,Saudi Aramco,False
+Q928831,SBS,alias,acronym_or_ticker,Seoul Broadcasting System,False
+Q928831,Eseubieseu,alias,name_variant,Seoul Broadcasting System,False
+Q1218180,Kabushiki-gaisha Nikon,alias,name_variant,Nikon,False
+Q1218180,Nikon Corporation,alias,name_variant,Nikon,False
+Q1218180,Nippon Kōgaku Kōgyō Kabushikigaisha,alias,name_variant,Nikon,False
+Q4923294,Grammy,alias,name_variant,GMM Grammy,False
+Q4923294,GMM,alias,acronym_or_ticker,GMM Grammy,False
+Q4923294,GRAMMY,alias,acronym_or_ticker,GMM Grammy,False
+Q4923294,G″MM′ Grammy,alias,name_variant,GMM Grammy,False
+Q4923294,G″MM′ GRAMMY,alias,name_variant,GMM Grammy,False
+Q4923294,GMM Grammy PCL.,alias,name_variant,GMM Grammy,False
+Q4923294,"GMM Grammy Public Co., Ltd.",alias,name_variant,GMM Grammy,False
+Q4923294,GMM Grammy Public Company Limited,alias,name_variant,GMM Grammy,False
+Q4923294,Grammy Entertainment,alias,name_variant,GMM Grammy,False
+Q4923294,Gmm Grammy Public Company Limited,alias,name_variant,GMM Grammy,False
+Q4923294,"Gmm Grammy Public Co., Ltd.",alias,name_variant,GMM Grammy,False
+Q56760250,SM,alias,acronym_or_ticker,Sony Music,False
+Q56760250,SME,alias,acronym_or_ticker,Sony Music,False
+Q56760250,Sony Music Entertainment,alias,name_variant,Sony Music,False
+Q56760250,Sony Música,alias,name_variant,Sony Music,False
+Q56760250,Sony Music Entertainment (United States),alias,name_variant,Sony Music,False
+Q27224,Bentley Motors,alias,name_variant,Bentley,False
+Q9401,BASF SE,alias,name_variant,BASF,False
+Q9401,Baden Aniline and Soda Factory,alias,name_variant,BASF,False
+Q9401,Badische Anilin- & Soda-Fabrik,alias,name_variant,BASF,False
+Q9401,Badische Anilin- und Soda-Fabrik,alias,name_variant,BASF,False
+Q14428,"Capcom Co., Ltd.",alias,name_variant,Capcom,False
+Q20718,Samsung,alias,name_variant,Samsung Electronics,False
+Q20718,Samsung Electric Industries,alias,name_variant,Samsung Electronics,False
+Q20718,Samsung Electronics Co.,alias,name_variant,Samsung Electronics,False
+Q20718,"Samsung Electronics Co., Ltd",alias,name_variant,Samsung Electronics,False
+Q20718,"Samsung Electronics Co., Ltd.",alias,name_variant,Samsung Electronics,False
+Q20718,"Samsung Electronics Co., Ltd. (Suwon-si)",alias,name_variant,Samsung Electronics,False
+Q20718,Samsung Electronics Ltd,alias,name_variant,Samsung Electronics,False
+Q20718,Samsung Semiconductor,alias,name_variant,Samsung Electronics,False
+Q20718,SΛMSUNG,alias,name_variant,Samsung Electronics,False
+Q32141,CPA,alias,acronym_or_ticker,Cathay Pacific,False
+Q32141,Cathay,alias,name_variant,Cathay Pacific,False
+Q32141,CX,alias,acronym_or_ticker,Cathay Pacific,True
+Q32141,Cathay Pacific Airlines,alias,name_variant,Cathay Pacific,False
+Q32141,Cathay Pacific Airlines Limited,alias,name_variant,Cathay Pacific,False
+Q36033,Mitsubishi Jidosha,alias,name_variant,Mitsubishi Motors,False
+Q36033,Mitsubishi Jidōsha Kōgyō,alias,name_variant,Mitsubishi Motors,False
+Q36033,Mitsubishi Jidosha Kogyo KK,alias,name_variant,Mitsubishi Motors,False
+Q36033,Mitsubishi Motors Corporation,alias,name_variant,Mitsubishi Motors,False
+Q45700,Konami Holdings Corporation,alias,name_variant,Konami,False
+Q45700,Konica Enix,alias,name_variant,Konami,False
+Q51747,CCA,alias,acronym_or_ticker,Air China,False
+Q51747,CA,alias,acronym_or_ticker,Air China,False
+Q51747,Air China Limited,alias,name_variant,Air China,False
+Q52618,Ericson,alias,name_variant,Ericsson,False
+Q52618,Telefonaktiebolaget L. M. Ericsson,alias,name_variant,Ericsson,False
+Q52618,Ericsson Co.,alias,name_variant,Ericsson,False
+Q52618,Ericsson Telephone Manufacturing Company,alias,name_variant,Ericsson,False
+Q52618,Fully Automation Company,alias,name_variant,Ericsson,False
+Q52618,L. M. Ericsson,alias,name_variant,Ericsson,False
+Q52618,LM Ericsson,alias,name_variant,Ericsson,False
+Q52618,Telefonaktiebolaget LM Ericsson (publ) (Stockholm),alias,name_variant,Ericsson,False
+Q52618,Telefonaktiebolet LM Ericsson,alias,name_variant,Ericsson,False
+Q53227,Sharp,alias,name_variant,Sharp Corporation,False
+Q53227,Sharp corporation electronics,alias,name_variant,Sharp Corporation,False
+Q53227,Sharp Electronics,alias,name_variant,Sharp Corporation,False
+Q53227,SHARP KABUSHIKI KAISHA,alias,name_variant,Sharp Corporation,False
+Q53227,SHARP KABUSHIKI KAISHA (Sakai),alias,name_variant,Sharp Corporation,False
+Q53238,Kabushiki-gaisha Hitachi Seisakusho,alias,name_variant,Hitachi,False
+Q53238,Hitachi Seisakusho,alias,name_variant,Hitachi,False
+Q53238,"Hitachi, Ltd.",alias,name_variant,Hitachi,False
+Q53238,"HITACHI, LTD. (Tokyo)",alias,name_variant,Hitachi,False
+Q122141,Racal Strategic Radio,alias,name_variant,Vodafone,False
+Q122141,Racal Telecom,alias,name_variant,Vodafone,False
+Q122141,Racal Telecommunications,alias,name_variant,Vodafone,False
+Q122141,Vodafone AirTouch,alias,name_variant,Vodafone,False
+Q122141,Vodafone Group,alias,name_variant,Vodafone,False
+Q127955,BEG,alias,acronym_or_ticker,Belgrade Nikola Tesla Airport,False
+Q127955,Belgrade Airport,alias,name_variant,Belgrade Nikola Tesla Airport,False
+Q127955,LYBE,alias,acronym_or_ticker,Belgrade Nikola Tesla Airport,False
+Q151954,Lidl Dienstleistung GmbH & Co. KG,alias,name_variant,Lidl,False
+Q153364,Weiße Rose,alias,name_variant,White Rose,False
+Q156077,L'Oreal,alias,name_variant,L'Oréal,False
+Q156077,L’Oréal Groupe,alias,name_variant,L'Oréal,False
+Q188217,SEAT SA,alias,name_variant,SEAT,False
+Q188217,"SEAT, S.A.",alias,name_variant,SEAT,False
+Q188217,Sociedad Española de Automóviles de Turismo,alias,name_variant,SEAT,False
+Q188454,Yamaha Corporation,alias,name_variant,Yamaha,False
+Q191551,EasyJet Airline Company Limited,alias,name_variant,easyJet,False
+Q191551,easyJet plc,alias,name_variant,easyJet,False
+Q192314,JPMC,alias,acronym_or_ticker,JPMorgan Chase,False
+Q192314,Bank of the Manhattan Company,alias,name_variant,JPMorgan Chase,False
+Q192653,OK,alias,acronym_or_ticker,Czech Airlines,False
+Q192653,CSA,alias,acronym_or_ticker,Czech Airlines,False
+Q192653,Czechoslovak Airlines,alias,name_variant,Czech Airlines,False
+Q192653,České aerolinie,alias,name_variant,Czech Airlines,False
+Q192653,Československé aerolinie,alias,name_variant,Czech Airlines,False
+Q192653,CSA Czech Airlines,alias,name_variant,Czech Airlines,False
+Q192653,CSA Czechoslovak Airlines,alias,name_variant,Czech Airlines,False
+Q192653,CSA-LINES,alias,name_variant,Czech Airlines,False
+Q192653,Czech Airlines a.s.,alias,name_variant,Czech Airlines,False
+Q192653,Czech Airlines CSA,alias,name_variant,Czech Airlines,False
+Q192653,Czech Airlines j.s.c,alias,name_variant,Czech Airlines,False
+Q192653,Czechoslovak State Airlines,alias,name_variant,Czech Airlines,False
+Q193199,UBS AG,alias,name_variant,UBS,False
+Q193199,UBS Group AG,alias,name_variant,UBS,False
+Q193326,Goldman,alias,name_variant,Goldman Sachs,False
+Q193326,Goldman Sachs & Co. (US),alias,name_variant,Goldman Sachs,False
+Q193326,Goldman Sachs and Co.,alias,name_variant,Goldman Sachs,False
+Q193326,GSCO,alias,acronym_or_ticker,Goldman Sachs,False
+Q193326,The Goldman Sachs Group,alias,name_variant,Goldman Sachs,False
+Q193326,"The Goldman Sachs Group, Inc.",alias,name_variant,Goldman Sachs,False
+Q194297,Arthur Guinness Son & Co.,alias,name_variant,Guinness,False
+Q194297,Guinness & Co.,alias,name_variant,Guinness,False
+Q194393,S.K. Slavia Prague,alias,name_variant,SK Slavia Prague,False
+Q194393,Slavia Prague,alias,name_variant,SK Slavia Prague,False
+Q194393,Slavia Prague FC,alias,name_variant,SK Slavia Prague,False
+Q194393,Slavia Prague Football,alias,name_variant,SK Slavia Prague,False
+Q194393,Slavia Praha,alias,name_variant,SK Slavia Prague,False
+Q194393,SlaviaPrague,alias,name_variant,SK Slavia Prague,False
+Q201821,FIN,alias,acronym_or_ticker,Finnair,False
+Q201821,Aero,alias,name_variant,Finnair,False
+Q201821,AY,alias,acronym_or_ticker,Finnair,False
+Q201821,Aero O/Y,alias,name_variant,Finnair,False
+Q201821,Aero Osakeyhtiö,alias,name_variant,Finnair,False
+Q201821,Aero Oy,alias,name_variant,Finnair,False
+Q201821,Finnair airlines,alias,name_variant,Finnair,False
+Q201821,Finnair airways,alias,name_variant,Finnair,False
+Q201821,Finnair Oyj,alias,name_variant,Finnair,False
+Q201821,Finnair Plc,alias,name_variant,Finnair,False
+Q204284,ANA,alias,acronym_or_ticker,All Nippon Airways,False
+Q204284,All Nippon Airways Co.,alias,name_variant,All Nippon Airways,False
+Q204284,ANA Airlines,alias,name_variant,All Nippon Airways,False
+Q204284,Zennikkū,alias,name_variant,All Nippon Airways,False
+Q217338,Casio Computer Co. Ltd.,alias,name_variant,Casio,False
+Q217338,"Casio Computer Co., Ltd.",alias,name_variant,Casio,False
+Q217338,"Casio Computer Company, Limited",alias,name_variant,Casio,False
+Q219400,UA,alias,acronym_or_ticker,United Artists,True
+Q219400,UAC,alias,acronym_or_ticker,United Artists,False
+Q219400,United Artist,alias,name_variant,United Artists,False
+Q219635,BLK,alias,acronym_or_ticker,BlackRock,False
+Q219635,"BlackRock, Inc.",alias,name_variant,BlackRock,False
+Q223142,boxofficemojo.com,alias,url_like,Box Office Mojo,False
+Q223142,boxofficemojo,alias,name_variant,Box Office Mojo,False
+Q233929,National Association for Stock Car Auto Racing,alias,name_variant,NASCAR,False
+Q244457,Subway (restaurant),alias,name_variant,Subway,False
+Q244457,Subway IP LLC,alias,name_variant,Subway,False
+Q319642,Chevron México,alias,name_variant,Chevron Corporation,False
+Q319642,Standard Oil of California,alias,name_variant,Chevron Corporation,False
+Q481778,Acer Group,alias,name_variant,Acer,False
+Q481778,Multitech,alias,name_variant,Acer,False
+Q487907,BoA,alias,name_variant,Bank of America,False
+Q487907,BofA,alias,name_variant,Bank of America,False
+Q487907,Bank of America Corporation,alias,name_variant,Bank of America,False
+Q487907,BANK OF AMERICA CORPORATION,alias,name_variant,Bank of America,False
+Q500088,DWA,alias,acronym_or_ticker,DreamWorks Animation,False
+Q500088,DreamWorks Animation LLC,alias,name_variant,DreamWorks Animation,False
+Q500088,"DreamWorks Animation SKG, Inc.",alias,name_variant,DreamWorks Animation,False
+Q542767,Dior,alias,name_variant,Christian Dior,False
+Q542767,Christian Dior S.A.,alias,name_variant,Christian Dior,False
+Q542767,House of Dior,alias,name_variant,Christian Dior,False
+Q542767,Christian Dior SE,alias,name_variant,Christian Dior,False
+Q839466,Domino's,alias,name_variant,Domino's Pizza,False
+Q839466,"Domino's Pizza, Inc.",alias,name_variant,Domino's Pizza,False
+Q843887,Hermes,alias,name_variant,Hermès,False
+Q843887,Hermes International,alias,name_variant,Hermès,False
+Q843887,HERMES INTERNATIONAL,alias,name_variant,Hermès,False
+Q843887,Hermès International,alias,name_variant,Hermès,False
+Q843887,Hermes International S.A.,alias,name_variant,Hermès,False
+Q843887,Hermès International S.A.,alias,name_variant,Hermès,False
+Q843887,Hermes International SA,alias,name_variant,Hermès,False
+Q843887,Hermès International SA,alias,name_variant,Hermès,False
+Q843887,Hermes of Paris,alias,name_variant,Hermès,False
+Q843887,Hermès of Paris,alias,name_variant,Hermès,False
+Q843887,Hermès Sellier,alias,name_variant,Hermès,False
+Q860580,AdvanceDataServices Limited,alias,name_variant,Tencent,False
+Q860580,Shenzhen Tencent Computer Systems Company Limited,alias,name_variant,Tencent,False
+Q860580,Tencent Group,alias,name_variant,Tencent,False
+Q860580,Tencent Holdings,alias,name_variant,Tencent,False
+Q860580,Tencent Holdings Limited,alias,name_variant,Tencent,False
+Q860580,Tencent Holdings Ltd.,alias,name_variant,Tencent,False
+Q860580,Tengxun,alias,name_variant,Tencent,False
+Q860580,Téngxùn,alias,name_variant,Tencent,False
+Q860580,Téngxùn Kònggǔ Yǒuxiàn Gōngsī,alias,name_variant,Tencent,False
+Q860580,Teng Xun,alias,name_variant,Tencent,False
+Q860580,Teng Xun (firma),alias,name_variant,Tencent,False
+Q1043486,Carl's Jr,alias,name_variant,Carl's Jr.,False
+Q1043486,Carl's Junior,alias,name_variant,Carl's Jr.,False
+Q1043486,Carls Jr,alias,name_variant,Carl's Jr.,False
+Q1043486,Carls Junior,alias,name_variant,Carl's Jr.,False
+Q15733006,DeepMind Technologies,alias,name_variant,Google DeepMind,False
+Q15733006,DeepMind Technologies Limited,alias,name_variant,Google DeepMind,False
+Q15733006,DeepMind Technologies Limited (London),alias,name_variant,Google DeepMind,False
+Q15733006,deepmind.com,alias,url_like,Google DeepMind,False
+Q15733006,Google Deep Mind,alias,name_variant,Google DeepMind,False
+Q29043471,Neuralink Corp,alias,name_variant,Neuralink,False
+Q29043471,Neuralink Corporation,alias,name_variant,Neuralink,False
+Q107074885,Warner Bros Discovery,alias,name_variant,Warner Bros. Discovery,False
+Q107074885,Warner Brothers Discovery,alias,name_variant,Warner Bros. Discovery,False
+Q107074885,WBD,alias,acronym_or_ticker,Warner Bros. Discovery,False
+Q8681,PAA,alias,acronym_or_ticker,Pan Am,False
+Q8681,PanAm,alias,name_variant,Pan Am,False
+Q8681,Pan American Airways,alias,name_variant,Pan Am,False
+Q8681,Pan-Am,alias,name_variant,Pan Am,False
+Q8681,Pan American World,alias,name_variant,Pan Am,False
+Q8681,Pan American World Airways Inc.,alias,name_variant,Pan Am,False
+Q18594,Sony Interactive Entertainment Inc.,alias,name_variant,Sony Interactive Entertainment,False
+Q18594,Sony Computer Entertainment,alias,name_variant,Sony Interactive Entertainment,False
+Q18594,Sony Interactive,alias,name_variant,Sony Interactive Entertainment,False
+Q18594,Sony Interactive Entertainment LLC,alias,name_variant,Sony Interactive Entertainment,False
+Q26463,ICBC,alias,acronym_or_ticker,Industrial and Commercial Bank of China,False
+Q26463,Industrial and Commercial Bank of China Limited,alias,name_variant,Industrial and Commercial Bank of China,False
+Q27460,Automobile Dacia,alias,name_variant,Dacia,False
+Q27460,S.C. Automobile Dacia S.A.,alias,name_variant,Dacia,False
+Q27564,Dodge Brothers,alias,name_variant,Dodge,False
+Q27585,Tegic,alias,name_variant,AOL,False
+Q27585,America Online,alias,name_variant,AOL,False
+Q27585,America OnLine,alias,name_variant,AOL,False
+Q27585,AmericaOnline,alias,name_variant,AOL,False
+Q27585,AmericaOnLine,alias,name_variant,AOL,False
+Q27585,AOL RED,alias,name_variant,AOL,False
+Q27585,Aol.,alias,name_variant,AOL,False
+Q27585,aol.com,alias,url_like,AOL,False
+Q29803,Isuzu Motors,alias,name_variant,Isuzu,False
+Q29803,Isuzu Jidōsha Kabushiki-Kaisha,alias,name_variant,Isuzu,False
+Q32277,VS,alias,acronym_or_ticker,Virgin Atlantic,False
+Q32277,VIR,alias,acronym_or_ticker,Virgin Atlantic,False
+Q32277,Virgin Airlines,alias,name_variant,Virgin Atlantic,False
+Q32277,Virgin Atlantic Air,alias,name_variant,Virgin Atlantic,False
+Q32277,Virgin Atlantic Airline,alias,name_variant,Virgin Atlantic,False
+Q32277,Virgin Atlantic Airlines,alias,name_variant,Virgin Atlantic,False
+Q32277,Virgin Atlantic Airways Limited,alias,name_variant,Virgin Atlantic,False
+Q152433,Haloid Xerox,alias,name_variant,Xerox,False
+Q156376,"Vimeo, Inc.",alias,name_variant,Vimeo,False
+Q156376,"Vimeo, LLC",alias,name_variant,Vimeo,False
+Q156376,vimeo.com,alias,url_like,Vimeo,False
+Q162345,LG,alias,acronym_or_ticker,LG Electronics,False
+Q162345,LGE,alias,acronym_or_ticker,LG Electronics,False
+Q162345,LG Electronics Inc.,alias,name_variant,LG Electronics,False
+Q83716,EIN,alias,acronym_or_ticker,Aer Lingus,False
+Q83716,EI,alias,acronym_or_ticker,Aer Lingus,False
+Q113215,Carlsberg,alias,name_variant,Carlsberg Group,False
+Q152433,Haloid,alias,name_variant,Xerox,False
+Q171335,Sauber,alias,name_variant,Sauber Motorsport,False
+Q171335,Alfa Romeo Sauber F1 Team,alias,name_variant,Sauber Motorsport,False
+Q171335,Kick Sauber,alias,name_variant,Sauber Motorsport,False
+Q171335,Red Bull Sauber Ford,alias,name_variant,Sauber Motorsport,False
+Q171335,Red Bull Sauber Petronas,alias,name_variant,Sauber Motorsport,False
+Q171335,Sauber F1 team,alias,name_variant,Sauber Motorsport,False
+Q171335,Sauber F1 Team,alias,name_variant,Sauber Motorsport,False
+Q171335,Sauber Formula One team,alias,name_variant,Sauber Motorsport,False
+Q171335,Sauber Mercedes,alias,name_variant,Sauber Motorsport,False
+Q171335,Sauber Petronas,alias,name_variant,Sauber Motorsport,False
+Q171335,Sauber Motorsport AG,alias,name_variant,Sauber Motorsport,False
+Q180855,Heineken International N.V.,alias,name_variant,Heineken International,False
+Q183412,EMI Records,alias,name_variant,EMI,False
+Q183412,EMI (United Kingdom),alias,name_variant,EMI,False
+Q183412,EMI Music,alias,name_variant,EMI,False
+Q183412,EMI Records Inc.,alias,name_variant,EMI,False
+Q183412,EMI Records Limited,alias,name_variant,EMI,False
+Q183412,EMI Records Ltd.,alias,name_variant,EMI,False
+Q183412,"EMI Records, Ltd.",alias,name_variant,EMI,False
+Q186394,Fujitsū Kabushiki-Kaisha,alias,name_variant,Fujitsu,False
+Q186394,Fujitsu Limited,alias,name_variant,Fujitsu,False
+Q186394,FUJITSU LIMITED (Kawasaki),alias,name_variant,Fujitsu,False
+Q186394,Fujitsu Ltd.,alias,name_variant,Fujitsu,False
+Q190238,NRK,alias,acronym_or_ticker,Norwegian Broadcasting Corporation,False
+Q190238,Norsk rikskringkasting,alias,name_variant,Norwegian Broadcasting Corporation,False
+Q190238,Norsk Rikskringkasting,alias,name_variant,Norwegian Broadcasting Corporation,False
+Q193412,TI,alias,acronym_or_ticker,Texas Instruments,False
+Q193412,Texas Instruments Inc.,alias,name_variant,Texas Instruments,False
+Q193412,Texas Instruments Incorporated,alias,name_variant,Texas Instruments,False
+Q193412,"TEXAS INSTRUMENTS INCORPORATED (Dallas, TX)",alias,name_variant,Texas Instruments,False
+Q193412,TI Inc.,alias,name_variant,Texas Instruments,False
+Q193481,ACS,alias,acronym_or_ticker,AC Sparta Prague,False
+Q193481,A.C. Sparta Prague,alias,name_variant,AC Sparta Prague,False
+Q193481,A.C.S.,alias,acronym_or_ticker,AC Sparta Prague,False
+Q193481,ACSparta,alias,name_variant,AC Sparta Prague,False
+Q193481,Athletic Club Sparta Prague,alias,name_variant,AC Sparta Prague,False
+Q193481,Sparta Prague,alias,name_variant,AC Sparta Prague,False
+Q193481,SpartaPrague,alias,name_variant,AC Sparta Prague,False
+Q194360,AEXP,alias,acronym_or_ticker,American Express,False
+Q194360,American Express Bank,alias,name_variant,American Express,False
+Q194360,American Express Co,alias,name_variant,American Express,False
+Q194360,americanexpress.com,alias,url_like,American Express,False
+Q194360,AmEx,alias,name_variant,American Express,False
+Q204296,ANZ,alias,acronym_or_ticker,Air New Zealand,False
+Q204296,AIZ,alias,acronym_or_ticker,Air New Zealand,False
+Q204296,Air New Zealand Limited,alias,name_variant,Air New Zealand,False
+Q204296,AIR NEW ZEALAND LIMITED,alias,name_variant,Air New Zealand,False
+Q204296,Air New Zealand Ltd,alias,name_variant,Air New Zealand,False
+Q207770,Pirelli & C,alias,name_variant,Pirelli,False
+Q207770,Pirelli & C. S.p.A.,alias,name_variant,Pirelli,False
+Q211906,BIF,alias,acronym_or_ticker,Brøndby IF,False
+Q211906,Brondby Idraetsforening,alias,name_variant,Brøndby IF,False
+Q211906,Brondby IF,alias,name_variant,Brøndby IF,False
+Q211906,Brøndbyernes Idrætsforening,alias,name_variant,Brøndby IF,False
+Q215293,Volvo,alias,name_variant,Volvo Cars,False
+Q215293,Volvo Car AB,alias,name_variant,Volvo Cars,False
+Q212282,ST,alias,acronym_or_ticker,SkyTeam,False
+Q212322,Glaxo,alias,name_variant,GSK,False
+Q212322,GlaxoSmithKline plc,alias,name_variant,GSK,False
+Q212322,Glaxo Smith Kline,alias,name_variant,GSK,False
+Q212322,GlaxoSmithKline,alias,name_variant,GSK,False
+Q212322,GSK plc,alias,name_variant,GSK,False
+Q217583,Berkshire Hathaway Inc.,alias,name_variant,Berkshire Hathaway,False
+Q217583,Berkshire Hathaway Incorperation,alias,name_variant,Berkshire Hathaway,False
+Q217583,Valley Falls Company,alias,name_variant,Berkshire Hathaway,False
+Q217673,Piaggio Vespa,alias,name_variant,Vespa,False
+Q217673,Vespa 946,alias,name_variant,Vespa,False
+Q245343,Barclays Bank,alias,name_variant,Barclays,False
+Q245343,Barclays (United Kingdom),alias,name_variant,Barclays,False
+Q245343,Barclays PLC,alias,name_variant,Barclays,False
+Q291796,MU,alias,acronym_or_ticker,China Eastern Airlines,False
+Q291796,CES,alias,acronym_or_ticker,China Eastern Airlines,False
+Q291796,China Eastern,alias,name_variant,China Eastern Airlines,False
+Q291796,China Eastern Airlines Corporation,alias,name_variant,China Eastern Airlines,False
+Q335147,Wizz Air Hungary,alias,name_variant,Wizz Air,False
+Q335147,W6,alias,acronym_or_ticker,Wizz Air,False
+Q335147,Wizz Air Hungary Airlines Ltd.,alias,name_variant,Wizz Air,False
+Q335147,WZZ,alias,acronym_or_ticker,Wizz Air,False
+Q390107,Burberry Group,alias,name_variant,Burberry,False
+Q390107,Burberry Group Plc,alias,name_variant,Burberry,False
+Q390107,"Burberry Group, Inc.",alias,name_variant,Burberry,False
+Q407448,Air Liquide S.A.,alias,name_variant,Air Liquide,False
+Q487494,Tesco PLC,alias,name_variant,Tesco,False
+Q488048,PwC,alias,name_variant,PricewaterhouseCoopers,False
+Q488048,PwC network,alias,name_variant,PricewaterhouseCoopers,False
+Q488048,pwc.com,alias,url_like,PricewaterhouseCoopers,False
+Q489815,"Dalsey, Hillblom & Lynn",alias,name_variant,DHL,False
+Q489815,DHL Express,alias,name_variant,DHL,False
+Q489815,DHL International GmbH,alias,name_variant,DHL,False
+Q503308,Southwest,alias,name_variant,Southwest Airlines,False
+Q503308,Southwest Airlines Co.,alias,name_variant,Southwest Airlines,False
+Q504998,Louis Vuitton Moët Hennessy,alias,name_variant,LVMH,False
+Q504998,LVMH Moët Hennessy Louis Vuitton,alias,name_variant,LVMH,False
+Q544847,QCOM (NASDAQ),alias,name_variant,Qualcomm,False
+Q544847,Qualcomm Incorporated,alias,name_variant,Qualcomm,False
+Q544847,"QUALCOMM Incorporated (San Diego, CA)",alias,name_variant,Qualcomm,False
+Q544847,QUALity COMMunications,alias,name_variant,Qualcomm,False
+Q658192,Vilniaus Universitetas,alias,name_variant,Vilnius University,False
+Q658192,vu.lt,alias,name_variant,Vilnius University,False
+Q713418,Taiwan Semiconductor,alias,name_variant,TSMC,False
+Q713418,Táiwān Jītǐ Diànlù Zhìzào Gōngsī,alias,name_variant,TSMC,False
+Q713418,"Taiwan Semiconductor Co., Ltd.",alias,name_variant,TSMC,False
+Q713418,"TAIWAN SEMICONDUCTOR MANUFACTURING CO., LTD. (Hsinchu)",alias,name_variant,TSMC,False
+Q731938,AZ,alias,acronym_or_ticker,AstraZeneca,False
+Q731938,AstraZeneca plc.,alias,name_variant,AstraZeneca,False
+Q736464,H-B Enterprise Production Company,alias,name_variant,Hanna-Barbera,False
+Q736464,H-B Enterprises,alias,name_variant,Hanna-Barbera,False
+Q736464,Hanna-Barbera Cartoons,alias,name_variant,Hanna-Barbera,False
+Q736464,"Hanna-Barbera Cartoons, Inc.",alias,name_variant,Hanna-Barbera,False
+Q847743,DD,alias,acronym_or_ticker,Dunkin',False
+Q847743,Dunkin Donuts,alias,name_variant,Dunkin',False
+Q847743,Dunkin D,alias,name_variant,Dunkin',False
+Q847743,Dunkin Donuts Coffee,alias,name_variant,Dunkin',False
+Q847743,Dunkin' Donuts,alias,name_variant,Dunkin',False
+Q1113804,Comcast Corporation,alias,name_variant,Comcast,False
+Q1113804,Comcast Holdings,alias,name_variant,Comcast,False
+Q1323594,Buena Vista Film Distribution Company,alias,name_variant,Walt Disney Studios Motion Pictures,False
+Q1323594,Walt Disney Studios Distribution,alias,name_variant,Walt Disney Studios Motion Pictures,False
+Q29913,Iveco Spa,alias,name_variant,Iveco,False
+Q29913,IVECO S.p.a.,alias,name_variant,Iveco,False
+Q51756,CI,alias,acronym_or_ticker,China Airlines,False
+Q51756,CAL,alias,acronym_or_ticker,China Airlines,False
+Q51756,Dynasty,alias,name_variant,China Airlines,False
+Q127962,Levi Strauss,alias,name_variant,Levi Strauss & Co.,False
+Q127962,Levi Strauss & Co,alias,name_variant,Levi Strauss & Co.,False
+Q127962,Levi Strauss & Company,alias,name_variant,Levi Strauss & Co.,False
+Q127962,Levi's,alias,name_variant,Levi Strauss & Co.,False
+Q127962,LS&CO,alias,acronym_or_ticker,Levi Strauss & Co.,False
+Q127962,LS&Co.,alias,name_variant,Levi Strauss & Co.,False
+Q127962,incode,alias,name_variant,Levi Strauss & Co.,False
+Q136484,Zhongxing New Telecommunications Equipment,alias,name_variant,ZTE,False
+Q136484,Zhongxing Semiconductor,alias,name_variant,ZTE,False
+Q136484,Zhongxing Telecommunication Equipment,alias,name_variant,ZTE,False
+Q156829,Air Berlin PLC & Co. Luftverkehrs KG,alias,name_variant,Air Berlin,False
+Q156829,airberlin,alias,name_variant,Air Berlin,False
+Q156829,Airberlin,alias,name_variant,Air Berlin,False
+Q156829,airberlin.com,alias,url_like,Air Berlin,False
+Q179433,Bridgestone Corporation,alias,name_variant,Bridgestone,False
+Q2309,AutoVAZ,alias,name_variant,AvtoVAZ,False
+Q2309,AwtoWAS,alias,name_variant,AvtoVAZ,False
+Q2309,VAZ,alias,acronym_or_ticker,AvtoVAZ,False
+Q2309,Volga Automobile Plant,alias,name_variant,AvtoVAZ,False
+Q2309,Volzhsky Avtomobilny Zavod,alias,name_variant,AvtoVAZ,False
+Q9396,DT,alias,acronym_or_ticker,Deutsche Telekom,False
+Q9396,Telekom,alias,name_variant,Deutsche Telekom,False
+Q9396,German Telecom,alias,name_variant,Deutsche Telekom,False
+Q9396,Deutsche Telekom AG,alias,name_variant,Deutsche Telekom,False
+Q9396,DTAG,alias,acronym_or_ticker,Deutsche Telekom,False
+Q9396,Telekom Net,alias,name_variant,Deutsche Telekom,False
+Q18224,A.P. Møller – Mærsk A/S,alias,name_variant,Maersk,False
+Q18224,A.P. Moller–Maersk Group,alias,name_variant,Maersk,False
+Q21077,Warner,alias,name_variant,Warner Music Group,False
+Q21077,WMG,alias,acronym_or_ticker,Warner Music Group,False
+Q21077,Warner Music,alias,name_variant,Warner Music Group,False
+Q21077,Warner Music Group Corp.,alias,name_variant,Warner Music Group,False
+Q179433,Kabushiki-gaisha Burijisuton,alias,name_variant,Bridgestone,False
+Q185278,News Corporation Limited,alias,name_variant,News Corporation,False
+Q185278,News Corporation Ltd,alias,name_variant,News Corporation,False
+Q185278,News Corporation Ltd.,alias,name_variant,News Corporation,False
+Q202585,RCA Records Label,alias,name_variant,RCA Records,False
+Q207784,SE,alias,acronym_or_ticker,Square Enix,False
+Q207784,SQEX,alias,acronym_or_ticker,Square Enix,False
+Q207784,Square Enix Holdings,alias,name_variant,Square Enix,False
+Q207784,"SQUARE ENIX CO., LTD.",alias,name_variant,Square Enix,False
+Q207784,"Square Enix Holdings Co., Ltd.",alias,name_variant,Square Enix,False
+Q207784,Square-Enix,alias,name_variant,Square Enix,False
+Q207983,Monsanto Company,alias,name_variant,Monsanto,False
+Q208489,ELY,alias,acronym_or_ticker,EL AL Israel Airlines Ltd.,False
+Q208489,LY,alias,acronym_or_ticker,EL AL Israel Airlines Ltd.,False
+Q210047,Petróleo Brasileiro S.A.,alias,name_variant,Petrobras,False
+Q210047,Petroleo Brasileiro SA,alias,name_variant,Petrobras,False
+Q211165,AAR,alias,acronym_or_ticker,Asiana Airlines,False
+Q211165,ASIANA,alias,acronym_or_ticker,Asiana Airlines,False
+Q211165,OZ,alias,acronym_or_ticker,Asiana Airlines,False
+Q211165,Asiana Airlines Inc.,alias,name_variant,Asiana Airlines,False
+Q211165,Asiana Cargo,alias,name_variant,Asiana Airlines,False
+Q211165,Seoul Airlines,alias,name_variant,Asiana Airlines,False
+Q212900,Lehman Brothers Holdings Inc.,alias,name_variant,Lehman Brothers,False
+Q214346,Viacom (2006–2019),alias,name_variant,Viacom,False
+Q214346,Video & Audio Communications,alias,name_variant,Viacom,False
+Q215363,SVT,alias,acronym_or_ticker,Sveriges Television,False
+Q215363,Sverige Television,alias,name_variant,Sveriges Television,False
+Q215363,Sveriges Television AB,alias,name_variant,Sveriges Television,False
+Q215363,svt,alias,name_variant,Sveriges Television,False
+Q219203,NEC Electronics Corporation,alias,name_variant,NEC,False
+Q219203,NEC CORPORATION,alias,name_variant,NEC,False
+Q219203,Nippon Electric Co.,alias,name_variant,NEC,False
+Q219501,SAAB,alias,acronym_or_ticker,Saab Group,False
+Q219501,Saab AB,alias,name_variant,Saab Group,False
+Q219501,Svenska Aeroplan AB,alias,name_variant,Saab Group,False
+Q219508,City Bank of New York,alias,name_variant,Citigroup,False
+Q219508,Citi Bank,alias,name_variant,Citigroup,False
+Q219508,Citigroup Inc.,alias,name_variant,Citigroup,False
+Q259340,7-11,alias,name_variant,7-Eleven,False
+Q259340,711,alias,name_variant,7-Eleven,False
+Q259340,Seven Eleven,alias,name_variant,7-Eleven,False
+Q259340,Seven-Eleven,alias,name_variant,7-Eleven,False
+Q291090,CSN,alias,acronym_or_ticker,China Southern Airlines,False
+Q291090,CZ,alias,acronym_or_ticker,China Southern Airlines,False
+Q291090,China Southern,alias,name_variant,China Southern Airlines,False
+Q291090,"China Southern Airlines Co., Ltd.",alias,name_variant,China Southern Airlines,False
+Q321772,Daewoo Group,alias,name_variant,Daewoo,False
+Q275623,PSA,alias,acronym_or_ticker,Groupe PSA,False
+Q275623,PSA Peugeot Citroën,alias,name_variant,Groupe PSA,False
+Q275623,PSA Peugeot Talbot Citroën,alias,name_variant,Groupe PSA,False
+Q329347,Lukoil OAO,alias,name_variant,Lukoil,False
+Q329347,PJSC LUKOIL,alias,name_variant,Lukoil,False
+Q333718,J&J,alias,acronym_or_ticker,Johnson & Johnson,False
+Q333718,Johnson and Johnson,alias,name_variant,Johnson & Johnson,False
+Q338825,Accenture (Dublin),alias,name_variant,Accenture,False
+Q338825,Accenture Global Solutions Limited (Dublin),alias,name_variant,Accenture,False
+Q338825,Accenture PLC,alias,name_variant,Accenture,False
+Q372657,CS,alias,acronym_or_ticker,Credit Suisse,False
+Q372657,Credit Suisse First Boston,alias,name_variant,Credit Suisse,False
+Q372657,Credit Suisse AG,alias,name_variant,Credit Suisse,False
+Q372657,Credit Suisse Group,alias,name_variant,Credit Suisse,False
+Q372657,Credit Suisse Group AG,alias,name_variant,Credit Suisse,False
+Q372657,Schweizerische Kreditanstalt,alias,name_variant,Credit Suisse,False
+Q380580,Aegean,alias,name_variant,Aegean Airlines,False
+Q380580,AEE,alias,acronym_or_ticker,Aegean Airlines,False
+Q380580,A3,alias,acronym_or_ticker,Aegean Airlines,False
+Q380580,Aegean Airlines S.A.,alias,name_variant,Aegean Airlines,False
+Q380580,Aegean Airlines SA,alias,name_variant,Aegean Airlines,False
+Q380580,Aeroporia Aigaiou,alias,name_variant,Aegean Airlines,False
+Q412826,"Ajinomoto Co., Inc.",alias,name_variant,Ajinomoto,False
+Q412826,Ajinomoto Kabushiki-gaisha,alias,name_variant,Ajinomoto,False
+Q459965,Caterpillar,alias,name_variant,Caterpillar Inc.,False
+Q459965,"Caterpillar Inc. (Peoria, IL)",alias,name_variant,Caterpillar Inc.,False
+Q459965,Caterpillar Tractor Company,alias,name_variant,Caterpillar Inc.,False
+Q461761,CBC,alias,acronym_or_ticker,Canadian Broadcasting Corporation,False
+Q461761,CBC/Radio-Canada,alias,name_variant,Canadian Broadcasting Corporation,False
+Q461761,Canadian Broadcasting Company,alias,name_variant,Canadian Broadcasting Corporation,False
+Q461761,Canadian Broadcast Corporation,alias,name_variant,Canadian Broadcasting Corporation,False
+Q461761,CBC-SRC,alias,name_variant,Canadian Broadcasting Corporation,False
+Q466183,Reebok International,alias,name_variant,Reebok,False
+Q467752,Verizon Communications,alias,name_variant,Verizon,False
+Q467752,Verizon Communications Inc.,alias,name_variant,Verizon,False
+Q487292,Allianz,alias,name_variant,Allianz SE,False
+Q487292,Allianz AG,alias,name_variant,Allianz SE,False
+Q487292,Allianz Group,alias,name_variant,Allianz SE,False
+Q589757,MyHeritage.com,alias,url_like,MyHeritage,False
+Q55606242,"Beijing ByteDance Technology Co., Ltd.",alias,name_variant,ByteDance,False
+Q55606242,Douyin Group,alias,name_variant,ByteDance,False
+Q55606242,Douyin Limited.,alias,name_variant,ByteDance,False
+Q55606242,Douyin Company Limited,alias,name_variant,ByteDance,False
+Q55606242,"Douyin Co., Ltd.",alias,name_variant,ByteDance,False
+Q56275466,Oppo Realme,alias,name_variant,Realme,False
+Q744800,Meerkats,alias,name_variant,Fuji Television,False
+Q744800,CX,alias,acronym_or_ticker,Fuji Television,True
+Q744800,Fuji Television Network,alias,name_variant,Fuji Television,False
+Q744800,"Fuji Television Network, Inc.",alias,name_variant,Fuji Television,False
+Q744800,Fuji TV,alias,name_variant,Fuji Television,False
+Q744800,JOCX,alias,acronym_or_ticker,Fuji Television,False
+Q1127887,Vivendi Universal SA,alias,name_variant,Vivendi,False
+Q1127887,Vivendi (France),alias,name_variant,Vivendi,False
+Q1127887,Vivendi Films,alias,name_variant,Vivendi,False
+Q1431486,Orange Group,alias,name_variant,Orange,False
+Q1431486,Orange SA,alias,name_variant,Orange,False
+Q1431486,Orange S.A.,alias,name_variant,Orange,False
+Q1431486,Orange Télécom,alias,name_variant,Orange,False
+Q1431486,Groupe Orange,alias,name_variant,Orange,False
+Q1438774,Supercell Ltd,alias,name_variant,Supercell,False
+Q29904317,Ali Express,alias,name_variant,AliExpress,False
+Q29904317,Ali-Express,alias,name_variant,AliExpress,False

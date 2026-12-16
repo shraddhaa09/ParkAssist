@@ -31,15 +31,18 @@ public class AccountService {
     private final RefreshTokenService refreshTokenService;
     private final PasswordEncoder passwordEncoder;
     private final PlatformAuditService auditService;
+    private final com.parkassist.auth.config.DemoAccountProtection demoAccountProtection;
 
     public AccountService(UserRepository userRepository, FacilityRepository facilityRepository, FacilityAccessService accessService,
-                          RefreshTokenService refreshTokenService, PasswordEncoder passwordEncoder, PlatformAuditService auditService) {
+                          RefreshTokenService refreshTokenService, PasswordEncoder passwordEncoder, PlatformAuditService auditService,
+                          com.parkassist.auth.config.DemoAccountProtection demoAccountProtection) {
         this.userRepository = userRepository;
         this.facilityRepository = facilityRepository;
         this.accessService = accessService;
         this.refreshTokenService = refreshTokenService;
         this.passwordEncoder = passwordEncoder;
         this.auditService = auditService;
+        this.demoAccountProtection = demoAccountProtection;
     }
 
     @Transactional(readOnly = true)
@@ -71,6 +74,7 @@ public class AccountService {
     @Transactional
     public void changePassword(UUID userId, String currentPassword, String newPassword, String confirmPassword) {
         User user = user(userId);
+        demoAccountProtection.assertCanModifyCredentials(user.getUsername());
         if (!passwordEncoder.matches(currentPassword, user.getPasswordHash())) {
             throw new BusinessRuleException("INVALID_CURRENT_PASSWORD", "The current password is incorrect.");
         }

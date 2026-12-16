@@ -1,0 +1,101 @@
+predicate_raw,predicate_norm,docred_relation_name,needs_manual_review,frequency
+country,LOCATED_IN,country,False,4065
+be,OTHER,OTHER,True,808
+country of citizenship,LOCATED_IN,country,False,177
+include,OTHER,OTHER,True,96
+have,OTHER,OTHER,True,76
+become,OTHER,OTHER,True,58
+begin,OTHER,OTHER,True,50
+appoint,OTHER,OTHER,True,41
+operate,OTHER,OTHER,True,39
+located in the administrative territorial entity,LOCATED_IN,country,False,39
+serve,OTHER,OTHER,True,36
+bear in,OTHER,OTHER,True,35
+make,OTHER,OTHER,True,32
+be in,OTHER,OTHER,True,31
+join,OTHER,OTHER,True,31
+locate in,OTHER,OTHER,True,28
+bear,OTHER,OTHER,True,24
+mark,OTHER,OTHER,True,24
+involve,OTHER,OTHER,True,24
+win,OTHER,OTHER,True,22
+write,OTHER,OTHER,True,22
+return to,OTHER,OTHER,True,22
+serve as,OTHER,OTHER,True,20
+leave,OTHER,OTHER,True,19
+merge,OTHER,OTHER,True,17
+take in,OTHER,OTHER,True,17
+name,OTHER,OTHER,True,16
+study,OTHER,OTHER,True,15
+use,OTHER,OTHER,True,15
+be from,OTHER,country,True,14
+recognize,OTHER,OTHER,True,13
+return,OTHER,OTHER,True,13
+know,OTHER,OTHER,True,13
+invade,OTHER,OTHER,True,12
+see,OTHER,OTHER,True,12
+feature,OTHER,OTHER,True,12
+schedule,OTHER,OTHER,True,12
+take,OTHER,OTHER,True,12
+exhibit in,OTHER,OTHER,True,12
+decide after,OTHER,OTHER,True,12
+become in,OTHER,OTHER,True,12
+owned by,SUBSIDIARY_OF,owned by,False,12
+win in,LOCATED_IN,OTHER,False,11
+form,OTHER,OTHER,True,11
+continue,OTHER,OTHER,True,11
+die in,OTHER,OTHER,True,11
+support,OTHER,OTHER,True,11
+join in,LOCATED_IN,OTHER,False,11
+spend,OTHER,OTHER,True,10
+give,OTHER,OTHER,True,10
+be through from through,OTHER,country,True,10
+record label,OTHER,record label,True,10
+form in,OTHER,OTHER,True,9
+recognize in,OTHER,OTHER,True,9
+receive,OTHER,OTHER,True,9
+persuade,OTHER,OTHER,True,9
+believe,OTHER,OTHER,True,9
+recognize by,OTHER,OTHER,True,9
+certify,OTHER,OTHER,True,9
+afford,OTHER,OTHER,True,9
+enter,OTHER,OTHER,True,9
+develop,OTHER,OTHER,True,9
+strike,OTHER,OTHER,True,9
+decide,OTHER,OTHER,True,9
+present,OTHER,OTHER,True,9
+moderate on,OTHER,OTHER,True,9
+share,OTHER,OTHER,True,9
+performer,OTHER,performer,True,9
+call,OTHER,OTHER,True,8
+release,OTHER,OTHER,True,8
+release on,OTHER,OTHER,True,8
+appear in,OTHER,OTHER,True,8
+teach at,OTHER,OTHER,True,8
+speak,OTHER,OTHER,True,8
+speak out in,OTHER,OTHER,True,8
+locate,OTHER,OTHER,True,8
+complete in,OTHER,OTHER,True,8
+remain,OTHER,OTHER,True,8
+attach to,OTHER,OTHER,True,8
+teach,OTHER,OTHER,True,8
+convince,OTHER,OTHER,True,8
+play for,OTHER,OTHER,True,8
+comprise as,OTHER,OTHER,True,8
+make with,OTHER,OTHER,True,8
+publish,OTHER,OTHER,True,8
+country of origin,LOCATED_IN,country,False,8
+in,OTHER,OTHER,True,7
+record,OTHER,OTHER,True,7
+release in,OTHER,OTHER,True,7
+elect,OTHER,OTHER,True,7
+attend in,OTHER,OTHER,True,7
+run,OTHER,OTHER,True,7
+start,OTHER,OTHER,True,7
+compose,OTHER,OTHER,True,7
+play at,OTHER,OTHER,True,7
+claim,OTHER,OTHER,True,7
+appoint by,OTHER,OTHER,True,7
+move,OTHER,OTHER,True,7
+create,OTHER,OTHER,True,7
+unearth,OTHER,OTHER,True,7

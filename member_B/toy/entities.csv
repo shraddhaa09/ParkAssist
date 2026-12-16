@@ -1,0 +1,21 @@
+doc_id,entity_id,mention,type,sent_id,tok_start,tok_end
+doc0000,0,Lookin Ass,MISC,6,7,9
+doc0000,0,Lookin Ass,MISC,0,1,3
+doc0000,0,Lookin Ass Nigga,MISC,0,8,11
+doc0000,1,the United States,LOC,6,17,20
+doc0000,1,US,LOC,7,4,5
+doc0000,1,American,LOC,0,17,18
+doc0000,2,Nicki Minaj,PER,0,21,23
+doc0000,2,Minaj,PER,2,4,5
+doc0000,3,Detail,ORG,1,4,5
+doc0000,4,Choppa Boi,ORG,1,6,8
+doc0000,5,Young Money Entertainment,ORG,2,7,10
+doc0000,6,2014,TIME,2,13,14
+doc0000,7,"February 14, 2014",TIME,3,9,13
+doc0000,8,Malcolm X,PER,5,11,13
+doc0000,9,"March 11, 2014",TIME,6,1,5
+doc0000,10,Young Money : Rise of an Empires,MISC,6,21,28
+doc0000,11,"March 18 , 2014",TIME,7,9,13
+doc0000,12,two weeks,TIME,7,14,16
+doc0000,13,Trophies,MISC,7,21,22
+doc0001,0,"Edward P. ""Ned"" McEvoy",PER,0,0,6

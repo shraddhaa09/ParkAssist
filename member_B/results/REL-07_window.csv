@@ -1,0 +1,3 @@
+exp_id,method,dataset,split,n,precision,recall,f1,notes,relation,tp,fp,fn
+REL-07,rule_1sent_baseline,docred,dev,571,0.0,0.0,0.0,OVERALL | multi_sent_gold,OVERALL,0,1859,571
+REL-07,rule_2sent_window,docred,dev,571,0.0,0.0,0.0,OVERALL | multi_sent_gold,OVERALL,0,4904,571

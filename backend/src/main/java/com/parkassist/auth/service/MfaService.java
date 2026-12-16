@@ -21,11 +21,13 @@ import java.util.concurrent.ConcurrentHashMap;
 public class MfaService {
 
     private final UserRepository userRepository;
+    private final com.parkassist.auth.config.DemoAccountProtection demoAccountProtection;
     private final Map<String, MfaSession> activeSessions = new ConcurrentHashMap<>();
     private final SecureRandom secureRandom = new SecureRandom();
 
-    public MfaService(UserRepository userRepository) {
+    public MfaService(UserRepository userRepository, com.parkassist.auth.config.DemoAccountProtection demoAccountProtection) {
         this.userRepository = userRepository;
+        this.demoAccountProtection = demoAccountProtection;
     }
 
     public String createMfaSession(User user) {
@@ -73,6 +75,7 @@ public class MfaService {
 
     @Transactional
     public void toggleMfa(User user, boolean enable, String code) {
+        demoAccountProtection.assertCanModifyCredentials(user.getUsername());
         if (user.getRole() != UserRole.ADMIN) {
             throw new ForbiddenException("Multi-factor authentication is only available for administrator accounts.");
         }

@@ -1,0 +1,2489 @@
+mention_id,doc_id,sent_id,char_start,char_end,text,type,confidence,model,split
+doc0000_m0000,doc0000,0,2,12,Lookin Ass,OTHER,1.0,en_core_web_sm,dev
+doc0000_m0001,doc0000,0,37,53,Lookin Ass Nigga,OTHER,1.0,en_core_web_sm,dev
+doc0000_m0002,doc0000,0,71,79,American,OTHER,1.0,en_core_web_sm,dev
+doc0000_m0003,doc0000,0,98,109,Nicki Minaj,PER,1.0,en_core_web_sm,dev
+doc0000_m0004,doc0000,1,19,25,Detail,PER,1.0,en_core_web_sm,dev
+doc0000_m0005,doc0000,1,30,40,Choppa Boi,PER,1.0,en_core_web_sm,dev
+doc0000_m0006,doc0000,2,19,24,Minaj,PER,1.0,en_core_web_sm,dev
+doc0000_m0007,doc0000,2,29,58,the Young Money Entertainment,ORG,1.0,en_core_web_sm,dev
+doc0000_m0008,doc0000,2,79,83,2014,DATE,1.0,en_core_web_sm,dev
+doc0000_m0009,doc0000,3,46,64,"February 14 , 2014",DATE,1.0,en_core_web_sm,dev
+doc0000_m0010,doc0000,5,70,79,Malcolm X,PER,1.0,en_core_web_sm,dev
+doc0000_m0011,doc0000,6,3,18,"March 11 , 2014",DATE,1.0,en_core_web_sm,dev
+doc0000_m0012,doc0000,6,23,33,Lookin Ass,OTHER,1.0,en_core_web_sm,dev
+doc0000_m0013,doc0000,6,80,97,the United States,LOC,1.0,en_core_web_sm,dev
+doc0000_m0014,doc0000,6,126,133,Empires,ORG,1.0,en_core_web_sm,dev
+doc0000_m0015,doc0000,6,134,139,third,OTHER,1.0,en_core_web_sm,dev
+doc0000_m0016,doc0000,7,15,17,US,LOC,1.0,en_core_web_sm,dev
+doc0000_m0017,doc0000,7,45,60,"March 18 , 2014",DATE,1.0,en_core_web_sm,dev
+doc0000_m0018,doc0000,7,63,72,two weeks,DATE,1.0,en_core_web_sm,dev
+doc0000_m0019,doc0000,7,99,107,Trophies,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0000,doc0001,0,0,24,"Edward P. "" Ned "" McEvoy",PER,1.0,en_core_web_sm,dev
+doc0001_m0001,doc0001,0,32,36,1886,DATE,1.0,en_core_web_sm,dev
+doc0001_m0002,doc0001,0,46,51,Irish,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0003,doc0001,0,78,84,Dublin,LOC,1.0,en_core_web_sm,dev
+doc0001_m0004,doc0001,0,89,94,Laois,LOC,1.0,en_core_web_sm,dev
+doc0001_m0005,doc0001,1,8,17,Abbeyleix,ORG,1.0,en_core_web_sm,dev
+doc0001_m0006,doc0001,1,20,32,County Laois,PER,1.0,en_core_web_sm,dev
+doc0001_m0007,doc0001,1,35,41,McEvoy,PER,1.0,en_core_web_sm,dev
+doc0001_m0008,doc0001,1,42,47,first,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0009,doc0001,1,79,85,Gaelic,PER,1.0,en_core_web_sm,dev
+doc0001_m0010,doc0001,2,47,52,first,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0011,doc0001,2,72,77,Laois,PER,1.0,en_core_web_sm,dev
+doc0001_m0012,doc0001,2,115,121,Dublin,LOC,1.0,en_core_web_sm,dev
+doc0001_m0013,doc0001,2,154,159,Laois,LOC,1.0,en_core_web_sm,dev
+doc0001_m0014,doc0001,3,0,6,McEvoy,PER,1.0,en_core_web_sm,dev
+doc0001_m0015,doc0001,3,44,51,fifteen,DATE,1.0,en_core_web_sm,dev
+doc0001_m0016,doc0001,3,62,65,one,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0017,doc0001,3,70,79,- Ireland,LOC,1.0,en_core_web_sm,dev
+doc0001_m0018,doc0001,3,90,93,two,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0019,doc0001,3,94,102,Leinster,ORG,1.0,en_core_web_sm,dev
+doc0001_m0020,doc0001,4,14,23,- Ireland,LOC,1.0,en_core_web_sm,dev
+doc0001_m0021,doc0001,4,39,42,one,OTHER,1.0,en_core_web_sm,dev
+doc0001_m0022,doc0001,5,14,20,McEvoy,PER,1.0,en_core_web_sm,dev
+doc0001_m0023,doc0001,5,75,84,Abbeyleix,ORG,1.0,en_core_web_sm,dev
+doc0001_m0024,doc0001,6,42,54,Thomas Davis,PER,1.0,en_core_web_sm,dev
+doc0002_m0000,doc0002,0,0,29,The Delaware General Assembly,ORG,1.0,en_core_web_sm,dev
+doc0002_m0001,doc0002,0,56,60,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0002_m0002,doc0002,0,70,78,Delaware,LOC,1.0,en_core_web_sm,dev
+doc0002_m0003,doc0002,1,42,61,the Delaware Senate,ORG,1.0,en_core_web_sm,dev
+doc0002_m0004,doc0002,1,67,69,21,OTHER,1.0,en_core_web_sm,dev
+doc0002_m0005,doc0002,1,83,120,the Delaware House of Representatives,ORG,1.0,en_core_web_sm,dev
+doc0002_m0006,doc0002,1,126,128,41,OTHER,1.0,en_core_web_sm,dev
+doc0002_m0007,doc0002,2,12,28,Legislative Hall,LOC,1.0,en_core_web_sm,dev
+doc0002_m0008,doc0002,2,32,37,Dover,LOC,1.0,en_core_web_sm,dev
+doc0002_m0009,doc0002,2,40,48,Delaware,LOC,1.0,en_core_web_sm,dev
+doc0002_m0010,doc0002,2,64,117,the second Tuesday of January of odd - numbered years,DATE,1.0,en_core_web_sm,dev
+doc0002_m0011,doc0002,2,127,133,second,OTHER,1.0,en_core_web_sm,dev
+doc0002_m0012,doc0002,2,154,162,Assembly,ORG,1.0,en_core_web_sm,dev
+doc0002_m0013,doc0002,2,201,206,years,DATE,1.0,en_core_web_sm,dev
+doc0002_m0014,doc0002,3,49,69,the last day of June,DATE,1.0,en_core_web_sm,dev
+doc0002_m0015,doc0002,5,119,125,Census,ORG,1.0,en_core_web_sm,dev
+doc0002_m0016,doc0002,6,22,33,the Tuesday,DATE,1.0,en_core_web_sm,dev
+doc0002_m0017,doc0002,6,40,56,the first Monday,DATE,1.0,en_core_web_sm,dev
+doc0002_m0018,doc0002,6,60,68,November,DATE,1.0,en_core_web_sm,dev
+doc0002_m0019,doc0002,6,73,89,about one - half,OTHER,1.0,en_core_web_sm,dev
+doc0002_m0020,doc0002,6,97,103,Senate,ORG,1.0,en_core_web_sm,dev
+doc0002_m0021,doc0002,6,115,130,every two years,DATE,1.0,en_core_web_sm,dev
+doc0002_m0022,doc0002,6,137,148,four - year,DATE,1.0,en_core_web_sm,dev
+doc0002_m0023,doc0002,6,171,195,House of Representatives,ORG,1.0,en_core_web_sm,dev
+doc0002_m0024,doc0002,6,207,222,every two years,DATE,1.0,en_core_web_sm,dev
+doc0002_m0025,doc0002,6,229,239,two - year,DATE,1.0,en_core_web_sm,dev
+doc0002_m0026,doc0002,7,0,9,Vacancies,ORG,1.0,en_core_web_sm,dev
+doc0003_m0000,doc0003,0,0,16,Houshang Seyhoun,PER,1.0,en_core_web_sm,dev
+doc0003_m0001,doc0003,0,25,41,"August 22 , 1920",DATE,1.0,en_core_web_sm,dev
+doc0003_m0002,doc0003,0,44,57,"May 26 , 2014",DATE,1.0,en_core_web_sm,dev
+doc0003_m0003,doc0003,0,67,74,Iranian,OTHER,1.0,en_core_web_sm,dev
+doc0003_m0004,doc0003,1,28,33,École,ORG,1.0,en_core_web_sm,dev
+doc0003_m0005,doc0003,1,59,71,Beaux - Arts,ORG,1.0,en_core_web_sm,dev
+doc0003_m0006,doc0003,1,75,80,Paris,LOC,1.0,en_core_web_sm,dev
+doc0003_m0007,doc0003,1,124,144,University of Tehran,ORG,1.0,en_core_web_sm,dev
+doc0003_m0008,doc0003,2,0,6,Seyhun,ORG,1.0,en_core_web_sm,dev
+doc0003_m0009,doc0003,3,58,75,over one thousand,OTHER,1.0,en_core_web_sm,dev
+doc0003_m0010,doc0003,4,6,28,the Iranian Revolution,OTHER,1.0,en_core_web_sm,dev
+doc0003_m0011,doc0003,4,41,50,Vancouver,LOC,1.0,en_core_web_sm,dev
+doc0003_m0012,doc0003,5,0,7,Seyhoon,OTHER,1.0,en_core_web_sm,dev
+doc0003_m0013,doc0003,5,45,54,the 1950s,DATE,1.0,en_core_web_sm,dev
+doc0003_m0014,doc0003,5,58,62,Iran,LOC,1.0,en_core_web_sm,dev
+doc0003_m0015,doc0003,5,77,83,Tehran,LOC,1.0,en_core_web_sm,dev
+doc0003_m0016,doc0003,5,87,110,Central Railway Station,LOC,1.0,en_core_web_sm,dev
+doc0003_m0017,doc0003,5,164,186,the Avicenna Mausoleum,ORG,1.0,en_core_web_sm,dev
+doc0003_m0018,doc0003,5,190,197,Hamadan,LOC,1.0,en_core_web_sm,dev
+doc0003_m0019,doc0003,6,32,76,Tehran University 's College of Architecture,ORG,1.0,en_core_web_sm,dev
+doc0003_m0020,doc0003,6,103,107,Dean,PER,1.0,en_core_web_sm,dev
+doc0003_m0021,doc0003,6,111,135,the College of Fine Arts,ORG,1.0,en_core_web_sm,dev
+doc0003_m0022,doc0003,6,138,143,Beaux,PER,1.0,en_core_web_sm,dev
+doc0003_m0023,doc0003,6,154,171,Tehran University,ORG,1.0,en_core_web_sm,dev
+doc0003_m0024,doc0003,6,176,185,six years,DATE,1.0,en_core_web_sm,dev
+doc0004_m0000,doc0004,0,0,14,Kurt Tucholsky,PER,1.0,en_core_web_sm,dev
+doc0004_m0001,doc0004,0,18,32,9 January 1890,DATE,1.0,en_core_web_sm,dev
+doc0004_m0002,doc0004,0,35,51,21 December 1935,DATE,1.0,en_core_web_sm,dev
+doc0004_m0003,doc0004,0,60,66,German,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0004,doc0004,0,69,75,Jewish,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0005,doc0004,1,35,48,Kaspar Hauser,PER,1.0,en_core_web_sm,dev
+doc0004_m0006,doc0004,1,83,95,Peter Panter,PER,1.0,en_core_web_sm,dev
+doc0004_m0007,doc0004,1,98,112,Theobald Tiger,PER,1.0,en_core_web_sm,dev
+doc0004_m0008,doc0004,1,117,129,Ignaz Wrobel,PER,1.0,en_core_web_sm,dev
+doc0004_m0009,doc0004,2,8,14,Berlin,LOC,1.0,en_core_web_sm,dev
+doc0004_m0010,doc0004,2,38,43,Paris,LOC,1.0,en_core_web_sm,dev
+doc0004_m0011,doc0004,2,47,51,1924,DATE,1.0,en_core_web_sm,dev
+doc0004_m0012,doc0004,2,64,70,Sweden,LOC,1.0,en_core_web_sm,dev
+doc0004_m0013,doc0004,2,74,78,1929,DATE,1.0,en_core_web_sm,dev
+doc0004_m0014,doc0004,3,14,17,one,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0015,doc0004,3,55,74,the Weimar Republic,LOC,1.0,en_core_web_sm,dev
+doc0004_m0016,doc0004,4,69,75,weekly,DATE,1.0,en_core_web_sm,dev
+doc0004_m0017,doc0004,4,85,98,Die Weltbühne,PER,1.0,en_core_web_sm,dev
+doc0004_m0018,doc0004,4,159,173,Heinrich Heine,PER,1.0,en_core_web_sm,dev
+doc0004_m0019,doc0004,6,32,40,democrat,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0020,doc0004,6,173,191,National Socialism,ORG,1.0,en_core_web_sm,dev
+doc0004_m0021,doc0004,7,34,39,Nazis,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0022,doc0004,7,57,69,January 1933,DATE,1.0,en_core_web_sm,dev
+doc0004_m0023,doc0004,8,3,19,May of that year,DATE,1.0,en_core_web_sm,dev
+doc0004_m0024,doc0004,8,74,85,un - German,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0025,doc0004,8,125,130,first,OTHER,1.0,en_core_web_sm,dev
+doc0004_m0026,doc0004,8,163,169,German,OTHER,1.0,en_core_web_sm,dev
+doc0005_m0000,doc0005,0,0,21,Wilhelm Lanzky - Otto,PER,1.0,en_core_web_sm,dev
+doc0005_m0001,doc0005,0,24,43,"January 30 , 1909 –",DATE,1.0,en_core_web_sm,dev
+doc0005_m0002,doc0005,0,44,59,"April 13 , 1991",DATE,1.0,en_core_web_sm,dev
+doc0005_m0003,doc0005,0,68,74,Danish,OTHER,1.0,en_core_web_sm,dev
+doc0005_m0004,doc0005,1,46,58,Scandinavian,OTHER,1.0,en_core_web_sm,dev
+doc0005_m0005,doc0005,2,19,29,Copenhagen,ORG,1.0,en_core_web_sm,dev
+doc0005_m0006,doc0005,3,41,79,the Danish National Symphony Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0005_m0007,doc0005,3,82,108,the Royal Danish Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0005_m0008,doc0005,3,111,141,the Iceland Symphony Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0005_m0009,doc0005,3,144,177,the Gothenburg Symphony Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0005_m0010,doc0005,3,184,226,the Royal Stockholm Philharmonic Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0005_m0011,doc0005,4,5,9,1932,DATE,1.0,en_core_web_sm,dev
+doc0005_m0012,doc0005,4,15,19,1945,DATE,1.0,en_core_web_sm,dev
+doc0005_m0013,doc0005,4,39,55,Blæserkvintetten,PER,1.0,en_core_web_sm,dev
+doc0005_m0014,doc0005,4,59,63,1932,DATE,1.0,en_core_web_sm,dev
+doc0005_m0015,doc0005,5,19,28,Reykjavík,LOC,1.0,en_core_web_sm,dev
+doc0005_m0016,doc0005,5,31,41,Gothenburg,LOC,1.0,en_core_web_sm,dev
+doc0005_m0017,doc0005,5,46,55,Stockholm,LOC,1.0,en_core_web_sm,dev
+doc0005_m0018,doc0005,6,7,20,Philip Farkas,PER,1.0,en_core_web_sm,dev
+doc0005_m0019,doc0005,8,10,26,Ib Lanzky - Otto,PER,1.0,en_core_web_sm,dev
+doc0006_m0000,doc0006,0,4,10,Seeker,PER,1.0,en_core_web_sm,dev
+doc0006_m0001,doc0006,0,47,60,Björn Ulvaeus,PER,1.0,en_core_web_sm,dev
+doc0006_m0002,doc0006,0,65,80,Benny Andersson,PER,1.0,en_core_web_sm,dev
+doc0006_m0003,doc0006,1,101,105,1983,DATE,1.0,en_core_web_sm,dev
+doc0006_m0004,doc0006,1,106,112,London,LOC,1.0,en_core_web_sm,dev
+doc0006_m0005,doc0006,1,139,145,French,OTHER,1.0,en_core_web_sm,dev
+doc0006_m0006,doc0006,1,156,167,Abbacadabra,OTHER,1.0,en_core_web_sm,dev
+doc0006_m0007,doc0006,1,181,183,14,OTHER,1.0,en_core_web_sm,dev
+doc0006_m0008,doc0006,2,40,49,Don Black,LOC,1.0,en_core_web_sm,dev
+doc0006_m0009,doc0006,2,54,63,Mike Batt,PER,1.0,en_core_web_sm,dev
+doc0006_m0010,doc0006,3,43,45,B.,PER,1.0,en_core_web_sm,dev
+doc0006_m0011,doc0006,4,0,12,A. Robertson,PER,1.0,en_core_web_sm,dev
+doc0006_m0012,doc0006,4,36,43,English,OTHER,1.0,en_core_web_sm,dev
+doc0006_m0013,doc0006,6,30,56,Benny Anderssons Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0006_m0014,doc0006,6,60,64,2007,DATE,1.0,en_core_web_sm,dev
+doc0006_m0015,doc0006,6,136,148,Upp Till Dig,OTHER,1.0,en_core_web_sm,dev
+doc0006_m0016,doc0006,6,174,187,Helen Sjöholm,PER,1.0,en_core_web_sm,dev
+doc0007_m0000,doc0007,0,0,20,Bicycles & Tricycles,ORG,1.0,en_core_web_sm,dev
+doc0007_m0001,doc0007,0,28,33,sixth,OTHER,1.0,en_core_web_sm,dev
+doc0007_m0002,doc0007,0,56,59,Orb,ORG,1.0,en_core_web_sm,dev
+doc0007_m0003,doc0007,1,24,27,Orb,PER,1.0,en_core_web_sm,dev
+doc0007_m0004,doc0007,1,40,55,the early 1990s,DATE,1.0,en_core_web_sm,dev
+doc0007_m0005,doc0007,2,0,48,The Daily Telegraph praised Bicycles & Tricycles,ORG,1.0,en_core_web_sm,dev
+doc0007_m0006,doc0007,3,15,23,Paterson,PER,1.0,en_core_web_sm,dev
+doc0007_m0007,doc0007,3,34,42,Phillips,ORG,1.0,en_core_web_sm,dev
+doc0007_m0008,doc0007,3,49,57,Fehlmann,ORG,1.0,en_core_web_sm,dev
+doc0007_m0009,doc0007,4,17,28,Jimmy Cauty,PER,1.0,en_core_web_sm,dev
+doc0007_m0010,doc0007,4,79,101,Bicycles & Tricycles ',ORG,1.0,en_core_web_sm,dev
+doc0007_m0011,doc0007,4,111,119,Distance,ORG,1.0,en_core_web_sm,dev
+doc0007_m0012,doc0007,5,21,35,Island Records,ORG,1.0,en_core_web_sm,dev
+doc0007_m0013,doc0007,5,79,83,2004,DATE,1.0,en_core_web_sm,dev
+doc0007_m0014,doc0007,5,104,122,the United Kingdom,LOC,1.0,en_core_web_sm,dev
+doc0007_m0015,doc0007,5,127,144,Sanctuary Records,ORG,1.0,en_core_web_sm,dev
+doc0007_m0016,doc0007,5,148,165,the United States,LOC,1.0,en_core_web_sm,dev
+doc0007_m0017,doc0007,6,39,41,UK,LOC,1.0,en_core_web_sm,dev
+doc0007_m0018,doc0007,6,70,83,Mad Professor,PER,1.0,en_core_web_sm,dev
+doc0007_m0019,doc0007,7,50,58,Guardian,ORG,1.0,en_core_web_sm,dev
+doc0007_m0020,doc0007,7,69,72,one,OTHER,1.0,en_core_web_sm,dev
+doc0007_m0021,doc0007,7,73,79,London,LOC,1.0,en_core_web_sm,dev
+doc0007_m0022,doc0007,8,21,29,Paterson,PER,1.0,en_core_web_sm,dev
+doc0007_m0023,doc0007,8,98,118,Bicycles & Tricycles,ORG,1.0,en_core_web_sm,dev
+doc0007_m0024,doc0007,9,0,8,Paterson,ORG,1.0,en_core_web_sm,dev
+doc0008_m0000,doc0008,0,0,39,The UNESCO Confucius Prize for Literacy,ORG,1.0,en_core_web_sm,dev
+doc0008_m0001,doc0008,1,29,33,2005,DATE,1.0,en_core_web_sm,dev
+doc0008_m0002,doc0008,1,57,106,the Government of the People 's Republic of China,ORG,1.0,en_core_web_sm,dev
+doc0008_m0003,doc0008,1,130,137,Chinese,OTHER,1.0,en_core_web_sm,dev
+doc0008_m0004,doc0008,1,146,155,Confucius,PER,1.0,en_core_web_sm,dev
+doc0008_m0005,doc0008,2,14,47,the International Literacy Prizes,ORG,1.0,en_core_web_sm,dev
+doc0008_m0006,doc0008,2,56,62,UNESCO,ORG,1.0,en_core_web_sm,dev
+doc0008_m0007,doc0008,2,70,80,every year,DATE,1.0,en_core_web_sm,dev
+doc0008_m0008,doc0008,3,27,30,two,OTHER,1.0,en_core_web_sm,dev
+doc0008_m0009,doc0008,3,45,51,"20,000",OTHER,1.0,en_core_web_sm,dev
+doc0008_m0010,doc0008,3,137,142,China,LOC,1.0,en_core_web_sm,dev
+doc0008_m0011,doc0008,5,76,82,UNESCO,ORG,1.0,en_core_web_sm,dev
+doc0008_m0012,doc0008,5,122,127,Paris,LOC,1.0,en_core_web_sm,dev
+doc0008_m0013,doc0008,5,133,139,a year,DATE,1.0,en_core_web_sm,dev
+doc0008_m0014,doc0008,6,70,89,UNESCO Headquarters,ORG,1.0,en_core_web_sm,dev
+doc0008_m0015,doc0008,6,93,98,Paris,LOC,1.0,en_core_web_sm,dev
+doc0008_m0016,doc0008,6,118,144,International Literacy Day,OTHER,1.0,en_core_web_sm,dev
+doc0008_m0017,doc0008,6,147,158,8 September,DATE,1.0,en_core_web_sm,dev
+doc0009_m0000,doc0009,0,0,4,CBBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0001,doc0009,0,17,25,Children,PER,1.0,en_core_web_sm,dev
+doc0009_m0002,doc0009,0,29,32,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0003,doc0009,0,40,47,British,OTHER,1.0,en_core_web_sm,dev
+doc0009_m0004,doc0009,0,91,94,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0005,doc0009,0,128,135,6 to 12,OTHER,1.0,en_core_web_sm,dev
+doc0009_m0006,doc0009,1,0,3,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0007,doc0009,1,25,43,under six year old,DATE,1.0,en_core_web_sm,dev
+doc0009_m0008,doc0009,1,73,81,CBeebies,ORG,1.0,en_core_web_sm,dev
+doc0009_m0009,doc0009,2,0,4,CBBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0010,doc0009,2,21,22,7,OTHER,1.0,en_core_web_sm,dev
+doc0009_m0011,doc0009,2,31,37,9   pm,DATE,1.0,en_core_web_sm,dev
+doc0009_m0012,doc0009,2,53,65,CBBC Channel,ORG,1.0,en_core_web_sm,dev
+doc0009_m0013,doc0009,2,86,88,UK,LOC,1.0,en_core_web_sm,dev
+doc0009_m0014,doc0009,3,4,8,CBBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0015,doc0009,3,71,74,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0016,doc0009,3,82,89,weekday,DATE,1.0,en_core_web_sm,dev
+doc0009_m0017,doc0009,3,108,111,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0018,doc0009,3,112,115,Two,OTHER,1.0,en_core_web_sm,dev
+doc0009_m0019,doc0009,3,164,168,2012,DATE,1.0,en_core_web_sm,dev
+doc0009_m0020,doc0009,3,173,177,2013,DATE,1.0,en_core_web_sm,dev
+doc0009_m0021,doc0009,3,208,211,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0022,doc0009,3,217,241,Delivering Quality First,OTHER,1.0,en_core_web_sm,dev
+doc0009_m0023,doc0009,4,0,4,CBBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0024,doc0009,4,71,74,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0025,doc0009,4,86,92,BBC HD,ORG,1.0,en_core_web_sm,dev
+doc0009_m0026,doc0009,5,16,19,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0027,doc0009,5,33,46,26 March 2013,DATE,1.0,en_core_web_sm,dev
+doc0009_m0028,doc0009,5,53,60,CBBC HD,ORG,1.0,en_core_web_sm,dev
+doc0009_m0029,doc0009,5,73,89,10 December 2013,DATE,1.0,en_core_web_sm,dev
+doc0009_m0030,doc0009,6,0,3,BBC,ORG,1.0,en_core_web_sm,dev
+doc0009_m0031,doc0009,6,64,72,Scotland,LOC,1.0,en_core_web_sm,dev
+doc0009_m0032,doc0009,6,77,82,Wales,LOC,1.0,en_core_web_sm,dev
+doc0009_m0033,doc0009,6,98,106,BBC Alba,ORG,1.0,en_core_web_sm,dev
+doc0010_m0000,doc0010,0,0,20,Angleton High School,ORG,1.0,en_core_web_sm,dev
+doc0010_m0001,doc0010,0,68,76,Angleton,LOC,1.0,en_core_web_sm,dev
+doc0010_m0002,doc0010,0,79,84,Texas,LOC,1.0,en_core_web_sm,dev
+doc0010_m0003,doc0010,0,87,100,United States,LOC,1.0,en_core_web_sm,dev
+doc0010_m0004,doc0010,0,106,121,Brazoria County,LOC,1.0,en_core_web_sm,dev
+doc0010_m0005,doc0010,1,22,24,5A,OTHER,1.0,en_core_web_sm,dev
+doc0010_m0006,doc0010,1,39,42,UIL,ORG,1.0,en_core_web_sm,dev
+doc0010_m0007,doc0010,2,16,56,the Angleton Independent School District,ORG,1.0,en_core_web_sm,dev
+doc0010_m0008,doc0010,2,82,97,Brazoria County,LOC,1.0,en_core_web_sm,dev
+doc0010_m0009,doc0010,3,3,7,2015,DATE,1.0,en_core_web_sm,dev
+doc0010_m0010,doc0010,3,51,77,the Texas Education Agency,ORG,1.0,en_core_web_sm,dev
+doc0010_m0011,doc0010,5,48,66,Central Elementary,LOC,1.0,en_core_web_sm,dev
+doc0010_m0012,doc0010,5,91,119,Angleton Intermediate School,ORG,1.0,en_core_web_sm,dev
+doc0010_m0013,doc0010,6,45,46,1,OTHER,1.0,en_core_web_sm,dev
+doc0010_m0014,doc0010,6,78,86,Angleton,LOC,1.0,en_core_web_sm,dev
+doc0010_m0015,doc0010,7,67,87,Angleton High School,ORG,1.0,en_core_web_sm,dev
+doc0010_m0016,doc0010,8,0,12,Angleton ISD,ORG,1.0,en_core_web_sm,dev
+doc0010_m0017,doc0010,8,20,28,Angleton,PER,1.0,en_core_web_sm,dev
+doc0010_m0018,doc0010,8,40,61,the Village of Bonney,LOC,1.0,en_core_web_sm,dev
+doc0010_m0019,doc0010,8,100,108,Rosharon,ORG,1.0,en_core_web_sm,dev
+doc0010_m0020,doc0010,8,143,158,Chocolate Bayou,LOC,1.0,en_core_web_sm,dev
+doc0010_m0021,doc0010,8,161,170,Lochridge,LOC,1.0,en_core_web_sm,dev
+doc0010_m0022,doc0010,8,173,177,Otey,LOC,1.0,en_core_web_sm,dev
+doc0010_m0023,doc0010,8,184,195,Sandy Point,ORG,1.0,en_core_web_sm,dev
+doc0011_m0000,doc0011,0,41,45,1962,DATE,1.0,en_core_web_sm,dev
+doc0011_m0001,doc0011,0,49,54,Paris,LOC,1.0,en_core_web_sm,dev
+doc0011_m0002,doc0011,0,57,63,France,LOC,1.0,en_core_web_sm,dev
+doc0011_m0003,doc0011,0,67,79,Ward Swingle,PER,1.0,en_core_web_sm,dev
+doc0011_m0004,doc0011,0,85,97,Anne Germain,PER,1.0,en_core_web_sm,dev
+doc0011_m0005,doc0011,0,100,114,Claude Germain,PER,1.0,en_core_web_sm,dev
+doc0011_m0006,doc0011,0,117,135,Jeanette Baucomont,PER,1.0,en_core_web_sm,dev
+doc0011_m0007,doc0011,0,138,156,Christiane Legrand,LOC,1.0,en_core_web_sm,dev
+doc0011_m0008,doc0011,0,159,175,Claudine Meunier,PER,1.0,en_core_web_sm,dev
+doc0011_m0009,doc0011,0,178,199,Jean - Claude Briodin,PER,1.0,en_core_web_sm,dev
+doc0011_m0010,doc0011,0,206,217,Jean Cussac,PER,1.0,en_core_web_sm,dev
+doc0011_m0011,doc0011,1,6,10,2011,DATE,1.0,en_core_web_sm,dev
+doc0011_m0012,doc0011,1,36,41,eight,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0013,doc0011,1,51,54,two,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0014,doc0011,1,66,69,two,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0015,doc0011,1,78,81,two,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0016,doc0011,1,93,96,two,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0017,doc0011,2,4,10,French,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0018,doc0011,3,3,7,1973,DATE,1.0,en_core_web_sm,dev
+doc0011_m0019,doc0011,3,23,29,French,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0020,doc0011,3,50,62,Ward Swingle,PER,1.0,en_core_web_sm,dev
+doc0011_m0021,doc0011,3,72,78,London,LOC,1.0,en_core_web_sm,dev
+doc0011_m0022,doc0011,3,112,122,Swingle II,OTHER,1.0,en_core_web_sm,dev
+doc0011_m0023,doc0011,5,74,97,The New Swingle Singers,ORG,1.0,en_core_web_sm,dev
+doc0011_m0024,doc0011,5,102,121,The Swingle Singers,OTHER,1.0,en_core_web_sm,dev
+doc0012_m0000,doc0012,0,0,21,Pedro León Díaz Gallo,ORG,1.0,en_core_web_sm,dev
+doc0012_m0001,doc0012,0,24,36,29 June 1782,DATE,1.0,en_core_web_sm,dev
+doc0012_m0002,doc0012,0,41,54,February 1852,DATE,1.0,en_core_web_sm,dev
+doc0012_m0003,doc0012,0,64,73,Argentine,OTHER,1.0,en_core_web_sm,dev
+doc0012_m0004,doc0012,1,27,50,the Congress of Tucumán,ORG,1.0,en_core_web_sm,dev
+doc0012_m0005,doc0012,1,60,71,9 July 1816,DATE,1.0,en_core_web_sm,dev
+doc0012_m0006,doc0012,1,101,110,Argentina,LOC,1.0,en_core_web_sm,dev
+doc0012_m0007,doc0012,2,0,5,Gallo,PER,1.0,en_core_web_sm,dev
+doc0012_m0008,doc0012,2,18,37,Santiago del Estero,ORG,1.0,en_core_web_sm,dev
+doc0012_m0009,doc0012,2,53,73,the Monserrat School,ORG,1.0,en_core_web_sm,dev
+doc0012_m0010,doc0012,2,77,84,Córdoba,LOC,1.0,en_core_web_sm,dev
+doc0012_m0011,doc0012,2,188,216,the University of San Carlos,ORG,1.0,en_core_web_sm,dev
+doc0012_m0012,doc0012,3,0,5,Gallo,PER,1.0,en_core_web_sm,dev
+doc0012_m0013,doc0012,3,31,50,Santiago del Estero,PER,1.0,en_core_web_sm,dev
+doc0012_m0014,doc0012,3,54,74,the Tucumán Congress,ORG,1.0,en_core_web_sm,dev
+doc0012_m0015,doc0012,3,109,113,1816,DATE,1.0,en_core_web_sm,dev
+doc0012_m0016,doc0012,4,31,39,Congress,ORG,1.0,en_core_web_sm,dev
+doc0012_m0017,doc0012,4,43,54,August 1816,DATE,1.0,en_core_web_sm,dev
+doc0012_m0018,doc0012,4,97,109,Buenos Aires,LOC,1.0,en_core_web_sm,dev
+doc0012_m0019,doc0012,5,9,17,Congress,ORG,1.0,en_core_web_sm,dev
+doc0012_m0020,doc0012,5,35,39,1820,DATE,1.0,en_core_web_sm,dev
+doc0012_m0021,doc0012,6,18,37,Santiago del Estero,ORG,1.0,en_core_web_sm,dev
+doc0012_m0022,doc0012,6,81,87,Vinará,LOC,1.0,en_core_web_sm,dev
+doc0012_m0023,doc0012,6,91,95,1821,DATE,1.0,en_core_web_sm,dev
+doc0012_m0024,doc0012,6,137,155,Pedro Miguel Aráoz,PER,1.0,en_core_web_sm,dev
+doc0012_m0025,doc0012,6,171,198,José Andrés Pacheco de Melo,PER,1.0,en_core_web_sm,dev
+doc0012_m0026,doc0012,6,202,209,Córdoba,LOC,1.0,en_core_web_sm,dev
+doc0012_m0027,doc0012,7,39,57,Juan Felipe Ibarra,PER,1.0,en_core_web_sm,dev
+doc0012_m0028,doc0012,7,79,86,Tucumán,LOC,1.0,en_core_web_sm,dev
+doc0013_m0000,doc0013,0,10,14,1905,DATE,1.0,en_core_web_sm,dev
+doc0013_m0001,doc0013,0,73,78,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0002,doc0013,0,83,100,the United States,LOC,1.0,en_core_web_sm,dev
+doc0013_m0003,doc0013,0,132,135,two,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0004,doc0013,0,155,165,East Asian,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0005,doc0013,0,211,216,Korea,LOC,1.0,en_core_web_sm,dev
+doc0013_m0006,doc0013,0,221,232,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0013_m0007,doc0013,0,253,258,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0008,doc0013,0,273,297,the Russo - Japanese War,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0009,doc0013,2,94,98,1924,DATE,1.0,en_core_web_sm,dev
+doc0013_m0010,doc0013,3,29,42,United States,LOC,1.0,en_core_web_sm,dev
+doc0013_m0011,doc0013,3,60,79,William Howard Taft,PER,1.0,en_core_web_sm,dev
+doc0013_m0012,doc0013,3,102,107,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0013,doc0013,3,134,146,27 July 1905,DATE,1.0,en_core_web_sm,dev
+doc0013_m0014,doc0013,4,4,12,Japanese,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0015,doc0013,4,27,32,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0016,doc0013,4,77,82,Korea,LOC,1.0,en_core_web_sm,dev
+doc0013_m0017,doc0013,5,17,22,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0018,doc0013,5,46,57,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0013_m0019,doc0013,6,4,6,US,LOC,1.0,en_core_web_sm,dev
+doc0013_m0020,doc0013,6,24,35,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0013_m0021,doc0013,6,63,68,Spain,LOC,1.0,en_core_web_sm,dev
+doc0013_m0022,doc0013,6,76,83,Spanish,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0023,doc0013,6,86,101,American War of,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0024,doc0013,7,3,7,1924,DATE,1.0,en_core_web_sm,dev
+doc0013_m0025,doc0013,7,10,23,Tyler Dennett,PER,1.0,en_core_web_sm,dev
+doc0013_m0026,doc0013,7,32,37,first,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0027,doc0013,7,207,224,the United States,LOC,1.0,en_core_web_sm,dev
+doc0013_m0028,doc0013,8,36,43,Dennett,PER,1.0,en_core_web_sm,dev
+doc0013_m0029,doc0013,10,57,60,two,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0030,doc0013,10,83,90,English,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0031,doc0013,10,95,103,Japanese,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0032,doc0013,11,10,28,Theodore Roosevelt,PER,1.0,en_core_web_sm,dev
+doc0013_m0033,doc0013,11,61,65,Taft,PER,1.0,en_core_web_sm,dev
+doc0013_m0034,doc0013,11,91,99,American,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0035,doc0013,12,5,12,Dennett,PER,1.0,en_core_web_sm,dev
+doc0013_m0036,doc0013,12,13,18,first,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0037,doc0013,12,115,117,US,LOC,1.0,en_core_web_sm,dev
+doc0013_m0038,doc0013,12,122,127,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0039,doc0013,12,170,173,two,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0040,doc0013,13,69,74,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0041,doc0013,13,79,96,the United States,LOC,1.0,en_core_web_sm,dev
+doc0013_m0042,doc0013,13,163,168,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0043,doc0013,13,174,180,Russia,LOC,1.0,en_core_web_sm,dev
+doc0013_m0044,doc0013,13,184,208,the Russo - Japanese War,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0045,doc0013,14,5,11,Korean,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0046,doc0013,14,64,81,the United States,LOC,1.0,en_core_web_sm,dev
+doc0013_m0047,doc0013,14,93,98,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0048,doc0013,14,125,130,Korea,LOC,1.0,en_core_web_sm,dev
+doc0013_m0049,doc0013,14,147,152,Japan,LOC,1.0,en_core_web_sm,dev
+doc0013_m0050,doc0013,14,164,183,the United States ',LOC,1.0,en_core_web_sm,dev
+doc0013_m0051,doc0013,14,211,222,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0013_m0052,doc0013,15,10,18,American,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0053,doc0013,15,97,100,two,OTHER,1.0,en_core_web_sm,dev
+doc0013_m0054,doc0013,17,9,13,Taft,PER,1.0,en_core_web_sm,dev
+doc0013_m0055,doc0013,17,126,130,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0013_m0056,doc0013,17,189,194,State,ORG,1.0,en_core_web_sm,dev
+doc0014_m0000,doc0014,0,0,19,Samuel C. Brightman,PER,1.0,en_core_web_sm,dev
+doc0014_m0001,doc0014,0,22,33,1911 – 1992,DATE,1.0,en_core_web_sm,dev
+doc0014_m0002,doc0014,1,0,9,Brightman,ORG,1.0,en_core_web_sm,dev
+doc0014_m0003,doc0014,1,38,48,Louisville,LOC,1.0,en_core_web_sm,dev
+doc0014_m0004,doc0014,1,56,73,Courier - Journal,ORG,1.0,en_core_web_sm,dev
+doc0014_m0005,doc0014,1,136,146,Washington,LOC,1.0,en_core_web_sm,dev
+doc0014_m0006,doc0014,2,3,7,1939,DATE,1.0,en_core_web_sm,dev
+doc0014_m0007,doc0014,2,17,29,seven months,DATE,1.0,en_core_web_sm,dev
+doc0014_m0008,doc0014,2,43,49,Europe,LOC,1.0,en_core_web_sm,dev
+doc0014_m0009,doc0014,2,105,126,the Courier - Journal,ORG,1.0,en_core_web_sm,dev
+doc0014_m0010,doc0014,2,167,173,Poland,LOC,1.0,en_core_web_sm,dev
+doc0014_m0011,doc0014,2,189,195,Hitler,PER,1.0,en_core_web_sm,dev
+doc0014_m0012,doc0014,3,27,39,World War II,OTHER,1.0,en_core_web_sm,dev
+doc0014_m0013,doc0014,4,45,56,Omaha Beach,LOC,1.0,en_core_web_sm,dev
+doc0014_m0014,doc0014,4,60,67,D - Day,DATE,1.0,en_core_web_sm,dev
+doc0014_m0015,doc0014,4,77,85,American,OTHER,1.0,en_core_web_sm,dev
+doc0014_m0016,doc0014,4,95,104,Brightman,ORG,1.0,en_core_web_sm,dev
+doc0014_m0017,doc0014,4,117,122,first,OTHER,1.0,en_core_web_sm,dev
+doc0014_m0018,doc0014,4,144,148,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0014_m0019,doc0014,5,0,9,Brightman,ORG,1.0,en_core_web_sm,dev
+doc0014_m0020,doc0014,5,21,32,Bronze Star,PER,1.0,en_core_web_sm,dev
+doc0014_m0021,doc0014,6,38,71,the Democratic National Committee,ORG,1.0,en_core_web_sm,dev
+doc0014_m0022,doc0014,6,111,130,nearly twenty years,DATE,1.0,en_core_web_sm,dev
+doc0014_m0023,doc0014,6,247,254,monthly,DATE,1.0,en_core_web_sm,dev
+doc0014_m0024,doc0014,6,269,290,The Democratic Digest,ORG,1.0,en_core_web_sm,dev
+doc0014_m0025,doc0014,6,310,318,Democrat,OTHER,1.0,en_core_web_sm,dev
+doc0014_m0026,doc0014,7,62,81,the 1950s and 1960s,DATE,1.0,en_core_web_sm,dev
+doc0014_m0027,doc0014,8,170,185,his later years,DATE,1.0,en_core_web_sm,dev
+doc0014_m0028,doc0014,9,32,62,Adult and Continuing Education,OTHER,1.0,en_core_web_sm,dev
+doc0014_m0029,doc0014,9,79,84,first,OTHER,1.0,en_core_web_sm,dev
+doc0015_m0000,doc0015,0,47,51,1963,DATE,1.0,en_core_web_sm,dev
+doc0015_m0001,doc0015,0,95,106,Robert Drew,PER,1.0,en_core_web_sm,dev
+doc0015_m0002,doc0015,1,20,48,the University of Alabama 's,ORG,1.0,en_core_web_sm,dev
+doc0015_m0003,doc0015,1,51,80,Stand in the Schoolhouse Door,OTHER,1.0,en_core_web_sm,dev
+doc0015_m0004,doc0015,1,105,114,June 1963,DATE,1.0,en_core_web_sm,dev
+doc0015_m0005,doc0015,2,0,4,Drew,PER,1.0,en_core_web_sm,dev
+doc0015_m0006,doc0015,2,42,58,D. A. Pennebaker,ORG,1.0,en_core_web_sm,dev
+doc0015_m0007,doc0015,2,63,78,Richard Leacock,PER,1.0,en_core_web_sm,dev
+doc0015_m0008,doc0015,2,133,146,United States,LOC,1.0,en_core_web_sm,dev
+doc0015_m0009,doc0015,2,157,175,John F. Kennedy 's,PER,1.0,en_core_web_sm,dev
+doc0015_m0010,doc0015,2,176,187,Oval Office,ORG,1.0,en_core_web_sm,dev
+doc0015_m0011,doc0015,2,205,218,United States,LOC,1.0,en_core_web_sm,dev
+doc0015_m0012,doc0015,2,236,253,Robert F. Kennedy,PER,1.0,en_core_web_sm,dev
+doc0015_m0013,doc0015,2,258,265,Alabama,LOC,1.0,en_core_web_sm,dev
+doc0015_m0014,doc0015,2,275,289,George Wallace,PER,1.0,en_core_web_sm,dev
+doc0015_m0015,doc0015,3,9,14,first,OTHER,1.0,en_core_web_sm,dev
+doc0015_m0016,doc0015,3,24,57,the American Broadcasting Company,ORG,1.0,en_core_web_sm,dev
+doc0015_m0017,doc0015,3,60,63,ABC,ORG,1.0,en_core_web_sm,dev
+doc0015_m0018,doc0015,4,0,11,four months,DATE,1.0,en_core_web_sm,dev
+doc0015_m0019,doc0015,4,34,51,"October 28 , 1963",DATE,1.0,en_core_web_sm,dev
+doc0015_m0020,doc0015,5,16,69,the National Film Registry of the Library of Congress,ORG,1.0,en_core_web_sm,dev
+doc0015_m0021,doc0015,5,73,91,"December 28 , 2011",DATE,1.0,en_core_web_sm,dev
+doc0016_m0000,doc0016,0,16,22,Korean,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0001,doc0016,2,10,12,35,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0002,doc0016,2,48,50,24,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0003,doc0016,2,90,102,South Korean,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0004,doc0016,3,24,27,one,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0005,doc0016,3,143,154,South Korea,LOC,1.0,en_core_web_sm,dev
+doc0016_m0006,doc0016,5,0,15,Kang Won - yong,PER,1.0,en_core_web_sm,dev
+doc0016_m0007,doc0016,5,18,29,1917 – 2006,DATE,1.0,en_core_web_sm,dev
+doc0016_m0008,doc0016,5,34,46,South Korean,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0009,doc0016,5,47,59,Presbyterian,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0010,doc0016,6,0,14,Kim Won - yong,PER,1.0,en_core_web_sm,dev
+doc0016_m0011,doc0016,6,17,28,1922 – 1993,DATE,1.0,en_core_web_sm,dev
+doc0016_m0012,doc0016,6,33,45,South Korean,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0013,doc0016,7,0,12,Wonyong Sung,PER,1.0,en_core_web_sm,dev
+doc0016_m0014,doc0016,7,20,25,1950s,DATE,1.0,en_core_web_sm,dev
+doc0016_m0015,doc0016,7,30,42,South Korean,OTHER,1.0,en_core_web_sm,dev
+doc0016_m0016,doc0016,8,0,15,Jung Won - yong,PER,1.0,en_core_web_sm,dev
+doc0016_m0017,doc0016,8,23,27,1992,DATE,1.0,en_core_web_sm,dev
+doc0016_m0018,doc0016,8,32,44,South Korean,OTHER,1.0,en_core_web_sm,dev
+doc0017_m0000,doc0017,0,0,31,Guillermo David Endara Galimany,PER,1.0,en_core_web_sm,dev
+doc0017_m0001,doc0017,0,34,47,"May 12 , 1936",DATE,1.0,en_core_web_sm,dev
+doc0017_m0002,doc0017,0,50,69,"September 28 , 2009",DATE,1.0,en_core_web_sm,dev
+doc0017_m0003,doc0017,0,89,95,Panama,LOC,1.0,en_core_web_sm,dev
+doc0017_m0004,doc0017,0,101,113,1989 to 1994,DATE,1.0,en_core_web_sm,dev
+doc0017_m0005,doc0017,1,29,46,Panameñista Party,ORG,1.0,en_core_web_sm,dev
+doc0017_m0006,doc0017,1,55,68,Arnulfo Arias,PER,1.0,en_core_web_sm,dev
+doc0017_m0007,doc0017,1,71,77,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0008,doc0017,1,106,123,the United States,LOC,1.0,en_core_web_sm,dev
+doc0017_m0009,doc0017,1,128,137,Argentina,LOC,1.0,en_core_web_sm,dev
+doc0017_m0010,doc0017,1,148,153,Arias,PER,1.0,en_core_web_sm,dev
+doc0017_m0011,doc0017,2,0,6,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0012,doc0017,2,38,44,Panama,LOC,1.0,en_core_web_sm,dev
+doc0017_m0013,doc0017,3,38,44,Panama,LOC,1.0,en_core_web_sm,dev
+doc0017_m0014,doc0017,3,48,65,National Assembly,ORG,1.0,en_core_web_sm,dev
+doc0017_m0015,doc0017,3,147,152,Arias,PER,1.0,en_core_web_sm,dev
+doc0017_m0016,doc0017,3,155,160,third,OTHER,1.0,en_core_web_sm,dev
+doc0017_m0017,doc0017,4,6,11,Arias,PER,1.0,en_core_web_sm,dev
+doc0017_m0018,doc0017,4,23,27,1988,DATE,1.0,en_core_web_sm,dev
+doc0017_m0019,doc0017,4,30,36,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0020,doc0017,4,70,84,Manuel Noriega,PER,1.0,en_core_web_sm,dev
+doc0017_m0021,doc0017,4,149,153,1989,DATE,1.0,en_core_web_sm,dev
+doc0017_m0022,doc0017,5,78,91,pro - Noriega,PER,1.0,en_core_web_sm,dev
+doc0017_m0023,doc0017,5,102,114,Carlos Duque,PER,1.0,en_core_web_sm,dev
+doc0017_m0024,doc0017,5,167,173,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0025,doc0017,5,245,263,Dignity Battalions,PER,1.0,en_core_web_sm,dev
+doc0017_m0026,doc0017,6,103,107,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0017_m0027,doc0017,6,136,143,Noriega,PER,1.0,en_core_web_sm,dev
+doc0017_m0028,doc0017,7,0,18,Seven months later,DATE,1.0,en_core_web_sm,dev
+doc0017_m0029,doc0017,7,21,38,the United States,LOC,1.0,en_core_web_sm,dev
+doc0017_m0030,doc0017,7,47,53,Panama,LOC,1.0,en_core_web_sm,dev
+doc0017_m0031,doc0017,8,0,6,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0032,doc0017,8,44,59,the first night,DATE,1.0,en_core_web_sm,dev
+doc0017_m0033,doc0017,8,81,85,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0017_m0034,doc0017,9,24,30,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0035,doc0017,9,45,55,Panamanian,OTHER,1.0,en_core_web_sm,dev
+doc0017_m0036,doc0017,10,0,6,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0037,doc0017,12,41,65,Ernesto Pérez Balladares,PER,1.0,en_core_web_sm,dev
+doc0017_m0038,doc0017,12,69,87,"September 1 , 1994",DATE,1.0,en_core_web_sm,dev
+doc0017_m0039,doc0017,13,0,6,Endara,PER,1.0,en_core_web_sm,dev
+doc0017_m0040,doc0017,13,31,35,2004,DATE,1.0,en_core_web_sm,dev
+doc0017_m0041,doc0017,13,40,44,2009,DATE,1.0,en_core_web_sm,dev
+doc0017_m0042,doc0017,13,59,89,Democratic Revolutionary Party,ORG,1.0,en_core_web_sm,dev
+doc0017_m0043,doc0017,13,100,115,Martín Torrijos,PER,1.0,en_core_web_sm,dev
+doc0017_m0044,doc0017,13,145,163,Ricardo Martinelli,PER,1.0,en_core_web_sm,dev
+doc0017_m0045,doc0017,14,29,48,"September 28 , 2009",DATE,1.0,en_core_web_sm,dev
+doc0017_m0046,doc0017,14,51,65,several months,DATE,1.0,en_core_web_sm,dev
+doc0018_m0000,doc0018,0,0,29,Frederick Jacob Titus Chiluba,PER,1.0,en_core_web_sm,dev
+doc0018_m0001,doc0018,0,32,64,"April 30 , 1943 – June 18 , 2011",DATE,1.0,en_core_web_sm,dev
+doc0018_m0002,doc0018,0,73,80,Zambian,OTHER,1.0,en_core_web_sm,dev
+doc0018_m0003,doc0018,0,104,110,second,OTHER,1.0,en_core_web_sm,dev
+doc0018_m0004,doc0018,0,124,130,Zambia,LOC,1.0,en_core_web_sm,dev
+doc0018_m0005,doc0018,0,136,140,1991,DATE,1.0,en_core_web_sm,dev
+doc0018_m0006,doc0018,1,0,7,Chiluba,LOC,1.0,en_core_web_sm,dev
+doc0018_m0007,doc0018,1,91,95,1991,DATE,1.0,en_core_web_sm,dev
+doc0018_m0008,doc0018,1,159,162,MMD,ORG,1.0,en_core_web_sm,dev
+doc0018_m0009,doc0018,1,199,213,Kenneth Kaunda,PER,1.0,en_core_web_sm,dev
+doc0018_m0010,doc0018,2,23,27,1996,DATE,1.0,en_core_web_sm,dev
+doc0018_m0011,doc0018,3,30,35,third,OTHER,1.0,en_core_web_sm,dev
+doc0018_m0012,doc0018,3,44,48,2001,DATE,1.0,en_core_web_sm,dev
+doc0018_m0013,doc0018,3,73,87,Levy Mwanawasa,PER,1.0,en_core_web_sm,dev
+doc0018_m0014,doc0018,3,107,110,MMD,ORG,1.0,en_core_web_sm,dev
+doc0018_m0015,doc0018,4,23,30,Chiluba,LOC,1.0,en_core_web_sm,dev
+doc0018_m0016,doc0018,4,143,147,2009,DATE,1.0,en_core_web_sm,dev
+doc0019_m0000,doc0019,0,0,16,Kerstin Thorborg,ORG,1.0,en_core_web_sm,dev
+doc0019_m0001,doc0019,0,19,50,"May 19 , 1896 - April 12 , 1970",DATE,1.0,en_core_web_sm,dev
+doc0019_m0002,doc0019,1,8,14,Venjan,LOC,1.0,en_core_web_sm,dev
+doc0019_m0003,doc0019,1,17,23,Sweden,LOC,1.0,en_core_web_sm,dev
+doc0019_m0004,doc0019,1,40,56,Kerstin Thorborg,ORG,1.0,en_core_web_sm,dev
+doc0019_m0005,doc0019,1,86,95,Wagnerian,OTHER,1.0,en_core_web_sm,dev
+doc0019_m0006,doc0019,1,107,144,the two decades between 1930 and 1950,DATE,1.0,en_core_web_sm,dev
+doc0019_m0007,doc0019,2,22,26,1924,DATE,1.0,en_core_web_sm,dev
+doc0019_m0008,doc0019,2,57,63,Ortrud,ORG,1.0,en_core_web_sm,dev
+doc0019_m0009,doc0019,2,67,76,Lohengrin,LOC,1.0,en_core_web_sm,dev
+doc0019_m0010,doc0019,3,0,17,Eight years later,DATE,1.0,en_core_web_sm,dev
+doc0019_m0011,doc0019,3,40,52,Bruno Walter,PER,1.0,en_core_web_sm,dev
+doc0019_m0012,doc0019,3,69,88,the Städtische Oper,OTHER,1.0,en_core_web_sm,dev
+doc0019_m0013,doc0019,3,92,98,Berlin,LOC,1.0,en_core_web_sm,dev
+doc0019_m0014,doc0019,4,23,31,Thorborg,LOC,1.0,en_core_web_sm,dev
+doc0019_m0015,doc0019,4,121,126,Venus,ORG,1.0,en_core_web_sm,dev
+doc0019_m0016,doc0019,4,129,135,Kundry,ORG,1.0,en_core_web_sm,dev
+doc0019_m0017,doc0019,4,138,144,Fricka,LOC,1.0,en_core_web_sm,dev
+doc0019_m0018,doc0019,4,147,156,Waltraute,ORG,1.0,en_core_web_sm,dev
+doc0019_m0019,doc0019,4,163,172,Magdalena,ORG,1.0,en_core_web_sm,dev
+doc0019_m0020,doc0019,5,53,61,Brangäne,ORG,1.0,en_core_web_sm,dev
+doc0019_m0021,doc0019,6,65,71,Mahler,PER,1.0,en_core_web_sm,dev
+doc0019_m0022,doc0019,6,92,96,Erde,PER,1.0,en_core_web_sm,dev
+doc0019_m0023,doc0019,6,104,120,Charles Kullmann,PER,1.0,en_core_web_sm,dev
+doc0019_m0024,doc0019,6,129,141,Bruno Walter,PER,1.0,en_core_web_sm,dev
+doc0019_m0025,doc0019,6,147,169,the Vienna Musikverein,LOC,1.0,en_core_web_sm,dev
+doc0019_m0026,doc0019,6,173,177,1936,DATE,1.0,en_core_web_sm,dev
+doc0019_m0027,doc0019,7,3,7,1938,DATE,1.0,en_core_web_sm,dev
+doc0019_m0028,doc0019,7,24,29,Nazis,OTHER,1.0,en_core_web_sm,dev
+doc0019_m0029,doc0019,7,53,70,the United States,LOC,1.0,en_core_web_sm,dev
+doc0019_m0030,doc0019,7,102,105,Met,LOC,1.0,en_core_web_sm,dev
+doc0019_m0031,doc0019,8,27,33,Sweden,LOC,1.0,en_core_web_sm,dev
+doc0019_m0032,doc0019,8,37,41,1950,DATE,1.0,en_core_web_sm,dev
+doc0019_m0033,doc0019,9,18,26,Thorborg,LOC,1.0,en_core_web_sm,dev
+doc0020_m0000,doc0020,0,27,44,Charleston County,LOC,1.0,en_core_web_sm,dev
+doc0020_m0001,doc0020,0,47,61,South Carolina,LOC,1.0,en_core_web_sm,dev
+doc0020_m0002,doc0020,0,64,77,United States,LOC,1.0,en_core_web_sm,dev
+doc0020_m0003,doc0020,1,7,11,2010,DATE,1.0,en_core_web_sm,dev
+doc0020_m0004,doc0020,1,40,45,"4,133",OTHER,1.0,en_core_web_sm,dev
+doc0020_m0005,doc0020,2,41,55,South Carolina,LOC,1.0,en_core_web_sm,dev
+doc0020_m0006,doc0020,3,32,42,Charleston,LOC,1.0,en_core_web_sm,dev
+doc0020_m0007,doc0020,3,102,112,Charleston,LOC,1.0,en_core_web_sm,dev
+doc0020_m0008,doc0020,4,96,121,the Intracoastal Waterway,OTHER,1.0,en_core_web_sm,dev
+doc0020_m0009,doc0020,6,31,41,the summer,DATE,1.0,en_core_web_sm,dev
+doc0020_m0010,doc0020,6,109,117,the year,DATE,1.0,en_core_web_sm,dev
+doc0021_m0000,doc0021,0,0,15,Mark Harmsworth,PER,1.0,en_core_web_sm,dev
+doc0021_m0001,doc0021,0,22,30,American,OTHER,1.0,en_core_web_sm,dev
+doc0021_m0002,doc0021,1,2,12,Republican,OTHER,1.0,en_core_web_sm,dev
+doc0021_m0003,doc0021,1,32,71,the Washington House of Representatives,ORG,1.0,en_core_web_sm,dev
+doc0021_m0004,doc0021,1,78,96,"November 25 , 2014",DATE,1.0,en_core_web_sm,dev
+doc0021_m0005,doc0021,1,149,159,that month,DATE,1.0,en_core_web_sm,dev
+doc0021_m0006,doc0021,2,0,10,Harmsworth,LOC,1.0,en_core_web_sm,dev
+doc0021_m0007,doc0021,2,34,43,Mike Hope,PER,1.0,en_core_web_sm,dev
+doc0021_m0008,doc0021,2,62,73,summer 2014,DATE,1.0,en_core_web_sm,dev
+doc0021_m0009,doc0021,3,13,23,Republican,OTHER,1.0,en_core_web_sm,dev
+doc0021_m0010,doc0021,3,34,39,first,OTHER,1.0,en_core_web_sm,dev
+doc0021_m0011,doc0021,3,66,70,Hope,PER,1.0,en_core_web_sm,dev
+doc0021_m0012,doc0021,3,82,86,2014,DATE,1.0,en_core_web_sm,dev
+doc0021_m0013,doc0021,3,102,112,Jay Inslee,PER,1.0,en_core_web_sm,dev
+doc0021_m0014,doc0021,3,123,137,Doug Roulstone,PER,1.0,en_core_web_sm,dev
+doc0021_m0015,doc0021,4,45,61,Washington State,LOC,1.0,en_core_web_sm,dev
+doc0021_m0016,doc0021,4,75,80,I-405,LOC,1.0,en_core_web_sm,dev
+doc0021_m0017,doc0021,4,100,103,US2,PER,1.0,en_core_web_sm,dev
+doc0021_m0018,doc0021,5,0,10,Harmsworth,LOC,1.0,en_core_web_sm,dev
+doc0021_m0019,doc0021,6,52,62,Mill Creek,LOC,1.0,en_core_web_sm,dev
+doc0021_m0020,doc0021,6,65,75,Washington,LOC,1.0,en_core_web_sm,dev
+doc0021_m0021,doc0021,7,7,12,first,OTHER,1.0,en_core_web_sm,dev
+doc0021_m0022,doc0021,7,24,28,2007,DATE,1.0,en_core_web_sm,dev
+doc0021_m0023,doc0021,7,52,70,"December 31 , 2014",DATE,1.0,en_core_web_sm,dev
+doc0021_m0024,doc0021,8,0,10,Harmsworth,OTHER,1.0,en_core_web_sm,dev
+doc0021_m0025,doc0021,8,42,54,January 2014,DATE,1.0,en_core_web_sm,dev
+doc0021_m0026,doc0021,8,78,105,the Mill Creek City Council,ORG,1.0,en_core_web_sm,dev
+doc0022_m0000,doc0022,0,0,19,Oecophora bractella,PER,1.0,en_core_web_sm,dev
+doc0022_m0001,doc0022,0,36,51,gelechioid moth,PER,1.0,en_core_web_sm,dev
+doc0022_m0002,doc0022,1,28,40,Oecophorinae,ORG,1.0,en_core_web_sm,dev
+doc0022_m0003,doc0022,1,72,84,Oecophoridae,PER,1.0,en_core_web_sm,dev
+doc0022_m0004,doc0022,2,33,42,Oecophora,LOC,1.0,en_core_web_sm,dev
+doc0022_m0005,doc0022,3,16,22,Europe,LOC,1.0,en_core_web_sm,dev
+doc0022_m0006,doc0022,4,64,66,UK,LOC,1.0,en_core_web_sm,dev
+doc0022_m0007,doc0022,4,150,170,the English Midlands,LOC,1.0,en_core_web_sm,dev
+doc0022_m0008,doc0022,5,0,11,Wyre Forest,ORG,1.0,en_core_web_sm,dev
+doc0022_m0009,doc0022,5,25,32,England,LOC,1.0,en_core_web_sm,dev
+doc0022_m0010,doc0022,5,48,53,Wales,LOC,1.0,en_core_web_sm,dev
+doc0022_m0011,doc0022,6,3,17,the Wye valley,LOC,1.0,en_core_web_sm,dev
+doc0022_m0012,doc0022,7,13,21,wingspan,PER,1.0,en_core_web_sm,dev
+doc0022_m0013,doc0022,9,25,36,May to July,DATE,1.0,en_core_web_sm,dev
+doc0022_m0014,doc0022,9,119,126,the day,DATE,1.0,en_core_web_sm,dev
+doc0023_m0000,doc0023,0,0,12,Cassels Lake,PER,1.0,en_core_web_sm,dev
+doc0023_m0001,doc0023,0,35,50,White Bear Lake,ORG,1.0,en_core_web_sm,dev
+doc0023_m0002,doc0023,0,78,106,the Municipality of Temagami,LOC,1.0,en_core_web_sm,dev
+doc0023_m0003,doc0023,0,112,134,the Nipissing District,LOC,1.0,en_core_web_sm,dev
+doc0023_m0004,doc0023,0,137,144,Ontario,LOC,1.0,en_core_web_sm,dev
+doc0023_m0005,doc0023,0,147,153,Canada,LOC,1.0,en_core_web_sm,dev
+doc0023_m0006,doc0023,1,49,52,one,OTHER,1.0,en_core_web_sm,dev
+doc0023_m0007,doc0023,1,56,61,three,OTHER,1.0,en_core_web_sm,dev
+doc0023_m0008,doc0023,1,91,112,the White Bear Forest,ORG,1.0,en_core_web_sm,dev
+doc0023_m0009,doc0023,2,3,12,the 1920s,DATE,1.0,en_core_web_sm,dev
+doc0023_m0010,doc0023,2,65,93,Cassels Lake and Rabbit Lake,PER,1.0,en_core_web_sm,dev
+doc0023_m0011,doc0023,2,141,157,the Ottawa River,LOC,1.0,en_core_web_sm,dev
+doc0023_m0012,doc0023,3,43,51,Temagami,PER,1.0,en_core_web_sm,dev
+doc0023_m0013,doc0023,5,95,100,today,DATE,1.0,en_core_web_sm,dev
+doc0023_m0014,doc0023,5,108,122,400-year - old,DATE,1.0,en_core_web_sm,dev
+doc0023_m0015,doc0023,5,123,140,White Bear Forest,ORG,1.0,en_core_web_sm,dev
+doc0023_m0016,doc0023,7,0,21,The White Bear Forest,ORG,1.0,en_core_web_sm,dev
+doc0024_m0000,doc0024,0,15,19,2003,DATE,1.0,en_core_web_sm,dev
+doc0024_m0001,doc0024,0,22,70,the Energy and Environmental Security Initiative,ORG,1.0,en_core_web_sm,dev
+doc0024_m0002,doc0024,0,73,77,EESI,ORG,1.0,en_core_web_sm,dev
+doc0024_m0003,doc0024,0,104,131,Research & Policy Institute,ORG,1.0,en_core_web_sm,dev
+doc0024_m0004,doc0024,0,143,180,the University of Colorado Law School,ORG,1.0,en_core_web_sm,dev
+doc0024_m0005,doc0024,1,27,31,EESI,ORG,1.0,en_core_web_sm,dev
+doc0024_m0006,doc0024,1,138,143,State,ORG,1.0,en_core_web_sm,dev
+doc0024_m0007,doc0024,1,155,159,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0024_m0008,doc0024,2,29,33,EESI,ORG,1.0,en_core_web_sm,dev
+doc0025_m0000,doc0025,0,0,21,The University of Uyo,ORG,1.0,en_core_web_sm,dev
+doc0025_m0001,doc0025,0,64,79,Akwa Ibom State,ORG,1.0,en_core_web_sm,dev
+doc0025_m0002,doc0025,0,82,89,Nigeria,LOC,1.0,en_core_web_sm,dev
+doc0025_m0003,doc0025,1,37,72,the University of Cross River State,ORG,1.0,en_core_web_sm,dev
+doc0025_m0004,doc0025,1,75,83,UNICROSS,ORG,1.0,en_core_web_sm,dev
+doc0025_m0005,doc0025,2,3,19,"October 1 , 1991",DATE,1.0,en_core_web_sm,dev
+doc0025_m0006,doc0025,2,46,53,Nigeria,LOC,1.0,en_core_web_sm,dev
+doc0025_m0007,doc0025,2,121,142,the University of Uyo,ORG,1.0,en_core_web_sm,dev
+doc0025_m0008,doc0025,3,107,138,University of Cross River State,ORG,1.0,en_core_web_sm,dev
+doc0025_m0009,doc0025,3,154,171,Cross River State,ORG,1.0,en_core_web_sm,dev
+doc0025_m0010,doc0025,3,175,179,1983,DATE,1.0,en_core_web_sm,dev
+doc0025_m0011,doc0025,4,41,48,1991/92,OTHER,1.0,en_core_web_sm,dev
+doc0025_m0012,doc0025,5,11,19,about 12,OTHER,1.0,en_core_web_sm,dev
+doc0025_m0013,doc0025,5,85,94,Education,ORG,1.0,en_core_web_sm,dev
+doc0025_m0014,doc0025,6,35,49,Enefiok Essien,PER,1.0,en_core_web_sm,dev
+doc0025_m0015,doc0025,7,3,7,2015,DATE,1.0,en_core_web_sm,dev
+doc0025_m0016,doc0025,7,20,27,Hadejia,PER,1.0,en_core_web_sm,dev
+doc0025_m0017,doc0025,7,30,40,Adamu Maje,PER,1.0,en_core_web_sm,dev
+doc0026_m0000,doc0026,0,0,15,Philipp Brammer,PER,1.0,en_core_web_sm,dev
+doc0026_m0001,doc0026,0,18,32,28 August 1969,DATE,1.0,en_core_web_sm,dev
+doc0026_m0002,doc0026,0,35,47,28 July 2014,DATE,1.0,en_core_web_sm,dev
+doc0026_m0003,doc0026,0,56,62,German,OTHER,1.0,en_core_web_sm,dev
+doc0026_m0004,doc0026,0,90,96,Munich,LOC,1.0,en_core_web_sm,dev
+doc0026_m0005,doc0026,1,42,48,German,OTHER,1.0,en_core_web_sm,dev
+doc0026_m0006,doc0026,1,56,79,Nils no Fushigi na Tabi,ORG,1.0,en_core_web_sm,dev
+doc0026_m0007,doc0026,1,158,173,Jason Priestley,PER,1.0,en_core_web_sm,dev
+doc0026_m0008,doc0026,1,178,188,Aamir Khan,PER,1.0,en_core_web_sm,dev
+doc0026_m0009,doc0026,2,51,54,ARD,ORG,1.0,en_core_web_sm,dev
+doc0026_m0010,doc0026,2,62,74,Lindenstraße,PER,1.0,en_core_web_sm,dev
+doc0026_m0011,doc0026,3,3,22,Monday 28 July 2014,DATE,1.0,en_core_web_sm,dev
+doc0026_m0012,doc0026,5,22,42,Friday 1 August 2014,DATE,1.0,en_core_web_sm,dev
+doc0026_m0013,doc0026,7,34,37,two,OTHER,1.0,en_core_web_sm,dev
+doc0027_m0000,doc0027,0,15,26,Los Angeles,LOC,1.0,en_core_web_sm,dev
+doc0027_m0001,doc0027,1,12,23,Los Angeles,LOC,1.0,en_core_web_sm,dev
+doc0027_m0002,doc0027,1,77,121,the Los Angeles County Museum of Art ( LACMA,ORG,1.0,en_core_web_sm,dev
+doc0027_m0003,doc0027,1,158,170,Santa Monica,LOC,1.0,en_core_web_sm,dev
+doc0027_m0004,doc0027,1,197,204,Pacific,LOC,1.0,en_core_web_sm,dev
+doc0027_m0005,doc0027,1,207,244,the Museum of Contemporary Art ( MOCA,ORG,1.0,en_core_web_sm,dev
+doc0027_m0006,doc0027,1,249,266,the Hammer Museum,ORG,1.0,en_core_web_sm,dev
+doc0027_m0007,doc0027,1,271,294,the Norton Simon Museum,ORG,1.0,en_core_web_sm,dev
+doc0027_m0008,doc0027,2,3,12,the 1920s,DATE,1.0,en_core_web_sm,dev
+doc0027_m0009,doc0027,2,17,22,1930s,DATE,1.0,en_core_web_sm,dev
+doc0027_m0010,doc0027,2,23,34,Will Durant,PER,1.0,en_core_web_sm,dev
+doc0027_m0011,doc0027,2,39,51,Ariel Durant,PER,1.0,en_core_web_sm,dev
+doc0027_m0012,doc0027,2,54,71,Arnold Schoenberg,PER,1.0,en_core_web_sm,dev
+doc0027_m0013,doc0027,3,38,68,the middle of the 20th century,DATE,1.0,en_core_web_sm,dev
+doc0027_m0014,doc0027,4,17,40,Dorothy Buffum Chandler,PER,1.0,en_core_web_sm,dev
+doc0027_m0015,doc0027,5,0,5,Today,DATE,1.0,en_core_web_sm,dev
+doc0027_m0016,doc0027,5,12,21,Southland,ORG,1.0,en_core_web_sm,dev
+doc0028_m0000,doc0028,0,0,28,American Airlines Group Inc.,ORG,1.0,en_core_web_sm,dev
+doc0028_m0001,doc0028,0,35,43,American,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0002,doc0028,0,101,111,Fort Worth,LOC,1.0,en_core_web_sm,dev
+doc0028_m0003,doc0028,0,114,119,Texas,LOC,1.0,en_core_web_sm,dev
+doc0028_m0004,doc0028,1,14,31,"December 9 , 2013",DATE,1.0,en_core_web_sm,dev
+doc0028_m0005,doc0028,1,51,66,AMR Corporation,ORG,1.0,en_core_web_sm,dev
+doc0028_m0006,doc0028,1,91,108,American Airlines,ORG,1.0,en_core_web_sm,dev
+doc0028_m0007,doc0028,1,115,131,US Airways Group,ORG,1.0,en_core_web_sm,dev
+doc0028_m0008,doc0028,1,156,166,US Airways,ORG,1.0,en_core_web_sm,dev
+doc0028_m0009,doc0028,2,73,88,"more than 6,700",OTHER,1.0,en_core_web_sm,dev
+doc0028_m0010,doc0028,2,89,94,daily,DATE,1.0,en_core_web_sm,dev
+doc0028_m0011,doc0028,2,106,109,350,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0012,doc0028,2,123,125,56,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0013,doc0028,2,148,166,about $ 40 billion,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0014,doc0028,2,190,202,"over 100,000",OTHER,1.0,en_core_web_sm,dev
+doc0028_m0015,doc0028,2,245,248,607,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0016,doc0028,2,274,277,517,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0017,doc0028,2,302,304,90,OTHER,1.0,en_core_web_sm,dev
+doc0028_m0018,doc0028,3,19,36,American Airlines,ORG,1.0,en_core_web_sm,dev
+doc0028_m0019,doc0028,3,41,51,US Airways,ORG,1.0,en_core_web_sm,dev
+doc0028_m0020,doc0028,3,71,106,the Federal Aviation Administration,ORG,1.0,en_core_web_sm,dev
+doc0028_m0021,doc0028,3,167,181,"April 8 , 2015",DATE,1.0,en_core_web_sm,dev
+doc0029_m0000,doc0029,0,2,31,Burns Verkaufen der Kraftwerk,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0001,doc0029,0,45,53,eleventh,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0002,doc0029,0,69,77,Simpsons,ORG,1.0,en_core_web_sm,dev
+doc0029_m0003,doc0029,0,80,92,third season,DATE,1.0,en_core_web_sm,dev
+doc0029_m0004,doc0029,1,3,8,first,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0005,doc0029,1,22,25,Fox,ORG,1.0,en_core_web_sm,dev
+doc0029_m0006,doc0029,1,37,54,the United States,LOC,1.0,en_core_web_sm,dev
+doc0029_m0007,doc0029,1,58,75,"December 5 , 1991",DATE,1.0,en_core_web_sm,dev
+doc0029_m0008,doc0029,2,21,26,Burns,PER,1.0,en_core_web_sm,dev
+doc0029_m0009,doc0029,2,109,112,two,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0010,doc0029,2,113,119,German,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0011,doc0029,2,134,147,$ 100 million,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0012,doc0029,3,17,22,Homer,PER,1.0,en_core_web_sm,dev
+doc0029_m0013,doc0029,3,51,58,Germans,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0014,doc0029,4,8,13,Burns,PER,1.0,en_core_web_sm,dev
+doc0029_m0015,doc0029,5,27,36,Jon Vitti,PER,1.0,en_core_web_sm,dev
+doc0029_m0016,doc0029,5,53,66,Mark Kirkland,PER,1.0,en_core_web_sm,dev
+doc0029_m0017,doc0029,6,40,45,Burns,PER,1.0,en_core_web_sm,dev
+doc0029_m0018,doc0029,6,68,76,Japanese,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0019,doc0029,6,182,189,Germans,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0020,doc0029,7,27,33,German,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0021,doc0029,7,51,56,Burns,PER,1.0,en_core_web_sm,dev
+doc0029_m0022,doc0029,7,109,114,Burns,ORG,1.0,en_core_web_sm,dev
+doc0029_m0023,doc0029,7,128,137,Kraftwerk,PER,1.0,en_core_web_sm,dev
+doc0029_m0024,doc0029,8,30,33,Fox,ORG,1.0,en_core_web_sm,dev
+doc0029_m0025,doc0029,8,62,66,12.6,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0026,doc0029,8,67,74,Nielsen,LOC,1.0,en_core_web_sm,dev
+doc0029_m0027,doc0029,8,94,102,the week,DATE,1.0,en_core_web_sm,dev
+doc0029_m0028,doc0029,8,110,114,38th,DATE,1.0,en_core_web_sm,dev
+doc0029_m0029,doc0029,9,2,31,Burns Verkaufen der Kraftwerk,OTHER,1.0,en_core_web_sm,dev
+doc0029_m0030,doc0029,9,133,156,"the "" Land of Chocolate",OTHER,1.0,en_core_web_sm,dev
+doc0029_m0031,doc0029,9,177,182,Homer,ORG,1.0,en_core_web_sm,dev
+doc0030_m0000,doc0030,0,0,9,Newsnight,OTHER,1.0,en_core_web_sm,dev
+doc0030_m0001,doc0030,0,15,22,weekday,DATE,1.0,en_core_web_sm,dev
+doc0030_m0002,doc0030,0,23,37,BBC Television,ORG,1.0,en_core_web_sm,dev
+doc0030_m0003,doc0030,1,50,61,Kirsty Wark,ORG,1.0,en_core_web_sm,dev
+doc0030_m0004,doc0030,1,66,79,Emily Maitlis,PER,1.0,en_core_web_sm,dev
+doc0030_m0005,doc0030,2,41,50,the years,DATE,1.0,en_core_web_sm,dev
+doc0030_m0006,doc0030,2,95,98,BBC,ORG,1.0,en_core_web_sm,dev
+doc0030_m0007,doc0030,3,0,9,Newsnight,OTHER,1.0,en_core_web_sm,dev
+doc0030_m0008,doc0030,3,32,35,BBC,ORG,1.0,en_core_web_sm,dev
+doc0030_m0009,doc0030,3,36,39,Two,OTHER,1.0,en_core_web_sm,dev
+doc0030_m0010,doc0030,3,46,50,1980,DATE,1.0,en_core_web_sm,dev
+doc0030_m0011,doc0030,4,15,22,weekday,DATE,1.0,en_core_web_sm,dev
+doc0030_m0012,doc0030,4,52,59,11:15pm,OTHER,1.0,en_core_web_sm,dev
+doc0030_m0013,doc0030,5,118,129,7 July 2011,DATE,1.0,en_core_web_sm,dev
+doc0030_m0014,doc0030,5,152,173,the News of the World,ORG,1.0,en_core_web_sm,dev
+doc0030_m0015,doc0030,5,215,223,11:35 pm,DATE,1.0,en_core_web_sm,dev
+doc0030_m0016,doc0030,6,78,93,the BBC iPlayer,ORG,1.0,en_core_web_sm,dev
+doc0030_m0017,doc0030,7,2,8,weekly,DATE,1.0,en_core_web_sm,dev
+doc0030_m0018,doc0030,7,9,18,26-minute,DATE,1.0,en_core_web_sm,dev
+doc0030_m0019,doc0030,7,37,46,Newsnight,OTHER,1.0,en_core_web_sm,dev
+doc0030_m0020,doc0030,7,105,119,BBC World News,ORG,1.0,en_core_web_sm,dev
+doc0031_m0000,doc0031,0,0,26,The Young Wild Things Tour,ORG,1.0,en_core_web_sm,dev
+doc0031_m0001,doc0031,0,33,37,four,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0002,doc0031,0,50,54,2007,DATE,1.0,en_core_web_sm,dev
+doc0031_m0003,doc0031,0,130,135,Plain,LOC,1.0,en_core_web_sm,dev
+doc0031_m0004,doc0031,0,149,153,Cute,PER,1.0,en_core_web_sm,dev
+doc0031_m0005,doc0031,0,179,183,Doug,PER,1.0,en_core_web_sm,dev
+doc0031_m0006,doc0031,0,191,201,November 9,DATE,1.0,en_core_web_sm,dev
+doc0031_m0007,doc0031,1,61,73,$ 30 million,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0008,doc0031,2,21,31,five hours,DATE,1.0,en_core_web_sm,dev
+doc0031_m0009,doc0031,2,39,55,over 1.5 million,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0010,doc0031,3,13,18,first,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0011,doc0031,7,4,6,31,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0012,doc0031,7,34,41,America,LOC,1.0,en_core_web_sm,dev
+doc0031_m0013,doc0031,7,55,58,two,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0014,doc0031,7,59,67,Canadian,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0015,doc0031,8,18,28,October 18,DATE,1.0,en_core_web_sm,dev
+doc0031_m0016,doc0031,8,45,55,December 2,DATE,1.0,en_core_web_sm,dev
+doc0031_m0017,doc0031,9,12,29,Maurice Sendak 's,PER,1.0,en_core_web_sm,dev
+doc0031_m0018,doc0031,9,30,34,1963,DATE,1.0,en_core_web_sm,dev
+doc0031_m0019,doc0031,9,52,77,Where the Wild Things Are,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0020,doc0031,9,130,138,Rob Dobi,PER,1.0,en_core_web_sm,dev
+doc0031_m0021,doc0031,10,21,31,Pete Wentz,PER,1.0,en_core_web_sm,dev
+doc0031_m0022,doc0031,10,46,71,Where the Wild Things Are,OTHER,1.0,en_core_web_sm,dev
+doc0031_m0023,doc0031,11,34,37,FOB,ORG,1.0,en_core_web_sm,dev
+doc0031_m0024,doc0031,12,85,94,Hollywood,LOC,1.0,en_core_web_sm,dev
+doc0032_m0000,doc0032,0,0,21,Edward Rowan Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0001,doc0032,0,24,37,"June 5 , 1905",DATE,1.0,en_core_web_sm,dev
+doc0032_m0002,doc0032,0,40,57,"February 2 , 1971",DATE,1.0,en_core_web_sm,dev
+doc0032_m0003,doc0032,0,66,70,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0032_m0004,doc0032,0,91,99,Illinois,LOC,1.0,en_core_web_sm,dev
+doc0032_m0005,doc0032,0,105,117,1961 to 1964,DATE,1.0,en_core_web_sm,dev
+doc0032_m0006,doc0032,1,0,8,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0007,doc0032,1,21,28,Chicago,LOC,1.0,en_core_web_sm,dev
+doc0032_m0008,doc0032,1,50,52,BA,OTHER,1.0,en_core_web_sm,dev
+doc0032_m0009,doc0032,1,58,83,Loyola University Chicago,ORG,1.0,en_core_web_sm,dev
+doc0032_m0010,doc0032,1,106,141,the DePaul University School of Law,ORG,1.0,en_core_web_sm,dev
+doc0032_m0011,doc0032,1,145,149,1930,DATE,1.0,en_core_web_sm,dev
+doc0032_m0012,doc0032,2,40,44,1931,DATE,1.0,en_core_web_sm,dev
+doc0032_m0013,doc0032,2,77,82,State,ORG,1.0,en_core_web_sm,dev
+doc0032_m0014,doc0032,2,98,109,Cook County,LOC,1.0,en_core_web_sm,dev
+doc0032_m0015,doc0032,3,8,16,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0016,doc0032,3,27,60,the Assistant Corporation Counsel,ORG,1.0,en_core_web_sm,dev
+doc0032_m0017,doc0032,3,65,72,Chicago,LOC,1.0,en_core_web_sm,dev
+doc0032_m0018,doc0032,4,0,8,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0019,doc0032,4,35,45,Democratic,OTHER,1.0,en_core_web_sm,dev
+doc0032_m0020,doc0032,4,79,86,Chicago,LOC,1.0,en_core_web_sm,dev
+doc0032_m0021,doc0032,4,112,116,1939,DATE,1.0,en_core_web_sm,dev
+doc0032_m0022,doc0032,5,3,7,1960,DATE,1.0,en_core_web_sm,dev
+doc0032_m0023,doc0032,5,10,18,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0024,doc0032,5,34,42,Congress,ORG,1.0,en_core_web_sm,dev
+doc0032_m0025,doc0032,5,48,56,Illinois,LOC,1.0,en_core_web_sm,dev
+doc0032_m0026,doc0032,6,22,30,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0027,doc0032,6,75,87,9th District,LOC,1.0,en_core_web_sm,dev
+doc0032_m0028,doc0032,6,98,106,Democrat,OTHER,1.0,en_core_web_sm,dev
+doc0032_m0029,doc0032,7,0,8,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0030,doc0032,7,28,31,9th,OTHER,1.0,en_core_web_sm,dev
+doc0032_m0031,doc0032,7,40,45,Yates,LOC,1.0,en_core_web_sm,dev
+doc0032_m0032,doc0032,7,80,104,the United States Senate,ORG,1.0,en_core_web_sm,dev
+doc0032_m0033,doc0032,8,17,24,Chicago,LOC,1.0,en_core_web_sm,dev
+doc0032_m0034,doc0032,8,53,61,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0035,doc0032,8,79,83,1964,DATE,1.0,en_core_web_sm,dev
+doc0032_m0036,doc0032,8,97,100,9th,OTHER,1.0,en_core_web_sm,dev
+doc0032_m0037,doc0032,8,109,114,Yates,LOC,1.0,en_core_web_sm,dev
+doc0032_m0038,doc0032,9,35,43,Finnegan,PER,1.0,en_core_web_sm,dev
+doc0032_m0039,doc0032,9,73,93,the Circuit Court of,ORG,1.0,en_core_web_sm,dev
+doc0032_m0040,doc0032,9,94,105,Cook County,LOC,1.0,en_core_web_sm,dev
+doc0032_m0041,doc0032,10,24,32,Congress,ORG,1.0,en_core_web_sm,dev
+doc0032_m0042,doc0032,10,36,53,"December 6 , 1964",DATE,1.0,en_core_web_sm,dev
+doc0032_m0043,doc0032,10,93,110,the following day,DATE,1.0,en_core_web_sm,dev
+doc0032_m0044,doc0032,11,41,45,1971,DATE,1.0,en_core_web_sm,dev
+doc0033_m0000,doc0033,0,0,11,Drum Boogie,PER,1.0,en_core_web_sm,dev
+doc0033_m0001,doc0033,0,17,21,1941,DATE,1.0,en_core_web_sm,dev
+doc0033_m0002,doc0033,0,70,80,Gene Krupa,PER,1.0,en_core_web_sm,dev
+doc0033_m0003,doc0033,0,95,107,Roy Eldridge,LOC,1.0,en_core_web_sm,dev
+doc0033_m0004,doc0033,0,131,141,Irene Daye,PER,1.0,en_core_web_sm,dev
+doc0033_m0005,doc0033,0,161,172,Anita O'Day,PER,1.0,en_core_web_sm,dev
+doc0033_m0006,doc0033,1,7,12,first,OTHER,1.0,en_core_web_sm,dev
+doc0033_m0007,doc0033,1,25,42,"January 17 , 1941",DATE,1.0,en_core_web_sm,dev
+doc0033_m0008,doc0033,1,46,53,Chicago,LOC,1.0,en_core_web_sm,dev
+doc0033_m0009,doc0033,1,86,95,that year,DATE,1.0,en_core_web_sm,dev
+doc0033_m0010,doc0033,1,126,131,Krupa,ORG,1.0,en_core_web_sm,dev
+doc0033_m0011,doc0033,1,190,206,Barbara Stanwyck,PER,1.0,en_core_web_sm,dev
+doc0033_m0012,doc0033,1,237,250,Martha Tilton,PER,1.0,en_core_web_sm,dev
+doc0033_m0013,doc0033,2,3,7,1942,DATE,1.0,en_core_web_sm,dev
+doc0033_m0014,doc0033,2,10,25,Ella Fitzgerald,PER,1.0,en_core_web_sm,dev
+doc0033_m0015,doc0033,2,53,77,the Gene Krupa Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0033_m0016,doc0033,3,3,7,1953,DATE,1.0,en_core_web_sm,dev
+doc0033_m0017,doc0033,3,10,20,Gene Krupa,PER,1.0,en_core_web_sm,dev
+doc0033_m0018,doc0033,3,44,46,US,LOC,1.0,en_core_web_sm,dev
+doc0033_m0019,doc0033,3,58,76,Ernie Pyle Theatre,ORG,1.0,en_core_web_sm,dev
+doc0033_m0020,doc0033,3,80,85,Tokyo,LOC,1.0,en_core_web_sm,dev
+doc0033_m0021,doc0033,3,134,156,The Pittsburgh Courier,ORG,1.0,en_core_web_sm,dev
+doc0034_m0000,doc0034,0,0,27,The Robert Burns Fellowship,ORG,1.0,en_core_web_sm,dev
+doc0034_m0001,doc0034,0,45,49,1958,DATE,1.0,en_core_web_sm,dev
+doc0034_m0002,doc0034,0,55,67,bicentennial,DATE,1.0,en_core_web_sm,dev
+doc0034_m0003,doc0034,0,99,113,New Zealand 's,LOC,1.0,en_core_web_sm,dev
+doc0034_m0004,doc0034,1,42,56,New Zealand 's,LOC,1.0,en_core_web_sm,dev
+doc0034_m0005,doc0034,2,85,99,Charles Brasch,PER,1.0,en_core_web_sm,dev
+doc0034_m0006,doc0034,2,116,125,each year,DATE,1.0,en_core_web_sm,dev
+doc0034_m0007,doc0034,3,25,48,the University of Otago,ORG,1.0,en_core_web_sm,dev
+doc0034_m0008,doc0034,3,52,59,Dunedin,LOC,1.0,en_core_web_sm,dev
+doc0034_m0009,doc0034,3,62,73,New Zealand,LOC,1.0,en_core_web_sm,dev
+doc0034_m0010,doc0034,4,14,18,year,DATE,1.0,en_core_web_sm,dev
+doc0034_m0011,doc0034,5,14,22,one year,DATE,1.0,en_core_web_sm,dev
+doc0034_m0012,doc0034,5,58,71,a second year,DATE,1.0,en_core_web_sm,dev
+doc0034_m0013,doc0034,6,0,27,The Robert Burns Fellowship,ORG,1.0,en_core_web_sm,dev
+doc0034_m0014,doc0034,6,43,51,Scotland,LOC,1.0,en_core_web_sm,dev
+doc0034_m0015,doc0034,6,69,81,Robert Burns,PER,1.0,en_core_web_sm,dev
+doc0034_m0016,doc0034,7,0,7,Dunedin,PER,1.0,en_core_web_sm,dev
+doc0034_m0017,doc0034,7,23,34,New Zealand,LOC,1.0,en_core_web_sm,dev
+doc0034_m0018,doc0034,7,76,84,Scottish,OTHER,1.0,en_core_web_sm,dev
+doc0034_m0019,doc0034,7,131,136,Burns,PER,1.0,en_core_web_sm,dev
+doc0034_m0020,doc0034,7,147,159,Thomas Burns,PER,1.0,en_core_web_sm,dev
+doc0034_m0021,doc0034,8,19,23,50th,OTHER,1.0,en_core_web_sm,dev
+doc0034_m0022,doc0034,8,92,103,Fifty years,DATE,1.0,en_core_web_sm,dev
+doc0034_m0023,doc0034,8,107,136,the Robert Burns Fellowship -,ORG,1.0,en_core_web_sm,dev
+doc0034_m0024,doc0034,8,153,165,October 2008,DATE,1.0,en_core_web_sm,dev
+doc0034_m0025,doc0034,8,211,218,Dunedin,PER,1.0,en_core_web_sm,dev
+doc0034_m0026,doc0034,8,222,240,2008 Arts Festival,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0000,doc0035,0,0,21,Mikheil Javakhishvili,PER,1.0,en_core_web_sm,dev
+doc0035_m0001,doc0035,0,68,83,8 November 1880,DATE,1.0,en_core_web_sm,dev
+doc0035_m0002,doc0035,0,86,103,30 September 1937,DATE,1.0,en_core_web_sm,dev
+doc0035_m0003,doc0035,0,112,120,Georgian,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0004,doc0035,0,164,183,twentieth - century,DATE,1.0,en_core_web_sm,dev
+doc0035_m0005,doc0035,0,184,192,Georgian,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0006,doc0035,1,4,9,first,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0007,doc0035,1,28,32,1903,DATE,1.0,en_core_web_sm,dev
+doc0035_m0008,doc0035,1,111,126,the early 1920s,DATE,1.0,en_core_web_sm,dev
+doc0035_m0009,doc0035,2,25,31,Soviet,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0010,doc0035,2,92,107,the Great Purge,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0011,doc0035,2,141,160,nearly twenty years,DATE,1.0,en_core_web_sm,dev
+doc0035_m0012,doc0035,3,27,34,British,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0013,doc0035,3,46,53,Russian,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0014,doc0035,3,58,66,Georgian,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0015,doc0035,3,80,95,Donald Rayfield,PER,1.0,en_core_web_sm,dev
+doc0035_m0016,doc0035,3,238,246,Stendhal,PER,1.0,en_core_web_sm,dev
+doc0035_m0017,doc0035,3,249,266,Guy de Maupassant,PER,1.0,en_core_web_sm,dev
+doc0035_m0018,doc0035,4,10,18,Georgian,OTHER,1.0,en_core_web_sm,dev
+doc0035_m0019,doc0035,4,30,54,Konstantine Gamsakhurdia,PER,1.0,en_core_web_sm,dev
+doc0036_m0000,doc0036,0,91,98,Judaism,ORG,1.0,en_core_web_sm,dev
+doc0036_m0001,doc0036,0,137,141,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0002,doc0036,1,44,50,Jewish,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0003,doc0036,2,30,43,Kenneth Stern,PER,1.0,en_core_web_sm,dev
+doc0036_m0004,doc0036,2,63,67,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0005,doc0036,3,16,31,anti - Semitism,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0006,doc0036,4,19,23,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0007,doc0036,4,96,105,Christian,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0008,doc0036,4,118,129,bake matzos,PER,1.0,en_core_web_sm,dev
+doc0036_m0009,doc0036,5,51,63,Christianity,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0010,doc0036,6,6,30,at least the Middle Ages,DATE,1.0,en_core_web_sm,dev
+doc0036_m0011,doc0036,7,12,18,Europe,LOC,1.0,en_core_web_sm,dev
+doc0036_m0012,doc0036,7,47,51,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0013,doc0036,7,107,112,Jesus,PER,1.0,en_core_web_sm,dev
+doc0036_m0014,doc0036,7,150,160,Christians,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0015,doc0036,8,0,35,The second half of the 19th century,DATE,1.0,en_core_web_sm,dev
+doc0036_m0016,doc0036,8,70,74,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0017,doc0036,9,61,65,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0018,doc0036,9,151,186,The Protocols of the Elders of Zion,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0019,doc0036,9,189,193,1903,DATE,1.0,en_core_web_sm,dev
+doc0036_m0020,doc0036,10,72,84,Adolf Hitler,PER,1.0,en_core_web_sm,dev
+doc0036_m0021,doc0036,11,29,34,today,DATE,1.0,en_core_web_sm,dev
+doc0036_m0022,doc0036,11,67,76,Hollywood,LOC,1.0,en_core_web_sm,dev
+doc0036_m0023,doc0036,11,110,139,Zionist Occupation Government,ORG,1.0,en_core_web_sm,dev
+doc0036_m0024,doc0036,12,102,111,Holocaust,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0025,doc0036,12,159,163,Jews,OTHER,1.0,en_core_web_sm,dev
+doc0036_m0026,doc0036,12,192,211,the State of Israel,LOC,1.0,en_core_web_sm,dev
+doc0037_m0000,doc0037,0,0,53,The National Integrated Ballistic Information Network,ORG,1.0,en_core_web_sm,dev
+doc0037_m0001,doc0037,0,57,62,NIBIN,ORG,1.0,en_core_web_sm,dev
+doc0037_m0002,doc0037,0,100,117,the United States,LOC,1.0,en_core_web_sm,dev
+doc0037_m0003,doc0037,2,11,57,the Integrated Ballistic Identification System,ORG,1.0,en_core_web_sm,dev
+doc0037_m0004,doc0037,2,61,65,IBIS,ORG,1.0,en_core_web_sm,dev
+doc0037_m0005,doc0037,2,77,82,NIBIN,ORG,1.0,en_core_web_sm,dev
+doc0037_m0006,doc0037,2,91,95,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0037_m0007,doc0037,3,83,88,NIBIN,ORG,1.0,en_core_web_sm,dev
+doc0037_m0008,doc0037,5,6,11,NIBIN,ORG,1.0,en_core_web_sm,dev
+doc0037_m0009,doc0037,6,12,21,seventeen,OTHER,1.0,en_core_web_sm,dev
+doc0037_m0010,doc0037,6,32,42,Washington,LOC,1.0,en_core_web_sm,dev
+doc0037_m0011,doc0037,6,72,77,seven,OTHER,1.0,en_core_web_sm,dev
+doc0037_m0012,doc0037,6,93,98,three,OTHER,1.0,en_core_web_sm,dev
+doc0037_m0013,doc0037,6,121,124,two,OTHER,1.0,en_core_web_sm,dev
+doc0037_m0014,doc0037,6,181,193,IBIS / NIBIN,ORG,1.0,en_core_web_sm,dev
+doc0038_m0000,doc0038,0,0,8,Sangiran,LOC,1.0,en_core_web_sm,dev
+doc0038_m0001,doc0038,0,49,53,Java,PER,1.0,en_core_web_sm,dev
+doc0038_m0002,doc0038,0,57,66,Indonesia,LOC,1.0,en_core_web_sm,dev
+doc0038_m0003,doc0038,1,15,21,UNESCO,ORG,1.0,en_core_web_sm,dev
+doc0038_m0004,doc0038,1,31,35,1995,DATE,1.0,en_core_web_sm,dev
+doc0038_m0005,doc0038,1,40,48,Sangiran,LOC,1.0,en_core_web_sm,dev
+doc0038_m0006,doc0038,1,172,183,Zhoukoudian,OTHER,1.0,en_core_web_sm,dev
+doc0038_m0007,doc0038,1,186,191,China,LOC,1.0,en_core_web_sm,dev
+doc0038_m0008,doc0038,1,196,211,Willandra Lakes,PER,1.0,en_core_web_sm,dev
+doc0038_m0009,doc0038,1,214,223,Australia,LOC,1.0,en_core_web_sm,dev
+doc0038_m0010,doc0038,1,236,241,Gorge,PER,1.0,en_core_web_sm,dev
+doc0038_m0011,doc0038,1,244,252,Tanzania,LOC,1.0,en_core_web_sm,dev
+doc0038_m0012,doc0038,1,261,273,Sterkfontein,PER,1.0,en_core_web_sm,dev
+doc0038_m0013,doc0038,1,276,288,South Africa,LOC,1.0,en_core_web_sm,dev
+doc0038_m0014,doc0038,2,19,27,about 56,OTHER,1.0,en_core_web_sm,dev
+doc0038_m0015,doc0038,2,30,33,km²,PER,1.0,en_core_web_sm,dev
+doc0038_m0016,doc0038,2,36,46,7   km x 8,OTHER,1.0,en_core_web_sm,dev
+doc0038_m0017,doc0038,3,17,29,Central Java,LOC,1.0,en_core_web_sm,dev
+doc0038_m0018,doc0038,3,32,51,about 15 kilometers,OTHER,1.0,en_core_web_sm,dev
+doc0038_m0019,doc0038,3,61,70,Surakarta,LOC,1.0,en_core_web_sm,dev
+doc0038_m0020,doc0038,3,78,88,Solo River,LOC,1.0,en_core_web_sm,dev
+doc0038_m0021,doc0038,4,19,27,Sangiran,LOC,1.0,en_core_web_sm,dev
+doc0038_m0022,doc0038,4,52,53,2,OTHER,1.0,en_core_web_sm,dev
+doc0038_m0023,doc0038,4,66,72,Sragen,PER,1.0,en_core_web_sm,dev
+doc0038_m0024,doc0038,4,91,99,Gemolong,LOC,1.0,en_core_web_sm,dev
+doc0038_m0025,doc0038,4,102,111,Kalijambe,LOC,1.0,en_core_web_sm,dev
+doc0038_m0026,doc0038,4,118,124,Plupuh,LOC,1.0,en_core_web_sm,dev
+doc0038_m0027,doc0038,4,131,142,Karanganyar,PER,1.0,en_core_web_sm,dev
+doc0038_m0028,doc0038,4,160,171,Gondangrejo,PER,1.0,en_core_web_sm,dev
+doc0038_m0029,doc0038,6,30,51,millions of years ago,DATE,1.0,en_core_web_sm,dev
+doc0039_m0000,doc0039,0,0,18,Juan Balboa Boneke,PER,1.0,en_core_web_sm,dev
+doc0039_m0001,doc0039,0,21,32,9 June 1938,DATE,1.0,en_core_web_sm,dev
+doc0039_m0002,doc0039,0,38,48,March 2014,DATE,1.0,en_core_web_sm,dev
+doc0039_m0003,doc0039,0,58,76,Equatorial Guinean,OTHER,1.0,en_core_web_sm,dev
+doc0039_m0004,doc0039,1,15,21,Rebola,LOC,1.0,en_core_web_sm,dev
+doc0039_m0005,doc0039,1,24,38,Spanish Guinea,LOC,1.0,en_core_web_sm,dev
+doc0039_m0006,doc0039,1,54,90,the Escuela Superior de Santa Isabel,LOC,1.0,en_core_web_sm,dev
+doc0039_m0007,doc0039,1,98,126,La Escuela social de Granada,LOC,1.0,en_core_web_sm,dev
+doc0039_m0008,doc0039,2,22,36,Teodoro Obiang,PER,1.0,en_core_web_sm,dev
+doc0039_m0009,doc0039,2,113,121,Valencia,LOC,1.0,en_core_web_sm,dev
+doc0039_m0010,doc0039,2,124,129,Spain,LOC,1.0,en_core_web_sm,dev
+doc0039_m0011,doc0039,3,29,36,Guinean,OTHER,1.0,en_core_web_sm,dev
+doc0039_m0012,doc0039,3,73,81,15 years,DATE,1.0,en_core_web_sm,dev
+doc0039_m0013,doc0039,3,85,92,Majorca,ORG,1.0,en_core_web_sm,dev
+doc0039_m0014,doc0039,3,114,130,María Concepción,PER,1.0,en_core_web_sm,dev
+doc0039_m0015,doc0039,3,165,177,Concha Buika,PER,1.0,en_core_web_sm,dev
+doc0039_m0016,doc0039,4,37,45,Valencia,PER,1.0,en_core_web_sm,dev
+doc0039_m0017,doc0039,4,55,61,second,OTHER,1.0,en_core_web_sm,dev
+doc0039_m0018,doc0039,5,0,13,Balboa Boneke,PER,1.0,en_core_web_sm,dev
+doc0039_m0019,doc0039,5,56,68,three - year,DATE,1.0,en_core_web_sm,dev
+doc0039_m0020,doc0039,5,117,130,10 March 2014,DATE,1.0,en_core_web_sm,dev
+doc0039_m0021,doc0039,5,134,142,Valencia,LOC,1.0,en_core_web_sm,dev
+doc0039_m0022,doc0039,5,145,150,Spain,LOC,1.0,en_core_web_sm,dev
+doc0040_m0000,doc0040,0,36,47,Guilderland,LOC,1.0,en_core_web_sm,dev
+doc0040_m0001,doc0040,0,50,63,Albany County,LOC,1.0,en_core_web_sm,dev
+doc0040_m0002,doc0040,0,66,74,New York,LOC,1.0,en_core_web_sm,dev
+doc0040_m0003,doc0040,1,10,14,1970,DATE,1.0,en_core_web_sm,dev
+doc0040_m0004,doc0040,1,52,55,CDP,ORG,1.0,en_core_web_sm,dev
+doc0040_m0005,doc0040,1,188,196,Westmere,PER,1.0,en_core_web_sm,dev
+doc0040_m0006,doc0040,2,19,24,"7,284",OTHER,1.0,en_core_web_sm,dev
+doc0040_m0007,doc0040,2,32,36,2010,DATE,1.0,en_core_web_sm,dev
+doc0040_m0008,doc0040,3,42,48,Albany,LOC,1.0,en_core_web_sm,dev
+doc0040_m0009,doc0040,4,0,10,U.S. Route,ORG,1.0,en_core_web_sm,dev
+doc0040_m0010,doc0040,4,16,30,Western Avenue,LOC,1.0,en_core_web_sm,dev
+doc0040_m0011,doc0040,5,0,20,Along Western Avenue,ORG,1.0,en_core_web_sm,dev
+doc0040_m0012,doc0040,6,0,15,Crossgates Mall,PER,1.0,en_core_web_sm,dev
+doc0040_m0013,doc0040,6,22,41,Capital District 's,LOC,1.0,en_core_web_sm,dev
+doc0040_m0014,doc0040,6,72,80,Westmere,PER,1.0,en_core_web_sm,dev
+doc0041_m0000,doc0041,0,0,12,Nazim Khaled,PER,1.0,en_core_web_sm,dev
+doc0041_m0001,doc0041,0,21,30,Marseille,LOC,1.0,en_core_web_sm,dev
+doc0041_m0002,doc0041,0,33,39,France,LOC,1.0,en_core_web_sm,dev
+doc0041_m0003,doc0041,0,45,51,French,OTHER,1.0,en_core_web_sm,dev
+doc0041_m0004,doc0041,1,14,29,Saint - Étienne,LOC,1.0,en_core_web_sm,dev
+doc0041_m0005,doc0041,1,45,77,Conservatoire de Saint - Étienne,ORG,1.0,en_core_web_sm,dev
+doc0041_m0006,doc0041,1,95,100,Paris,LOC,1.0,en_core_web_sm,dev
+doc0041_m0007,doc0041,2,62,68,French,OTHER,1.0,en_core_web_sm,dev
+doc0041_m0008,doc0041,2,110,121,Amir Haddad,PER,1.0,en_core_web_sm,dev
+doc0041_m0009,doc0041,2,124,136,Chimene Badi,PER,1.0,en_core_web_sm,dev
+doc0041_m0010,doc0041,2,139,151,Kendji Girac,PER,1.0,en_core_web_sm,dev
+doc0041_m0011,doc0041,2,154,166,Yannick Noah,PER,1.0,en_core_web_sm,dev
+doc0041_m0012,doc0041,2,171,176,Sindy,ORG,1.0,en_core_web_sm,dev
+doc0041_m0013,doc0041,3,55,61,French,OTHER,1.0,en_core_web_sm,dev
+doc0041_m0014,doc0041,3,71,99,Eurovision Song Contest 2016,PER,1.0,en_core_web_sm,dev
+doc0041_m0015,doc0041,3,113,117,Amir,PER,1.0,en_core_web_sm,dev
+doc0041_m0016,doc0041,3,142,148,French,OTHER,1.0,en_core_web_sm,dev
+doc0041_m0017,doc0041,3,158,190,the Eurovision Song Contest 2017,ORG,1.0,en_core_web_sm,dev
+doc0041_m0018,doc0041,3,204,208,Alma,PER,1.0,en_core_web_sm,dev
+doc0041_m0019,doc0041,4,25,31,French,OTHER,1.0,en_core_web_sm,dev
+doc0041_m0020,doc0041,4,40,50,La Légende,LOC,1.0,en_core_web_sm,dev
+doc0041_m0021,doc0041,4,58,64,Arthur,PER,1.0,en_core_web_sm,dev
+doc0041_m0022,doc0041,4,78,88,La Légende,LOC,1.0,en_core_web_sm,dev
+doc0041_m0023,doc0041,4,96,102,Arthur,PER,1.0,en_core_web_sm,dev
+doc0041_m0024,doc0041,4,105,110,Quand,PER,1.0,en_core_web_sm,dev
+doc0041_m0025,doc0041,4,154,158,2015,DATE,1.0,en_core_web_sm,dev
+doc0042_m0000,doc0042,0,0,25,The Philippine Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0001,doc0042,0,42,45,two,OTHER,1.0,en_core_web_sm,dev
+doc0042_m0002,doc0042,0,90,107,the United States,LOC,1.0,en_core_web_sm,dev
+doc0042_m0003,doc0042,0,137,148,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0042_m0004,doc0042,1,4,9,first,OTHER,1.0,en_core_web_sm,dev
+doc0042_m0005,doc0042,1,10,31,Philippine Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0006,doc0042,1,59,75,William McKinley,PER,1.0,en_core_web_sm,dev
+doc0042_m0007,doc0042,1,79,96,"January 20 , 1899",DATE,1.0,en_core_web_sm,dev
+doc0042_m0008,doc0042,2,4,10,second,OTHER,1.0,en_core_web_sm,dev
+doc0042_m0009,doc0042,2,11,32,Philippine Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0010,doc0042,2,49,68,the Taft Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0011,doc0042,2,169,180,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0042_m0012,doc0042,3,7,12,first,OTHER,1.0,en_core_web_sm,dev
+doc0042_m0013,doc0042,3,36,44,McKinley,PER,1.0,en_core_web_sm,dev
+doc0042_m0014,doc0042,3,48,52,1900,DATE,1.0,en_core_web_sm,dev
+doc0042_m0015,doc0042,4,0,26,The Philippine Organic Act,ORG,1.0,en_core_web_sm,dev
+doc0042_m0016,doc0042,4,41,67,the United States Congress,ORG,1.0,en_core_web_sm,dev
+doc0042_m0017,doc0042,4,71,75,1902,DATE,1.0,en_core_web_sm,dev
+doc0042_m0018,doc0042,4,106,116,Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0019,doc0042,5,17,43,the Philippine Organic Act,ORG,1.0,en_core_web_sm,dev
+doc0042_m0020,doc0042,5,60,82,Philippine Legislature,ORG,1.0,en_core_web_sm,dev
+doc0042_m0021,doc0042,5,102,106,1907,DATE,1.0,en_core_web_sm,dev
+doc0042_m0022,doc0042,5,118,128,Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0023,doc0042,5,164,183,Philippine Assembly,ORG,1.0,en_core_web_sm,dev
+doc0042_m0024,doc0042,6,0,13,The Jones Act,OTHER,1.0,en_core_web_sm,dev
+doc0042_m0025,doc0042,6,17,21,1916,DATE,1.0,en_core_web_sm,dev
+doc0042_m0026,doc0042,6,32,42,Commission,ORG,1.0,en_core_web_sm,dev
+doc0042_m0027,doc0042,6,74,84,Philippine,OTHER,1.0,en_core_web_sm,dev
+doc0042_m0028,doc0042,6,85,91,Senate,ORG,1.0,en_core_web_sm,dev
+doc0042_m0029,doc0042,6,99,110,Legislature,ORG,1.0,en_core_web_sm,dev
+doc0043_m0000,doc0043,0,4,11,Guianas,LOC,1.0,en_core_web_sm,dev
+doc0043_m0001,doc0043,0,38,45,Spanish,OTHER,1.0,en_core_web_sm,dev
+doc0043_m0002,doc0043,0,58,66,Guayanas,LOC,1.0,en_core_web_sm,dev
+doc0043_m0003,doc0043,0,69,81,Las Guayanas,LOC,1.0,en_core_web_sm,dev
+doc0043_m0004,doc0043,0,118,131,South America,LOC,1.0,en_core_web_sm,dev
+doc0043_m0005,doc0043,0,161,166,three,OTHER,1.0,en_core_web_sm,dev
+doc0043_m0006,doc0043,1,0,6,French,OTHER,1.0,en_core_web_sm,dev
+doc0043_m0007,doc0043,1,7,13,Guiana,PER,1.0,en_core_web_sm,dev
+doc0043_m0008,doc0043,1,42,48,France,LOC,1.0,en_core_web_sm,dev
+doc0043_m0009,doc0043,2,0,6,Guyana,LOC,1.0,en_core_web_sm,dev
+doc0043_m0010,doc0043,2,27,41,British Guiana,LOC,1.0,en_core_web_sm,dev
+doc0043_m0011,doc0043,2,47,51,1831,DATE,1.0,en_core_web_sm,dev
+doc0043_m0012,doc0043,2,58,62,1966,DATE,1.0,en_core_web_sm,dev
+doc0043_m0013,doc0043,2,87,94,Berbice,ORG,1.0,en_core_web_sm,dev
+doc0043_m0014,doc0043,2,97,106,Essequibo,ORG,1.0,en_core_web_sm,dev
+doc0043_m0015,doc0043,2,113,121,Demerara,LOC,1.0,en_core_web_sm,dev
+doc0043_m0016,doc0043,2,139,150,Netherlands,LOC,1.0,en_core_web_sm,dev
+doc0043_m0017,doc0043,2,154,158,1814,DATE,1.0,en_core_web_sm,dev
+doc0043_m0018,doc0043,3,20,32,Dutch Guiana,PER,1.0,en_core_web_sm,dev
+doc0043_m0019,doc0043,3,41,45,1814,DATE,1.0,en_core_web_sm,dev
+doc0043_m0020,doc0043,3,60,67,Berbice,ORG,1.0,en_core_web_sm,dev
+doc0043_m0021,doc0043,3,70,79,Essequibo,LOC,1.0,en_core_web_sm,dev
+doc0043_m0022,doc0043,3,84,92,Demerara,LOC,1.0,en_core_web_sm,dev
+doc0043_m0023,doc0043,4,25,32,Guianas,LOC,1.0,en_core_web_sm,dev
+doc0043_m0024,doc0043,5,0,14,Guayana Region,LOC,1.0,en_core_web_sm,dev
+doc0043_m0025,doc0043,5,18,27,Venezuela,LOC,1.0,en_core_web_sm,dev
+doc0043_m0026,doc0043,5,30,38,Amazonas,LOC,1.0,en_core_web_sm,dev
+doc0043_m0027,doc0043,5,41,48,Bolívar,LOC,1.0,en_core_web_sm,dev
+doc0043_m0028,doc0043,5,55,68,Delta Amacuro,ORG,1.0,en_core_web_sm,dev
+doc0043_m0029,doc0043,5,87,107,the Guayana Province,LOC,1.0,en_core_web_sm,dev
+doc0043_m0030,doc0043,5,133,140,Spanish,OTHER,1.0,en_core_web_sm,dev
+doc0043_m0031,doc0043,5,141,147,Guyana,LOC,1.0,en_core_web_sm,dev
+doc0043_m0032,doc0043,6,0,10,Portuguese,OTHER,1.0,en_core_web_sm,dev
+doc0043_m0033,doc0043,6,11,17,Guiana,PER,1.0,en_core_web_sm,dev
+doc0043_m0034,doc0043,6,23,39,Brazilian Guiana,PER,1.0,en_core_web_sm,dev
+doc0043_m0035,doc0043,6,92,98,Brazil,LOC,1.0,en_core_web_sm,dev
+doc0044_m0000,doc0044,0,0,9,Thirteens,PER,1.0,en_core_web_sm,dev
+doc0044_m0001,doc0044,0,25,36,Leona Naess,ORG,1.0,en_core_web_sm,dev
+doc0044_m0002,doc0044,0,55,59,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0044_m0003,doc0044,0,63,80,16 September 2008,DATE,1.0,en_core_web_sm,dev
+doc0044_m0004,doc0044,0,84,106,Verve Forecast Records,ORG,1.0,en_core_web_sm,dev
+doc0044_m0005,doc0044,0,129,131,UK,LOC,1.0,en_core_web_sm,dev
+doc0044_m0006,doc0044,0,135,146,11 May 2009,DATE,1.0,en_core_web_sm,dev
+doc0044_m0007,doc0044,0,150,165,Polydor Records,ORG,1.0,en_core_web_sm,dev
+doc0044_m0008,doc0044,1,41,46,Naess,ORG,1.0,en_core_web_sm,dev
+doc0044_m0009,doc0044,1,59,68,Arne Næss,PER,1.0,en_core_web_sm,dev
+doc0044_m0010,doc0044,1,109,121,January 2004,DATE,1.0,en_core_web_sm,dev
+doc0044_m0011,doc0044,2,18,24,London,LOC,1.0,en_core_web_sm,dev
+doc0044_m0012,doc0044,2,30,43,New York City,LOC,1.0,en_core_web_sm,dev
+doc0044_m0013,doc0044,2,113,125,Samuel Dixon,PER,1.0,en_core_web_sm,dev
+doc0044_m0014,doc0044,3,84,92,thirteen,OTHER,1.0,en_core_web_sm,dev
+doc0044_m0015,doc0044,4,52,61,Thirteens,LOC,1.0,en_core_web_sm,dev
+doc0044_m0016,doc0044,5,52,60,New York,LOC,1.0,en_core_web_sm,dev
+doc0044_m0017,doc0044,6,22,27,first,OTHER,1.0,en_core_web_sm,dev
+doc0044_m0018,doc0044,7,45,61,the iTunes Store,ORG,1.0,en_core_web_sm,dev
+doc0044_m0019,doc0044,7,115,125,Ryan Adams,PER,1.0,en_core_web_sm,dev
+doc0044_m0020,doc0044,7,176,190,Barnes & Noble,ORG,1.0,en_core_web_sm,dev
+doc0044_m0021,doc0044,7,200,203,two,OTHER,1.0,en_core_web_sm,dev
+doc0044_m0022,doc0044,8,4,6,UK,LOC,1.0,en_core_web_sm,dev
+doc0044_m0023,doc0044,8,24,27,two,OTHER,1.0,en_core_web_sm,dev
+doc0045_m0000,doc0045,0,0,19,Robert Walter Moevs,PER,1.0,en_core_web_sm,dev
+doc0045_m0001,doc0045,0,24,37,December 1920,DATE,1.0,en_core_web_sm,dev
+doc0045_m0002,doc0045,0,43,52,La Crosse,LOC,1.0,en_core_web_sm,dev
+doc0045_m0003,doc0045,0,55,64,Wisconsin,LOC,1.0,en_core_web_sm,dev
+doc0045_m0004,doc0045,0,67,83,10 December 2007,DATE,1.0,en_core_web_sm,dev
+doc0045_m0005,doc0045,0,93,101,American,OTHER,1.0,en_core_web_sm,dev
+doc0045_m0006,doc0045,2,0,5,Moevs,ORG,1.0,en_core_web_sm,dev
+doc0045_m0007,doc0045,2,16,49,the United States Army Air Forces,ORG,1.0,en_core_web_sm,dev
+doc0045_m0008,doc0045,2,68,80,World War II,OTHER,1.0,en_core_web_sm,dev
+doc0045_m0009,doc0045,3,33,51,Harvard University,ORG,1.0,en_core_web_sm,dev
+doc0045_m0010,doc0045,4,0,5,Moevs,ORG,1.0,en_core_web_sm,dev
+doc0045_m0011,doc0045,4,23,36,Walter Piston,PER,1.0,en_core_web_sm,dev
+doc0045_m0012,doc0045,4,41,56,Nadia Boulanger,PER,1.0,en_core_web_sm,dev
+doc0045_m0013,doc0045,5,13,54,Harvard University and Rutgers University,ORG,1.0,en_core_web_sm,dev
+doc0045_m0014,doc0045,6,57,61,1962,DATE,1.0,en_core_web_sm,dev
+doc0045_m0015,doc0045,7,3,7,1978,DATE,1.0,en_core_web_sm,dev
+doc0045_m0016,doc0045,7,12,27,Concerto Grosso,PER,1.0,en_core_web_sm,dev
+doc0045_m0017,doc0045,7,40,90,the Stockhausen International Prize in Composition,ORG,1.0,en_core_web_sm,dev
+doc0045_m0018,doc0045,8,32,55,the Cleveland Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0045_m0019,doc0045,8,58,87,the Boston Symphony Orchestra,ORG,1.0,en_core_web_sm,dev
+doc0045_m0020,doc0045,8,92,115,the Symphony of the Air,ORG,1.0,en_core_web_sm,dev
+doc0045_m0021,doc0045,10,11,23,Hillsborough,ORG,1.0,en_core_web_sm,dev
+doc0045_m0022,doc0045,10,26,36,New Jersey,LOC,1.0,en_core_web_sm,dev
+doc0046_m0000,doc0046,0,53,63,Geronticus,LOC,1.0,en_core_web_sm,dev
+doc0046_m0001,doc0046,2,83,95,two to three,OTHER,1.0,en_core_web_sm,dev
+doc0046_m0002,doc0046,3,50,65,the Middle East,LOC,1.0,en_core_web_sm,dev
+doc0046_m0003,doc0046,3,77,83,Africa,LOC,1.0,en_core_web_sm,dev
+doc0046_m0004,doc0046,3,107,113,Europe,LOC,1.0,en_core_web_sm,dev
+doc0046_m0005,doc0046,3,149,177,at least 1.8   million years,OTHER,1.0,en_core_web_sm,dev
+doc0046_m0006,doc0046,4,20,26,Europe,LOC,1.0,en_core_web_sm,dev
+doc0046_m0007,doc0046,4,32,45,300 years ago,DATE,1.0,en_core_web_sm,dev
+doc0046_m0008,doc0046,5,25,34,about 500,OTHER,1.0,en_core_web_sm,dev
+doc0046_m0009,doc0046,5,68,75,Morocco,LOC,1.0,en_core_web_sm,dev
+doc0046_m0010,doc0046,5,82,95,fewer than 10,OTHER,1.0,en_core_web_sm,dev
+doc0046_m0011,doc0046,5,99,104,Syria,LOC,1.0,en_core_web_sm,dev
+doc0046_m0012,doc0046,5,136,140,2002,DATE,1.0,en_core_web_sm,dev
+doc0046_m0013,doc0046,6,140,146,Turkey,LOC,1.0,en_core_web_sm,dev
+doc0046_m0014,doc0046,6,169,176,Austria,LOC,1.0,en_core_web_sm,dev
+doc0046_m0015,doc0046,6,179,184,Spain,LOC,1.0,en_core_web_sm,dev
+doc0046_m0016,doc0046,6,200,207,Morocco,LOC,1.0,en_core_web_sm,dev
+doc0046_m0017,doc0046,7,171,179,colonies,LOC,1.0,en_core_web_sm,dev
+doc0046_m0018,doc0046,7,183,197,recent decades,DATE,1.0,en_core_web_sm,dev
+doc0047_m0000,doc0047,0,27,40,Equatoguinean,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0001,doc0047,1,35,58,the US State Department,ORG,1.0,en_core_web_sm,dev
+doc0047_m0002,doc0047,1,63,84,Amnesty International,ORG,1.0,en_core_web_sm,dev
+doc0047_m0003,doc0047,2,22,61,the Progress Party of Equatorial Guinea,ORG,1.0,en_core_web_sm,dev
+doc0047_m0004,doc0047,2,127,164,Democratic Party of Equatorial Guinea,ORG,1.0,en_core_web_sm,dev
+doc0047_m0005,doc0047,3,3,18,late March 2008,DATE,1.0,en_core_web_sm,dev
+doc0047_m0006,doc0047,4,7,13,a week,DATE,1.0,en_core_web_sm,dev
+doc0047_m0007,doc0047,4,38,55,Cruz Obiang Ebele,PER,1.0,en_core_web_sm,dev
+doc0047_m0008,doc0047,4,58,85,Gumersindo Ramírez Faustino,PER,1.0,en_core_web_sm,dev
+doc0047_m0009,doc0047,4,88,104,Juan Ecomo Ndong,PER,1.0,en_core_web_sm,dev
+doc0047_m0010,doc0047,4,107,127,Gerardo Angüe Mangue,ORG,1.0,en_core_web_sm,dev
+doc0047_m0011,doc0047,4,134,150,Bonifacio Nguema,PER,1.0,en_core_web_sm,dev
+doc0047_m0012,doc0047,5,19,29,two months,DATE,1.0,en_core_web_sm,dev
+doc0047_m0013,doc0047,6,3,11,May 2008,DATE,1.0,en_core_web_sm,dev
+doc0047_m0014,doc0047,6,18,21,six,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0015,doc0047,6,112,127,Saturnino Ncogo,PER,1.0,en_core_web_sm,dev
+doc0047_m0016,doc0047,7,0,5,Ncogo,ORG,1.0,en_core_web_sm,dev
+doc0047_m0017,doc0047,7,28,39,early March,DATE,1.0,en_core_web_sm,dev
+doc0047_m0018,doc0047,8,219,240,Amnesty International,ORG,1.0,en_core_web_sm,dev
+doc0047_m0019,doc0047,8,247,250,six,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0020,doc0047,8,339,344,Ncogo,ORG,1.0,en_core_web_sm,dev
+doc0047_m0021,doc0047,8,376,379,six,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0022,doc0047,8,422,425,six,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0023,doc0047,9,50,53,six,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0024,doc0047,9,75,85,Simon Mann,PER,1.0,en_core_web_sm,dev
+doc0047_m0025,doc0047,9,90,92,UK,LOC,1.0,en_core_web_sm,dev
+doc0047_m0026,doc0047,9,131,135,2004,DATE,1.0,en_core_web_sm,dev
+doc0047_m0027,doc0047,10,4,7,six,OTHER,1.0,en_core_web_sm,dev
+doc0047_m0028,doc0047,10,45,62,one to five years,DATE,1.0,en_core_web_sm,dev
+doc0047_m0029,doc0047,11,0,23,The US State Department,ORG,1.0,en_core_web_sm,dev
+doc0047_m0030,doc0047,11,34,39,Michá,PER,1.0,en_core_web_sm,dev
+doc0047_m0031,doc0047,12,0,21,Amnesty International,ORG,1.0,en_core_web_sm,dev
+doc0048_m0000,doc0048,0,18,31,United States,LOC,1.0,en_core_web_sm,dev
+doc0048_m0001,doc0048,0,61,65,45th,OTHER,1.0,en_core_web_sm,dev
+doc0048_m0002,doc0048,0,79,96,the United States,LOC,1.0,en_core_web_sm,dev
+doc0048_m0003,doc0048,0,99,111,Donald Trump,PER,1.0,en_core_web_sm,dev
+doc0048_m0004,doc0048,3,105,125,the State Department,ORG,1.0,en_core_web_sm,dev
+doc0048_m0005,doc0048,4,94,100,Senate,ORG,1.0,en_core_web_sm,dev
+doc0048_m0006,doc0048,5,132,151,roughly three years,DATE,1.0,en_core_web_sm,dev
+doc0049_m0000,doc0049,0,0,12,Mariana Cook,PER,1.0,en_core_web_sm,dev
+doc0049_m0001,doc0049,0,20,24,1955,DATE,1.0,en_core_web_sm,dev
+doc0049_m0002,doc0049,0,33,41,American,OTHER,1.0,en_core_web_sm,dev
+doc0049_m0003,doc0049,1,31,61,the Metropolitan Museum of Art,ORG,1.0,en_core_web_sm,dev
+doc0049_m0004,doc0049,1,64,88,the Museum of Modern Art,ORG,1.0,en_core_web_sm,dev
+doc0049_m0005,doc0049,1,118,148,the Boston Museum of Fine Arts,ORG,1.0,en_core_web_sm,dev
+doc0049_m0006,doc0049,1,151,180,the National Portrait Gallery,ORG,1.0,en_core_web_sm,dev
+doc0049_m0007,doc0049,1,183,209,the Bibliothèque Nationale,ORG,1.0,en_core_web_sm,dev
+doc0049_m0008,doc0049,1,220,225,Musee,LOC,1.0,en_core_web_sm,dev
+doc0049_m0009,doc0049,2,73,80,Chicago,LOC,1.0,en_core_web_sm,dev
+doc0049_m0010,doc0049,2,106,112,Barack,PER,1.0,en_core_web_sm,dev
+doc0049_m0011,doc0049,2,117,131,Michelle Obama,PER,1.0,en_core_web_sm,dev
+doc0049_m0012,doc0049,2,141,145,1996,DATE,1.0,en_core_web_sm,dev
+doc0049_m0013,doc0049,2,146,155,Hyde Park,LOC,1.0,en_core_web_sm,dev
+doc0049_m0014,doc0049,2,203,217,The New Yorker,ORG,1.0,en_core_web_sm,dev
+doc0049_m0015,doc0049,3,0,4,Cook,PER,1.0,en_core_web_sm,dev
+doc0049_m0016,doc0049,3,37,48,Ansel Adams,PER,1.0,en_core_web_sm,dev
+doc0049_m0017,doc0049,3,72,85,New York City,LOC,1.0,en_core_web_sm,dev
+doc0050_m0000,doc0050,0,0,25,Usain Bolt Sports Complex,ORG,1.0,en_core_web_sm,dev
+doc0050_m0001,doc0050,0,51,59,Cavehill,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0002,doc0050,0,70,103,the University of the West Indies,ORG,1.0,en_core_web_sm,dev
+doc0050_m0003,doc0050,0,158,162,FIFA,ORG,1.0,en_core_web_sm,dev
+doc0050_m0004,doc0050,1,26,41,Ryan Brathwaite,PER,1.0,en_core_web_sm,dev
+doc0050_m0005,doc0050,1,120,129,Caribbean,LOC,1.0,en_core_web_sm,dev
+doc0050_m0006,doc0050,3,56,66,Barbadians,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0007,doc0050,3,91,99,Jamaican,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0008,doc0050,3,110,120,Usain Bolt,LOC,1.0,en_core_web_sm,dev
+doc0050_m0009,doc0050,3,134,143,Barbadian,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0010,doc0050,4,27,41,Hilary Beckles,PER,1.0,en_core_web_sm,dev
+doc0050_m0011,doc0050,4,93,102,Barbadian,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0012,doc0050,4,189,201,West Indians,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0013,doc0050,5,48,57,Barbadian,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0014,doc0050,5,79,88,Barbadian,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0015,doc0050,5,91,99,Jamaican,OTHER,1.0,en_core_web_sm,dev
+doc0050_m0016,doc0050,5,103,114,Trinidadian,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0000,doc0051,0,0,24,Marcial Maciel Degollado,PER,1.0,en_core_web_sm,dev
+doc0051_m0001,doc0051,0,27,62,"March 10 , 1920 – January 30 , 2008",DATE,1.0,en_core_web_sm,dev
+doc0051_m0002,doc0051,0,71,78,Mexican,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0003,doc0051,0,79,87,Catholic,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0004,doc0051,0,107,127,the Legion of Christ,ORG,1.0,en_core_web_sm,dev
+doc0051_m0005,doc0051,0,136,150,Regnum Christi,ORG,1.0,en_core_web_sm,dev
+doc0051_m0006,doc0051,0,209,221,1941 to 2005,DATE,1.0,en_core_web_sm,dev
+doc0051_m0007,doc0051,1,110,124,Roman Catholic,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0008,doc0051,2,19,25,Maciel,PER,1.0,en_core_web_sm,dev
+doc0051_m0009,doc0051,3,82,94,at least two,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0010,doc0051,3,103,106,one,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0011,doc0051,4,12,26,as many as six,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0012,doc0051,4,59,62,two,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0013,doc0051,5,3,7,2006,DATE,1.0,en_core_web_sm,dev
+doc0051_m0014,doc0051,5,13,25,Benedict XVI,PER,1.0,en_core_web_sm,dev
+doc0051_m0015,doc0051,5,34,40,Maciel,PER,1.0,en_core_web_sm,dev
+doc0051_m0016,doc0051,5,137,183,the Congregation for the Doctrine of the Faith,ORG,1.0,en_core_web_sm,dev
+doc0051_m0017,doc0051,5,209,213,Pope,PER,1.0,en_core_web_sm,dev
+doc0051_m0018,doc0051,5,217,227,April 2005,DATE,1.0,en_core_web_sm,dev
+doc0051_m0019,doc0051,6,0,6,Maciel,PER,1.0,en_core_web_sm,dev
+doc0051_m0020,doc0051,6,121,125,2008,DATE,1.0,en_core_web_sm,dev
+doc0051_m0021,doc0051,7,3,18,"March 25 , 2010",DATE,1.0,en_core_web_sm,dev
+doc0051_m0022,doc0051,7,116,122,Maciel,PER,1.0,en_core_web_sm,dev
+doc0051_m0023,doc0051,7,157,168,seminarians,OTHER,1.0,en_core_web_sm,dev
+doc0051_m0024,doc0051,8,3,11,May 2010,DATE,1.0,en_core_web_sm,dev
+doc0051_m0025,doc0051,8,16,23,Vatican,LOC,1.0,en_core_web_sm,dev
+doc0051_m0026,doc0051,8,34,40,Maciel,PER,1.0,en_core_web_sm,dev
+doc0052_m0000,doc0052,0,0,10,Jan Betley,PER,1.0,en_core_web_sm,dev
+doc0052_m0001,doc0052,0,13,24,1908 - 1980,DATE,1.0,en_core_web_sm,dev
+doc0052_m0002,doc0052,0,33,39,Polish,OTHER,1.0,en_core_web_sm,dev
+doc0052_m0003,doc0052,1,0,6,Betley,PER,1.0,en_core_web_sm,dev
+doc0052_m0004,doc0052,1,19,24,Płock,LOC,1.0,en_core_web_sm,dev
+doc0052_m0005,doc0052,2,7,23,the World War II,OTHER,1.0,en_core_web_sm,dev
+doc0052_m0006,doc0052,2,46,49,two,OTHER,1.0,en_core_web_sm,dev
+doc0052_m0007,doc0052,2,61,67,Polish,OTHER,1.0,en_core_web_sm,dev
+doc0052_m0008,doc0052,2,79,98,Tadeusz Pruszkowski,PER,1.0,en_core_web_sm,dev
+doc0052_m0009,doc0052,2,103,120,Felicjan Kowarski,PER,1.0,en_core_web_sm,dev
+doc0052_m0010,doc0052,2,126,150,the Academy of Fine Arts,ORG,1.0,en_core_web_sm,dev
+doc0052_m0011,doc0052,2,154,160,Warsaw,LOC,1.0,en_core_web_sm,dev
+doc0052_m0012,doc0052,2,163,166,ASP,ORG,1.0,en_core_web_sm,dev
+doc0052_m0013,doc0052,3,3,7,1936,DATE,1.0,en_core_web_sm,dev
+doc0052_m0014,doc0052,3,45,56,Pruszkowski,ORG,1.0,en_core_web_sm,dev
+doc0052_m0015,doc0052,3,111,115,1948,DATE,1.0,en_core_web_sm,dev
+doc0052_m0016,doc0052,5,31,34,ASP,ORG,1.0,en_core_web_sm,dev
+doc0052_m0017,doc0052,6,19,35,the Fourth Group,ORG,1.0,en_core_web_sm,dev
+doc0052_m0018,doc0052,8,26,32,Polish,OTHER,1.0,en_core_web_sm,dev
+doc0052_m0019,doc0052,9,26,32,Polish,OTHER,1.0,en_core_web_sm,dev
+doc0052_m0020,doc0052,9,71,77,Poland,LOC,1.0,en_core_web_sm,dev
+doc0052_m0021,doc0052,9,82,89,England,LOC,1.0,en_core_web_sm,dev
+doc0052_m0022,doc0052,10,0,6,Betley,PER,1.0,en_core_web_sm,dev
+doc0052_m0023,doc0052,10,15,21,Warsaw,LOC,1.0,en_core_web_sm,dev
+doc0052_m0024,doc0052,10,25,31,age 72,DATE,1.0,en_core_web_sm,dev
+doc0053_m0000,doc0053,0,0,10,Microserfs,ORG,1.0,en_core_web_sm,dev
+doc0053_m0001,doc0053,0,26,39,HarperCollins,ORG,1.0,en_core_web_sm,dev
+doc0053_m0002,doc0053,0,43,47,1995,DATE,1.0,en_core_web_sm,dev
+doc0053_m0003,doc0053,0,76,92,Douglas Coupland,PER,1.0,en_core_web_sm,dev
+doc0053_m0004,doc0053,1,3,8,first,OTHER,1.0,en_core_web_sm,dev
+doc0053_m0005,doc0053,1,67,79,January 1994,DATE,1.0,en_core_web_sm,dev
+doc0053_m0006,doc0053,1,89,94,Wired,ORG,1.0,en_core_web_sm,dev
+doc0053_m0007,doc0053,2,7,22,the early 1990s,DATE,1.0,en_core_web_sm,dev
+doc0053_m0008,doc0053,2,81,91,Windows 95,OTHER,1.0,en_core_web_sm,dev
+doc0053_m0009,doc0053,2,134,148,the late 1990s,DATE,1.0,en_core_web_sm,dev
+doc0053_m0010,doc0053,3,68,77,PowerBook,PER,1.0,en_core_web_sm,dev
+doc0053_m0011,doc0053,3,96,102,Daniel,PER,1.0,en_core_web_sm,dev
+doc0053_m0012,doc0053,4,107,121,a decade later,DATE,1.0,en_core_web_sm,dev
+doc0053_m0013,doc0053,5,0,8,Coupland,LOC,1.0,en_core_web_sm,dev
+doc0053_m0014,doc0053,5,40,50,Microserfs,ORG,1.0,en_core_web_sm,dev
+doc0053_m0015,doc0053,5,58,62,2006,DATE,1.0,en_core_web_sm,dev
+doc0053_m0016,doc0053,5,69,73,JPod,ORG,1.0,en_core_web_sm,dev
+doc0053_m0017,doc0053,5,101,126,Microserfs for the Google,OTHER,1.0,en_core_web_sm,dev
+doc0054_m0000,doc0054,0,3,7,1931,DATE,1.0,en_core_web_sm,dev
+doc0054_m0001,doc0054,0,10,14,Home,ORG,1.0,en_core_web_sm,dev
+doc0054_m0002,doc0054,0,24,36,Adachi Kenzō,PER,1.0,en_core_web_sm,dev
+doc0054_m0003,doc0054,0,70,99,the Imperial Japanese Army ’s,ORG,1.0,en_core_web_sm,dev
+doc0054_m0004,doc0054,0,129,138,Manchuria,LOC,1.0,en_core_web_sm,dev
+doc0054_m0005,doc0054,0,186,202,Kijūrō Shidehara,PER,1.0,en_core_web_sm,dev
+doc0054_m0006,doc0054,0,240,259,the Rikken Minseitō,PER,1.0,en_core_web_sm,dev
+doc0054_m0007,doc0054,1,22,34,Nakano Seigō,PER,1.0,en_core_web_sm,dev
+doc0054_m0008,doc0054,1,37,49,Akira Kazami,PER,1.0,en_core_web_sm,dev
+doc0054_m0009,doc0054,1,65,71,Adachi,LOC,1.0,en_core_web_sm,dev
+doc0054_m0010,doc0054,1,119,132,Kokumin Dōmei,LOC,1.0,en_core_web_sm,dev
+doc0054_m0011,doc0054,1,136,149,December 1932,DATE,1.0,en_core_web_sm,dev
+doc0054_m0012,doc0054,2,0,17,The Kokumin Dōmei,PER,1.0,en_core_web_sm,dev
+doc0054_m0013,doc0054,2,168,173,Japan,LOC,1.0,en_core_web_sm,dev
+doc0054_m0014,doc0054,3,53,61,Minseitō,PER,1.0,en_core_web_sm,dev
+doc0054_m0015,doc0054,3,96,98,32,OTHER,1.0,en_core_web_sm,dev
+doc0054_m0016,doc0054,3,108,125,the Diet of Japan,ORG,1.0,en_core_web_sm,dev
+doc0054_m0017,doc0054,4,3,7,1934,DATE,1.0,en_core_web_sm,dev
+doc0054_m0018,doc0054,4,38,57,the Teijin Incident,ORG,1.0,en_core_web_sm,dev
+doc0054_m0019,doc0054,4,115,127,Saitō Makoto,PER,1.0,en_core_web_sm,dev
+doc0054_m0020,doc0054,5,13,17,1935,DATE,1.0,en_core_web_sm,dev
+doc0054_m0021,doc0054,5,49,57,Minseitō,PER,1.0,en_core_web_sm,dev
+doc0054_m0022,doc0054,5,72,76,1936,DATE,1.0,en_core_web_sm,dev
+doc0054_m0023,doc0054,5,79,85,Nakano,ORG,1.0,en_core_web_sm,dev
+doc0054_m0024,doc0054,5,113,120,Tōhōkai,OTHER,1.0,en_core_web_sm,dev
+doc0054_m0025,doc0054,5,121,139,the following year,DATE,1.0,en_core_web_sm,dev
+doc0054_m0026,doc0054,5,146,152,Kazami,PER,1.0,en_core_web_sm,dev
+doc0054_m0027,doc0054,5,161,178,Fumimaro Konoe ’s,PER,1.0,en_core_web_sm,dev
+doc0054_m0028,doc0054,5,192,211,the Shōwa Kenkyūkai,OTHER,1.0,en_core_web_sm,dev
+doc0054_m0029,doc0054,6,7,11,1937,DATE,1.0,en_core_web_sm,dev
+doc0054_m0030,doc0054,6,63,65,32,OTHER,1.0,en_core_web_sm,dev
+doc0054_m0031,doc0054,6,75,77,11,OTHER,1.0,en_core_web_sm,dev
+doc0054_m0032,doc0054,7,3,12,June 1940,DATE,1.0,en_core_web_sm,dev
+doc0054_m0033,doc0054,7,15,32,The Kokumin Dōmei,LOC,1.0,en_core_web_sm,dev
+doc0054_m0034,doc0054,7,49,89,the Imperial Rule Assistance Association,ORG,1.0,en_core_web_sm,dev
+doc0054_m0035,doc0054,7,101,115,Hideki Tōjō 's,ORG,1.0,en_core_web_sm,dev
+doc0054_m0036,doc0054,7,136,139,one,OTHER,1.0,en_core_web_sm,dev
+doc0055_m0000,doc0055,0,0,18,The Soccer Academy,ORG,1.0,en_core_web_sm,dev
+doc0055_m0001,doc0055,0,64,80,Capistrano Films,ORG,1.0,en_core_web_sm,dev
+doc0055_m0002,doc0055,1,26,28,23,OTHER,1.0,en_core_web_sm,dev
+doc0055_m0003,doc0055,1,68,85,the United States,LOC,1.0,en_core_web_sm,dev
+doc0055_m0004,doc0055,1,88,94,Africa,LOC,1.0,en_core_web_sm,dev
+doc0055_m0005,doc0055,1,101,116,the Middle East,LOC,1.0,en_core_web_sm,dev
+doc0055_m0006,doc0055,2,0,14,Soccer Academy,ORG,1.0,en_core_web_sm,dev
+doc0055_m0007,doc0055,5,2,20,The Soccer Academy,OTHER,1.0,en_core_web_sm,dev
+doc0055_m0008,doc0055,5,144,146,IE,ORG,1.0,en_core_web_sm,dev
+doc0055_m0009,doc0055,5,162,179,the United States,LOC,1.0,en_core_web_sm,dev
+doc0055_m0010,doc0055,6,21,37,Capistrano Films,ORG,1.0,en_core_web_sm,dev
+doc0055_m0011,doc0055,6,68,79,Los Angeles,LOC,1.0,en_core_web_sm,dev
+doc0055_m0012,doc0055,6,82,92,California,LOC,1.0,en_core_web_sm,dev
+doc0055_m0013,doc0055,6,97,104,Detroit,LOC,1.0,en_core_web_sm,dev
+doc0055_m0014,doc0055,6,107,115,Michigan,LOC,1.0,en_core_web_sm,dev
+doc0056_m0000,doc0056,0,48,54,French,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0001,doc0056,0,62,83,Joris - Karl Huysmans,PER,1.0,en_core_web_sm,dev
+doc0056_m0002,doc0056,0,86,91,first,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0003,doc0056,0,105,109,1903,DATE,1.0,en_core_web_sm,dev
+doc0056_m0004,doc0056,1,24,32,Huysmans,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0005,doc0056,1,44,48,four,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0006,doc0056,1,80,86,Durtal,LOC,1.0,en_core_web_sm,dev
+doc0056_m0007,doc0056,2,0,6,Durtal,ORG,1.0,en_core_web_sm,dev
+doc0056_m0008,doc0056,2,31,33,Là,LOC,1.0,en_core_web_sm,dev
+doc0056_m0009,doc0056,3,3,10,L'Oblat,LOC,1.0,en_core_web_sm,dev
+doc0056_m0010,doc0056,3,13,19,Durtal,LOC,1.0,en_core_web_sm,dev
+doc0056_m0011,doc0056,3,51,59,Huysmans,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0012,doc0056,3,108,114,Ligugé,LOC,1.0,en_core_web_sm,dev
+doc0056_m0013,doc0056,4,13,21,Huysmans,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0014,doc0056,5,40,49,Christian,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0015,doc0056,5,128,134,France,LOC,1.0,en_core_web_sm,dev
+doc0056_m0016,doc0056,5,175,178,one,OTHER,1.0,en_core_web_sm,dev
+doc0056_m0017,doc0056,5,205,229,the Garden of Gethsemane,LOC,1.0,en_core_web_sm,dev
+doc0057_m0000,doc0057,0,0,23,Patriot Hills Base Camp,PER,1.0,en_core_web_sm,dev
+doc0057_m0001,doc0057,0,77,87,Antarctica,LOC,1.0,en_core_web_sm,dev
+doc0057_m0002,doc0057,1,18,36,the Heritage Range,LOC,1.0,en_core_web_sm,dev
+doc0057_m0003,doc0057,1,40,63,the Ellsworth Mountains,LOC,1.0,en_core_web_sm,dev
+doc0057_m0004,doc0057,1,74,91,the Patriot Hills,LOC,1.0,en_core_web_sm,dev
+doc0057_m0005,doc0057,2,40,71,Adventure Network International,ORG,1.0,en_core_web_sm,dev
+doc0057_m0006,doc0057,2,78,115,Antarctic Logistics & Expeditions LLC,ORG,1.0,en_core_web_sm,dev
+doc0057_m0007,doc0057,2,127,130,ALE,ORG,1.0,en_core_web_sm,dev
+doc0057_m0008,doc0057,3,72,82,Antarctica,LOC,1.0,en_core_web_sm,dev
+doc0057_m0009,doc0057,4,22,26,1987,DATE,1.0,en_core_web_sm,dev
+doc0057_m0010,doc0057,4,43,83,the summer months of November to January,DATE,1.0,en_core_web_sm,dev
+doc0057_m0011,doc0057,5,0,13,Patriot Hills,PER,1.0,en_core_web_sm,dev
+doc0057_m0012,doc0057,5,76,81,Chile,LOC,1.0,en_core_web_sm,dev
+doc0057_m0013,doc0057,5,85,97,Punta Arenas,LOC,1.0,en_core_web_sm,dev
+doc0057_m0014,doc0057,5,119,129,Antarctica,LOC,1.0,en_core_web_sm,dev
+doc0057_m0015,doc0057,6,21,33,Punta Arenas,LOC,1.0,en_core_web_sm,dev
+doc0057_m0016,doc0057,6,37,52,about 4.5 hours,DATE,1.0,en_core_web_sm,dev
+doc0057_m0017,doc0057,7,6,19,November 2010,DATE,1.0,en_core_web_sm,dev
+doc0057_m0018,doc0057,7,20,23,ALE,ORG,1.0,en_core_web_sm,dev
+doc0057_m0019,doc0057,8,6,18,Glacier Camp,PER,1.0,en_core_web_sm,dev
+doc0057_m0020,doc0057,8,53,89,Union Glacier Blue - Ice Runway SCGC,ORG,1.0,en_core_web_sm,dev
+doc0057_m0021,doc0057,9,0,13,Patriot Hills,PER,1.0,en_core_web_sm,dev
+doc0057_m0022,doc0057,10,3,20,the summer months,DATE,1.0,en_core_web_sm,dev
+doc0057_m0023,doc0057,10,46,49,−15,ORG,1.0,en_core_web_sm,dev
+doc0057_m0024,doc0057,11,19,36,the winter months,DATE,1.0,en_core_web_sm,dev
+doc0057_m0025,doc0057,11,109,132,the Ellsworth Mountains,LOC,1.0,en_core_web_sm,dev
+doc0058_m0000,doc0058,0,0,18,John Houseal Furse,PER,1.0,en_core_web_sm,dev
+doc0058_m0001,doc0058,0,21,34,20 April 1880,DATE,1.0,en_core_web_sm,dev
+doc0058_m0002,doc0058,0,40,54,September 1907,DATE,1.0,en_core_web_sm,dev
+doc0058_m0003,doc0058,0,75,97,the United States Navy,ORG,1.0,en_core_web_sm,dev
+doc0058_m0004,doc0058,0,133,137,1901,DATE,1.0,en_core_web_sm,dev
+doc0058_m0005,doc0058,0,164,168,1907,DATE,1.0,en_core_web_sm,dev
+doc0058_m0006,doc0058,1,13,26,20 April 1880,DATE,1.0,en_core_web_sm,dev
+doc0058_m0007,doc0058,1,30,44,South Carolina,LOC,1.0,en_core_web_sm,dev
+doc0058_m0008,doc0058,1,63,94,the United States Naval Academy,ORG,1.0,en_core_web_sm,dev
+doc0058_m0009,doc0058,1,104,108,1901,DATE,1.0,en_core_web_sm,dev
+doc0058_m0010,doc0058,2,4,9,first,OTHER,1.0,en_core_web_sm,dev
+doc0058_m0011,doc0058,2,25,44,the Asiatic Station,ORG,1.0,en_core_web_sm,dev
+doc0058_m0012,doc0058,2,66,72,Manila,LOC,1.0,en_core_web_sm,dev
+doc0058_m0013,doc0058,3,13,30,the United States,LOC,1.0,en_core_web_sm,dev
+doc0058_m0014,doc0058,3,43,51,Illinois,LOC,1.0,en_core_web_sm,dev
+doc0058_m0015,doc0058,3,61,63,29,OTHER,1.0,en_core_web_sm,dev
+doc0058_m0016,doc0058,3,64,78,September 1904,DATE,1.0,en_core_web_sm,dev
+doc0058_m0017,doc0058,3,102,107,Cuban,OTHER,1.0,en_core_web_sm,dev
+doc0058_m0018,doc0058,4,31,39,Illinois,LOC,1.0,en_core_web_sm,dev
+doc0058_m0019,doc0058,4,43,57,September 1907,DATE,1.0,en_core_web_sm,dev
+doc0059_m0000,doc0059,0,0,26,Holden New Zealand Limited,ORG,1.0,en_core_web_sm,dev
+doc0059_m0001,doc0059,0,41,45,1994,DATE,1.0,en_core_web_sm,dev
+doc0059_m0002,doc0059,0,49,83,General Motors New Zealand Limited,ORG,1.0,en_core_web_sm,dev
+doc0059_m0003,doc0059,0,105,119,General Motors,ORG,1.0,en_core_web_sm,dev
+doc0059_m0004,doc0059,0,123,130,Detroit,LOC,1.0,en_core_web_sm,dev
+doc0059_m0005,doc0059,0,147,163,General Motors ',ORG,1.0,en_core_web_sm,dev
+doc0059_m0006,doc0059,0,215,226,New Zealand,LOC,1.0,en_core_web_sm,dev
+doc0059_m0007,doc0059,1,4,9,Buick,ORG,1.0,en_core_web_sm,dev
+doc0059_m0008,doc0059,1,12,21,Chevrolet,ORG,1.0,en_core_web_sm,dev
+doc0059_m0009,doc0059,1,24,31,Oakland,LOC,1.0,en_core_web_sm,dev
+doc0059_m0010,doc0059,1,49,57,Cadillac,ORG,1.0,en_core_web_sm,dev
+doc0059_m0011,doc0059,1,104,109,first,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0012,doc0059,1,110,119,World War,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0013,doc0059,2,33,47,4 January 1926,DATE,1.0,en_core_web_sm,dev
+doc0059_m0014,doc0059,2,94,110,General Motors ',ORG,1.0,en_core_web_sm,dev
+doc0059_m0015,doc0059,2,111,116,first,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0016,doc0059,3,29,46,British Vauxhalls,ORG,1.0,en_core_web_sm,dev
+doc0059_m0017,doc0059,3,103,109,second,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0018,doc0059,3,110,119,World War,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0019,doc0059,4,0,7,Postwar,LOC,1.0,en_core_web_sm,dev
+doc0059_m0020,doc0059,4,8,15,British,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0021,doc0059,4,24,33,Vauxhalls,ORG,1.0,en_core_web_sm,dev
+doc0059_m0022,doc0059,4,140,150,Chevrolets,LOC,1.0,en_core_web_sm,dev
+doc0059_m0023,doc0059,5,3,17,the late 1950s,DATE,1.0,en_core_web_sm,dev
+doc0059_m0024,doc0059,5,22,30,Vauxhall,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0025,doc0059,5,53,62,Chevrolet,ORG,1.0,en_core_web_sm,dev
+doc0059_m0026,doc0059,5,67,74,Pontiac,ORG,1.0,en_core_web_sm,dev
+doc0059_m0027,doc0059,5,106,116,Australian,OTHER,1.0,en_core_web_sm,dev
+doc0059_m0028,doc0059,5,125,131,Holden,ORG,1.0,en_core_web_sm,dev
+doc0059_m0029,doc0059,5,170,179,Vauxhalls,PER,1.0,en_core_web_sm,dev
+doc0059_m0030,doc0059,5,184,191,Holdens,LOC,1.0,en_core_web_sm,dev
+doc0059_m0031,doc0059,5,212,218,Holden,ORG,1.0,en_core_web_sm,dev
+doc0059_m0032,doc0059,5,242,251,the 1970s,DATE,1.0,en_core_web_sm,dev
+doc0059_m0033,doc0059,6,34,38,1990,DATE,1.0,en_core_web_sm,dev
+doc0060_m0000,doc0060,0,4,9,first,OTHER,1.0,en_core_web_sm,dev
+doc0060_m0001,doc0060,0,10,24,Battle of Homs,OTHER,1.0,en_core_web_sm,dev
+doc0060_m0002,doc0060,0,39,57,"December 10 , 1260",DATE,1.0,en_core_web_sm,dev
+doc0060_m0003,doc0060,0,86,92,Persia,LOC,1.0,en_core_web_sm,dev
+doc0060_m0004,doc0060,0,111,116,Egypt,LOC,1.0,en_core_web_sm,dev
+doc0060_m0005,doc0060,0,122,127,Syria,LOC,1.0,en_core_web_sm,dev
+doc0060_m0006,doc0060,1,19,25,Mamluk,PER,1.0,en_core_web_sm,dev
+doc0060_m0007,doc0060,1,57,80,the Battle of Ain Jalut,LOC,1.0,en_core_web_sm,dev
+doc0060_m0008,doc0060,1,84,98,September 1260,DATE,1.0,en_core_web_sm,dev
+doc0060_m0009,doc0060,1,101,112,Hulagu Khan,PER,1.0,en_core_web_sm,dev
+doc0060_m0010,doc0060,1,120,129,Ilkhanate,ORG,1.0,en_core_web_sm,dev
+doc0060_m0011,doc0060,1,134,152,the Ayyubid Sultan,ORG,1.0,en_core_web_sm,dev
+doc0060_m0012,doc0060,1,156,164,Damascus,LOC,1.0,en_core_web_sm,dev
+doc0060_m0013,doc0060,1,175,182,Ayyubid,ORG,1.0,en_core_web_sm,dev
+doc0060_m0014,doc0060,1,252,257,Syria,LOC,1.0,en_core_web_sm,dev
+doc0060_m0015,doc0060,2,24,33,Ain Jalut,ORG,1.0,en_core_web_sm,dev
+doc0060_m0016,doc0060,2,45,54,Ilkhanate,ORG,1.0,en_core_web_sm,dev
+doc0060_m0017,doc0060,2,69,74,Syria,LOC,1.0,en_core_web_sm,dev
+doc0060_m0018,doc0060,2,83,89,Levant,LOC,1.0,en_core_web_sm,dev
+doc0060_m0019,doc0060,3,19,24,Syria,LOC,1.0,en_core_web_sm,dev
+doc0060_m0020,doc0060,3,27,33,Aleppo,OTHER,1.0,en_core_web_sm,dev
+doc0060_m0021,doc0060,3,38,46,Damascus,LOC,1.0,en_core_web_sm,dev
+doc0060_m0022,doc0060,3,70,76,Mamluk,PER,1.0,en_core_web_sm,dev
+doc0060_m0023,doc0060,4,4,8,Homs,ORG,1.0,en_core_web_sm,dev
+doc0060_m0024,doc0060,4,13,17,Hama,ORG,1.0,en_core_web_sm,dev
+doc0060_m0025,doc0060,4,54,61,Ayyubid,ORG,1.0,en_core_web_sm,dev
+doc0060_m0026,doc0060,5,32,39,Mamluks,PER,1.0,en_core_web_sm,dev
+doc0060_m0027,doc0060,5,43,48,Cairo,LOC,1.0,en_core_web_sm,dev
+doc0060_m0028,doc0060,5,86,110,the First Battle of Homs,OTHER,1.0,en_core_web_sm,dev
+doc0060_m0029,doc0060,6,28,34,Hulagu,ORG,1.0,en_core_web_sm,dev
+doc0060_m0030,doc0060,6,50,75,Berke of the Golden Horde,OTHER,1.0,en_core_web_sm,dev
+doc0060_m0031,doc0060,6,100,117,the Mongol Empire,LOC,1.0,en_core_web_sm,dev
+doc0060_m0032,doc0060,6,124,133,Ilkhanate,ORG,1.0,en_core_web_sm,dev
+doc0060_m0033,doc0060,6,160,165,"6,000",OTHER,1.0,en_core_web_sm,dev
+doc0060_m0034,doc0060,6,183,188,Syria,LOC,1.0,en_core_web_sm,dev
+doc0060_m0035,doc0060,7,33,42,Ilkhanate,ORG,1.0,en_core_web_sm,dev
+doc0060_m0036,doc0060,7,60,65,Baidu,ORG,1.0,en_core_web_sm,dev
+doc0060_m0037,doc0060,7,90,94,Gaza,LOC,1.0,en_core_web_sm,dev
+doc0060_m0038,doc0060,7,104,111,Mamluks,PER,1.0,en_core_web_sm,dev
+doc0060_m0039,doc0060,7,147,156,Ain Jalut,PER,1.0,en_core_web_sm,dev
+doc0060_m0040,doc0060,8,26,32,Aleppo,PER,1.0,en_core_web_sm,dev
+doc0060_m0041,doc0060,8,69,73,Homs,ORG,1.0,en_core_web_sm,dev
+doc0060_m0042,doc0060,9,15,20,first,OTHER,1.0,en_core_web_sm,dev
+doc0060_m0043,doc0060,9,35,40,Syria,LOC,1.0,en_core_web_sm,dev
+doc0060_m0044,doc0060,9,48,57,Ilkhanate,ORG,1.0,en_core_web_sm,dev
+doc0060_m0045,doc0060,9,148,164,more than a year,DATE,1.0,en_core_web_sm,dev
+doc0061_m0000,doc0061,0,4,13,Admission,ORG,1.0,en_core_web_sm,dev
+doc0061_m0001,doc0061,0,17,67,the Union Clause of the United States Constitution,ORG,1.0,en_core_web_sm,dev
+doc0061_m0002,doc0061,0,88,109,the New States Clause,ORG,1.0,en_core_web_sm,dev
+doc0061_m0003,doc0061,0,125,147,"Article IV , Section 3",OTHER,1.0,en_core_web_sm,dev
+doc0061_m0004,doc0061,0,167,175,Congress,ORG,1.0,en_core_web_sm,dev
+doc0061_m0005,doc0061,0,201,218,the United States,LOC,1.0,en_core_web_sm,dev
+doc0061_m0006,doc0061,0,230,238,thirteen,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0007,doc0061,0,276,288,Constitution,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0008,doc0061,1,37,51,"June 21 , 1788",DATE,1.0,en_core_web_sm,dev
+doc0061_m0009,doc0061,1,76,77,9,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0010,doc0061,1,85,87,13,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0011,doc0061,1,153,167,"March 4 , 1789",DATE,1.0,en_core_web_sm,dev
+doc0061_m0012,doc0061,2,13,15,37,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0013,doc0061,4,7,9,37,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0014,doc0061,4,42,50,Congress,ORG,1.0,en_core_web_sm,dev
+doc0061_m0015,doc0061,4,61,64,six,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0016,doc0061,4,106,110,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0061_m0017,doc0061,6,137,145,Congress,ORG,1.0,en_core_web_sm,dev
+doc0061_m0018,doc0061,7,109,114,Union,ORG,1.0,en_core_web_sm,dev
+doc0061_m0019,doc0061,9,138,146,Congress,ORG,1.0,en_core_web_sm,dev
+doc0061_m0020,doc0061,10,54,75,the Land Ordinance of,ORG,1.0,en_core_web_sm,dev
+doc0061_m0021,doc0061,10,76,80,1784,DATE,1.0,en_core_web_sm,dev
+doc0061_m0022,doc0061,10,89,93,1787,DATE,1.0,en_core_web_sm,dev
+doc0061_m0023,doc0061,10,150,167,U.S. Constitution,ORG,1.0,en_core_web_sm,dev
+doc0061_m0024,doc0061,11,4,13,Admission,ORG,1.0,en_core_web_sm,dev
+doc0061_m0025,doc0061,11,17,33,the Union Clause,ORG,1.0,en_core_web_sm,dev
+doc0061_m0026,doc0061,11,156,164,Congress,ORG,1.0,en_core_web_sm,dev
+doc0061_m0027,doc0061,12,46,53,Eastern,OTHER,1.0,en_core_web_sm,dev
+doc0061_m0028,doc0061,12,109,113,four,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0000,doc0062,0,0,29,Yūsuf ibn Yaʿqūb ibn Is - ḥāq,PER,1.0,en_core_web_sm,dev
+doc0062_m0001,doc0062,0,34,41,Ibrāhīm,PER,1.0,en_core_web_sm,dev
+doc0062_m0002,doc0062,0,51,55,Nabi,PER,1.0,en_core_web_sm,dev
+doc0062_m0003,doc0062,0,60,67,Prophet,PER,1.0,en_core_web_sm,dev
+doc0062_m0004,doc0062,0,87,93,Qurʾān,LOC,1.0,en_core_web_sm,dev
+doc0062_m0005,doc0062,0,113,118,Islam,ORG,1.0,en_core_web_sm,dev
+doc0062_m0006,doc0062,0,140,146,Joseph,PER,1.0,en_core_web_sm,dev
+doc0062_m0007,doc0062,0,156,161,Jacob,ORG,1.0,en_core_web_sm,dev
+doc0062_m0008,doc0062,0,184,190,Tanakh,ORG,1.0,en_core_web_sm,dev
+doc0062_m0009,doc0062,0,197,203,Jewish,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0010,doc0062,0,230,249,the Christian Bible,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0011,doc0062,0,287,303,the 16th century,DATE,1.0,en_core_web_sm,dev
+doc0062_m0012,doc0062,0,304,307,BCE,ORG,1.0,en_core_web_sm,dev
+doc0062_m0013,doc0062,1,33,48,the Middle East,LOC,1.0,en_core_web_sm,dev
+doc0062_m0014,doc0062,1,59,65,Muslim,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0015,doc0062,2,10,15,Jacob,PER,1.0,en_core_web_sm,dev
+doc0062_m0016,doc0062,2,30,36,Joseph,PER,1.0,en_core_web_sm,dev
+doc0062_m0017,doc0062,2,45,48,one,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0018,doc0062,3,67,73,Surahs,ORG,1.0,en_core_web_sm,dev
+doc0062_m0019,doc0062,3,102,108,Joseph,PER,1.0,en_core_web_sm,dev
+doc0062_m0020,doc0062,3,126,129,one,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0021,doc0062,3,130,135,Surah,LOC,1.0,en_core_web_sm,dev
+doc0062_m0022,doc0062,3,138,143,Yusuf,LOC,1.0,en_core_web_sm,dev
+doc0062_m0023,doc0062,4,52,58,Qur'an,LOC,1.0,en_core_web_sm,dev
+doc0062_m0024,doc0062,4,91,99,Biblical,ORG,1.0,en_core_web_sm,dev
+doc0062_m0025,doc0062,5,0,5,Yusuf,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0026,doc0062,5,35,43,eleventh,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0027,doc0062,5,51,57,Yaʿqūb,PER,1.0,en_core_web_sm,dev
+doc0062_m0028,doc0062,5,62,67,Jacob,PER,1.0,en_core_web_sm,dev
+doc0062_m0029,doc0062,6,13,23,Ibn Kathir,PER,1.0,en_core_web_sm,dev
+doc0062_m0030,doc0062,6,28,33,Jacob,PER,1.0,en_core_web_sm,dev
+doc0062_m0031,doc0062,6,38,44,twelve,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0032,doc0062,7,58,64,Joseph,PER,1.0,en_core_web_sm,dev
+doc0062_m0033,doc0062,8,22,28,Joseph,PER,1.0,en_core_web_sm,dev
+doc0062_m0034,doc0062,8,99,104,Jacob,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0035,doc0062,9,58,90,Yusuf and Zulaikha ( Potiphar 's,LOC,1.0,en_core_web_sm,dev
+doc0062_m0036,doc0062,9,99,116,the Old Testament,ORG,1.0,en_core_web_sm,dev
+doc0062_m0037,doc0062,9,147,154,Persian,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0038,doc0062,9,213,226,the centuries,DATE,1.0,en_core_web_sm,dev
+doc0062_m0039,doc0062,10,35,40,Quran,LOC,1.0,en_core_web_sm,dev
+doc0062_m0040,doc0062,10,45,51,Muslim,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0041,doc0062,10,54,63,Christian,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0042,doc0062,10,68,74,Jewish,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0043,doc0062,10,95,100,Yusuf,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0044,doc0062,10,133,135,45,OTHER,1.0,en_core_web_sm,dev
+doc0062_m0045,doc0062,10,167,174,Persian,OTHER,1.0,en_core_web_sm,dev
+doc0063_m0000,doc0063,0,9,26,Greater St. Louis,LOC,1.0,en_core_web_sm,dev
+doc0063_m0001,doc0063,1,96,113,National Memorial,ORG,1.0,en_core_web_sm,dev
+doc0063_m0002,doc0063,1,130,138,Missouri,LOC,1.0,en_core_web_sm,dev
+doc0063_m0003,doc0063,2,37,48,Forest Park,LOC,1.0,en_core_web_sm,dev
+doc0063_m0004,doc0063,2,90,99,St. Louis,LOC,1.0,en_core_web_sm,dev
+doc0063_m0005,doc0063,2,116,140,Greensfelder County Park,LOC,1.0,en_core_web_sm,dev
+doc0063_m0006,doc0063,2,165,181,St. Louis County,LOC,1.0,en_core_web_sm,dev
+doc0063_m0007,doc0063,3,0,16,St. Louis County,LOC,1.0,en_core_web_sm,dev
+doc0063_m0008,doc0063,3,41,44,two,OTHER,1.0,en_core_web_sm,dev
+doc0063_m0009,doc0063,3,65,82,Babler State Park,LOC,1.0,en_core_web_sm,dev
+doc0063_m0010,doc0063,3,92,113,Castlewood State Park,ORG,1.0,en_core_web_sm,dev
+doc0063_m0011,doc0063,4,40,58,Meramec State Park,ORG,1.0,en_core_web_sm,dev
+doc0063_m0012,doc0063,4,74,82,Sullivan,LOC,1.0,en_core_web_sm,dev
+doc0063_m0013,doc0063,4,85,93,Missouri,LOC,1.0,en_core_web_sm,dev
+doc0064_m0000,doc0064,0,0,11,San Pablito,LOC,1.0,en_core_web_sm,dev
+doc0064_m0001,doc0064,0,51,103,the Guajalote Mountain in the Sierra Norte de Puebla,OTHER,1.0,en_core_web_sm,dev
+doc0064_m0002,doc0064,0,136,142,Mexico,LOC,1.0,en_core_web_sm,dev
+doc0064_m0003,doc0064,1,18,27,Pahuatlán,PER,1.0,en_core_web_sm,dev
+doc0064_m0004,doc0064,1,57,63,Puebla,LOC,1.0,en_core_web_sm,dev
+doc0064_m0005,doc0064,2,34,39,Otomi,PER,1.0,en_core_web_sm,dev
+doc0064_m0006,doc0064,3,0,11,San Pablito,LOC,1.0,en_core_web_sm,dev
+doc0064_m0007,doc0064,4,29,34,Nahua,ORG,1.0,en_core_web_sm,dev
+doc0064_m0008,doc0064,4,47,55,Guerrero,ORG,1.0,en_core_web_sm,dev
+doc0064_m0009,doc0064,5,64,71,Spanish,OTHER,1.0,en_core_web_sm,dev
+doc0064_m0010,doc0064,6,76,81,today,DATE,1.0,en_core_web_sm,dev
+doc0064_m0011,doc0064,6,186,203,the United States,LOC,1.0,en_core_web_sm,dev
+doc0065_m0000,doc0065,0,0,15,West Bank Story,ORG,1.0,en_core_web_sm,dev
+doc0065_m0001,doc0065,0,63,73,Ari Sandel,PER,1.0,en_core_web_sm,dev
+doc0065_m0002,doc0065,0,92,98,Sandel,PER,1.0,en_core_web_sm,dev
+doc0065_m0003,doc0065,0,103,110,Kim Ray,PER,1.0,en_core_web_sm,dev
+doc0065_m0004,doc0065,0,125,140,Pascal Vaguelsy,PER,1.0,en_core_web_sm,dev
+doc0065_m0005,doc0065,0,143,150,Amy Kim,PER,1.0,en_core_web_sm,dev
+doc0065_m0006,doc0065,0,153,166,Ashley Jordan,PER,1.0,en_core_web_sm,dev
+doc0065_m0007,doc0065,0,169,182,Ravi Malhotra,PER,1.0,en_core_web_sm,dev
+doc0065_m0008,doc0065,0,185,196,Bill Boland,PER,1.0,en_core_web_sm,dev
+doc0065_m0009,doc0065,0,229,245,Ramon Del Barrio,PER,1.0,en_core_web_sm,dev
+doc0065_m0010,doc0065,1,49,64,West Side Story,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0011,doc0065,1,101,106,Romeo,LOC,1.0,en_core_web_sm,dev
+doc0065_m0012,doc0065,1,111,117,Juliet,PER,1.0,en_core_web_sm,dev
+doc0065_m0013,doc0065,2,96,99,one,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0014,doc0065,2,100,107,Israeli,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0015,doc0065,2,122,133,Palestinian,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0016,doc0065,2,161,172,Kosher King,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0017,doc0065,2,179,195,"the "" Hummus Hut",ORG,1.0,en_core_web_sm,dev
+doc0065_m0018,doc0065,2,203,216,the West Bank,LOC,1.0,en_core_web_sm,dev
+doc0065_m0019,doc0065,3,15,26,Ben Newmark,PER,1.0,en_core_web_sm,dev
+doc0065_m0020,doc0065,3,34,37,IDF,ORG,1.0,en_core_web_sm,dev
+doc0065_m0021,doc0065,3,48,62,Noureen DeWulf,ORG,1.0,en_core_web_sm,dev
+doc0065_m0022,doc0065,3,70,81,Palestinian,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0023,doc0065,3,92,96,A.J.,PER,1.0,en_core_web_sm,dev
+doc0065_m0024,doc0065,4,14,21,Israeli,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0025,doc0065,4,45,55,Joey Naber,PER,1.0,en_core_web_sm,dev
+doc0065_m0026,doc0065,4,63,74,Palestinian,OTHER,1.0,en_core_web_sm,dev
+doc0065_m0027,doc0065,5,12,25,Santa Clarita,LOC,1.0,en_core_web_sm,dev
+doc0065_m0028,doc0065,5,28,38,California,LOC,1.0,en_core_web_sm,dev
+doc0065_m0029,doc0065,5,70,101,the 2005 Sundance Film Festival,LOC,1.0,en_core_web_sm,dev
+doc0065_m0030,doc0065,6,3,7,2007,DATE,1.0,en_core_web_sm,dev
+doc0065_m0031,doc0065,6,13,36,the 79th Academy Awards,ORG,1.0,en_core_web_sm,dev
+doc0065_m0032,doc0065,6,50,55,Oscar,PER,1.0,en_core_web_sm,dev
+doc0065_m0033,doc0065,6,72,99,Best Live Action Short Film,OTHER,1.0,en_core_web_sm,dev
+doc0066_m0000,doc0066,0,19,41,Sidney Cornwallis Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0001,doc0066,0,56,59,DSO,ORG,1.0,en_core_web_sm,dev
+doc0066_m0002,doc0066,0,62,73,3 June 1870,DATE,1.0,en_core_web_sm,dev
+doc0066_m0003,doc0066,0,79,92,December 1938,DATE,1.0,en_core_web_sm,dev
+doc0066_m0004,doc0066,0,103,110,British,OTHER,1.0,en_core_web_sm,dev
+doc0066_m0005,doc0066,0,135,147,Conservative,OTHER,1.0,en_core_web_sm,dev
+doc0066_m0006,doc0066,1,0,4,Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0007,doc0066,1,13,19,second,OTHER,1.0,en_core_web_sm,dev
+doc0066_m0008,doc0066,1,27,38,Arthur Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0009,doc0066,1,45,58,Viscount Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0010,doc0066,1,72,92,the House of Commons,ORG,1.0,en_core_web_sm,dev
+doc0066_m0011,doc0066,1,136,147,Robert Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0012,doc0066,1,150,152,Bt,LOC,1.0,en_core_web_sm,dev
+doc0066_m0013,doc0066,2,38,63,William Stratford Dugdale,PER,1.0,en_core_web_sm,dev
+doc0066_m0014,doc0066,3,0,4,Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0015,doc0066,3,22,32,Parliament,ORG,1.0,en_core_web_sm,dev
+doc0066_m0016,doc0066,3,46,63,bretween 1918 and,DATE,1.0,en_core_web_sm,dev
+doc0066_m0017,doc0066,3,64,68,1922,DATE,1.0,en_core_web_sm,dev
+doc0066_m0018,doc0066,4,25,41,the British Army,ORG,1.0,en_core_web_sm,dev
+doc0066_m0019,doc0066,5,3,7,1936,DATE,1.0,en_core_web_sm,dev
+doc0066_m0020,doc0066,5,25,32,Baronet,LOC,1.0,en_core_web_sm,dev
+doc0066_m0021,doc0066,5,38,46,Eyeworth,LOC,1.0,en_core_web_sm,dev
+doc0066_m0022,doc0066,5,50,63,the County of,LOC,1.0,en_core_web_sm,dev
+doc0066_m0023,doc0066,5,64,71,Bedford,LOC,1.0,en_core_web_sm,dev
+doc0066_m0024,doc0066,6,0,4,Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0025,doc0066,6,13,26,Lady Adelaide,PER,1.0,en_core_web_sm,dev
+doc0066_m0026,doc0066,6,27,41,Margaret Delia,PER,1.0,en_core_web_sm,dev
+doc0066_m0027,doc0066,6,56,71,Charles Spencer,PER,1.0,en_core_web_sm,dev
+doc0066_m0028,doc0066,6,74,90,6th Earl Spencer,PER,1.0,en_core_web_sm,dev
+doc0066_m0029,doc0066,6,96,100,1914,DATE,1.0,en_core_web_sm,dev
+doc0066_m0030,doc0066,7,11,24,December 1938,DATE,1.0,en_core_web_sm,dev
+doc0066_m0031,doc0066,7,32,34,68,DATE,1.0,en_core_web_sm,dev
+doc0066_m0032,doc0066,8,0,9,Lady Peel,PER,1.0,en_core_web_sm,dev
+doc0066_m0033,doc0066,8,20,28,19 years,DATE,1.0,en_core_web_sm,dev
+doc0066_m0034,doc0066,8,64,76,January 1981,DATE,1.0,en_core_web_sm,dev
+doc0066_m0035,doc0066,8,84,86,91,DATE,1.0,en_core_web_sm,dev
+doc0067_m0000,doc0067,0,0,20,Newell Convers Wyeth,ORG,1.0,en_core_web_sm,dev
+doc0067_m0001,doc0067,0,23,40,"October 22 , 1882",DATE,1.0,en_core_web_sm,dev
+doc0067_m0002,doc0067,0,43,60,"October 19 , 1945",DATE,1.0,en_core_web_sm,dev
+doc0067_m0003,doc0067,0,74,85,N. C. Wyeth,PER,1.0,en_core_web_sm,dev
+doc0067_m0004,doc0067,0,95,103,American,OTHER,1.0,en_core_web_sm,dev
+doc0067_m0005,doc0067,1,27,38,Howard Pyle,PER,1.0,en_core_web_sm,dev
+doc0067_m0006,doc0067,1,57,64,America,LOC,1.0,en_core_web_sm,dev
+doc0067_m0007,doc0067,2,22,27,Wyeth,PER,1.0,en_core_web_sm,dev
+doc0067_m0008,doc0067,2,36,46,"over 3,000",OTHER,1.0,en_core_web_sm,dev
+doc0067_m0009,doc0067,2,73,76,112,OTHER,1.0,en_core_web_sm,dev
+doc0067_m0010,doc0067,2,85,87,25,OTHER,1.0,en_core_web_sm,dev
+doc0067_m0011,doc0067,2,100,108,Scribner,PER,1.0,en_core_web_sm,dev
+doc0067_m0012,doc0067,2,114,135,the Scribner Classics,ORG,1.0,en_core_web_sm,dev
+doc0067_m0013,doc0067,3,4,9,first,OTHER,1.0,en_core_web_sm,dev
+doc0067_m0014,doc0067,3,21,36,Treasure Island,LOC,1.0,en_core_web_sm,dev
+doc0067_m0015,doc0067,4,0,5,Wyeth,PER,1.0,en_core_web_sm,dev
+doc0067_m0016,doc0067,6,0,5,Wyeth,PER,1.0,en_core_web_sm,dev
+doc0067_m0017,doc0067,6,92,96,1908,DATE,1.0,en_core_web_sm,dev
+doc0067_m0018,doc0067,7,20,32,Andrew Wyeth,PER,1.0,en_core_web_sm,dev
+doc0067_m0019,doc0067,7,56,67,Jamie Wyeth,PER,1.0,en_core_web_sm,dev
+doc0067_m0020,doc0067,7,81,89,American,OTHER,1.0,en_core_web_sm,dev
+doc0068_m0000,doc0068,0,2,31,The Murders in the Rue Morgue,OTHER,1.0,en_core_web_sm,dev
+doc0068_m0001,doc0068,0,54,69,Edgar Allan Poe,PER,1.0,en_core_web_sm,dev
+doc0068_m0002,doc0068,0,83,101,Graham 's Magazine,ORG,1.0,en_core_web_sm,dev
+doc0068_m0003,doc0068,0,105,109,1841,DATE,1.0,en_core_web_sm,dev
+doc0068_m0004,doc0068,1,30,35,first,OTHER,1.0,en_core_web_sm,dev
+doc0068_m0005,doc0068,1,61,64,Poe,PER,1.0,en_core_web_sm,dev
+doc0068_m0006,doc0068,2,0,16,C. Auguste Dupin,PER,1.0,en_core_web_sm,dev
+doc0068_m0007,doc0068,2,29,34,Paris,LOC,1.0,en_core_web_sm,dev
+doc0068_m0008,doc0068,2,82,85,two,OTHER,1.0,en_core_web_sm,dev
+doc0068_m0009,doc0068,4,22,27,Dupin,ORG,1.0,en_core_web_sm,dev
+doc0068_m0010,doc0068,5,7,12,first,OTHER,1.0,en_core_web_sm,dev
+doc0068_m0011,doc0068,5,35,38,Poe,PER,1.0,en_core_web_sm,dev
+doc0068_m0012,doc0068,5,42,47,Dupin,ORG,1.0,en_core_web_sm,dev
+doc0068_m0013,doc0068,5,159,165,Holmes,PER,1.0,en_core_web_sm,dev
+doc0068_m0014,doc0068,5,170,184,Hercule Poirot,PER,1.0,en_core_web_sm,dev
+doc0068_m0015,doc0068,6,45,48,Poe,PER,1.0,en_core_web_sm,dev
+doc0068_m0016,doc0068,7,0,5,Dupin,ORG,1.0,en_core_web_sm,dev
+doc0068_m0017,doc0068,7,29,55,The Mystery of Marie Rogêt,OTHER,1.0,en_core_web_sm,dev
+doc0068_m0018,doc0068,7,64,84,The Purloined Letter,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0000,doc0069,0,26,31,Chūbu,LOC,1.0,en_core_web_sm,dev
+doc0069_m0001,doc0069,0,43,49,Kansai,LOC,1.0,en_core_web_sm,dev
+doc0069_m0002,doc0069,0,60,65,Japan,LOC,1.0,en_core_web_sm,dev
+doc0069_m0003,doc0069,0,82,99,the Pacific Ocean,LOC,1.0,en_core_web_sm,dev
+doc0069_m0004,doc0069,1,24,31,Tōkaidō,ORG,1.0,en_core_web_sm,dev
+doc0069_m0005,doc0069,1,34,37,one,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0006,doc0069,1,49,53,Five,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0007,doc0069,2,151,159,Japanese,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0008,doc0069,2,206,214,Shizuoka,LOC,1.0,en_core_web_sm,dev
+doc0069_m0009,doc0069,2,217,222,Aichi,PER,1.0,en_core_web_sm,dev
+doc0069_m0010,doc0069,2,225,229,Gifu,PER,1.0,en_core_web_sm,dev
+doc0069_m0011,doc0069,3,40,46,Nagoya,LOC,1.0,en_core_web_sm,dev
+doc0069_m0012,doc0069,3,51,79,the Chūkyō Metropolitan Area,ORG,1.0,en_core_web_sm,dev
+doc0069_m0013,doc0069,3,82,106,Nagoya Metropolitan Area,ORG,1.0,en_core_web_sm,dev
+doc0069_m0014,doc0069,3,156,161,Japan,LOC,1.0,en_core_web_sm,dev
+doc0069_m0015,doc0069,3,165,170,third,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0016,doc0069,4,95,100,three,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0017,doc0069,4,125,131,Nagoya,LOC,1.0,en_core_web_sm,dev
+doc0069_m0018,doc0069,4,142,147,Aichi,PER,1.0,en_core_web_sm,dev
+doc0069_m0019,doc0069,4,150,154,Gifu,PER,1.0,en_core_web_sm,dev
+doc0069_m0020,doc0069,4,161,164,Mie,PER,1.0,en_core_web_sm,dev
+doc0069_m0021,doc0069,4,209,215,Chūkyō,ORG,1.0,en_core_web_sm,dev
+doc0069_m0022,doc0069,5,0,5,Tōkai,ORG,1.0,en_core_web_sm,dev
+doc0069_m0023,doc0069,5,81,86,Japan,LOC,1.0,en_core_web_sm,dev
+doc0069_m0024,doc0069,7,4,9,Tōkai,ORG,1.0,en_core_web_sm,dev
+doc0069_m0025,doc0069,7,91,94,two,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0026,doc0069,7,116,120,1944,DATE,1.0,en_core_web_sm,dev
+doc0069_m0027,doc0069,7,143,151,Tonankai,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0028,doc0069,7,171,175,1945,DATE,1.0,en_core_web_sm,dev
+doc0069_m0029,doc0069,7,198,204,Mikawa,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0030,doc0069,8,22,32,Kiyoo Mogi,ORG,1.0,en_core_web_sm,dev
+doc0069_m0031,doc0069,8,132,135,8.0,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0032,doc0069,9,0,6,Nagoya,LOC,1.0,en_core_web_sm,dev
+doc0069_m0033,doc0069,9,9,17,Shizuoka,LOC,1.0,en_core_web_sm,dev
+doc0069_m0034,doc0069,9,99,120,the tens of thousands,OTHER,1.0,en_core_web_sm,dev
+doc0069_m0035,doc0069,10,0,52,The Coordinating Committee for Earthquake Prediction,ORG,1.0,en_core_web_sm,dev
+doc0069_m0036,doc0069,10,113,117,1970,DATE,1.0,en_core_web_sm,dev
+doc0069_m0037,doc0069,10,177,181,1974,DATE,1.0,en_core_web_sm,dev
+doc0070_m0000,doc0070,0,4,7,six,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0001,doc0070,0,27,38,1007 - 1012,DATE,1.0,en_core_web_sm,dev
+doc0070_m0002,doc0070,0,79,100,Johann Sebastian Bach,PER,1.0,en_core_web_sm,dev
+doc0070_m0003,doc0070,2,0,4,Bach,PER,1.0,en_core_web_sm,dev
+doc0070_m0004,doc0070,2,38,58,the period 1717 – 23,DATE,1.0,en_core_web_sm,dev
+doc0070_m0005,doc0070,2,96,102,Köthen,LOC,1.0,en_core_web_sm,dev
+doc0070_m0006,doc0070,3,51,55,Bach,PER,1.0,en_core_web_sm,dev
+doc0070_m0007,doc0070,3,103,117,Basso ( Suites,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0008,doc0070,4,95,109,three- to four,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0009,doc0070,5,14,21,Baroque,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0010,doc0070,5,180,183,six,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0011,doc0070,5,246,249,two,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0012,doc0070,5,261,264,two,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0013,doc0070,5,277,280,two,OTHER,1.0,en_core_web_sm,dev
+doc0070_m0014,doc0070,6,4,8,Bach,PER,1.0,en_core_web_sm,dev
+doc0070_m0015,doc0070,7,0,15,Wilfrid Mellers,ORG,1.0,en_core_web_sm,dev
+doc0070_m0016,doc0070,7,34,38,1980,DATE,1.0,en_core_web_sm,dev
+doc0070_m0017,doc0070,8,263,275,Pablo Casals,ORG,1.0,en_core_web_sm,dev
+doc0070_m0018,doc0070,8,279,301,the early 20th century,DATE,1.0,en_core_web_sm,dev
+doc0070_m0019,doc0070,9,157,161,Bach,PER,1.0,en_core_web_sm,dev
+doc0071_m0000,doc0071,0,0,35,Escuela Latinoamericana de Medicina,PER,1.0,en_core_web_sm,dev
+doc0071_m0001,doc0071,0,38,42,ELAM,ORG,1.0,en_core_web_sm,dev
+doc0071_m0002,doc0071,0,56,99,Escuela Latinoamericana de Ciencias Médicas,PER,1.0,en_core_web_sm,dev
+doc0071_m0003,doc0071,0,105,112,Spanish,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0004,doc0071,0,118,125,English,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0005,doc0071,0,128,161,Latin American School of Medicine,ORG,1.0,en_core_web_sm,dev
+doc0071_m0006,doc0071,0,164,168,LASM,ORG,1.0,en_core_web_sm,dev
+doc0071_m0007,doc0071,0,182,223,Latin American School of Medical Sciences,ORG,1.0,en_core_web_sm,dev
+doc0071_m0008,doc0071,0,271,275,Cuba,LOC,1.0,en_core_web_sm,dev
+doc0071_m0009,doc0071,0,304,309,Cuban,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0010,doc0071,1,15,19,1999,DATE,1.0,en_core_web_sm,dev
+doc0071_m0011,doc0071,1,40,45,Cuban,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0012,doc0071,1,59,63,ELAM,ORG,1.0,en_core_web_sm,dev
+doc0071_m0013,doc0071,1,160,180,"approximately 19,550",OTHER,1.0,en_core_web_sm,dev
+doc0071_m0014,doc0071,1,195,198,110,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0015,doc0071,1,233,237,2013,DATE,1.0,en_core_web_sm,dev
+doc0071_m0016,doc0071,2,59,63,Cuba,LOC,1.0,en_core_web_sm,dev
+doc0071_m0017,doc0071,2,85,98,Latin America,LOC,1.0,en_core_web_sm,dev
+doc0071_m0018,doc0071,2,107,116,Caribbean,LOC,1.0,en_core_web_sm,dev
+doc0071_m0019,doc0071,2,128,134,Africa,LOC,1.0,en_core_web_sm,dev
+doc0071_m0020,doc0071,2,139,143,Asia,LOC,1.0,en_core_web_sm,dev
+doc0071_m0021,doc0071,3,33,50,the United States,LOC,1.0,en_core_web_sm,dev
+doc0071_m0022,doc0071,3,53,55,91,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0023,doc0071,3,87,99,January 2007,DATE,1.0,en_core_web_sm,dev
+doc0071_m0024,doc0071,5,3,7,ELAM,ORG,1.0,en_core_web_sm,dev
+doc0071_m0025,doc0071,5,38,47,Venezuela,LOC,1.0,en_core_web_sm,dev
+doc0071_m0026,doc0071,5,72,76,Guri,LOC,1.0,en_core_web_sm,dev
+doc0071_m0027,doc0071,5,79,86,Bolívar,LOC,1.0,en_core_web_sm,dev
+doc0071_m0028,doc0071,5,89,98,Venezuela,LOC,1.0,en_core_web_sm,dev
+doc0071_m0029,doc0071,5,124,136,October 2006,DATE,1.0,en_core_web_sm,dev
+doc0071_m0030,doc0071,6,17,26,only half,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0031,doc0071,6,39,52,November 2008,DATE,1.0,en_core_web_sm,dev
+doc0071_m0032,doc0071,7,20,60,Escuela Latinoamericana de Medicina A.P.,PER,1.0,en_core_web_sm,dev
+doc0071_m0033,doc0071,8,0,8,Réverénd,LOC,1.0,en_core_web_sm,dev
+doc0071_m0034,doc0071,8,15,21,French,OTHER,1.0,en_core_web_sm,dev
+doc0071_m0035,doc0071,8,32,59,Alejandro Próspero Réverénd,PER,1.0,en_core_web_sm,dev
+doc0072_m0000,doc0072,0,24,30,second,OTHER,1.0,en_core_web_sm,dev
+doc0072_m0001,doc0072,0,46,54,Simpsons,ORG,1.0,en_core_web_sm,dev
+doc0072_m0002,doc0072,0,57,73,twentieth season,DATE,1.0,en_core_web_sm,dev
+doc0072_m0003,doc0072,1,3,8,first,OTHER,1.0,en_core_web_sm,dev
+doc0072_m0004,doc0072,1,22,25,Fox,ORG,1.0,en_core_web_sm,dev
+doc0072_m0005,doc0072,1,37,54,the United States,LOC,1.0,en_core_web_sm,dev
+doc0072_m0006,doc0072,1,58,74,"October 5 , 2008",DATE,1.0,en_core_web_sm,dev
+doc0072_m0007,doc0072,2,0,4,Bart,PER,1.0,en_core_web_sm,dev
+doc0072_m0008,doc0072,3,27,31,Bart,PER,1.0,en_core_web_sm,dev
+doc0072_m0009,doc0072,3,56,67,Denis Leary,PER,1.0,en_core_web_sm,dev
+doc0072_m0010,doc0072,4,12,17,Leary,LOC,1.0,en_core_web_sm,dev
+doc0072_m0011,doc0072,4,82,86,Bart,PER,1.0,en_core_web_sm,dev
+doc0072_m0012,doc0072,4,117,121,Bart,PER,1.0,en_core_web_sm,dev
+doc0072_m0013,doc0072,4,171,183,Machu Picchu,PER,1.0,en_core_web_sm,dev
+doc0072_m0014,doc0072,4,186,190,Peru,LOC,1.0,en_core_web_sm,dev
+doc0072_m0015,doc0072,5,0,5,Leary,LOC,1.0,en_core_web_sm,dev
+doc0072_m0016,doc0072,5,10,22,Brian Grazer,PER,1.0,en_core_web_sm,dev
+doc0072_m0017,doc0072,5,48,73,When You Dish Upon a Star,OTHER,1.0,en_core_web_sm,dev
+doc0072_m0018,doc0072,6,19,35,Raymond S. Persi,PER,1.0,en_core_web_sm,dev
+doc0072_m0019,doc0072,6,51,61,John Frink,PER,1.0,en_core_web_sm,dev
+doc0073_m0000,doc0073,0,0,15,Philip Lodewijk,PER,1.0,en_core_web_sm,dev
+doc0073_m0001,doc0073,0,16,36,Jacob Frederik Sadée,PER,1.0,en_core_web_sm,dev
+doc0073_m0002,doc0073,0,39,54,7 February 1837,DATE,1.0,en_core_web_sm,dev
+doc0073_m0003,doc0073,0,67,83,14 December 1904,DATE,1.0,en_core_web_sm,dev
+doc0073_m0004,doc0073,0,84,93,The Hague,LOC,1.0,en_core_web_sm,dev
+doc0073_m0005,doc0073,0,124,140,the Hague School,ORG,1.0,en_core_web_sm,dev
+doc0073_m0006,doc0073,1,26,39,the age of 20,DATE,1.0,en_core_web_sm,dev
+doc0073_m0007,doc0073,2,14,23,The Hague,LOC,1.0,en_core_web_sm,dev
+doc0073_m0008,doc0073,2,36,43,Academy,ORG,1.0,en_core_web_sm,dev
+doc0073_m0009,doc0073,2,79,83,Berg,PER,1.0,en_core_web_sm,dev
+doc0073_m0010,doc0073,2,93,97,1861,DATE,1.0,en_core_web_sm,dev
+doc0073_m0011,doc0073,3,3,7,1866,DATE,1.0,en_core_web_sm,dev
+doc0073_m0012,doc0073,3,32,61,Julius van de Sande Bakhuyzen,PER,1.0,en_core_web_sm,dev
+doc0073_m0013,doc0073,4,19,29,Düsseldorf,PER,1.0,en_core_web_sm,dev
+doc0073_m0014,doc0073,4,51,62,some months,DATE,1.0,en_core_web_sm,dev
+doc0073_m0015,doc0073,5,80,85,daily,DATE,1.0,en_core_web_sm,dev
+doc0073_m0016,doc0073,6,3,15,Scheveningen,ORG,1.0,en_core_web_sm,dev
+doc0073_m0017,doc0073,9,39,56,the Pas de Calais,ORG,1.0,en_core_web_sm,dev
+doc0073_m0018,doc0073,9,74,80,France,LOC,1.0,en_core_web_sm,dev
+doc0073_m0019,doc0073,9,83,90,Germany,LOC,1.0,en_core_web_sm,dev
+doc0073_m0020,doc0073,9,93,100,Belgium,LOC,1.0,en_core_web_sm,dev
+doc0073_m0021,doc0073,9,105,110,Italy,LOC,1.0,en_core_web_sm,dev
+doc0073_m0022,doc0073,10,0,5,Sadée,ORG,1.0,en_core_web_sm,dev
+doc0073_m0023,doc0073,10,19,28,Amsterdam,LOC,1.0,en_core_web_sm,dev
+doc0073_m0024,doc0073,10,31,40,Rotterdam,PER,1.0,en_core_web_sm,dev
+doc0073_m0025,doc0073,10,45,54,The Hague,LOC,1.0,en_core_web_sm,dev
+doc0073_m0026,doc0073,10,58,79,the years 1853 – 1903,DATE,1.0,en_core_web_sm,dev
+doc0073_m0027,doc0073,10,105,109,Arte,PER,1.0,en_core_web_sm,dev
+doc0073_m0028,doc0073,10,113,122,Amicitiae,LOC,1.0,en_core_web_sm,dev
+doc0073_m0029,doc0073,10,126,135,Amsterdam,LOC,1.0,en_core_web_sm,dev
+doc0073_m0030,doc0073,11,13,37,the Academy in The Hague,ORG,1.0,en_core_web_sm,dev
+doc0073_m0031,doc0073,11,51,70,Hendrikus M. Horrix,PER,1.0,en_core_web_sm,dev
+doc0073_m0032,doc0073,11,73,77,1845,DATE,1.0,en_core_web_sm,dev
+doc0073_m0033,doc0073,11,80,84,1923,DATE,1.0,en_core_web_sm,dev
+doc0074_m0000,doc0074,0,0,21,David Michael Draiman,PER,1.0,en_core_web_sm,dev
+doc0074_m0001,doc0074,0,29,44,"March 13 , 1973",DATE,1.0,en_core_web_sm,dev
+doc0074_m0002,doc0074,0,53,61,American,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0003,doc0074,0,120,129,Disturbed,ORG,1.0,en_core_web_sm,dev
+doc0074_m0004,doc0074,0,150,156,Device,ORG,1.0,en_core_web_sm,dev
+doc0074_m0005,doc0074,2,3,16,November 2006,DATE,1.0,en_core_web_sm,dev
+doc0074_m0006,doc0074,2,19,26,Draiman,PER,1.0,en_core_web_sm,dev
+doc0074_m0007,doc0074,2,44,46,42,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0008,doc0074,2,73,76,100,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0009,doc0074,3,28,37,Disturbed,ORG,1.0,en_core_web_sm,dev
+doc0074_m0010,doc0074,3,77,84,Stupify,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0011,doc0074,3,105,113,Sickness,ORG,1.0,en_core_web_sm,dev
+doc0074_m0012,doc0074,3,145,160,Inside the Fire,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0013,doc0074,4,3,15,October 2011,DATE,1.0,en_core_web_sm,dev
+doc0074_m0014,doc0074,5,21,39,the following year,DATE,1.0,en_core_web_sm,dev
+doc0074_m0015,doc0074,5,103,115,Geno Lenardo,PER,1.0,en_core_web_sm,dev
+doc0074_m0016,doc0074,5,130,136,Filter,ORG,1.0,en_core_web_sm,dev
+doc0074_m0017,doc0074,6,3,12,June 2015,DATE,1.0,en_core_web_sm,dev
+doc0074_m0018,doc0074,6,15,24,Disturbed,ORG,1.0,en_core_web_sm,dev
+doc0074_m0019,doc0074,6,40,45,first,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0020,doc0074,6,82,98,The Vengeful One,OTHER,1.0,en_core_web_sm,dev
+doc0074_m0021,doc0074,7,22,35,a year before,DATE,1.0,en_core_web_sm,dev
+doc0074_m0022,doc0074,7,80,92,Immortalized,PER,1.0,en_core_web_sm,dev
+doc0075_m0000,doc0075,0,0,31,Hewanorra International Airport,LOC,1.0,en_core_web_sm,dev
+doc0075_m0001,doc0075,0,47,65,Vieux Fort Quarter,LOC,1.0,en_core_web_sm,dev
+doc0075_m0002,doc0075,0,68,79,Saint Lucia,PER,1.0,en_core_web_sm,dev
+doc0075_m0003,doc0075,0,89,98,Caribbean,LOC,1.0,en_core_web_sm,dev
+doc0075_m0004,doc0075,0,118,132,Saint Lucia 's,PER,1.0,en_core_web_sm,dev
+doc0075_m0005,doc0075,0,133,136,two,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0006,doc0075,0,164,206,the Saint Lucia Air and Seaports Authority,ORG,1.0,en_core_web_sm,dev
+doc0075_m0007,doc0075,0,209,215,SLASPA,ORG,1.0,en_core_web_sm,dev
+doc0075_m0008,doc0075,1,43,53,about 53.4,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0009,doc0075,1,61,70,33.2   mi,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0010,doc0075,1,97,105,Castries,ORG,1.0,en_core_web_sm,dev
+doc0075_m0011,doc0075,2,17,30,Fire Category,ORG,1.0,en_core_web_sm,dev
+doc0075_m0012,doc0075,2,55,62,"500,000",OTHER,1.0,en_core_web_sm,dev
+doc0075_m0013,doc0075,2,74,80,a year,DATE,1.0,en_core_web_sm,dev
+doc0075_m0014,doc0075,2,101,107,Boeing,ORG,1.0,en_core_web_sm,dev
+doc0075_m0015,doc0075,2,108,111,747,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0016,doc0075,2,114,120,Airbus,ORG,1.0,en_core_web_sm,dev
+doc0075_m0017,doc0075,2,121,125,A330,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0018,doc0075,2,128,134,Airbus,ORG,1.0,en_core_web_sm,dev
+doc0075_m0019,doc0075,2,135,139,A340,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0020,doc0075,2,142,148,Boeing,ORG,1.0,en_core_web_sm,dev
+doc0075_m0021,doc0075,2,149,152,777,OTHER,1.0,en_core_web_sm,dev
+doc0075_m0022,doc0075,3,39,66,Caribbean Dispatch Services,ORG,1.0,en_core_web_sm,dev
+doc0075_m0023,doc0075,4,33,61,George F. L. Charles Airport,PER,1.0,en_core_web_sm,dev
+doc0075_m0024,doc0075,4,78,86,Castries,ORG,1.0,en_core_web_sm,dev
+doc0076_m0000,doc0076,0,0,19,Bear Valley Springs,ORG,1.0,en_core_web_sm,dev
+doc0076_m0001,doc0076,0,53,64,Kern County,LOC,1.0,en_core_web_sm,dev
+doc0076_m0002,doc0076,0,67,77,California,LOC,1.0,en_core_web_sm,dev
+doc0076_m0003,doc0076,0,80,93,United States,LOC,1.0,en_core_web_sm,dev
+doc0076_m0004,doc0076,1,0,19,Bear Valley Springs,ORG,1.0,en_core_web_sm,dev
+doc0076_m0005,doc0076,1,26,49,the Tehachapi Mountains,LOC,1.0,en_core_web_sm,dev
+doc0076_m0006,doc0076,1,77,86,Tehachapi,LOC,1.0,en_core_web_sm,dev
+doc0076_m0007,doc0076,2,31,44,Bear Mountain,ORG,1.0,en_core_web_sm,dev
+doc0076_m0008,doc0076,3,47,64,the winter months,DATE,1.0,en_core_web_sm,dev
+doc0076_m0009,doc0076,3,100,117,the summer months,DATE,1.0,en_core_web_sm,dev
+doc0076_m0010,doc0076,4,19,24,"5,172",OTHER,1.0,en_core_web_sm,dev
+doc0076_m0011,doc0076,4,32,36,2010,DATE,1.0,en_core_web_sm,dev
+doc0076_m0012,doc0076,4,54,59,"4,232",OTHER,1.0,en_core_web_sm,dev
+doc0076_m0013,doc0076,4,67,71,2000,DATE,1.0,en_core_web_sm,dev
+doc0076_m0014,doc0076,5,27,58,the United States Census Bureau,ORG,1.0,en_core_web_sm,dev
+doc0076_m0015,doc0076,5,71,90,Bear Valley Springs,LOC,1.0,en_core_web_sm,dev
+doc0076_m0016,doc0076,5,124,127,CDP,ORG,1.0,en_core_web_sm,dev
+doc0077_m0000,doc0077,0,0,4,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0001,doc0077,0,14,23,Taiwanese,OTHER,1.0,en_core_web_sm,dev
+doc0077_m0002,doc0077,0,24,28,five,OTHER,1.0,en_core_web_sm,dev
+doc0077_m0003,doc0077,0,35,43,Mandopop,LOC,1.0,en_core_web_sm,dev
+doc0077_m0004,doc0077,0,69,73,2002,DATE,1.0,en_core_web_sm,dev
+doc0077_m0005,doc0077,0,107,111,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0006,doc0077,1,11,15,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0007,doc0077,1,65,69,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0008,doc0077,2,32,37,Chris,PER,1.0,en_core_web_sm,dev
+doc0077_m0009,doc0077,2,52,55,Max,PER,1.0,en_core_web_sm,dev
+doc0077_m0010,doc0077,2,74,78,Tomi,ORG,1.0,en_core_web_sm,dev
+doc0077_m0011,doc0077,2,93,100,Michael,PER,1.0,en_core_web_sm,dev
+doc0077_m0012,doc0077,3,11,15,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0013,doc0077,3,34,40,Taiwan,LOC,1.0,en_core_web_sm,dev
+doc0077_m0014,doc0077,3,70,84,Mainland China,LOC,1.0,en_core_web_sm,dev
+doc0077_m0015,doc0077,3,87,96,Hong Kong,LOC,1.0,en_core_web_sm,dev
+doc0077_m0016,doc0077,3,116,123,Chinese,OTHER,1.0,en_core_web_sm,dev
+doc0077_m0017,doc0077,4,39,41,38,OTHER,1.0,en_core_web_sm,dev
+doc0077_m0018,doc0077,4,52,58,Taiwan,LOC,1.0,en_core_web_sm,dev
+doc0077_m0019,doc0077,4,62,68,Hit Fm,PER,1.0,en_core_web_sm,dev
+doc0077_m0020,doc0077,4,80,83,100,OTHER,1.0,en_core_web_sm,dev
+doc0077_m0021,doc0077,4,121,125,2002,DATE,1.0,en_core_web_sm,dev
+doc0077_m0022,doc0077,5,3,16,20 March 2007,DATE,1.0,en_core_web_sm,dev
+doc0077_m0023,doc0077,5,33,37,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0024,doc0077,6,28,46,the next few years,DATE,1.0,en_core_web_sm,dev
+doc0077_m0025,doc0077,7,3,13,early 2010,DATE,1.0,en_core_web_sm,dev
+doc0077_m0026,doc0077,7,16,20,Shin,PER,1.0,en_core_web_sm,dev
+doc0077_m0027,doc0077,7,48,58,Liu Wenjie,PER,1.0,en_core_web_sm,dev
+doc0078_m0000,doc0078,0,4,16,Orange Grove,LOC,1.0,en_core_web_sm,dev
+doc0078_m0001,doc0078,0,51,60,Australia,LOC,1.0,en_core_web_sm,dev
+doc0078_m0002,doc0078,0,88,107,the New South Wales,ORG,1.0,en_core_web_sm,dev
+doc0078_m0003,doc0078,0,114,136,Australian Labor Party,ORG,1.0,en_core_web_sm,dev
+doc0078_m0004,doc0078,0,179,198,The Westfield Group,ORG,1.0,en_core_web_sm,dev
+doc0078_m0005,doc0078,1,37,41,2004,DATE,1.0,en_core_web_sm,dev
+doc0078_m0006,doc0078,1,70,82,Orange Grove,LOC,1.0,en_core_web_sm,dev
+doc0078_m0007,doc0078,1,141,158,approximately 200,OTHER,1.0,en_core_web_sm,dev
+doc0078_m0008,doc0078,2,0,9,Westfield,PER,1.0,en_core_web_sm,dev
+doc0078_m0009,doc0078,2,86,98,Orange Grove,LOC,1.0,en_core_web_sm,dev
+doc0078_m0010,doc0078,3,25,34,Westfield,ORG,1.0,en_core_web_sm,dev
+doc0078_m0011,doc0078,3,46,68,Liverpool City Council,ORG,1.0,en_core_web_sm,dev
+doc0078_m0012,doc0078,3,76,92,State Government,ORG,1.0,en_core_web_sm,dev
+doc0078_m0013,doc0078,4,0,20,The State Government,ORG,1.0,en_core_web_sm,dev
+doc0078_m0014,doc0078,4,138,150,Orange Grove,LOC,1.0,en_core_web_sm,dev
+doc0078_m0015,doc0078,6,98,106,Bob Carr,PER,1.0,en_core_web_sm,dev
+doc0078_m0016,doc0078,6,141,150,Westfield,ORG,1.0,en_core_web_sm,dev
+doc0078_m0017,doc0078,6,206,215,Westfield,LOC,1.0,en_core_web_sm,dev
+doc0078_m0018,doc0078,7,61,106,the Independent Commission Against Corruption,ORG,1.0,en_core_web_sm,dev
+doc0078_m0019,doc0078,8,31,35,2005,DATE,1.0,en_core_web_sm,dev
+doc0078_m0020,doc0078,9,14,24,Commission,ORG,1.0,en_core_web_sm,dev
+doc0078_m0021,doc0078,9,46,60,NSW Government,ORG,1.0,en_core_web_sm,dev
+doc0078_m0022,doc0078,10,7,19,Nick Greiner,PER,1.0,en_core_web_sm,dev
+doc0078_m0023,doc0078,10,23,27,1992,DATE,1.0,en_core_web_sm,dev
+doc0078_m0024,doc0078,10,32,47,Barry O'Farrell,PER,1.0,en_core_web_sm,dev
+doc0078_m0025,doc0078,10,51,55,2014,DATE,1.0,en_core_web_sm,dev
+doc0078_m0026,doc0078,10,62,74,Orange Grove,LOC,1.0,en_core_web_sm,dev
+doc0078_m0027,doc0078,10,129,132,Bob,PER,1.0,en_core_web_sm,dev
+doc0078_m0028,doc0078,10,135,139,Carr,PER,1.0,en_core_web_sm,dev
+doc0078_m0029,doc0078,10,170,174,ICAC,ORG,1.0,en_core_web_sm,dev
+doc0078_m0030,doc0078,10,184,188,Carr,PER,1.0,en_core_web_sm,dev
+doc0078_m0031,doc0078,10,236,240,ICAC,ORG,1.0,en_core_web_sm,dev
+doc0078_m0032,doc0078,10,265,277,Orange Grove,LOC,1.0,en_core_web_sm,dev
+doc0079_m0000,doc0079,0,0,18,Google Springboard,ORG,1.0,en_core_web_sm,dev
+doc0079_m0001,doc0079,0,25,27,AI,LOC,1.0,en_core_web_sm,dev
+doc0079_m0002,doc0079,0,150,156,Google,OTHER,1.0,en_core_web_sm,dev
+doc0079_m0003,doc0079,0,200,205,Gmail,PER,1.0,en_core_web_sm,dev
+doc0079_m0004,doc0079,0,208,219,Google Docs,OTHER,1.0,en_core_web_sm,dev
+doc0079_m0005,doc0079,0,222,234,Google Drive,LOC,1.0,en_core_web_sm,dev
+doc0079_m0006,doc0079,0,244,252,Calendar,PER,1.0,en_core_web_sm,dev
+doc0079_m0007,doc0079,0,255,270,Google Contacts,ORG,1.0,en_core_web_sm,dev
+doc0079_m0008,doc0079,1,119,135,Machine Learning,PER,1.0,en_core_web_sm,dev
+doc0079_m0009,doc0079,2,33,45,Google Sites,ORG,1.0,en_core_web_sm,dev
+doc0079_m0010,doc0079,3,102,113,Google Docs,OTHER,1.0,en_core_web_sm,dev
+doc0079_m0011,doc0079,3,116,124,Calendar,PER,1.0,en_core_web_sm,dev
+doc0080_m0000,doc0080,0,0,4,WACP,ORG,1.0,en_core_web_sm,dev
+doc0080_m0001,doc0080,0,19,22,VHF,ORG,1.0,en_core_web_sm,dev
+doc0080_m0002,doc0080,0,39,40,4,OTHER,1.0,en_core_web_sm,dev
+doc0080_m0003,doc0080,0,92,105,Atlantic City,LOC,1.0,en_core_web_sm,dev
+doc0080_m0004,doc0080,0,108,118,New Jersey,LOC,1.0,en_core_web_sm,dev
+doc0080_m0005,doc0080,0,121,134,United States,LOC,1.0,en_core_web_sm,dev
+doc0080_m0006,doc0080,0,154,164,New Jersey,LOC,1.0,en_core_web_sm,dev
+doc0080_m0007,doc0080,0,173,185,Philadelphia,LOC,1.0,en_core_web_sm,dev
+doc0080_m0008,doc0080,1,24,49,Western Pacific Broadcast,ORG,1.0,en_core_web_sm,dev
+doc0080_m0009,doc0080,2,0,4,WACP,ORG,1.0,en_core_web_sm,dev
+doc0080_m0010,doc0080,2,31,40,Millville,LOC,1.0,en_core_web_sm,dev
+doc0080_m0011,doc0080,2,77,92,Waterford Works,ORG,1.0,en_core_web_sm,dev
+doc0080_m0012,doc0080,3,0,4,WACP,ORG,1.0,en_core_web_sm,dev
+doc0080_m0013,doc0080,3,142,179,the Federal Communications Commission,ORG,1.0,en_core_web_sm,dev
+doc0080_m0014,doc0080,3,182,185,FCC,ORG,1.0,en_core_web_sm,dev
+doc0080_m0015,doc0080,4,57,66,Millville,LOC,1.0,en_core_web_sm,dev
+doc0080_m0016,doc0080,4,75,84,SNJ Today,ORG,1.0,en_core_web_sm,dev
+doc0080_m0017,doc0080,4,138,150,WMGM - TV 's,ORG,1.0,en_core_web_sm,dev
+doc0080_m0018,doc0080,5,0,4,WMGM,ORG,1.0,en_core_web_sm,dev
+doc0080_m0019,doc0080,5,9,13,WACP,ORG,1.0,en_core_web_sm,dev
+doc0080_m0020,doc0080,5,77,86,Univision,ORG,1.0,en_core_web_sm,dev
+doc0080_m0021,doc0080,5,90,94,2017,DATE,1.0,en_core_web_sm,dev
+doc0081_m0000,doc0081,0,0,14,Chapman Square,PER,1.0,en_core_web_sm,dev
+doc0081_m0001,doc0081,0,53,57,four,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0002,doc0081,0,64,71,British,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0003,doc0081,0,77,83,Lawson,PER,1.0,en_core_web_sm,dev
+doc0081_m0004,doc0081,1,26,41,19 October 2012,DATE,1.0,en_core_web_sm,dev
+doc0081_m0005,doc0081,1,46,61,Polydor Records,ORG,1.0,en_core_web_sm,dev
+doc0081_m0006,doc0081,2,25,30,three,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0007,doc0081,2,35,38,ten,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0008,doc0081,2,73,87,Taking Over Me,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0009,doc0081,2,96,116,Standing in the Dark,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0010,doc0081,3,33,44,John Shanks,PER,1.0,en_core_web_sm,dev
+doc0081_m0011,doc0081,3,50,64,Duck Blackwell,PER,1.0,en_core_web_sm,dev
+doc0081_m0012,doc0081,3,67,79,Paddy Dalton,PER,1.0,en_core_web_sm,dev
+doc0081_m0013,doc0081,3,82,95,Ki Fitzgerald,PER,1.0,en_core_web_sm,dev
+doc0081_m0014,doc0081,3,98,107,Carl Falk,PER,1.0,en_core_web_sm,dev
+doc0081_m0015,doc0081,3,114,125,Rami Yacoub,PER,1.0,en_core_web_sm,dev
+doc0081_m0016,doc0081,4,31,49,the autumn of 2013,DATE,1.0,en_core_web_sm,dev
+doc0081_m0017,doc0081,4,53,78,Chapman Square Chapter II,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0018,doc0081,4,132,145,Brokenhearted,PER,1.0,en_core_web_sm,dev
+doc0081_m0019,doc0081,4,165,173,American,OTHER,1.0,en_core_web_sm,dev
+doc0081_m0020,doc0081,5,6,15,July 2016,DATE,1.0,en_core_web_sm,dev
+doc0081_m0021,doc0081,5,37,44,"169,812",OTHER,1.0,en_core_web_sm,dev
+doc0082_m0000,doc0082,0,0,24,Yuri Viktorovich Ushakov,PER,1.0,en_core_web_sm,dev
+doc0082_m0001,doc0082,0,36,49,13 March 1947,DATE,1.0,en_core_web_sm,dev
+doc0082_m0002,doc0082,0,55,61,Moscow,LOC,1.0,en_core_web_sm,dev
+doc0082_m0003,doc0082,0,64,70,Russia,LOC,1.0,en_core_web_sm,dev
+doc0082_m0004,doc0082,0,78,85,Russian,OTHER,1.0,en_core_web_sm,dev
+doc0082_m0005,doc0082,1,0,7,Ushakov,PER,1.0,en_core_web_sm,dev
+doc0082_m0006,doc0082,1,25,74,Moscow State Institute of International Relations,ORG,1.0,en_core_web_sm,dev
+doc0082_m0007,doc0082,1,97,104,Russian,OTHER,1.0,en_core_web_sm,dev
+doc0082_m0008,doc0082,1,119,123,OSCE,ORG,1.0,en_core_web_sm,dev
+doc0082_m0009,doc0082,1,129,133,1996,DATE,1.0,en_core_web_sm,dev
+doc0082_m0010,doc0082,2,31,53,the Russian Federation,LOC,1.0,en_core_web_sm,dev
+doc0082_m0011,doc0082,2,57,74,the United States,LOC,1.0,en_core_web_sm,dev
+doc0082_m0012,doc0082,2,78,90,January 1999,DATE,1.0,en_core_web_sm,dev
+doc0082_m0013,doc0082,2,137,144,Russian,OTHER,1.0,en_core_web_sm,dev
+doc0082_m0014,doc0082,2,157,172,Dmitry Medvedev,PER,1.0,en_core_web_sm,dev
+doc0082_m0015,doc0082,2,178,189,2 June 2008,DATE,1.0,en_core_web_sm,dev
+doc0082_m0016,doc0082,3,5,14,June 2008,DATE,1.0,en_core_web_sm,dev
+doc0082_m0017,doc0082,3,18,26,May 2012,DATE,1.0,en_core_web_sm,dev
+doc0082_m0018,doc0082,3,27,34,Ushakov,PER,1.0,en_core_web_sm,dev
+doc0082_m0019,doc0082,3,79,101,the Russian Federation,LOC,1.0,en_core_web_sm,dev
+doc0082_m0020,doc0082,4,6,14,May 2012,DATE,1.0,en_core_web_sm,dev
+doc0082_m0021,doc0082,4,52,74,the Russian Federation,LOC,1.0,en_core_web_sm,dev
+doc0082_m0022,doc0082,4,116,147,the Presidential Administration,ORG,1.0,en_core_web_sm,dev
+doc0082_m0023,doc0082,5,20,26,Beslan,ORG,1.0,en_core_web_sm,dev
+doc0082_m0024,doc0082,5,46,68,North Ossetia - Alania,LOC,1.0,en_core_web_sm,dev
+doc0082_m0025,doc0082,5,71,77,Russia,LOC,1.0,en_core_web_sm,dev
+doc0083_m0000,doc0083,0,0,28,Tigran Vartanovich Petrosian,PER,1.0,en_core_web_sm,dev
+doc0083_m0001,doc0083,0,31,49,"June 17 , 1929   –",DATE,1.0,en_core_web_sm,dev
+doc0083_m0002,doc0083,0,50,66,"August 13 , 1984",DATE,1.0,en_core_web_sm,dev
+doc0083_m0003,doc0083,0,75,81,Soviet,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0004,doc0083,0,109,129,World Chess Champion,ORG,1.0,en_core_web_sm,dev
+doc0083_m0005,doc0083,0,135,139,1963,DATE,1.0,en_core_web_sm,dev
+doc0083_m0006,doc0083,2,0,9,Petrosian,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0007,doc0083,2,30,52,the World Championship,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0008,doc0083,2,56,61,eight,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0009,doc0083,2,74,87,"1953 , 1956 ,",DATE,1.0,en_core_web_sm,dev
+doc0083_m0010,doc0083,2,88,92,1959,DATE,1.0,en_core_web_sm,dev
+doc0083_m0011,doc0083,2,95,99,1962,DATE,1.0,en_core_web_sm,dev
+doc0083_m0012,doc0083,2,102,106,1971,DATE,1.0,en_core_web_sm,dev
+doc0083_m0013,doc0083,2,109,113,1974,DATE,1.0,en_core_web_sm,dev
+doc0083_m0014,doc0083,2,116,120,1977,DATE,1.0,en_core_web_sm,dev
+doc0083_m0015,doc0083,2,125,129,1980,DATE,1.0,en_core_web_sm,dev
+doc0083_m0016,doc0083,3,7,29,the World Championship,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0017,doc0083,3,33,37,1963,DATE,1.0,en_core_web_sm,dev
+doc0083_m0018,doc0083,3,48,65,Mikhail Botvinnik,PER,1.0,en_core_web_sm,dev
+doc0083_m0019,doc0083,3,98,102,1966,DATE,1.0,en_core_web_sm,dev
+doc0083_m0020,doc0083,3,111,124,Boris Spassky,PER,1.0,en_core_web_sm,dev
+doc0083_m0021,doc0083,3,142,149,Spassky,PER,1.0,en_core_web_sm,dev
+doc0083_m0022,doc0083,3,153,157,1969,DATE,1.0,en_core_web_sm,dev
+doc0083_m0023,doc0083,4,26,40,World Champion,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0024,doc0083,4,46,74,World Championship Candidate,ORG,1.0,en_core_web_sm,dev
+doc0083_m0025,doc0083,4,78,106,ten consecutive three - year,DATE,1.0,en_core_web_sm,dev
+doc0083_m0026,doc0083,5,31,35,four,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0027,doc0083,5,44,62,"1959 , 1961 , 1969",DATE,1.0,en_core_web_sm,dev
+doc0083_m0028,doc0083,5,69,73,1975,DATE,1.0,en_core_web_sm,dev
+doc0083_m0029,doc0083,6,0,9,Petrosian,OTHER,1.0,en_core_web_sm,dev
+doc0083_m0030,doc0083,6,52,59,Armenia,LOC,1.0,en_core_web_sm,dev
+doc0084_m0000,doc0084,0,0,6,Crupet,ORG,1.0,en_core_web_sm,dev
+doc0084_m0001,doc0084,0,23,31,Wallonia,LOC,1.0,en_core_web_sm,dev
+doc0084_m0002,doc0084,0,34,41,Belgium,LOC,1.0,en_core_web_sm,dev
+doc0084_m0003,doc0084,1,34,41,Assesse,ORG,1.0,en_core_web_sm,dev
+doc0084_m0004,doc0084,2,35,70,Les Plus Beaux Villages de Wallonie,ORG,1.0,en_core_web_sm,dev
+doc0084_m0005,doc0084,2,73,79,French,OTHER,1.0,en_core_web_sm,dev
+doc0084_m0006,doc0084,2,85,92,English,OTHER,1.0,en_core_web_sm,dev
+doc0084_m0007,doc0084,2,95,118,Most Beautiful Villages,ORG,1.0,en_core_web_sm,dev
+doc0084_m0008,doc0084,2,122,130,Wallonia,LOC,1.0,en_core_web_sm,dev
+doc0084_m0009,doc0084,3,42,66,the Grotto of St Anthony,ORG,1.0,en_core_web_sm,dev
+doc0084_m0010,doc0084,3,70,75,Padua,LOC,1.0,en_core_web_sm,dev
+doc0084_m0011,doc0084,4,44,50,Gerard,PER,1.0,en_core_web_sm,dev
+doc0084_m0012,doc0084,4,70,82,12 July 1903,DATE,1.0,en_core_web_sm,dev
+doc0084_m0013,doc0084,5,12,14,22,OTHER,1.0,en_core_web_sm,dev
+doc0084_m0014,doc0084,6,44,54,St Anthony,PER,1.0,en_core_web_sm,dev
+doc0084_m0015,doc0084,6,58,63,Padua,LOC,1.0,en_core_web_sm,dev
+doc0084_m0016,doc0084,8,19,25,Crupet,ORG,1.0,en_core_web_sm,dev
+doc0084_m0017,doc0084,8,29,33,5332,DATE,1.0,en_core_web_sm,dev
+doc0085_m0000,doc0085,0,26,33,St Anne,PER,1.0,en_core_web_sm,dev
+doc0085_m0001,doc0085,0,38,45,St John,PER,1.0,en_core_web_sm,dev
+doc0085_m0002,doc0085,0,50,57,Baptist,OTHER,1.0,en_core_web_sm,dev
+doc0085_m0003,doc0085,0,77,105,The Burlington House Cartoon,ORG,1.0,en_core_web_sm,dev
+doc0085_m0004,doc0085,0,124,141,Leonardo da Vinci,PER,1.0,en_core_web_sm,dev
+doc0085_m0005,doc0085,1,58,63,eight,OTHER,1.0,en_core_web_sm,dev
+doc0085_m0006,doc0085,3,15,23,Leonardo,PER,1.0,en_core_web_sm,dev
+doc0085_m0007,doc0085,4,20,35,the Virgin Mary,LOC,1.0,en_core_web_sm,dev
+doc0085_m0008,doc0085,4,72,79,St Anne,PER,1.0,en_core_web_sm,dev
+doc0085_m0009,doc0085,4,96,111,the Child Jesus,OTHER,1.0,en_core_web_sm,dev
+doc0085_m0010,doc0085,4,115,120,Jesus,PER,1.0,en_core_web_sm,dev
+doc0085_m0011,doc0085,4,138,150,St. John the,LOC,1.0,en_core_web_sm,dev
+doc0085_m0012,doc0085,4,151,158,Baptist,OTHER,1.0,en_core_web_sm,dev
+doc0085_m0013,doc0085,5,22,42,the National Gallery,ORG,1.0,en_core_web_sm,dev
+doc0085_m0014,doc0085,5,46,52,London,LOC,1.0,en_core_web_sm,dev
+doc0085_m0015,doc0085,6,26,44,around 1499 – 1500,DATE,1.0,en_core_web_sm,dev
+doc0085_m0016,doc0085,6,75,80,first,OTHER,1.0,en_core_web_sm,dev
+doc0085_m0017,doc0085,6,81,89,Milanese,OTHER,1.0,en_core_web_sm,dev
+doc0085_m0018,doc0085,6,116,120,1508,DATE,1.0,en_core_web_sm,dev
+doc0085_m0019,doc0085,6,153,171,Florence and Milan,ORG,1.0,en_core_web_sm,dev
+doc0085_m0020,doc0085,7,59,79,the National Gallery,ORG,1.0,en_core_web_sm,dev
+doc0086_m0000,doc0086,0,0,60,The United States European Command State Partnership Program,ORG,1.0,en_core_web_sm,dev
+doc0086_m0001,doc0086,0,63,72,EUCOM SPP,PER,1.0,en_core_web_sm,dev
+doc0086_m0002,doc0086,0,113,127,National Guard,ORG,1.0,en_core_web_sm,dev
+doc0086_m0003,doc0086,0,149,153,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0086_m0004,doc0086,1,12,14,22,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0005,doc0086,1,15,27,Partnerships,ORG,1.0,en_core_web_sm,dev
+doc0086_m0006,doc0086,1,48,54,Soviet,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0007,doc0086,1,57,65,Yugoslav,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0008,doc0086,1,70,81,Warsaw Pact,ORG,1.0,en_core_web_sm,dev
+doc0086_m0009,doc0086,2,43,59,the Soviet Union,LOC,1.0,en_core_web_sm,dev
+doc0086_m0010,doc0086,2,63,81,"December 26 , 1991",DATE,1.0,en_core_web_sm,dev
+doc0086_m0011,doc0086,2,147,164,the United States,LOC,1.0,en_core_web_sm,dev
+doc0086_m0012,doc0086,3,26,42,the Soviet Union,LOC,1.0,en_core_web_sm,dev
+doc0086_m0013,doc0086,3,48,71,the European Theatre of,ORG,1.0,en_core_web_sm,dev
+doc0086_m0014,doc0086,3,72,84,World War II,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0015,doc0086,4,29,35,Baltic,LOC,1.0,en_core_web_sm,dev
+doc0086_m0016,doc0086,4,53,59,Latvia,LOC,1.0,en_core_web_sm,dev
+doc0086_m0017,doc0086,4,83,87,NATO,ORG,1.0,en_core_web_sm,dev
+doc0086_m0018,doc0086,5,26,30,five,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0019,doc0086,5,64,68,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0086_m0020,doc0086,5,83,108,the National Guard Bureau,ORG,1.0,en_core_web_sm,dev
+doc0086_m0021,doc0086,5,158,164,Latvia,LOC,1.0,en_core_web_sm,dev
+doc0086_m0022,doc0086,6,0,5,EUCOM,ORG,1.0,en_core_web_sm,dev
+doc0086_m0023,doc0086,6,22,27,first,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0024,doc0086,6,35,38,six,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0025,doc0086,6,50,68,Combatant Commands,ORG,1.0,en_core_web_sm,dev
+doc0086_m0026,doc0086,7,9,12,SPP,ORG,1.0,en_core_web_sm,dev
+doc0086_m0027,doc0086,7,25,27,NG,ORG,1.0,en_core_web_sm,dev
+doc0086_m0028,doc0086,7,173,176,one,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0029,doc0086,9,9,14,first,OTHER,1.0,en_core_web_sm,dev
+doc0086_m0030,doc0086,9,44,50,Latvia,LOC,1.0,en_core_web_sm,dev
+doc0087_m0000,doc0087,0,0,29,The United States Marine Band,ORG,1.0,en_core_web_sm,dev
+doc0087_m0001,doc0087,0,53,83,the United States Marine Corps,ORG,1.0,en_core_web_sm,dev
+doc0087_m0002,doc0087,1,22,30,Congress,ORG,1.0,en_core_web_sm,dev
+doc0087_m0003,doc0087,1,34,48,"July 11 , 1798",DATE,1.0,en_core_web_sm,dev
+doc0087_m0004,doc0087,1,71,88,the United States,LOC,1.0,en_core_web_sm,dev
+doc0087_m0005,doc0087,1,156,173,the United States,LOC,1.0,en_core_web_sm,dev
+doc0087_m0006,doc0087,2,0,5,Today,DATE,1.0,en_core_web_sm,dev
+doc0087_m0007,doc0087,2,8,23,the Marine Band,ORG,1.0,en_core_web_sm,dev
+doc0087_m0008,doc0087,2,71,95,Marine Chamber Ensembles,PER,1.0,en_core_web_sm,dev
+doc0087_m0009,doc0087,3,69,86,the United States,ORG,1.0,en_core_web_sm,dev
+doc0087_m0010,doc0087,3,103,114,Bugle Corps,ORG,1.0,en_core_web_sm,dev
+doc0087_m0011,doc0087,3,119,140,The Commandant 's Own,OTHER,1.0,en_core_web_sm,dev
+doc0087_m0012,doc0087,3,153,155,10,OTHER,1.0,en_core_web_sm,dev
+doc0087_m0013,doc0087,3,168,180,Marine Corps,ORG,1.0,en_core_web_sm,dev
+doc0087_m0014,doc0087,4,0,15,The Marine Band,ORG,1.0,en_core_web_sm,dev
+doc0087_m0015,doc0087,4,74,78,1801,DATE,1.0,en_core_web_sm,dev
+doc0087_m0016,doc0087,4,130,147,the United States,LOC,1.0,en_core_web_sm,dev
+doc0087_m0017,doc0087,5,45,60,the White House,ORG,1.0,en_core_web_sm,dev
+doc0087_m0018,doc0087,5,70,90,New Year 's Day 1801,OTHER,1.0,en_core_web_sm,dev
+doc0087_m0019,doc0087,5,108,118,John Adams,PER,1.0,en_core_web_sm,dev
+doc0087_m0020,doc0087,5,150,171,the Executive Mansion,LOC,1.0,en_core_web_sm,dev
+doc0087_m0021,doc0087,6,0,15,Later that year,DATE,1.0,en_core_web_sm,dev
+doc0087_m0022,doc0087,6,18,34,Thomas Jefferson,PER,1.0,en_core_web_sm,dev
+doc0087_m0023,doc0087,6,62,73,Marine Band,ORG,1.0,en_core_web_sm,dev
+doc0087_m0024,doc0087,7,0,15,The Marine Band,ORG,1.0,en_core_web_sm,dev
+doc0087_m0025,doc0087,7,36,49,United States,LOC,1.0,en_core_web_sm,dev
+doc0087_m0026,doc0087,8,10,26,Thomas Jefferson,PER,1.0,en_core_web_sm,dev
+doc0087_m0027,doc0087,8,70,74,1801,DATE,1.0,en_core_web_sm,dev
+doc0087_m0028,doc0087,9,0,5,Today,DATE,1.0,en_core_web_sm,dev
+doc0087_m0029,doc0087,9,36,53,approximately 500,OTHER,1.0,en_core_web_sm,dev
+doc0087_m0030,doc0087,9,61,71,every year,DATE,1.0,en_core_web_sm,dev
+doc0087_m0031,doc0087,10,53,60,October,DATE,1.0,en_core_web_sm,dev
+doc0087_m0032,doc0087,10,65,73,November,DATE,1.0,en_core_web_sm,dev
+doc0087_m0033,doc0087,10,131,135,1891,DATE,1.0,en_core_web_sm,dev
+doc0087_m0034,doc0087,10,178,195,John Philip Sousa,PER,1.0,en_core_web_sm,dev
+doc0088_m0000,doc0088,0,0,17,Francesco De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0001,doc0088,0,20,35,11 January 1930,DATE,1.0,en_core_web_sm,dev
+doc0088_m0002,doc0088,0,40,53,November 2005,DATE,1.0,en_core_web_sm,dev
+doc0088_m0003,doc0088,0,63,70,Italian,OTHER,1.0,en_core_web_sm,dev
+doc0088_m0004,doc0088,1,26,63,the San Pietro a Maiella Conservatory,LOC,1.0,en_core_web_sm,dev
+doc0088_m0005,doc0088,1,67,73,Naples,LOC,1.0,en_core_web_sm,dev
+doc0088_m0006,doc0088,1,98,111,Achille Longo,PER,1.0,en_core_web_sm,dev
+doc0088_m0007,doc0088,2,0,7,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0008,doc0088,2,45,50,Longo,PER,1.0,en_core_web_sm,dev
+doc0088_m0009,doc0088,2,111,118,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0010,doc0088,3,0,10,De Masi 's,PER,1.0,en_core_web_sm,dev
+doc0088_m0011,doc0088,3,43,51,over 200,OTHER,1.0,en_core_web_sm,dev
+doc0088_m0012,doc0088,3,170,184,Lucio Fulci 's,PER,1.0,en_core_web_sm,dev
+doc0088_m0013,doc0088,3,203,211,New York,LOC,1.0,en_core_web_sm,dev
+doc0088_m0014,doc0088,4,0,7,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0015,doc0088,4,51,72,Enzo G. Castellari 's,PER,1.0,en_core_web_sm,dev
+doc0088_m0016,doc0088,4,73,77,Quel,PER,1.0,en_core_web_sm,dev
+doc0088_m0017,doc0088,4,88,102,treno blindato,PER,1.0,en_core_web_sm,dev
+doc0088_m0018,doc0088,4,105,128,The Inglorious Bastards,OTHER,1.0,en_core_web_sm,dev
+doc0088_m0019,doc0088,5,30,37,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0020,doc0088,5,132,147,Ennio Morricone,PER,1.0,en_core_web_sm,dev
+doc0088_m0021,doc0088,6,3,13,De Masi 's,PER,1.0,en_core_web_sm,dev
+doc0088_m0022,doc0088,6,43,52,Morricone,ORG,1.0,en_core_web_sm,dev
+doc0088_m0023,doc0088,7,69,84,Cantori Moderni,LOC,1.0,en_core_web_sm,dev
+doc0088_m0024,doc0088,7,110,119,Lovecchio,LOC,1.0,en_core_web_sm,dev
+doc0088_m0025,doc0088,8,0,7,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0026,doc0088,9,13,43,the Santa Cecilia Conservatory,LOC,1.0,en_core_web_sm,dev
+doc0088_m0027,doc0088,10,18,25,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0028,doc0088,10,33,43,Palestrina,PER,1.0,en_core_web_sm,dev
+doc0088_m0029,doc0088,10,46,67,Karlheinz Stockhausen,PER,1.0,en_core_web_sm,dev
+doc0088_m0030,doc0088,10,80,92,Shostakovich,PER,1.0,en_core_web_sm,dev
+doc0088_m0031,doc0088,11,0,7,De Masi,PER,1.0,en_core_web_sm,dev
+doc0088_m0032,doc0088,11,26,39,the age of 75,DATE,1.0,en_core_web_sm,dev
+doc0089_m0000,doc0089,0,0,9,ProSieben,ORG,1.0,en_core_web_sm,dev
+doc0089_m0001,doc0089,0,24,30,German,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0002,doc0089,0,35,40,seven,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0003,doc0089,0,48,54,German,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0004,doc0089,1,19,33,1 January 1989,DATE,1.0,en_core_web_sm,dev
+doc0089_m0005,doc0089,2,6,13,Germany,LOC,1.0,en_core_web_sm,dev
+doc0089_m0006,doc0089,2,17,23,second,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0007,doc0089,3,9,18,ProSieben,ORG,1.0,en_core_web_sm,dev
+doc0089_m0008,doc0089,3,79,87,American,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0009,doc0089,4,3,13,3 May 2012,DATE,1.0,en_core_web_sm,dev
+doc0089_m0010,doc0089,4,63,76,ProSieben Fun,ORG,1.0,en_core_web_sm,dev
+doc0089_m0011,doc0089,5,2,7,third,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0012,doc0089,5,23,37,ProSieben Maxx,ORG,1.0,en_core_web_sm,dev
+doc0089_m0013,doc0089,5,62,78,3 September 2013,DATE,1.0,en_core_web_sm,dev
+doc0089_m0014,doc0089,6,4,9,three,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0015,doc0089,6,50,59,ProSieben,ORG,1.0,en_core_web_sm,dev
+doc0089_m0016,doc0089,6,66,73,Germany,LOC,1.0,en_core_web_sm,dev
+doc0089_m0017,doc0089,6,78,95,ProSieben Austria,ORG,1.0,en_core_web_sm,dev
+doc0089_m0018,doc0089,6,102,109,Austria,LOC,1.0,en_core_web_sm,dev
+doc0089_m0019,doc0089,6,118,135,ProSieben Schweiz,ORG,1.0,en_core_web_sm,dev
+doc0089_m0020,doc0089,6,142,153,Switzerland,LOC,1.0,en_core_web_sm,dev
+doc0089_m0021,doc0089,8,20,27,English,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0022,doc0089,9,0,9,ProSieben,ORG,1.0,en_core_web_sm,dev
+doc0089_m0023,doc0089,9,36,38,1L,OTHER,1.0,en_core_web_sm,dev
+doc0089_m0024,doc0089,9,43,45,3A,OTHER,1.0,en_core_web_sm,dev
+doc0090_m0000,doc0090,0,118,130,Clash Royale,ORG,1.0,en_core_web_sm,dev
+doc0090_m0001,doc0090,1,20,33,Particle City,LOC,1.0,en_core_web_sm,dev
+doc0090_m0002,doc0090,1,38,45,Respawn,PER,1.0,en_core_web_sm,dev
+doc0090_m0003,doc0090,1,61,66,Nexon,ORG,1.0,en_core_web_sm,dev
+doc0090_m0004,doc0090,1,94,101,Android,ORG,1.0,en_core_web_sm,dev
+doc0090_m0005,doc0090,1,105,116,August 2017,DATE,1.0,en_core_web_sm,dev
+doc0090_m0006,doc0090,2,30,35,Nexon,ORG,1.0,en_core_web_sm,dev
+doc0090_m0007,doc0090,2,40,47,Respawn,PER,1.0,en_core_web_sm,dev
+doc0090_m0008,doc0090,2,51,55,2015,DATE,1.0,en_core_web_sm,dev
+doc0090_m0009,doc0090,3,4,11,Android,ORG,1.0,en_core_web_sm,dev
+doc0090_m0010,doc0090,3,32,37,first,OTHER,1.0,en_core_web_sm,dev
+doc0090_m0011,doc0090,3,90,94,ESRB,ORG,1.0,en_core_web_sm,dev
+doc0090_m0012,doc0090,4,54,70,"July 30th , 2018",DATE,1.0,en_core_web_sm,dev
+doc0090_m0013,doc0090,4,109,120,Google Play,ORG,1.0,en_core_web_sm,dev
+doc0090_m0014,doc0090,4,124,138,"July 31 , 2018",DATE,1.0,en_core_web_sm,dev
+doc0090_m0015,doc0090,5,112,118,google,ORG,1.0,en_core_web_sm,dev
+doc0090_m0016,doc0090,5,125,128,IOS,ORG,1.0,en_core_web_sm,dev
+doc0091_m0000,doc0091,0,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0001,doc0091,0,134,141,Balkans,LOC,1.0,en_core_web_sm,dev
+doc0091_m0002,doc0091,1,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0003,doc0091,1,33,46,United States,LOC,1.0,en_core_web_sm,dev
+doc0091_m0004,doc0091,1,49,63,United Kingdom,LOC,1.0,en_core_web_sm,dev
+doc0091_m0005,doc0091,1,66,72,France,LOC,1.0,en_core_web_sm,dev
+doc0091_m0006,doc0091,1,75,82,Germany,LOC,1.0,en_core_web_sm,dev
+doc0091_m0007,doc0091,1,85,90,Italy,LOC,1.0,en_core_web_sm,dev
+doc0091_m0008,doc0091,1,97,103,Russia,LOC,1.0,en_core_web_sm,dev
+doc0091_m0009,doc0091,2,7,12,first,OTHER,1.0,en_core_web_sm,dev
+doc0091_m0010,doc0091,2,62,68,Bosnia,LOC,1.0,en_core_web_sm,dev
+doc0091_m0011,doc0091,2,72,87,the early 1990s,DATE,1.0,en_core_web_sm,dev
+doc0091_m0012,doc0091,3,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0013,doc0091,3,27,31,four,OTHER,1.0,en_core_web_sm,dev
+doc0091_m0014,doc0091,3,39,43,five,OTHER,1.0,en_core_web_sm,dev
+doc0091_m0015,doc0091,3,65,88,the UN Security Council,ORG,1.0,en_core_web_sm,dev
+doc0091_m0016,doc0091,3,189,196,Balkans,LOC,1.0,en_core_web_sm,dev
+doc0091_m0017,doc0091,4,19,33,the EU Council,ORG,1.0,en_core_web_sm,dev
+doc0091_m0018,doc0091,4,36,38,EU,ORG,1.0,en_core_web_sm,dev
+doc0091_m0019,doc0091,4,52,71,European Commission,ORG,1.0,en_core_web_sm,dev
+doc0091_m0020,doc0091,4,76,80,NATO,ORG,1.0,en_core_web_sm,dev
+doc0091_m0021,doc0091,4,98,111,Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0022,doc0091,5,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0023,doc0091,5,52,54,UN,ORG,1.0,en_core_web_sm,dev
+doc0091_m0024,doc0091,5,113,119,Kosovo,LOC,1.0,en_core_web_sm,dev
+doc0091_m0025,doc0091,5,124,132,Metohija,OTHER,1.0,en_core_web_sm,dev
+doc0091_m0026,doc0091,5,195,201,Serbia,LOC,1.0,en_core_web_sm,dev
+doc0091_m0027,doc0091,6,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0028,doc0091,6,39,41,UN,ORG,1.0,en_core_web_sm,dev
+doc0091_m0029,doc0091,6,56,72,Martti Ahtisaari,PER,1.0,en_core_web_sm,dev
+doc0091_m0030,doc0091,7,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0031,doc0091,7,25,36,Secretariat,LOC,1.0,en_core_web_sm,dev
+doc0091_m0032,doc0091,7,204,210,Europe,LOC,1.0,en_core_web_sm,dev
+doc0091_m0033,doc0091,8,0,13,Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0034,doc0091,9,0,17,The Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0091_m0035,doc0091,9,48,55,Balkans,OTHER,1.0,en_core_web_sm,dev
+doc0091_m0036,doc0091,9,123,130,Balkans,LOC,1.0,en_core_web_sm,dev
+doc0091_m0037,doc0091,10,25,42,the Contact Group,ORG,1.0,en_core_web_sm,dev
+doc0092_m0000,doc0092,0,0,9,Beaverton,ORG,1.0,en_core_web_sm,dev
+doc0092_m0001,doc0092,0,23,40,Washington County,LOC,1.0,en_core_web_sm,dev
+doc0092_m0002,doc0092,0,50,54,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0092_m0003,doc0092,0,64,70,Oregon,LOC,1.0,en_core_web_sm,dev
+doc0092_m0004,doc0092,1,36,44,Portland,LOC,1.0,en_core_web_sm,dev
+doc0092_m0005,doc0092,1,48,73,the Tualatin River Valley,LOC,1.0,en_core_web_sm,dev
+doc0092_m0006,doc0092,2,10,14,2010,DATE,1.0,en_core_web_sm,dev
+doc0092_m0007,doc0092,2,42,48,"89,803",OTHER,1.0,en_core_web_sm,dev
+doc0092_m0008,doc0092,3,18,24,second,OTHER,1.0,en_core_web_sm,dev
+doc0092_m0009,doc0092,3,58,64,Oregon,LOC,1.0,en_core_web_sm,dev
+doc0092_m0010,doc0092,3,68,73,sixth,OTHER,1.0,en_core_web_sm,dev
+doc0092_m0011,doc0092,4,20,23,EMS,ORG,1.0,en_core_web_sm,dev
+doc0092_m0012,doc0092,4,54,85,Tualatin Valley Fire and Rescue,LOC,1.0,en_core_web_sm,dev
+doc0092_m0013,doc0092,5,3,7,2010,DATE,1.0,en_core_web_sm,dev
+doc0092_m0014,doc0092,5,10,19,Beaverton,LOC,1.0,en_core_web_sm,dev
+doc0092_m0015,doc0092,5,33,38,Money,ORG,1.0,en_core_web_sm,dev
+doc0092_m0016,doc0092,5,51,54,one,OTHER,1.0,en_core_web_sm,dev
+doc0092_m0017,doc0092,5,62,65,100,OTHER,1.0,en_core_web_sm,dev
+doc0092_m0018,doc0092,6,11,20,Hillsboro,LOC,1.0,en_core_web_sm,dev
+doc0092_m0019,doc0092,6,23,32,Beaverton,LOC,1.0,en_core_web_sm,dev
+doc0092_m0020,doc0092,6,68,85,Washington County,LOC,1.0,en_core_web_sm,dev
+doc0092_m0021,doc0092,6,153,157,Nike,ORG,1.0,en_core_web_sm,dev
+doc0093_m0000,doc0093,0,0,15,Typhoon Vicente,PER,1.0,en_core_web_sm,dev
+doc0093_m0001,doc0093,0,31,42,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0093_m0002,doc0093,0,134,139,China,LOC,1.0,en_core_web_sm,dev
+doc0093_m0003,doc0093,0,143,155,recent years,DATE,1.0,en_core_web_sm,dev
+doc0093_m0004,doc0093,0,201,202,4,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0005,doc0093,1,15,20,Macau,LOC,1.0,en_core_web_sm,dev
+doc0093_m0006,doc0093,1,41,50,Hong Kong,LOC,1.0,en_core_web_sm,dev
+doc0093_m0007,doc0093,1,64,73,Guangdong,LOC,1.0,en_core_web_sm,dev
+doc0093_m0008,doc0093,1,78,85,Guangxi,LOC,1.0,en_core_web_sm,dev
+doc0093_m0009,doc0093,1,99,104,China,LOC,1.0,en_core_web_sm,dev
+doc0093_m0010,doc0093,2,14,20,eighth,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0011,doc0093,2,37,42,third,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0012,doc0093,2,54,85,the 2012 Pacific typhoon season,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0013,doc0093,2,127,152,"July 18 , 2012 north east",DATE,1.0,en_core_web_sm,dev
+doc0093_m0014,doc0093,2,160,171,Philippines,LOC,1.0,en_core_web_sm,dev
+doc0093_m0015,doc0093,3,33,52,the South China Sea,LOC,1.0,en_core_web_sm,dev
+doc0093_m0016,doc0093,3,147,154,July 23,DATE,1.0,en_core_web_sm,dev
+doc0093_m0017,doc0093,3,190,199,Guangdong,LOC,1.0,en_core_web_sm,dev
+doc0093_m0018,doc0093,3,217,242,the Hong Kong Observatory,LOC,1.0,en_core_web_sm,dev
+doc0093_m0019,doc0093,3,260,280,the Hurricane Signal,ORG,1.0,en_core_web_sm,dev
+doc0093_m0020,doc0093,4,0,2,10,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0021,doc0093,4,9,14,first,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0022,doc0093,4,21,25,York,LOC,1.0,en_core_web_sm,dev
+doc0093_m0023,doc0093,4,29,33,1999,DATE,1.0,en_core_web_sm,dev
+doc0093_m0024,doc0093,5,0,47,The Macao Meteorological and Geophysical Bureau,ORG,1.0,en_core_web_sm,dev
+doc0093_m0025,doc0093,6,0,1,9,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0026,doc0093,6,10,15,first,OTHER,1.0,en_core_web_sm,dev
+doc0093_m0027,doc0093,6,27,31,York,PER,1.0,en_core_web_sm,dev
+doc0093_m0028,doc0093,6,75,80,Macau,LOC,1.0,en_core_web_sm,dev
+doc0093_m0029,doc0093,7,8,20,the same day,DATE,1.0,en_core_web_sm,dev
+doc0093_m0030,doc0093,7,23,30,Vicente,PER,1.0,en_core_web_sm,dev
+doc0093_m0031,doc0093,7,50,57,Taishan,LOC,1.0,en_core_web_sm,dev
+doc0093_m0032,doc0093,7,61,70,Guangdong,LOC,1.0,en_core_web_sm,dev
+doc0093_m0033,doc0093,7,73,78,China,LOC,1.0,en_core_web_sm,dev
+doc0094_m0000,doc0094,0,30,42,ookie cookie,LOC,1.0,en_core_web_sm,dev
+doc0094_m0001,doc0094,0,200,202,UK,LOC,1.0,en_core_web_sm,dev
+doc0094_m0002,doc0094,0,217,219,US,LOC,1.0,en_core_web_sm,dev
+doc0094_m0003,doc0094,1,58,76,the United Kingdom,LOC,1.0,en_core_web_sm,dev
+doc0094_m0004,doc0094,1,79,96,the United States,LOC,1.0,en_core_web_sm,dev
+doc0094_m0005,doc0094,1,103,112,Australia,LOC,1.0,en_core_web_sm,dev
+doc0094_m0006,doc0094,2,3,12,Australia,LOC,1.0,en_core_web_sm,dev
+doc0094_m0007,doc0094,2,55,58,SAO,ORG,1.0,en_core_web_sm,dev
+doc0094_m0008,doc0094,3,246,248,UK,LOC,1.0,en_core_web_sm,dev
+doc0094_m0009,doc0094,3,275,284,Australia,LOC,1.0,en_core_web_sm,dev
+doc0094_m0010,doc0094,4,167,181,Stephen Fry 's,PER,1.0,en_core_web_sm,dev
+doc0094_m0011,doc0094,4,197,203,German,OTHER,1.0,en_core_web_sm,dev
+doc0094_m0012,doc0094,4,221,225,2006,DATE,1.0,en_core_web_sm,dev
+doc0094_m0013,doc0094,4,231,248,Sleeping Dogs Lie,PER,1.0,en_core_web_sm,dev
+doc0094_m0014,doc0094,4,312,326,Drawn Together,PER,1.0,en_core_web_sm,dev
+doc0094_m0015,doc0094,4,331,348,Freaks and Greeks,OTHER,1.0,en_core_web_sm,dev
+doc0094_m0016,doc0094,5,22,43,Law of the Playground,OTHER,1.0,en_core_web_sm,dev
+doc0094_m0017,doc0094,5,46,50,1866,DATE,1.0,en_core_web_sm,dev
+doc0094_m0018,doc0094,6,21,26,6.2 %,OTHER,1.0,en_core_web_sm,dev
+doc0094_m0019,doc0094,7,3,16,November 2011,DATE,1.0,en_core_web_sm,dev
+doc0094_m0020,doc0094,7,19,38,The Eagle - Tribune,ORG,1.0,en_core_web_sm,dev
+doc0094_m0021,doc0094,7,91,94,two,OTHER,1.0,en_core_web_sm,dev
+doc0094_m0022,doc0094,7,95,114,Andover High School,ORG,1.0,en_core_web_sm,dev
+doc0094_m0023,doc0094,7,117,130,Massachusetts,LOC,1.0,en_core_web_sm,dev
+doc0094_m0024,doc0094,8,3,15,January 2012,DATE,1.0,en_core_web_sm,dev
+doc0094_m0025,doc0094,8,39,42,two,OTHER,1.0,en_core_web_sm,dev
+doc0094_m0026,doc0094,8,98,102,five,OTHER,1.0,en_core_web_sm,dev
+doc0095_m0000,doc0095,0,73,89,the Kunene River,LOC,1.0,en_core_web_sm,dev
+doc0095_m0001,doc0095,0,93,112,the Kunene Province,LOC,1.0,en_core_web_sm,dev
+doc0095_m0002,doc0095,0,125,131,Angola,LOC,1.0,en_core_web_sm,dev
+doc0095_m0003,doc0095,1,31,38,Ruacana,ORG,1.0,en_core_web_sm,dev
+doc0095_m0004,doc0095,1,49,56,Namibia,LOC,1.0,en_core_web_sm,dev
+doc0095_m0005,doc0095,1,65,90,the Ruacana Power Station,ORG,1.0,en_core_web_sm,dev
+doc0095_m0006,doc0095,2,12,15,one,OTHER,1.0,en_core_web_sm,dev
+doc0095_m0007,doc0095,2,44,60,the Kunene River,LOC,1.0,en_core_web_sm,dev
+doc0095_m0008,doc0095,2,76,82,Kunene,PER,1.0,en_core_web_sm,dev
+doc0095_m0009,doc0095,2,117,123,Angola,LOC,1.0,en_core_web_sm,dev
+doc0095_m0010,doc0095,2,128,135,Namibia,LOC,1.0,en_core_web_sm,dev
+doc0095_m0011,doc0095,3,52,59,Namibia,LOC,1.0,en_core_web_sm,dev
+doc0095_m0012,doc0095,3,93,101,Oshakati,LOC,1.0,en_core_web_sm,dev
+doc0095_m0013,doc0095,3,105,115,Ovamboland,LOC,1.0,en_core_web_sm,dev
+doc0095_m0014,doc0095,4,25,29,1976,DATE,1.0,en_core_web_sm,dev
+doc0095_m0015,doc0095,5,34,41,Angolan,LOC,1.0,en_core_web_sm,dev
+doc0095_m0016,doc0095,5,137,150,South African,OTHER,1.0,en_core_web_sm,dev
+doc0095_m0017,doc0095,5,155,165,Portuguese,OTHER,1.0,en_core_web_sm,dev
+doc0096_m0000,doc0096,0,0,23,The Georgian Foundation,ORG,1.0,en_core_web_sm,dev
+doc0096_m0001,doc0096,0,66,71,GFSIS,ORG,1.0,en_core_web_sm,dev
+doc0096_m0002,doc0096,0,79,82,one,OTHER,1.0,en_core_web_sm,dev
+doc0096_m0003,doc0096,0,86,93,Georgia,LOC,1.0,en_core_web_sm,dev
+doc0096_m0004,doc0096,0,140,147,Tbilisi,LOC,1.0,en_core_web_sm,dev
+doc0096_m0005,doc0096,1,18,22,1998,DATE,1.0,en_core_web_sm,dev
+doc0096_m0006,doc0096,1,101,108,Georgia,LOC,1.0,en_core_web_sm,dev
+doc0096_m0007,doc0096,1,279,286,Georgia,LOC,1.0,en_core_web_sm,dev
+doc0096_m0008,doc0096,3,4,9,GFSIS,ORG,1.0,en_core_web_sm,dev
+doc0096_m0009,doc0096,3,91,98,Georgia,LOC,1.0,en_core_web_sm,dev
+doc0096_m0010,doc0096,3,249,266,Alexander Rondeli,PER,1.0,en_core_web_sm,dev
+doc0096_m0011,doc0096,3,269,288,Temuri Yakobashvili,PER,1.0,en_core_web_sm,dev
+doc0096_m0012,doc0096,3,291,306,Vladimer Papava,PER,1.0,en_core_web_sm,dev
+doc0096_m0013,doc0096,3,309,322,Merab Kakulia,PER,1.0,en_core_web_sm,dev
+doc0096_m0014,doc0096,3,329,346,Archil Gegeshidze,PER,1.0,en_core_web_sm,dev
+doc0097_m0000,doc0097,0,0,22,Marselisborg Gymnasium,ORG,1.0,en_core_web_sm,dev
+doc0097_m0001,doc0097,0,61,67,Aarhus,LOC,1.0,en_core_web_sm,dev
+doc0097_m0002,doc0097,0,70,77,Denmark,LOC,1.0,en_core_web_sm,dev
+doc0097_m0003,doc0097,1,88,94,Danish,OTHER,1.0,en_core_web_sm,dev
+doc0097_m0004,doc0097,2,22,42,3-year Matriculation,DATE,1.0,en_core_web_sm,dev
+doc0097_m0005,doc0097,2,57,60,STX,ORG,1.0,en_core_web_sm,dev
+doc0097_m0006,doc0097,2,80,84,five,OTHER,1.0,en_core_web_sm,dev
+doc0097_m0007,doc0097,2,167,171,2006,DATE,1.0,en_core_web_sm,dev
+doc0097_m0008,doc0097,2,208,220,Team Danmark,ORG,1.0,en_core_web_sm,dev
+doc0097_m0009,doc0097,3,0,22,Marselisborg Gymnasium,ORG,1.0,en_core_web_sm,dev
+doc0097_m0010,doc0097,3,38,42,1898,DATE,1.0,en_core_web_sm,dev
+doc0097_m0011,doc0097,3,46,56,Olaf Gudme,ORG,1.0,en_core_web_sm,dev
+doc0097_m0012,doc0097,3,72,93,Marselisborg Boarding,ORG,1.0,en_core_web_sm,dev
+doc0097_m0013,doc0097,3,98,112,Learned School,ORG,1.0,en_core_web_sm,dev
+doc0097_m0014,doc0097,4,43,63,Aarhus Katedralskole,ORG,1.0,en_core_web_sm,dev
+doc0097_m0015,doc0097,4,72,77,first,OTHER,1.0,en_core_web_sm,dev
+doc0097_m0016,doc0097,4,90,94,1904,DATE,1.0,en_core_web_sm,dev
+doc0097_m0017,doc0097,5,5,9,1916,DATE,1.0,en_core_web_sm,dev
+doc0097_m0018,doc0097,5,37,56,Aarhus Municipality,LOC,1.0,en_core_web_sm,dev
+doc0097_m0019,doc0097,5,64,68,1973,DATE,1.0,en_core_web_sm,dev
+doc0097_m0020,doc0097,5,72,85,Aarhus County,LOC,1.0,en_core_web_sm,dev
+doc0097_m0021,doc0097,6,3,30,the Danish Municipal Reform,ORG,1.0,en_core_web_sm,dev
+doc0097_m0022,doc0097,6,34,38,2007,DATE,1.0,en_core_web_sm,dev
+doc0097_m0023,doc0097,6,43,49,Danish,OTHER,1.0,en_core_web_sm,dev
+doc0097_m0024,doc0097,6,78,100,Marselisborg Gymnasium,ORG,1.0,en_core_web_sm,dev
+doc0097_m0025,doc0097,6,154,160,Danish,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0000,doc0098,0,0,34,United States Naval Forces Germany,ORG,1.0,en_core_web_sm,dev
+doc0098_m0001,doc0098,0,37,46,NAVFORGER,ORG,1.0,en_core_web_sm,dev
+doc0098_m0002,doc0098,0,66,88,the United States Navy,ORG,1.0,en_core_web_sm,dev
+doc0098_m0003,doc0098,0,103,115,1944 to 1958,DATE,1.0,en_core_web_sm,dev
+doc0098_m0004,doc0098,1,28,42,Task Force 104,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0005,doc0098,2,0,9,NAVFORGER,ORG,1.0,en_core_web_sm,dev
+doc0098_m0006,doc0098,2,34,36,US,LOC,1.0,en_core_web_sm,dev
+doc0098_m0007,doc0098,2,57,64,Germany,LOC,1.0,en_core_web_sm,dev
+doc0098_m0008,doc0098,3,4,9,first,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0009,doc0098,3,37,55,Robert L. Ghormley,PER,1.0,en_core_web_sm,dev
+doc0098_m0010,doc0098,3,58,62,1944,DATE,1.0,en_core_web_sm,dev
+doc0098_m0011,doc0098,3,65,67,45,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0012,doc0098,4,44,49,first,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0013,doc0098,4,74,78,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0098_m0014,doc0098,4,91,97,German,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0015,doc0098,4,123,127,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0098_m0016,doc0098,4,176,187,Prinz Eugen,PER,1.0,en_core_web_sm,dev
+doc0098_m0017,doc0098,5,17,28,Bremerhaven,LOC,1.0,en_core_web_sm,dev
+doc0098_m0018,doc0098,5,54,57,MDG,ORG,1.0,en_core_web_sm,dev
+doc0098_m0019,doc0098,6,68,91,the German Kriegsmarine,ORG,1.0,en_core_web_sm,dev
+doc0098_m0020,doc0098,7,54,58,1948,DATE,1.0,en_core_web_sm,dev
+doc0098_m0021,doc0098,8,14,22,American,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0022,doc0098,8,49,63,Lucius D. Clay,PER,1.0,en_core_web_sm,dev
+doc0098_m0023,doc0098,8,74,83,July 1948,DATE,1.0,en_core_web_sm,dev
+doc0098_m0024,doc0098,8,84,116,COMNAVFORGER Rear Admiral Wilkes,ORG,1.0,en_core_web_sm,dev
+doc0098_m0025,doc0098,8,145,155,Washington,LOC,1.0,en_core_web_sm,dev
+doc0098_m0026,doc0098,8,186,193,Germany,LOC,1.0,en_core_web_sm,dev
+doc0098_m0027,doc0098,9,67,72,three,OTHER,1.0,en_core_web_sm,dev
+doc0098_m0028,doc0098,9,127,149,the Rhine River Patrol,ORG,1.0,en_core_web_sm,dev
+doc0098_m0029,doc0098,9,158,175,Intelligence Unit,ORG,1.0,en_core_web_sm,dev
+doc0098_m0030,doc0098,9,189,195,Berlin,LOC,1.0,en_core_web_sm,dev
+doc0098_m0031,doc0098,10,102,124,the United States Zone,LOC,1.0,en_core_web_sm,dev
+doc0099_m0000,doc0099,0,22,24,12,OTHER,1.0,en_core_web_sm,dev
+doc0099_m0001,doc0099,0,111,115,U.S.,LOC,1.0,en_core_web_sm,dev
+doc0099_m0002,doc0099,0,125,132,Indiana,LOC,1.0,en_core_web_sm,dev
+doc0099_m0003,doc0099,2,111,121,Angel Site,PER,1.0,en_core_web_sm,dev
+doc0099_m0004,doc0099,3,46,56,Ellerbusch,ORG,1.0,en_core_web_sm,dev
+doc0099_m0005,doc0099,4,79,105,the late twentieth century,DATE,1.0,en_core_web_sm,dev

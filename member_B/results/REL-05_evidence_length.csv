@@ -1,0 +1,5 @@
+exp_id,method,dataset,split,n,precision,recall,f1,notes,relation,tp,fp,fn,evidence_bucket
+REL-05,rule_spacy_dep,docred,dev,549,0.0,0.0,0.0,OVERALL | evidence_len=single_sentence,OVERALL,0,1859,549,single_sentence
+REL-05,rebel_large_filtered,docred,dev,549,0.0375,0.0838,0.0518,OVERALL | evidence_len=single_sentence,OVERALL,46,1180,503,single_sentence
+REL-05,rule_spacy_dep,docred,dev,571,0.0,0.0,0.0,OVERALL | evidence_len=multi_sentence_2plus,OVERALL,0,1859,571,multi_sentence_2plus
+REL-05,rebel_large_filtered,docred,dev,571,0.0082,0.0175,0.0111,OVERALL | evidence_len=multi_sentence_2plus,OVERALL,10,1216,561,multi_sentence_2plus

@@ -1,0 +1,5 @@
+exp_id,method,dataset,split,n,precision,recall,f1,notes,relation,tp,fp,fn
+REL-03,rule_spacy_dep_before_filter,docred,dev,1224,0.0,0.0,0.0,OVERALL | raw=3868,OVERALL,0,1859,1224
+REL-03,rule_spacy_dep_after_filter,docred,dev,1224,0.0,0.0,0.0,"OVERALL | kept=3868, dropped=0",OVERALL,0,1859,1224
+REL-03,rebel_large_before_filter,docred,dev,1224,0.0419,0.0678,0.0518,OVERALL | raw=4328,OVERALL,83,1897,1141
+REL-03,rebel_large_after_filter,docred,dev,1224,0.0465,0.0466,0.0465,"OVERALL | kept=2651, dropped=1677",OVERALL,57,1169,1167
