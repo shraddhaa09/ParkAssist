@@ -39,7 +39,7 @@ public class MallDemoInitializer implements ApplicationRunner {
                                @Value("${app.demo-data.days:90}") int days,
                                @Value("${app.demo-data.timezone:Asia/Kolkata}") String timezone,
                                @Value("${app.demo-data.platform:true}") boolean platform,
-                               @Value("${app.demo-data.account-password:Demo@2026}") String accountPassword) {
+                               @Value("${app.demo-data.account-password:}") String accountPassword) {
         this.mallDemo = mallDemo;
         this.history = history;
         this.facilityId = facilityId;
@@ -65,7 +65,11 @@ public class MallDemoInitializer implements ApplicationRunner {
             return List.of(result.message());
         });
         step("live demo", () -> mallDemo.showcase(id, zone));
-        if (platform) {
+        if (platform && (accountPassword == null
+        || accountPassword.isBlank()
+        || accountPassword.length() < 8)) {
+            log.warn("Extra demo mall accounts skipped: set PARKASSIST_DEMO_PASSWORD.");
+        } else if (platform) {
             step("platform", () -> {
                 List<UUID> malls = mallDemo.preparePlatform(id, accountPassword);
                 int seeded = 0;

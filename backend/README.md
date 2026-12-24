@@ -91,7 +91,7 @@ set SPRING_PROFILES_ACTIVE=mall-demo
 mvnw.cmd spring-boot:run
 ```
 
-New demo accounts use `PARKASSIST_DEMO_PASSWORD` (default `Demo@2026`). Set `PARKASSIST_DEMO_PLATFORM=false` to skip the extra malls.
+New demo accounts use the password configured through PARKASSIST_DEMO_PASSWORD. Set `PARKASSIST_DEMO_PLATFORM=false` to skip the extra malls.
 
 ## First use
 

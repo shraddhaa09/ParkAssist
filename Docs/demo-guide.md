@@ -69,7 +69,7 @@ The first run takes a minute or two. The console ends with `Mall demo ready`. Fr
   - registration requests and invitation codes;
   - `admin` also manages **Skyline Plaza Mall Parking**, so the facility switcher appears.
 
-New demo accounts use the password **`Demo@2026`**. To change it, set `PARKASSIST_DEMO_PASSWORD` before the first run.
+New demo accounts use the password **`the configured demo password`**. To change it, set `PARKASSIST_DEMO_PASSWORD` before the first run.
 
 ## 2. Demo vehicles parked right now
 
@@ -131,7 +131,7 @@ Use these registration numbers at the exit desk. Typing them with spaces or hyph
    - Open a facility to see its areas, staff, pricing, payments and activity.
    - Suspend and reactivate a facility (a reason is required).
 3. **Registrations.**
-   - **Approve "Orchid Mall Parking"**, then sign in on the normal login page as `orchid.admin` / `Demo@2026` to show the new mall works.
+   - **Approve "Orchid Mall Parking"**, then sign in on the normal login page as `orchid.admin` / `the configured demo password` to show the new mall works.
    - Reject "Harbour Point Mall Parking" with a reason.
 4. **Invitations.** Show active, used, expired and revoked codes. For a live registration, open the facility login page → *Onboard facility* and register with code **`PA-DEMO-GALAXY`**. The new request appears in Registrations.
 5. **Facility admins.** Assign facilities, and activate or deactivate an admin.
@@ -146,9 +146,9 @@ Open `/find-parking` to show live free spaces at the active malls. A suspended m
 
 | Username | Role | Password |
 |---|---|---|
-| `riverside.admin` | Admin, Riverside Mall Parking | `Demo@2026` |
-| `skyline.admin` | Admin, Skyline Plaza Mall Parking | `Demo@2026` |
-| `lakeview.admin` | Admin, Lakeview Mall Parking (suspended: sign-in is refused, by design) | `Demo@2026` |
-| `orchid.admin`, `harbour.admin` | Created when you approve their registration | `Demo@2026` |
+| `riverside.admin` | Admin, Riverside Mall Parking | `the configured demo password` |
+| `skyline.admin` | Admin, Skyline Plaza Mall Parking | `the configured demo password` |
+| `lakeview.admin` | Admin, Lakeview Mall Parking (suspended: sign-in is refused, by design) | `the configured demo password` |
+| `orchid.admin`, `harbour.admin` | Created when you approve their registration | `the configured demo password` |
 
 Your own accounts (`admin`, `roshani1010`, `manas1010` and the Super Admin) keep their existing passwords.
