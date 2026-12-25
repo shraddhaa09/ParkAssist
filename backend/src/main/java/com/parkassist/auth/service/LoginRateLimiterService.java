@@ -2,17 +2,20 @@ package com.parkassist.auth.service;
 
 import com.parkassist.auth.dto.CaptchaChallenge;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
+import java.security.SecureRandom;
 import java.time.Duration;
 import java.time.Instant;
 import java.util.Map;
-import java.util.Random;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
 @Service
 public class LoginRateLimiterService {
+
+    private static final int MAX_TRACKED_KEYS = 10_000;
 
     private final int captchaThreshold;
     private final int lockoutThreshold;
@@ -20,7 +23,7 @@ public class LoginRateLimiterService {
 
     private final Map<String, AttemptRecord> attempts = new ConcurrentHashMap<>();
     private final Map<String, CaptchaRecord> activeCaptchas = new ConcurrentHashMap<>();
-    private final Random random = new Random();
+    private final SecureRandom random = new SecureRandom();
 
     public LoginRateLimiterService(
             @Value("${app.security.captcha-threshold:3}") int captchaThreshold,
@@ -65,6 +68,12 @@ public class LoginRateLimiterService {
 
     public void recordFailedAttempt(String username) {
         if (username == null) return;
+        if (attempts.size() >= MAX_TRACKED_KEYS) {
+            cleanupExpired();
+            if (attempts.size() >= MAX_TRACKED_KEYS) {
+                attempts.clear();
+            }
+        }
         String key = username.toLowerCase();
         attempts.compute(key, (k, existing) -> {
             Instant now = Instant.now();
@@ -86,6 +95,12 @@ public class LoginRateLimiterService {
     }
 
     public CaptchaChallenge generateCaptcha(String username) {
+        if (activeCaptchas.size() >= MAX_TRACKED_KEYS) {
+            cleanupExpired();
+            if (activeCaptchas.size() >= MAX_TRACKED_KEYS) {
+                activeCaptchas.clear();
+            }
+        }
         int a = random.nextInt(10) + 1;
         int b = random.nextInt(10) + 1;
         int answer = a + b;
@@ -101,6 +116,18 @@ public class LoginRateLimiterService {
         if (record == null) return false;
         if (Instant.now().isAfter(record.expiresAt)) return false;
         return record.answer.trim().equalsIgnoreCase(answer.trim());
+    }
+
+    @Scheduled(fixedRate = 300_000)
+    public void cleanupExpired() {
+        Instant now = Instant.now();
+        Instant staleCutoff = now.minus(lockoutDuration.multipliedBy(2));
+        activeCaptchas.entrySet().removeIf(entry -> now.isAfter(entry.getValue().expiresAt));
+        attempts.entrySet().removeIf(entry -> {
+            AttemptRecord r = entry.getValue();
+            boolean lockExpired = r.lockedUntil == null || now.isAfter(r.lockedUntil);
+            return lockExpired && r.lastAttempt.isBefore(staleCutoff);
+        });
     }
 
     private static class AttemptRecord {

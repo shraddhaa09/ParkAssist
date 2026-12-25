@@ -1,5 +1,7 @@
 package com.parkassist.realtime.config;
 
+import com.parkassist.auth.service.AccessRevokedException;
+import com.parkassist.auth.service.FacilityAccessService;
 import com.parkassist.realtime.handler.LiveAvailabilityWebSocketHandler;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Configuration;
@@ -28,15 +30,19 @@ import java.util.UUID;
 @EnableWebSocket
 public class WebSocketConfig implements WebSocketConfigurer {
     public static final String FACILITY_ATTRIBUTE = "facilityId";
+    public static final String JWT_ATTRIBUTE = "jwt";
 
     private final LiveAvailabilityWebSocketHandler handler;
     private final JwtDecoder jwtDecoder;
+    private final FacilityAccessService facilityAccessService;
     private final String[] allowedOrigins;
 
     public WebSocketConfig(LiveAvailabilityWebSocketHandler handler, JwtDecoder jwtDecoder,
+                           FacilityAccessService facilityAccessService,
                            @Value("${app.cors.allowed-origins:http://localhost:5173}") String allowedOrigins) {
         this.handler = handler;
         this.jwtDecoder = jwtDecoder;
+        this.facilityAccessService = facilityAccessService;
         this.allowedOrigins = Arrays.stream(allowedOrigins.split(",")).map(String::trim).filter(o -> !o.isEmpty()).toArray(String[]::new);
     }
 
@@ -59,9 +65,11 @@ public class WebSocketConfig implements WebSocketConfigurer {
             }
             try {
                 Jwt jwt = jwtDecoder.decode(token);
+                facilityAccessService.verifyRequest(jwt);
                 attributes.put(FACILITY_ATTRIBUTE, UUID.fromString(jwt.getClaimAsString("facilityId")));
+                attributes.put(JWT_ATTRIBUTE, jwt);
                 return true;
-            } catch (JwtException | IllegalArgumentException | NullPointerException exception) {
+            } catch (AccessRevokedException | JwtException | IllegalArgumentException | NullPointerException exception) {
                 response.setStatusCode(org.springframework.http.HttpStatus.UNAUTHORIZED);
                 return false;
             }

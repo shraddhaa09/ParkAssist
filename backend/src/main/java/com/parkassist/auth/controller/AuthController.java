@@ -148,7 +148,8 @@ public class AuthController {
     @PostMapping("/password-reset/request")
     public Map<String, String> requestPasswordReset(@Valid @RequestBody PasswordResetRequest request) {
         String resetToken = passwordResetService.requestReset(request.username().trim());
-        if (!passwordResetTokenExposureEnabled
+        if (resetToken == null
+                || !passwordResetTokenExposureEnabled
                 || !environment.acceptsProfiles(Profiles.of("test", "local-recovery"))
                 || environment.acceptsProfiles(Profiles.of("prod"))) {
             return Map.of(

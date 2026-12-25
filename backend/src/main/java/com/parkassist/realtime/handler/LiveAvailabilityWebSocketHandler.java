@@ -1,7 +1,12 @@
 package com.parkassist.realtime.handler;
 
+import com.parkassist.auth.service.AccessRevokedException;
+import com.parkassist.auth.service.FacilityAccessService;
+import com.parkassist.auth.service.TokenRevocationService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.stereotype.Component;
 import org.springframework.web.socket.CloseStatus;
 import org.springframework.web.socket.TextMessage;
@@ -21,9 +26,20 @@ public class LiveAvailabilityWebSocketHandler extends TextWebSocketHandler {
     private static final Logger log = LoggerFactory.getLogger(LiveAvailabilityWebSocketHandler.class);
     private final Set<WebSocketSession> sessions = ConcurrentHashMap.newKeySet();
     private final ObjectMapper objectMapper;
+    private final FacilityAccessService facilityAccessService;
+    private final TokenRevocationService tokenRevocationService;
 
     public LiveAvailabilityWebSocketHandler(ObjectMapper objectMapper) {
+        this(objectMapper, null, null);
+    }
+
+    @Autowired
+    public LiveAvailabilityWebSocketHandler(ObjectMapper objectMapper,
+                                            FacilityAccessService facilityAccessService,
+                                            TokenRevocationService tokenRevocationService) {
         this.objectMapper = objectMapper;
+        this.facilityAccessService = facilityAccessService;
+        this.tokenRevocationService = tokenRevocationService;
     }
 
     @Override
@@ -83,6 +99,10 @@ public class LiveAvailabilityWebSocketHandler extends TextWebSocketHandler {
                         com.parkassist.realtime.config.WebSocketConfig.FACILITY_ATTRIBUTE))) {
                     continue;
                 }
+                if (!isSessionStillAuthorized(session)) {
+                    revokeSession(session);
+                    continue;
+                }
                 try {
                     synchronized (session) {
                         session.sendMessage(textMessage);
@@ -93,6 +113,37 @@ public class LiveAvailabilityWebSocketHandler extends TextWebSocketHandler {
             }
         } catch (Exception ex) {
             log.error("Failed to serialize WebSocket event", ex);
+        }
+    }
+
+    private boolean isSessionStillAuthorized(WebSocketSession session) {
+        Object attr = session.getAttributes().get(com.parkassist.realtime.config.WebSocketConfig.JWT_ATTRIBUTE);
+        if (!(attr instanceof Jwt jwt)) {
+            return false;
+        }
+        if (jwt.getExpiresAt() != null && Instant.now().isAfter(jwt.getExpiresAt())) {
+            return false;
+        }
+        if (tokenRevocationService != null && jwt.getId() != null && tokenRevocationService.isRevoked(jwt.getId())) {
+            return false;
+        }
+        if (facilityAccessService != null) {
+            try {
+                facilityAccessService.verifyRequest(jwt);
+            } catch (AccessRevokedException ex) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    private void revokeSession(WebSocketSession session) {
+        sessions.remove(session);
+        try {
+            if (session.isOpen()) {
+                session.close(CloseStatus.POLICY_VIOLATION);
+            }
+        } catch (IOException ignored) {
         }
     }
 
