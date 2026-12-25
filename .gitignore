@@ -1,0 +1,6 @@
+# Local credentials and database dumps
+creditionals.txt
+*.dump
+.env
+.env.*
+!.env.example
