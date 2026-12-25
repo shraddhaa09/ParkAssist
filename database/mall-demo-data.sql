@@ -19,7 +19,7 @@
 --   * Requires the database schema created by the current backend (start the backend once first).
 --
 -- New demo accounts (riverside.admin, skyline.admin, lakeview.admin, and orchid.admin / harbour.admin once their
--- registration is approved) use the password:  the configured demo password
+-- registration is approved) use the privately configured demo hash.
 -- =====================================================================================================================
 
 \set ON_ERROR_STOP on
@@ -27,6 +27,24 @@
 SET client_min_messages = notice;
 
 BEGIN;
+-- Supply a Spring bcrypt hash privately through the psql environment.
+-- Never commit the hash. Run this file with psql.
+\getenv private_demo_hash PARKASSIST_DEMO_HASH
+\if :{?private_demo_hash}
+SELECT set_config('parkassist.demo_hash', :'private_demo_hash', true) AS configured \gset
+\unset private_demo_hash
+DO $validate$
+BEGIN
+    IF current_setting('parkassist.demo_hash', true) IS NULL OR
+       current_setting('parkassist.demo_hash', true) !~ '^[{]bcrypt[}][$]2[aby][$](0[4-9]|[12][0-9]|3[01])[$][./A-Za-z0-9]{53}$' THEN
+        RAISE EXCEPTION 'PARKASSIST_DEMO_HASH must contain a Spring bcrypt hash';
+    END IF;
+END $validate$;
+\else
+\echo 'PARKASSIST_DEMO_HASH is missing'
+ROLLBACK;
+\quit
+\endif
 SELECT setseed(0.2026);
 
 -- ---------------------------------------------------------------------------------------------------------------------
@@ -298,7 +316,7 @@ END $$;
 DO $$
 DECLARE
     zone constant text := 'Asia/Kolkata';
-    demo_hash constant text := current_setting('parkassist.demo_hash');-- Demo account hashes are supplied privately through PARKASSIST_DEMO_HASH.
+    demo_hash constant text := current_setting('parkassist.demo_hash');
     f uuid; f_name text;
     u_entry uuid; u_exit uuid; u_admin uuid; u_super uuid; super_name text;
     a_b1 uuid; a_b2 uuid; a_ev uuid; a_valet uuid; a_bikes uuid; a_dock uuid; a_any4w uuid;
@@ -312,9 +330,6 @@ DECLARE
     inv_galaxy uuid; inv_orchid uuid; inv_harbour uuid; inv_expired uuid; inv_revoked uuid;
     req uuid;
 BEGIN
-    \getenv private_demo_hash PARKASSIST_DEMO_HASH
-    SELECT set_config('parkassist.demo_hash', :'private_demo_hash', true) AS configured \gset
-    \unset private_demo_hash
     -- Target facility and people ----------------------------------------------------------------------------------
     SELECT id, name INTO f, f_name FROM facilities WHERE lower(name) = 'parkassist demo facility' LIMIT 1;
     IF f IS NULL THEN
