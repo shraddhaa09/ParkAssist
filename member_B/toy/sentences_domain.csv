@@ -1,6 +1,0 @@
-doc_id,sent_id,text,split
-D001,0,Google LLC partnered with Samsung Electronics to supply Tensor chips in 2024.,dev
-D001,1,Alphabet Inc. is the parent company of Google Inc. and Waymo LLC.,dev
-D002,0,TSMC manufactures advanced semiconductors for Apple Inc. and Nvidia Corporation.,dev
-D003,0,Microsoft Corporation acquired Activision Blizzard in October 2023.,test
-D004,0,Foxconn supplies assembled hardware for Apple in Cupertino.,test
