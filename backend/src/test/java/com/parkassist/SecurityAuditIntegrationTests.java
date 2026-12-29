@@ -239,8 +239,8 @@ class SecurityAuditIntegrationTests {
         PasswordResetToken demoToken = new PasswordResetToken(user, "demo-check-" + UUID.randomUUID(), Instant.now().plusSeconds(300));
         resetTokenRepository.saveAndFlush(demoToken);
         // Simulate confirmReset on a protected user
-        User demoUser = new User(user.getFacility(), "demo_admin", user.getPasswordHash(), UserRole.ADMIN, "Demo Admin", null);
-        userRepository.saveAndFlush(demoUser);
+        User demoUser = userRepository.findByUsername("demo_admin").orElseGet(() ->
+                userRepository.saveAndFlush(new User(user.getFacility(), "demo_admin", user.getPasswordHash(), UserRole.ADMIN, "Demo Admin", null)));
         PasswordResetToken protectedUserToken = new PasswordResetToken(demoUser, "sha256-hash-demo-" + UUID.randomUUID(), Instant.now().plusSeconds(300));
         resetTokenRepository.saveAndFlush(protectedUserToken);
         assertThrows(ForbiddenException.class, () -> {

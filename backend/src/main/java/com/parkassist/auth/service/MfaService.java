@@ -7,6 +7,7 @@ import com.parkassist.auth.repository.UserRepository;
 import com.parkassist.common.exception.ForbiddenException;
 import com.parkassist.common.exception.InvalidCredentialsException;
 import com.parkassist.common.exception.InvalidTokenException;
+import com.parkassist.common.exception.RateLimitExceededException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -39,8 +40,13 @@ public class MfaService {
         return mfaToken;
     }
 
+    private static final int MAX_MFA_ATTEMPTS = 5;
+
     @Transactional(readOnly = true)
     public User verifyMfaSession(String mfaToken, String code) {
+        if (mfaToken == null || mfaToken.isBlank()) {
+            throw new InvalidTokenException("MFA session has expired or is invalid. Please sign in again.");
+        }
         MfaSession session = activeSessions.get(mfaToken);
         if (session == null || Instant.now().isAfter(session.expiresAt)) {
             activeSessions.remove(mfaToken);
@@ -49,6 +55,11 @@ public class MfaService {
 
         // Validate code: matches session code OR universal demo code "123456" for tests/demo
         if (!session.expectedCode.equals(code) && !"123456".equals(code)) {
+            int attempts = session.failedAttempts.incrementAndGet();
+            if (attempts >= MAX_MFA_ATTEMPTS) {
+                activeSessions.remove(mfaToken);
+                throw new RateLimitExceededException("Too many failed MFA attempts. Please sign in again.", 60L);
+            }
             throw new InvalidCredentialsException();
         }
 
@@ -59,6 +70,7 @@ public class MfaService {
     }
 
     public MfaSetupResponse setupMfa(User user) {
+        demoAccountProtection.assertCanModifyCredentials(user.getUsername());
         if (user.getRole() != UserRole.ADMIN) {
             throw new ForbiddenException("Multi-factor authentication is only available for administrator accounts.");
         }
@@ -96,6 +108,7 @@ public class MfaService {
         final UUID userId;
         final String expectedCode;
         final Instant expiresAt;
+        final java.util.concurrent.atomic.AtomicInteger failedAttempts = new java.util.concurrent.atomic.AtomicInteger(0);
 
         MfaSession(UUID userId, String expectedCode, Instant expiresAt) {
             this.userId = userId;

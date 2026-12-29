@@ -152,3 +152,54 @@ Open `/find-parking` to show live free spaces at the active malls. A suspended m
 | `orchid.admin`, `harbour.admin` | Created when you approve their registration | `the configured demo password` |
 
 Your own accounts (`admin`, `roshani1010`, `manas1010` and the Super Admin) keep their existing passwords.
+
+---
+
+## 5. Public Demo Autofill & Security
+
+### Purpose & Supported Roles
+The login page provides an **Explore ParkAssist** section below the **Sign In** button so visitors, recruiters, and evaluators can autofill credentials for the shared public demo facility without creating an account:
+
+| Button | Username | Role |
+|---|---|---|
+| **Admin** | `demo_admin` | `ADMIN` |
+| **Entry Staff** | `demo_entry` | `STAFF_ENTRY` |
+| **Exit Staff** | `demo_exit` | `STAFF_EXIT` |
+
+Clicking a role **only populates the username and password inputs** (password remains masked by default). It never auto-submits the form, calls `/auth/login`, or bypasses CAPTCHA, MFA, rate limiting, or RBAC. Visitors must click **Sign In** manually.
+
+### Frontend Environment Variables
+Configure these in `frontend/.env.local` (never commit real `.env*` files) or in Netlify build environment variables:
+
+```env
+VITE_API_URL=
+VITE_ENABLE_DEMO_LOGIN=false
+VITE_DEMO_ADMIN_PASSWORD=<demo-admin-password>
+VITE_DEMO_ENTRY_PASSWORD=<demo-entry-password>
+VITE_DEMO_EXIT_PASSWORD=<demo-exit-password>
+```
+
+- The public demo section is shown **only** when `VITE_ENABLE_DEMO_LOGIN=true` and at least one role has a non-blank password.
+- Any role with a missing or whitespace-only password is hidden individually.
+- When `VITE_ENABLE_DEMO_LOGIN` is `false` or unset at build time, Vite dead-code elimination omits demo password references from the production bundle.
+- **Security note:** `VITE_*` variables are bundled into client-side JavaScript and are intentionally public for the shared demo facility. Never place private secrets, database credentials, JWT secrets, or production admin passwords in `VITE_*` variables.
+
+### Backend Protection & Rate Limiting
+- **Demo Account Protection:** Active when `PARKASSIST_DEMO_PROTECT=true` or the `public-demo` Spring profile is active (`DemoAccountProtection`). Blocks password changes, password reset token exposure/confirmation, MFA setup/toggle, and staff deactivation (`403 DEMO_ACCOUNT_PROTECTED`) for `demo_admin`, `demo_entry`, and `demo_exit`.
+- **Rate Limiting (`LoginRateLimiterService`):**
+  - `app.security.captcha-threshold=3` (failed attempts before math CAPTCHA)
+  - `app.security.lockout-threshold=5` (failed attempts before temporary lockout)
+  - `app.security.lockout-minutes=15` (lockout duration)
+  - `app.security.captcha-expiration-minutes=5` (single-use, context-scoped CAPTCHA TTL)
+  - `app.security.demo-login-requests-per-minute=10` (per-client sliding-window limit across all demo roles, returning HTTP `429` with `Retry-After`)
+  - `app.security.client-login-requests-per-minute=30` (per-client aggregate login limit)
+  - `app.security.trust-forwarded-headers=false` (set `true` or `server.forward-headers-strategy=native` behind Render's reverse proxy)
+- **Shared-Account Isolation:** Failed attempts and lockouts for `demo_admin`, `demo_entry`, and `demo_exit` are scoped per `(clientKey, username)` so one visitor's mistakes do not lock out other visitors.
+- **Known Limitation:** Rate-limiting and `jti` revocation stores are in-memory (`ConcurrentHashMap`, capped at 10,000 keys with scheduled cleanup); counters reset on backend container restart and are per-instance.
+
+### Disabling, Rotating & Rollback
+- **Hide UI buttons only:** Set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify and trigger a frontend rebuild. Note: this hides the login-page buttons but does **not** disable the accounts on the backend.
+- **Revoke demo account access completely:** Deactivate `demo_admin`, `demo_entry`, and `demo_exit` (or disable `public-demo`) on the backend/database.
+- **Rotate demo passwords:** Update the BCrypt hashes in the database, update `VITE_DEMO_*_PASSWORD` in Netlify, and redeploy the frontend.
+- **Netlify / Render Deployment:** `netlify.toml` builds from `base = "frontend"` (`npm run build` -> `dist`, `NODE_VERSION = "22"`). Backend-only commits are skipped by Netlify's frontend change detection; deploy the Render backend first when backend rate-limiting/protection changes are included, then deploy Netlify.
+- **Rollback:** Revert the commit and redeploy Render/Netlify, or set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify for an immediate UI rollback.

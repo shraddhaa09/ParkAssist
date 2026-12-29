@@ -6,6 +6,7 @@ import org.springframework.core.env.Environment;
 import org.springframework.core.env.Profiles;
 import org.springframework.stereotype.Component;
 
+import java.util.Locale;
 import java.util.Set;
 
 /**
@@ -25,8 +26,13 @@ public class DemoAccountProtection {
         this.enabled = protectAccounts || environment.acceptsProfiles(Profiles.of("public-demo"));
     }
 
+    /** Returns true if the username is one of the shared public demo accounts, regardless of protection mode. */
+    public static boolean isSharedDemoUsername(String username) {
+        return username != null && PROTECTED_USERNAMES.contains(username.trim().toLowerCase(Locale.ROOT));
+    }
+
     public boolean isProtected(String username) {
-        return enabled && username != null && PROTECTED_USERNAMES.contains(username);
+        return enabled && isSharedDemoUsername(username);
     }
 
     public void assertCanModifyCredentials(String username) {

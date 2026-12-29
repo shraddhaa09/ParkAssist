@@ -14,6 +14,7 @@ import com.parkassist.facility.entity.Facility;
 import com.parkassist.platform.entity.AuditOutcome;
 import com.parkassist.platform.entity.PlatformAuditAction;
 import com.parkassist.platform.service.PlatformAuditService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -37,6 +38,7 @@ public class AuthenticationService {
     private final MfaService mfaService;
     private final FacilityAccessService facilityAccessService;
     private final PlatformAuditService platformAuditService;
+    private final ClientIpResolver clientIpResolver;
 
     public AuthenticationService(
             UserRepository userRepository,
@@ -47,6 +49,21 @@ public class AuthenticationService {
             FacilityAccessService facilityAccessService,
             PlatformAuditService platformAuditService
     ) {
+        this(userRepository, passwordEncoder, rateLimiterService, refreshTokenService, mfaService,
+                facilityAccessService, platformAuditService, new ClientIpResolver(false));
+    }
+
+    @Autowired
+    public AuthenticationService(
+            UserRepository userRepository,
+            PasswordEncoder passwordEncoder,
+            LoginRateLimiterService rateLimiterService,
+            RefreshTokenService refreshTokenService,
+            MfaService mfaService,
+            FacilityAccessService facilityAccessService,
+            PlatformAuditService platformAuditService,
+            ClientIpResolver clientIpResolver
+    ) {
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
         this.rateLimiterService = rateLimiterService;
@@ -54,6 +71,7 @@ public class AuthenticationService {
         this.mfaService = mfaService;
         this.facilityAccessService = facilityAccessService;
         this.platformAuditService = platformAuditService;
+        this.clientIpResolver = clientIpResolver;
     }
 
     /** Facility administrators and staff. */
@@ -94,18 +112,22 @@ public class AuthenticationService {
 
     private User authenticate(LoginRequest request, boolean platform) {
         String username = request.username().trim();
-        if (rateLimiterService.isLockedOut(username)) {
-            long remainingMins = rateLimiterService.getRemainingLockoutMinutes(username);
+        String clientKey = clientIpResolver.resolveClientKey();
+        rateLimiterService.checkAndRecordRequest(username, clientKey);
+        if (rateLimiterService.isLockedOut(username, clientKey)) {
+            long remainingMins = rateLimiterService.getRemainingLockoutMinutes(username, clientKey);
+            long remainingSecs = rateLimiterService.getRemainingLockoutSeconds(username, clientKey);
             if (platform) auditFailure(username, "locked out");
             throw new RateLimitExceededException(
-                    "Account is temporarily locked due to repeated failed login attempts. Please try again after " + remainingMins + " minute(s) or reset your password."
+                    "Account is temporarily locked due to repeated failed login attempts. Please try again after " + remainingMins + " minute(s) or reset your password.",
+                    remainingSecs
             );
         }
-        if (rateLimiterService.isCaptchaRequired(username)) {
+        if (rateLimiterService.isCaptchaRequired(username, clientKey)) {
             if (request.captchaId() == null || request.captchaAnswer() == null ||
-                    !rateLimiterService.validateCaptcha(request.captchaId(), request.captchaAnswer())) {
-                rateLimiterService.recordFailedAttempt(username);
-                CaptchaChallenge challenge = rateLimiterService.generateCaptcha(username);
+                    !rateLimiterService.validateCaptcha(request.captchaId(), request.captchaAnswer(), username, clientKey)) {
+                rateLimiterService.recordFailedAttempt(username, clientKey);
+                CaptchaChallenge challenge = rateLimiterService.generateCaptcha(username, clientKey);
                 throw new CaptchaRequiredException(
                         "Security verification required due to multiple failed login attempts. Please solve the challenge.",
                         challenge
@@ -116,17 +138,17 @@ public class AuthenticationService {
                 .filter(User::isActive)
                 .filter(candidate -> passwordEncoder.matches(request.password(), candidate.getPasswordHash()));
         if (userOpt.isEmpty()) {
-            rateLimiterService.recordFailedAttempt(username);
+            rateLimiterService.recordFailedAttempt(username, clientKey);
             if (platform) auditFailure(username, "invalid credentials");
-            if (rateLimiterService.isCaptchaRequired(username)) {
+            if (rateLimiterService.isCaptchaRequired(username, clientKey)) {
                 throw new CaptchaRequiredException(
                         "Invalid username or password. Please solve the security verification challenge.",
-                        rateLimiterService.generateCaptcha(username)
+                        rateLimiterService.generateCaptcha(username, clientKey)
                 );
             }
             throw new InvalidCredentialsException();
         }
-        rateLimiterService.resetAttempts(username);
+        rateLimiterService.resetAttempts(username, clientKey);
         return userOpt.get();
     }
 

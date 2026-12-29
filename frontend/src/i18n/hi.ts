@@ -1172,4 +1172,9 @@ export const hi: Record<string, string> = {
   "1 more character needed": "1 और अक्षर चाहिए",
   "{0} more characters needed": "{0} और अक्षर चाहिए",
   "Looks good": "ठीक है",
+  "Explore ParkAssist": "ParkAssist एक्सप्लोर करें",
+  "Choose a demo role to automatically fill the login credentials.": "लॉगिन विवरण स्वतः भरने के लिए एक डेमो भूमिका चुनें।",
+  "Shared demo environment. Please use sample data only.": "साझा डेमो वातावरण। कृपया केवल नमूना डेटा का उपयोग करें।",
+  "Fill demo credentials for {role}": "{role} के लिए डेमो विवरण भरें",
+  "Too many attempts. Please wait {seconds} seconds before trying again.": "बहुत अधिक प्रयास किए गए। कृपया पुनः प्रयास करने से पहले {seconds} सेकंड प्रतीक्षा करें।",
 };

@@ -1,7 +1,9 @@
 package com.parkassist.common.api;
 
 import com.parkassist.common.exception.ParkAssistException;
+import com.parkassist.common.exception.RateLimitExceededException;
 import org.springframework.dao.DataIntegrityViolationException;
+import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -25,6 +27,11 @@ public class GlobalExceptionHandler {
         if (exception instanceof com.parkassist.common.exception.CaptchaRequiredException captchaEx) {
             return ResponseEntity.status(captchaEx.getStatus())
                     .body(new ErrorResponse(Instant.now(), captchaEx.getStatus().value(), captchaEx.getCode(), captchaEx.getMessage(), captchaEx.getChallenge()));
+        }
+        if (exception instanceof RateLimitExceededException rateEx) {
+            return ResponseEntity.status(rateEx.getStatus())
+                    .header(HttpHeaders.RETRY_AFTER, String.valueOf(rateEx.getRetryAfterSeconds()))
+                    .body(new ErrorResponse(Instant.now(), rateEx.getStatus().value(), rateEx.getCode(), rateEx.getMessage()));
         }
         return response(exception.getStatus(), exception.getCode(), exception.getMessage());
     }

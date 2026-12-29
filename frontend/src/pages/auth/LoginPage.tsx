@@ -8,14 +8,24 @@ import { useLanguage } from '../../context/LanguageContext';
 import { authApi } from '../../api/authApi';
 import { getErrorMessage } from '../../api/client';
 import { Alert } from '../../components/common/Alert';
-import { Car, Lock, User, LogIn, ArrowRight } from 'lucide-react';
+import { Car, Lock, User, LogIn, ArrowRight, Sparkles, Check } from 'lucide-react';
 import { tr } from '../../i18n';
+import {
+  DEV_DEMO_PRESETS,
+  getPublicDemoPresets,
+  type DemoPreset,
+  type DemoRoleKey,
+} from '../../config/demoConfig';
 
 interface LoginPageProps {
   onNavigateToOnboarding: () => void;
+  publicDemoPresets?: DemoPreset[];
 }
 
-export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) => {
+export const LoginPage: React.FC<LoginPageProps> = ({
+  onNavigateToOnboarding,
+  publicDemoPresets,
+}) => {
   const { establish, notice, clearNotice } = useAuth();
   const { t } = useLanguage();
 
@@ -28,9 +38,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
   const [captcha, setCaptcha] = useState<{ challengeId: string; question: string } | null>(null);
   const [captchaAnswer, setCaptchaAnswer] = useState('');
   const [platformAccount, setPlatformAccount] = useState(false);
+  const [selectedDemo, setSelectedDemo] = useState<{
+    role: DemoRoleKey;
+    source: 'public' | 'dev';
+  } | null>(null);
+
+  const resolvedPublicPresets = publicDemoPresets ?? getPublicDemoPresets();
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (loading) return;
     setError(null);
     setPlatformAccount(false);
     setLoading(true);
@@ -51,16 +68,47 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
       }
       await establish(response, username.trim());
     } catch (err) {
-      if (axios.isAxiosError(err) && err.response?.data?.code === 'USE_PLATFORM_LOGIN') setPlatformAccount(true);
+      if (axios.isAxiosError(err)) {
+        const data = err.response?.data as {
+          code?: string;
+          challenge?: { challengeId: string; question: string };
+          details?: { challengeId?: string; question?: string } | unknown[];
+        } | undefined;
+        if (data?.code === 'USE_PLATFORM_LOGIN') setPlatformAccount(true);
+        const challenge = data?.challenge ?? (!Array.isArray(data?.details) ? data?.details : undefined);
+        if (data?.code === 'CAPTCHA_REQUIRED' && challenge?.challengeId) {
+          setCaptcha({ challengeId: challenge.challengeId, question: challenge.question ?? '' });
+          setCaptchaAnswer('');
+        }
+        if (err.response?.status === 429) {
+          const retryHeader = err.response.headers?.['retry-after'];
+          const retrySeconds = retryHeader ? Number.parseInt(String(retryHeader), 10) : NaN;
+          if (Number.isFinite(retrySeconds) && retrySeconds > 0 && !data?.code) {
+            setError(tr('Too many attempts. Please wait {seconds} seconds before trying again.', { seconds: retrySeconds }));
+            return;
+          }
+        }
+      }
       setError(getErrorMessage(err));
     } finally {
       setLoading(false);
     }
   };
 
-  const handleDemoPreset = (u: string, p: string) => {
+  const handleDemoPreset = (
+    u: string,
+    p: string,
+    role?: DemoRoleKey,
+    source: 'public' | 'dev' = 'dev',
+  ) => {
+    if (loading || mfaToken) return;
     setUsername(u);
     setPassword(p);
+    setError(null);
+    setPlatformAccount(false);
+    setCaptcha(null);
+    setCaptchaAnswer('');
+    setSelectedDemo(role ? { role, source } : null);
   };
 
   return (
@@ -106,10 +154,17 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
                   <User className="w-4 h-4" />
                 </div>
                 <input
+                  id="login-username"
                   type="text"
                   required
                   value={username}
-                  onChange={(e) => setUsername(e.target.value)}
+                  onChange={(e) => {
+                    setUsername(e.target.value);
+                    if (selectedDemo) {
+                      setSelectedDemo(null);
+                      setPassword('');
+                    }
+                  }}
                   className="block w-full pl-10 pr-3 py-2.5 border border-slate-300 rounded-xl text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors"
                   placeholder={tr('admin')}
                 />
@@ -117,7 +172,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
             </div>
 
             <div>
-              <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+              <label htmlFor="login-password" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
                 {t('password')}
               </label>
               <div className="relative rounded-xl shadow-xs">
@@ -125,9 +180,13 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
                   <Lock className="w-4 h-4" />
                 </div>
                 <PasswordInput
+                  id="login-password"
                   required
                   value={password}
-                  onChange={(e) => setPassword(e.target.value)}
+                  onChange={(e) => {
+                    setPassword(e.target.value);
+                    if (selectedDemo) setSelectedDemo(null);
+                  }}
                   inputClassName="block w-full pl-10 pr-10 py-2.5 border border-slate-300 rounded-xl text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-colors"
                   placeholder="••••••••"
                 />
@@ -166,33 +225,72 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onNavigateToOnboarding }) 
             </button>
           </form>
 
-          {import.meta.env.DEV && (
+          {!mfaToken && resolvedPublicPresets.length > 0 && (
+            <section
+              aria-label={tr('Explore ParkAssist')}
+              className="mt-6 pt-5 border-t border-slate-200"
+            >
+              <div className="flex items-center justify-center gap-1.5 text-xs font-bold text-slate-800">
+                <Sparkles className="w-3.5 h-3.5 text-brand-600 shrink-0" aria-hidden />
+                <span>{tr('Explore ParkAssist')}</span>
+              </div>
+              <p className="mt-1 text-center text-[11px] text-slate-500">
+                {tr('Choose a demo role to automatically fill the login credentials.')}
+              </p>
+              <div className="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2">
+                {resolvedPublicPresets.map((preset) => {
+                  const isSelected = selectedDemo?.source === 'public' && selectedDemo.role === preset.role;
+                  return (
+                    <button
+                      key={preset.role}
+                      type="button"
+                      disabled={loading}
+                      aria-pressed={isSelected}
+                      aria-label={tr('Fill demo credentials for {role}', { role: tr(preset.label) })}
+                      onClick={() => handleDemoPreset(preset.username, preset.password, preset.role, 'public')}
+                      className={`min-h-[38px] px-2.5 py-2 rounded-xl border text-xs font-semibold transition-all flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-1 ${
+                        isSelected
+                          ? 'bg-brand-50 border-brand-500 text-brand-800 ring-1 ring-brand-500/40 shadow-xs'
+                          : 'bg-slate-50 hover:bg-slate-100 border-slate-200 text-slate-700 hover:border-slate-300'
+                      }`}
+                    >
+                      {isSelected && <Check className="w-3.5 h-3.5 text-brand-600 shrink-0" aria-hidden />}
+                      <span className="truncate">{tr(preset.label)}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="mt-2.5 text-center text-[11px] text-slate-400">
+                {tr('Shared demo environment. Please use sample data only.')}
+              </p>
+            </section>
+          )}
+
+          {import.meta.env.DEV && !mfaToken && (
             <div className="mt-6 pt-5 border-t border-slate-200">
               <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 text-center mb-2">
                 {tr('Quick Test Credentials')}
               </div>
-              <div className="grid grid-cols-3 gap-2 text-xs">
-                <button
-                  type="button"
-                  onClick={() => handleDemoPreset('admin', 'Password@123')}
-                  className="p-2 rounded-lg bg-purple-50 hover:bg-purple-100 border border-purple-200 text-purple-900 font-semibold text-center transition-colors text-[11px]"
-                >
-                  {tr('Admin')}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleDemoPreset('entry_staff_001', 'Staff@12345')}
-                  className="p-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 font-semibold text-center transition-colors text-[11px]"
-                >
-                  {tr('Entry Staff')}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleDemoPreset('exit_staff_001', 'Staff@12345')}
-                  className="p-2 rounded-lg bg-blue-50 hover:bg-blue-100 border border-blue-200 text-blue-900 font-semibold text-center transition-colors text-[11px]"
-                >
-                  {tr('Exit Staff')}
-                </button>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+                {DEV_DEMO_PRESETS.map((preset) => {
+                  const isSelected = selectedDemo?.source === 'dev' && selectedDemo.role === preset.role;
+                  return (
+                    <button
+                      key={preset.role}
+                      type="button"
+                      disabled={loading}
+                      aria-pressed={isSelected}
+                      onClick={() => handleDemoPreset(preset.username, preset.password, preset.role, 'dev')}
+                      className={`p-2 rounded-lg border font-semibold text-center transition-colors text-[11px] cursor-pointer disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 ${
+                        isSelected
+                          ? 'bg-brand-100 border-brand-400 text-brand-900'
+                          : 'bg-slate-50 hover:bg-slate-100 border-slate-200 text-slate-800'
+                      }`}
+                    >
+                      {tr(preset.label)}
+                    </button>
+                  );
+                })}
               </div>
             </div>
           )}
