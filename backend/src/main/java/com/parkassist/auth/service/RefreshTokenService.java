@@ -1,5 +1,6 @@
 package com.parkassist.auth.service;
 
+import com.parkassist.auth.config.DemoAccountProtection;
 import com.parkassist.auth.dto.AuthenticatedUserResponse;
 import com.parkassist.auth.dto.LoginResponse;
 import com.parkassist.auth.entity.RefreshToken;
@@ -9,6 +10,7 @@ import com.parkassist.auth.repository.RefreshTokenRepository;
 import com.parkassist.common.exception.InvalidTokenException;
 import com.parkassist.common.exception.ParkAssistException;
 import com.parkassist.facility.entity.Facility;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -34,20 +36,34 @@ public class RefreshTokenService {
     private final FacilityAccessService facilityAccessService;
     private final Duration refreshLifetime;
     private final Duration platformRefreshLifetime;
+    private final DemoAccountProtection demoAccountProtection;
     private final SecureRandom secureRandom = new SecureRandom();
 
     public RefreshTokenService(
             RefreshTokenRepository refreshTokenRepository,
             AccessTokenFactory accessTokenFactory,
             FacilityAccessService facilityAccessService,
+            Duration refreshLifetime,
+            Duration platformRefreshLifetime
+    ) {
+        this(refreshTokenRepository, accessTokenFactory, facilityAccessService, refreshLifetime, platformRefreshLifetime, null);
+    }
+
+    @Autowired
+    public RefreshTokenService(
+            RefreshTokenRepository refreshTokenRepository,
+            AccessTokenFactory accessTokenFactory,
+            FacilityAccessService facilityAccessService,
             @Value("${app.jwt.refresh-expiration:P7D}") Duration refreshLifetime,
-            @Value("${app.jwt.super-admin-refresh-expiration:PT12H}") Duration platformRefreshLifetime
+            @Value("${app.jwt.super-admin-refresh-expiration:PT12H}") Duration platformRefreshLifetime,
+            DemoAccountProtection demoAccountProtection
     ) {
         this.refreshTokenRepository = refreshTokenRepository;
         this.accessTokenFactory = accessTokenFactory;
         this.facilityAccessService = facilityAccessService;
         this.refreshLifetime = refreshLifetime;
         this.platformRefreshLifetime = platformRefreshLifetime;
+        this.demoAccountProtection = demoAccountProtection;
     }
 
     @Transactional
@@ -63,6 +79,9 @@ public class RefreshTokenService {
     /** Issues an access token and a refresh token for a session working in {@code facility} (null for platform admins). */
     @Transactional
     public LoginResponse issue(User user, Facility facility) {
+        if (demoAccountProtection != null) {
+            demoAccountProtection.assertDemoLoginEnabled(user.getUsername());
+        }
         String access = accessTokenFactory.create(user, facility);
         String refresh = createRefreshToken(user, facility);
         return new LoginResponse(access, refresh, identity(user, facility));
@@ -72,9 +91,12 @@ public class RefreshTokenService {
     public LoginResponse refresh(String rawRefreshToken) {
         RefreshToken entity = refreshTokenRepository.findByTokenHashAndRevokedFalse(hashToken(rawRefreshToken))
                 .orElseThrow(() -> new InvalidTokenException("Invalid or revoked refresh token"));
+        User user = entity.getUser();
+        if (demoAccountProtection != null) {
+            demoAccountProtection.assertDemoLoginEnabled(user.getUsername());
+        }
         entity.revoke();
         if (entity.isExpired()) throw new InvalidTokenException("Refresh token has expired");
-        User user = entity.getUser();
         if (!user.isActive()) throw new InvalidTokenException("User account is inactive");
         Facility facility = entity.getFacility();
         if (user.getRole() != UserRole.SUPER_ADMIN) {

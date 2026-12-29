@@ -113,6 +113,9 @@ public class AuthenticationService {
     @Transactional
     public LoginResponse completeMfaLogin(User user) {
         if (!user.isActive()) throw new InvalidCredentialsException();
+        if (demoAccountProtection != null) {
+            demoAccountProtection.assertDemoLoginEnabled(user.getUsername());
+        }
         Facility facility = user.getRole() == UserRole.SUPER_ADMIN ? null : facilityAccessService.loginFacility(user);
         return issueTokens(user, facility);
     }

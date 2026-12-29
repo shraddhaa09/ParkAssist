@@ -84,6 +84,9 @@ Add these variables in Render's Environment settings.
 | `PARKASSIST_DATA_KEY` | `<base64-encoded-32-byte-key>` | Optional dedicated data encryption key |
 | `PARKASSIST_DEMO_PASSWORD` | `<private-demo-password>` | Password for newly created shared demo accounts |
 | `PARKASSIST_DEMO_PROTECT` | `true` | Protects shared demo account credentials |
+| `PARKASSIST_DEMO_LOGIN_ENABLED` | `true` | Allow shared demo sign-in while the demo is open |
+| `PARKASSIST_DEMO_MAINTENANCE_ENABLED` | `true` | Close eligible parking sessions under the public-demo profile |
+| `PARKASSIST_DEMO_STALE_SESSION_HOURS` | `4` | Age threshold for stale sessions |
 | `PARKASSIST_DEMO_TIMEZONE` | `Asia/Kolkata` | Time zone for demo history |
 | `PARKASSIST_DEMO_PLATFORM` | `false` | Skips additional fictional mall creation |
 | `PARKASSIST_CORS_ORIGINS` | `https://<site>.netlify.app` | Allowed frontend origin |
@@ -152,19 +155,23 @@ The repository includes a `netlify.toml` configuration file.
 
 Check that the detected build settings match the values above.
 
-### Frontend Environment Variable
+### Frontend environment variables
 
-Add the following in Netlify's Environment variables.
+For an existing site, open **Manage → Keys and secrets**. Configure the **Live app (Production)** values for the frontend build.
 
-| Variable | Value |
+| Netlify key | Production value |
 |---|---|
-| `VITE_API_URL` | `https://<render-service>.onrender.com` |
+| `VITE_API_URL` | Render origin, such as `https://<render-service>.onrender.com`, without a trailing slash |
+| `VITE_ENABLE_DEMO_LOGIN` | `true` when the public demo is ready |
+| `VITE_DEMO_ADMIN_PASSWORD` | Current login password for `demo_admin` |
+| `VITE_DEMO_ENTRY_PASSWORD` | Current login password for `demo_entry` |
+| `VITE_DEMO_EXIT_PASSWORD` | Current login password for `demo_exit` |
 
-Use the backend URL without a trailing slash.
+Only publish credentials for restricted accounts in an isolated facility with fictional data. Use the exact password for each account. A BCrypt hash cannot fill the sign-in form. Anyone who downloads the enabled frontend can read these demo values.
 
-Trigger a deployment.
+Deploy the backend protections first. Check that the demo roles have access only to the intended facility. Then build the frontend and confirm the new production deployment is live. Copy the primary Netlify site URL for the CORS configuration.
 
-After deployment, copy the Netlify site URL.
+Vite embeds these values during the build. After **every** change, rebuild and publish the frontend. A previously built version retains its old values. See the [Netlify environment variable guide](https://docs.netlify.com/build/environment-variables/get-started/) and [Vite environment documentation](https://vite.dev/guide/env-and-mode).
 
 ---
 
@@ -190,7 +197,7 @@ The backend also uses the configured origin for WebSocket access.
 
 ## Step 5. Verify Demo Accounts
 
-The `public-demo` profile creates the following accounts when they do not already exist.
+With a bootstrap password of at least eight characters, `public-demo` creates the following accounts when they do not already exist.
 
 | Username | Role |
 |---|---|
@@ -198,7 +205,7 @@ The `public-demo` profile creates the following accounts when they do not alread
 | `demo_entry` | Entry Staff |
 | `demo_exit` | Exit Staff |
 
-All three accounts belong to ParkAssist Demo Facility.
+Verify that all three accounts have the expected role and only the intended demo facility. Existing usernames are skipped during initialization, so their previous assignments remain in effect.
 
 For newly created accounts, the initializer uses the configured demo password.
 
@@ -206,17 +213,9 @@ Existing accounts retain their stored passwords.
 
 ### Verify Login
 
-1. Open the deployed Netlify website.
-2. Sign in as `demo_admin`.
-3. Verify the facility dashboard.
-4. Sign out.
-5. Sign in as `demo_entry`.
-6. Verify the entry console.
-7. Sign out.
-8. Sign in as `demo_exit`.
-9. Verify the exit console.
-
-Use the password assigned to each account in Neon.
+1. Open the primary site in a private window. Choose a role under **Explore ParkAssist** and confirm that the fields fill before any login request is sent.
+2. Select **Sign In** and verify the dashboard or console. Sign out between roles.
+3. Repeat with the other two roles. Check that a normal operator can still sign in manually in a separate test environment.
 
 Changing `PARKASSIST_DEMO_PASSWORD` does not reset existing accounts.
 
@@ -316,7 +315,7 @@ Check the following items.
 | CORS | Requests from the configured frontend succeed |
 | Database | Backend connects to Neon |
 
-Use fictional vehicle and payment information during testing.
+Use fictional vehicle and payment information during testing. Verify the frontend and backend revisions independently. In staging, check that two distinct client addresses get separate login counters. Visitors sharing one address can share a limit. See [backend defaults](../backend/README.md#login-limits).
 
 ---
 
@@ -336,6 +335,16 @@ Remove any trailing slash.
 
 Check `/health` as well. A Render gateway error can appear as a CORS failure in the browser.
 
+### Manual sign-in works but a role button fails
+
+1. Confirm the autofilled username matches the working account. For **Admin**, use `demo_admin` and the production key `VITE_DEMO_ADMIN_PASSWORD`.
+2. Verify that the value belongs to **Live app (Production)** and is available to builds. Preserve intentional characters. Avoid extra quotes, line breaks and spaces.
+3. Under **Activity → Deploys**, open a production deploy for `main` and retry with the latest branch commit. Use the option to retry without cache if needed. Wait until the build started after the edit is **Live**. Publishing a previous version reuses its bundled values.
+4. Open the main site in a new private window with password-manager autofill disabled. Choose **Admin** and verify the filled value privately before signing in once. Keep passwords out of logs, screenshots and support requests.
+5. If only local development is stale, update the local Vite environment and restart the development server. Check for a conflicting shell variable or development-only preset.
+
+If manual sign-in succeeds for the same username, leave the backend password alone. For HTTP 429, follow `Retry-After` before another attempt.
+
 ### HTTP 401 During Login
 
 Check the username and password assigned to the account.
@@ -346,7 +355,7 @@ Existing account passwords are stored as hashes in Neon.
 
 Changing Render environment variables does not update those stored hashes.
 
-Use the application's supported password reset process or a controlled administrative password rotation.
+Use the supported password recovery process for ordinary accounts. For a protected demo account, coordinate an administrative rotation, update the matching Netlify value and rebuild.
 
 ### Backend Startup
 
@@ -374,9 +383,15 @@ A log message stating that demo accounts were left unchanged is expected when th
 
 Password changes require a separate account update.
 
+### Pause or resume the demo
+
+To temporarily pause access, set `PARKASSIST_DEMO_LOGIN_ENABLED=false` on Render and redeploy. While disabled, initial login, MFA completion, token issuance, token refresh, protected API requests, and WebSocket handshakes/broadcasts for the three shared demo accounts are rejected (`DEMO_LOGIN_DISABLED`). Existing non-expired sessions are not permanently invalidated by this pause and will resume if `PARKASSIST_DEMO_LOGIN_ENABLED` is set back to `true` before expiry; to permanently revoke access, deactivate the accounts and revoke their refresh tokens. To hide the buttons, set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify and rebuild. Removing a Spring profile alone leaves existing accounts in the database.
+
+To reopen, verify the [backend safeguards](../backend/README.md), enable demo login and deploy the backend first. Then enable the frontend flag, rebuild and repeat the role checks.
+
 ### Safe Demo Maintenance
 
-Before changing demo data, create a private backup or a Neon branch.
+Before changing demo data, create a private backup or a Neon branch. Set `PARKASSIST_DEMO_FACILITY_ID` to pin the maintenance target explicitly; if unset, maintenance runs only when a single facility named **ParkAssist Demo Facility** exists and its demo account ownership is verified. Keep maintenance disabled (`PARKASSIST_DEMO_MAINTENANCE_ENABLED=false`) for a walkthrough that depends on older tickets.
 
 Avoid dropping the `public` schema on an active deployment.
 
@@ -390,7 +405,8 @@ Keep the existing deployment available until the new database has been verified.
 
 - [ ] Database credentials are stored privately in Render.
 - [ ] JWT signing key is private and stable.
-- [ ] Demo passwords are private.
+- [ ] Public presets use dedicated demo passwords that have no private use.
+- [ ] The production build uses the intended values for all three roles.
 - [ ] No passwords or hashes are committed to GitHub.
 - [ ] Super Admin credentials are private.
 - [ ] Super Admin bootstrap password has been removed after verification.

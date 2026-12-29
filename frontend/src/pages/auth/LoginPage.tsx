@@ -81,9 +81,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           setCaptchaAnswer('');
         }
         if (err.response?.status === 429) {
-          const retryHeader = err.response.headers?.['retry-after'];
-          const retrySeconds = retryHeader ? Number.parseInt(String(retryHeader), 10) : NaN;
-          if (Number.isFinite(retrySeconds) && retrySeconds > 0 && !data?.code) {
+          const retryHeader = String(err.response.headers?.['retry-after'] ?? '').trim();
+          const retrySeconds = /^\d+$/.test(retryHeader) ? Number(retryHeader) : NaN;
+          if (Number.isSafeInteger(retrySeconds) && retrySeconds > 0) {
             setError(tr('Too many attempts. Please wait {seconds} seconds before trying again.', { seconds: retrySeconds }));
             return;
           }

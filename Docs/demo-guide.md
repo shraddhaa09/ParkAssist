@@ -1,79 +1,63 @@
 # Faculty demo guide: ParkAssist mall parking
 
-This guide fills **ParkAssist Demo Facility** with realistic shopping-mall data and walks through every feature, role by role.
+**Trying the hosted demo?** Go to [Public demo autofill](#5-public-demo-autofill) and skip the local setup. Visitors do not need SQL scripts, owner accounts or a private password.
 
-## 1. Load the demo data (once, on your computer)
+Sections 1–4 describe a separate presentation using fictional mall data. Use an isolated database. The examples assume matching local staff accounts and, where relevant, additional mall data. If you also enable `public-demo`, scheduled cleanup can close older sample tickets, including the overnight example. For a prepared walkthrough, set `PARKASSIST_DEMO_MAINTENANCE_ENABLED=false` before starting the presentation backend and restore the intended setting afterwards.
 
-**Option A: SQL script (no code changes needed).** Run `database/mall-demo-data.sql` with psql:
+## 1. Prepare a local walkthrough
+
+Use one of the following methods on a dedicated local database. Visitors to the hosted site can skip this section. Before changing a populated demo database, take a backup. The examples use Windows Command Prompt at the repository root and assume that the local database is called `parkassist`.
+
+```bat
+pg_dump -U postgres -d parkassist -f "%USERPROFILE%\parkassist-before-demo.sql"
+```
+
+Keep the backup outside version control. The two seed methods have different prerequisites and can add or update records. Never run either method on a customer database.
+
+### Option A. Start the backend with the demo profiles
+
+Configure the [local backend](../backend/README.md) with its own database settings and JWT key. For a new demo facility, provide `PARKASSIST_DEMO_PASSWORD` privately to the backend before first startup. It must be at least eight characters long. Keep it separate from other environments. The public initializer skips existing usernames.
+
+```bat
+cd backend
+set SPRING_PROFILES_ACTIVE=public-demo,mall-demo
+set PARKASSIST_DEMO_PLATFORM=false
+set PARKASSIST_DEMO_MAINTENANCE_ENABLED=false
+mvnw.cmd spring-boot:run
+```
+
+Use `public-demo` to provision the shared facility and accounts. The `mall-demo` profile fills the selected facility with sample data. For an existing presentation facility, verify the target UUID and set `PARKASSIST_DEMO_FACILITY_ID` before running the mall seeder. The scheduled cleanup service selects by name independently, so leave it off for this walkthrough. A local presentation can use `mall-demo` alone if the facility and all three operator roles already exist.
+
+For a multi-mall presentation only, enable `PARKASSIST_DEMO_PLATFORM=true` in the isolated environment and supply the demo bootstrap password. Additional malls and invitations depend on setup state and available accounts. Keep the platform owner's sign-in private.
+
+Inspect the log for failed setup, history, live-demo or platform steps even if the final message says `Mall demo ready`. Check each example ticket before presenting. Remove the seeding profile when finished and restore your chosen maintenance settings.
+
+### Option B. Use the SQL script
+
+Start the matching backend once to create the schema. Verify the target facility and its active admin, entry staff and exit staff. The script searches by facility name and can fall back to the facility of the local `admin` account. Use only a disposable demonstration database.
+
+Supply `PARKASSIST_DEMO_HASH` privately in the environment of the process running `psql`. The script expects a Spring-compatible BCrypt hash with the `{bcrypt}` prefix. A plaintext password or a frontend environment value is unsuitable. If the variable is missing, the script rolls back and exits.
 
 ```bat
 psql -U postgres -d parkassist -f database\mall-demo-data.sql
 ```
 
-It adds the same data, except that bank transfer is not switched on, because the app encrypts the account number. Enable it once in Admin → Payments.
+Review the output and confirm the expected rows. This script also seeds platform examples independently of the Spring profile flags. Configure bank transfer in the local admin interface only with fictional data if needed.
 
-**Option B: backend profile**, described below.
+### Select the right accounts
 
-Back up the database first. This is optional but recommended:
+Use the active accounts assigned to the chosen facility. Existing local installations may use `admin`, `roshani1010` and `manas1010`. A fresh public demo uses `demo_admin`, `demo_entry` and `demo_exit`. Local seed examples do not imply those legacy users exist on the hosted site.
 
-```bat
-pg_dump -U postgres -d parkassist -f parkassist-before-demo.sql
-```
+### What to check after setup
 
-Start the backend once with the `mall-demo` profile. Use the same values you normally use for the password and secret.
+- **Layout.** Check basements B1 and B2, the two-wheeler area, loading dock, EV charging and valet. Existing layouts can affect which examples are available.
+- **Pricing.** Check hourly rates, the EV zone, B2 slabs and the prepaid valet rule. Confirm the current fee before demonstrating it.
+- **Operations.** Review blocked spaces, available amenities, sample transfer states, visit history and audit entries. Demonstrate payments using fictional records only.
+- **Administration.** Additional malls, invitations and facility switching belong to the optional platform walkthrough. They require suitable accounts and assignments.
 
-```bat
-cd backend
-set PARKASSIST_DB_PASSWORD=your-db-password
-set PARKASSIST_JWT_SECRET=your-existing-jwt-secret
-set SPRING_PROFILES_ACTIVE=mall-demo
-mvnw.cmd spring-boot:run
-```
+## 2. Example tickets to verify before the presentation
 
-The first run takes a minute or two. The console ends with `Mall demo ready`. From then on the backend runs normally.
-
-- **Running it again is safe.** Each later run (for example on the morning of the demo) only:
-  - adds today's activity if there is little of it;
-  - parks again any demo vehicle you already let out.
-- **To start the backend without the demo step,** run `set SPRING_PROFILES_ACTIVE=` first.
-
-### What it adds, and what it never touches
-
-- **Never changed:**
-  - accounts and passwords: `admin`, `roshani1010`, `manas1010`;
-  - the facility name;
-  - existing areas, slots, prices, records and bank details.
-- **Facility profile:**
-  - type set to **Mall**;
-  - city, contact details and opening hours filled in only where they were empty.
-- **Layout:** two basements, a ground-floor two-wheeler area and a loading dock.
-  - If the facility already has areas, only **EV Charging Zone** and **Premium Valet** are added.
-- **Pricing:**
-  - hourly rates per vehicle type, plus EV rates;
-  - an EV-zone rate;
-  - Premium Valet at **₹200 flat, paid at entry**;
-  - Basement B2 uses **slab pricing**.
-- **Features with locations:**
-  - EV chargers (one in use, one out of service), accessible bays, covered parking, CCTV;
-  - mall lifts, restrooms, car wash and valet service.
-- **Blocked bays:** 2 bays blocked with reasons, and one bay that was blocked and reopened (for status history).
-- **Payment methods:**
-  - cash, card and UPI (`parkassistmall@okhdfcbank`);
-  - bank transfer, with a demo account ending **6789** (your own bank details are kept if you already entered them).
-- **History:**
-  - about 90 days of visits, every entry by **roshani1010** and every exit by **manas1010**;
-  - payments of every type, verified transfers, and a few exits authorised by the admin with the fee waived.
-- **Audit trail:** recent entries, exits, verifications, overrides, bay blocks and payment-settings changes.
-- **Super Admin data:**
-  - three more demo malls: Riverside, Skyline Plaza, and Lakeview (suspended);
-  - registration requests and invitation codes;
-  - `admin` also manages **Skyline Plaza Mall Parking**, so the facility switcher appears.
-
-New demo accounts use the password **`the configured demo password`**. To change it, set `PARKASSIST_DEMO_PASSWORD` before the first run.
-
-## 2. Demo vehicles parked right now
-
-Use these registration numbers at the exit desk. Typing them with spaces or hyphens also works.
+Look up these fictional plates after seeding. Availability depends on the facility layout, free spaces, earlier exits and maintenance. The 27-hour example and the four-hour commercial visit can disappear during cleanup.
 
 | Plate | Where | What it shows |
 |---|---|---|
@@ -90,7 +74,7 @@ Use these registration numbers at the exit desk. Typing them with spaces or hyph
 
 **Before you start:** show the language switcher (EN / हिं / म) at the top of any page. Switching it changes every page.
 
-### Entry desk: sign in as `roshani1010`
+### Entry desk
 
 1. **Issue a ticket.** Enter a new plate, e.g. `MH12AB4321`, choose a four-wheeler and press issue. The system picks the best bay and stamps the entry time.
 2. **Validation.** Try an invalid plate such as `12`, or leave it empty, to show the clear error messages.
@@ -98,14 +82,14 @@ Use these registration numbers at the exit desk. Typing them with spaces or hyph
 4. **Prepaid valet.** Choose **Premium Valet**: the ₹200 entry fee is collected at entry.
 5. **Duplicate prevention.** Try to issue a ticket for `MH12DE1001`: it is refused because that car is already parked.
 
-### Exit desk: sign in as `manas1010`
+### Exit desk
 
-1. **Normal exit.** Look up `MH12DE1001`: the duration and fee are calculated. Take UPI and complete the exit.
+1. **Normal exit.** Look up `MH12DE1001`: the duration and fee are calculated. Record a simulated payment and complete the exit.
 2. **Verify a transfer.** Open *Transfers to verify*. Verify `DMUTR600601` (MH12BT1006), then exit that car.
 3. **Reject a transfer.** Reject `DMUTR600702` (MH12BT1007) with a reason. The customer must pay another way.
 4. **Lost ticket.** Search by plate, e.g. `mh 12 vp 1003`: it shows the ₹200 already paid.
 
-### Facility admin: sign in as `admin`
+### Facility admin
 
 1. **Reports & analytics.**
    - Change the period (7/30/90 days).
@@ -121,19 +105,21 @@ Use these registration numbers at the exit desk. Typing them with spaces or hyph
 6. **Payments.** Show payment-method settings; the bank account number is masked.
 7. **Staff.** Show the staff accounts (create one to show the form validation).
 8. **Audit logs.** Every action is listed with who did it and when.
-9. **Facility switcher.** Use it in the header to move to **Skyline Plaza Mall Parking**.
+9. **Facility switcher.** This optional example requires an authorized local administrator assigned to multiple facilities.
 
-### Super Admin: `/super-admin/login`
+### Optional private platform walkthrough
 
-1. **Overview.** KPIs across all malls; one mall is suspended and approvals are pending.
+Use only the local platform owner account at `/super-admin/login` in a disposable environment with extra malls enabled. Skip this section for public presentations without that setup.
+
+1. **Overview.** Review the sample malls and pending approvals.
 2. **Facilities.**
    - Filter by status or city.
    - Open a facility to see its areas, staff, pricing, payments and activity.
    - Suspend and reactivate a facility (a reason is required).
 3. **Registrations.**
-   - **Approve "Orchid Mall Parking"**, then sign in on the normal login page as `orchid.admin` / `the configured demo password` to show the new mall works.
+   - **Approve "Orchid Mall Parking"**, then verify the approved account using its configured local credentials.
    - Reject "Harbour Point Mall Parking" with a reason.
-4. **Invitations.** Show active, used, expired and revoked codes. For a live registration, open the facility login page → *Onboard facility* and register with code **`PA-DEMO-GALAXY`**. The new request appears in Registrations.
+4. **Invitations.** Show active, used, expired and revoked codes. Use a valid, unused local invitation for the onboarding walkthrough. Check its expiry and approval policy before the presentation.
 5. **Facility admins.** Assign facilities, and activate or deactivate an admin.
 6. **Analytics.** Compare malls; export CSV.
 7. **Audit log.** Platform actions; entries cannot be edited or deleted.
@@ -142,72 +128,38 @@ Use these registration numbers at the exit desk. Typing them with spaces or hyph
 
 Open `/find-parking` to show live free spaces at the active malls. A suspended mall does not appear.
 
-## 4. Demo accounts created
+## 4. Optional platform accounts
 
-| Username | Role | Password |
-|---|---|---|
-| `riverside.admin` | Admin, Riverside Mall Parking | `the configured demo password` |
-| `skyline.admin` | Admin, Skyline Plaza Mall Parking | `the configured demo password` |
-| `lakeview.admin` | Admin, Lakeview Mall Parking (suspended: sign-in is refused, by design) | `the configured demo password` |
-| `orchid.admin`, `harbour.admin` | Created when you approve their registration | `the configured demo password` |
+If additional malls were seeded, check the current account and facility status before presenting.
 
-Your own accounts (`admin`, `roshani1010`, `manas1010` and the Super Admin) keep their existing passwords.
+| Local example | Expected behaviour |
+|---|---|
+| `riverside.admin`, `skyline.admin` | Sign in to their assigned demo facilities when active. |
+| `lakeview.admin` | Sign-in is denied while the facility is suspended. |
+| `orchid.admin`, `harbour.admin` | Access depends on the registration decision and account state. |
+
+Keep the platform sign-in and any active invitation codes private. These accounts are separate from the three visitor buttons.
 
 ---
 
-## 5. Public Demo Autofill & Security
+## 5. Public demo autofill
 
-### Purpose & Supported Roles
-The login page provides an **Explore ParkAssist** section below the **Sign In** button so visitors, recruiters, and evaluators can autofill credentials for the shared public demo facility without creating an account:
+Open [ParkAssist](https://parkassist-ijah.netlify.app). When **Explore ParkAssist** is enabled, choose a role below **Sign In**. The selection fills the fields without sending a login request. Select **Sign In** yourself and complete any security prompt.
 
-| Button | Username | Role |
+| Button | Username | Example |
 |---|---|---|
-| **Admin** | `demo_admin` | `ADMIN` |
-| **Entry Staff** | `demo_entry` | `STAFF_ENTRY` |
-| **Exit Staff** | `demo_exit` | `STAFF_EXIT` |
+| **Entry Staff** | `demo_entry` | Issue a ticket for a fictional vehicle and keep the ticket number. |
+| **Exit Staff** | `demo_exit` | Look up that ticket, review the fee and record a sample payment to release the space. |
+| **Admin** | `demo_admin` | Check occupancy, recent activity and reports. |
 
-Clicking a role **only populates the username and password inputs** (password remains masked by default). It never auto-submits the form, calls `/auth/login`, or bypasses CAPTCHA, MFA, rate limiting, or RBAC. Visitors must click **Sign In** manually.
+Sign out between roles. Other visitors can change shared records. Use fictional information only and never make a real payment. Super Admin access is private.
 
-### Frontend Environment Variables
-Configure these in `frontend/.env.local` (never commit real `.env*` files) or in Netlify build environment variables:
+### For the operator
 
-```env
-VITE_API_URL=
-VITE_ENABLE_DEMO_LOGIN=false
-VITE_DEMO_ADMIN_PASSWORD=<demo-admin-password>
-VITE_DEMO_ENTRY_PASSWORD=<demo-entry-password>
-VITE_DEMO_EXIT_PASSWORD=<demo-exit-password>
-```
+- [Frontend configuration](../frontend/README.md) lists the feature flag and the password key for each role. Missing or blank passwords hide the corresponding buttons.
+- [Backend controls](../backend/README.md) cover login limits, challenges, account protection and parking session cleanup. The cleanup job can release older sessions. Availability depends on which sessions qualify.
+- [Deployment and troubleshooting](deployment-guide.md) explains how to refresh a stale preset, pause sign-ins and check a new release.
 
-- The public demo section is shown **only** when `VITE_ENABLE_DEMO_LOGIN=true` and at least one role has a non-blank password.
-- Any role with a missing or whitespace-only password is hidden individually.
-- When `VITE_ENABLE_DEMO_LOGIN` is `false` or unset at build time, Vite dead-code elimination omits demo password references from the production bundle.
-- **Security note:** `VITE_*` variables are bundled into client-side JavaScript and are intentionally public for the shared demo facility. Never place private secrets, database credentials, JWT secrets, or production admin passwords in `VITE_*` variables.
+A successful manual sign-in with the same username means the account already accepts that password. Check the matching Netlify production value and rebuild the frontend before considering account changes. Each enabled preset is public in the browser.
 
-### Backend Protection, Maintenance & Rate Limiting
-- **Demo Account Protection:** Active when `PARKASSIST_DEMO_PROTECT=true` or the `public-demo` Spring profile is active (`DemoAccountProtection`). Blocks password changes, password reset token exposure/confirmation, MFA setup/toggle, and staff deactivation (`403 DEMO_ACCOUNT_PROTECTED`) for `demo_admin`, `demo_entry`, and `demo_exit`.
-- **Demo Login Kill Switch:** `app.demo-mode.login-enabled` (`PARKASSIST_DEMO_LOGIN_ENABLED`, default `true`). Setting this to `false` immediately rejects new logins for `demo_admin`, `demo_entry`, and `demo_exit` (`403 DEMO_LOGIN_DISABLED`) and revokes active demo JWTs on their next request.
-- **Demo Data Maintenance (`DemoDataMaintenanceService`):** Active when `public-demo` is enabled and `app.demo-mode.maintenance.enabled=true` (default). Strictly scoped to `ParkAssist Demo Facility` only: runs every 30 minutes (`interval-ms=1800000`) to auto-close abandoned `ACTIVE` sessions older than 4 hours (`PARKASSIST_DEMO_STALE_SESSION_HOURS=4`) and release their slots, and if occupancy reaches `>= 90%`, closes oldest visitor sessions (`> 15` minutes old) down to `<= 75%` so new visitors can always allocate slots. Never touches other facilities or user accounts.
-- **Rate Limiting (`LoginRateLimiterService`):**
-  - `app.security.captcha-threshold=3` (failed attempts before math CAPTCHA)
-  - `app.security.lockout-threshold=5` (failed attempts before temporary lockout)
-  - `app.security.lockout-minutes=15` (lockout duration)
-  - `app.security.captcha-expiration-minutes=5` (single-use, context-scoped CAPTCHA TTL)
-  - `app.security.demo-login-requests-per-minute=10` (per-client sliding-window limit across all demo roles, returning HTTP `429` with `Retry-After`)
-  - `app.security.client-login-requests-per-minute=30` (per-client aggregate login limit)
-- **Reverse Proxy & Client IP Identification (`ClientIpResolver`):** Always reads `HttpServletRequest.getRemoteAddr()` and never trusts raw `X-Forwarded-For` headers in application code (preventing client IP spoofing and multi-hop proxy collapse). Behind Render's reverse proxy, do not blindly enable forwarded headers; configure Spring's `server.forward-headers-strategy=native` with `server.tomcat.remoteip.internal-proxies` matching the trusted proxy hops, and verify with two distinct client IPs that each visitor receives an independent rate-limit bucket rather than sharing a proxy IP.
-- **Shared-Account Isolation:** Failed attempts and lockouts for `demo_admin`, `demo_entry`, and `demo_exit` are scoped per `(clientKey, username)` so one visitor's mistakes do not lock out other visitors.
-- **Known Limitation:** Rate-limiting and `jti` revocation stores are in-memory (`ConcurrentHashMap`, capped at 10,000 keys with scheduled cleanup); counters reset on backend container restart and are per-instance.
-
-### Disabling, Rotating & Rollback
-- **Hide UI buttons only:** Set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify and trigger a frontend rebuild. Note: this hides the login-page buttons but does **not** disable the accounts on the backend.
-- **Revoke demo account access completely:** Removing the `public-demo` profile alone does **not** disable existing demo accounts (`PublicDemoInitializer` only creates missing accounts and skips existing ones), and `DemoAccountProtection` blocks deactivating demo staff through the facility API. To revoke access completely:
-  1. Set `PARKASSIST_DEMO_LOGIN_ENABLED=false` on Render (blocks new demo logins and invalidates active demo JWTs immediately), **and/or**
-  2. Deactivate the accounts and revoke their refresh tokens directly in PostgreSQL:
-     ```sql
-     UPDATE users SET is_active = false WHERE username IN ('demo_admin', 'demo_entry', 'demo_exit');
-     DELETE FROM refresh_tokens WHERE user_id IN (SELECT id FROM users WHERE username IN ('demo_admin', 'demo_entry', 'demo_exit'));
-     ```
-- **Rotate demo passwords:** Update the BCrypt hashes in the database, update `VITE_DEMO_*_PASSWORD` in Netlify, and redeploy the frontend.
-- **Netlify / Render Deployment:** `netlify.toml` builds from `base = "frontend"` (`npm run build` -> `dist`, `NODE_VERSION = "22"`). Backend-only commits are skipped by Netlify's frontend change detection; deploy the Render backend first when backend rate-limiting/protection changes are included, then deploy Netlify.
-- **Rollback:** Revert the commit and redeploy Render/Netlify, or set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify for an immediate UI rollback.
+To pause demo sign-ins, set `PARKASSIST_DEMO_LOGIN_ENABLED=false` and redeploy the backend. To hide the buttons, set `VITE_ENABLE_DEMO_LOGIN=false` and rebuild the frontend. Test each change separately.

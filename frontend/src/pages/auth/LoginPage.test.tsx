@@ -192,33 +192,47 @@ describe('LoginPage Public Demo Autofill & Auth Flow', () => {
     });
   });
 
-  it('displays 429 rate-limit message cleanly and recovers on subsequent attempt', async () => {
-    const rateLimitErr = new AxiosError(
-      'Too Many Requests',
-      '429',
-      undefined,
-      undefined,
-      {
-        status: 429,
-        statusText: 'Too Many Requests',
-        headers: new AxiosHeaders({ 'retry-after': '45' }),
-        config: { headers: new AxiosHeaders() },
-        data: {
-          status: 429,
-          message: 'Too many demo sign-in attempts from your connection. Please wait a moment and try again.',
-        },
-      }
-    );
-    mockLoginApi.mockRejectedValueOnce(rateLimitErr);
+  it.each(['RATE_LIMIT_EXCEEDED', undefined])('shows Retry-After for 429 (code %s) and permits manual recovery', async (code) => {
+    const response = {
+      status: 429,
+      statusText: 'Too Many Requests',
+      headers: new AxiosHeaders({ 'retry-after': '45' }),
+      config: { headers: new AxiosHeaders() },
+      data: { status: 429, code, message: 'Please wait a moment.' },
+    };
+    mockLoginApi.mockRejectedValueOnce(new AxiosError('Too Many Requests', '429', undefined, undefined, response));
     renderLogin();
-
     fireEvent.click(screen.getByRole('button', { name: /fill demo credentials for admin/i }));
     const form = (document.getElementById('login-password') as HTMLInputElement).closest('form')!;
     fireEvent.submit(form);
 
-    await waitFor(() => {
-      expect(screen.getByText(/45 seconds/i)).toBeInTheDocument();
-    });
+    expect(await screen.findByText(/45 seconds/i)).toBeInTheDocument();
+    expect(mockLoginApi).toHaveBeenCalledTimes(1);
+    expect(mockEstablish).not.toHaveBeenCalled();
+
+    mockLoginApi.mockResolvedValueOnce({ token: 'test-token', user: { role: 'ADMIN', username: 'demo_admin' } });
+    fireEvent.submit(form);
+    await waitFor(() => expect(mockEstablish).toHaveBeenCalledTimes(1));
+    expect(mockLoginApi).toHaveBeenCalledTimes(2);
+    expect(screen.queryByText(/45 seconds/i)).not.toBeInTheDocument();
+  });
+
+  it.each([undefined, '0', '-1', '45invalid'])('falls back to the server message for Retry-After %s', async (value) => {
+    const headers = new AxiosHeaders();
+    if (value !== undefined) headers.set('retry-after', value);
+    mockLoginApi.mockRejectedValueOnce(new AxiosError('Too Many Requests', '429', undefined, undefined, {
+      status: 429,
+      statusText: 'Too Many Requests',
+      headers,
+      config: { headers: new AxiosHeaders() },
+      data: { status: 429, code: 'RATE_LIMIT_EXCEEDED', message: 'Please wait a moment.' },
+    }));
+    renderLogin();
+    fireEvent.click(screen.getByRole('button', { name: /fill demo credentials for admin/i }));
+    fireEvent.submit(document.getElementById('login-password')!.closest('form')!);
+    expect(await screen.findByText('Please wait a moment.')).toBeInTheDocument();
+    expect(mockLoginApi).toHaveBeenCalledTimes(1);
+    expect(mockEstablish).not.toHaveBeenCalled();
   });
 
   it('renders localized Hindi and Marathi strings for the public demo section', () => {

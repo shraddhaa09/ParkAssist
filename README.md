@@ -40,35 +40,19 @@ ParkAssist began as an academic Web Technology project and was later extended wi
 
 **[View Parking Availability →](https://parkassist-ijah.netlify.app/find-parking)**
 
-### Demo Accounts
+### Try a parking visit
 
-| Role | Username | Explore |
+On the facility login page, choose a role under **Explore ParkAssist**. The button fills both fields. Select **Sign In** to continue and complete any security prompt. Sign out between roles.
+
+| Role | Demo username | What to try |
 |---|---|---|
-| Facility Admin | `demo_admin` | Parking areas, staff, pricing and reports |
-| Entry Staff | `demo_entry` | Vehicle entry, allocation and tickets |
-| Exit Staff | `demo_exit` | Vehicle lookup, payment recording and exit |
+| **Entry Staff** | `demo_entry` | Enter a fictional vehicle, review the suggested space and save the ticket number. |
+| **Exit Staff** | `demo_exit` | Find that ticket, review the fee, record a sample payment and release the space. |
+| **Admin** | `demo_admin` | Check occupancy and compare the visit with the activity and revenue reports. |
 
-Demo credentials are available upon request from the project owner.
+The demo is shared. Other visitors can change availability. Use fictional data only and never send money. **Super Admin** is reserved for the platform owner.
 
-### Platform Administration
-
-The Super Admin dashboard provides access to platform management features.
-
-- Manage parking facilities.
-- Review facility registration requests.
-- Manage invitation codes.
-- Suspend and reactivate facilities.
-- Review platform activity and audit logs.
-
-Super Admin access is reserved for authorized platform owners.
-
-### Demo Notes
-
-- The frontend is hosted on Netlify.
-- The backend runs on Render's free tier and may take some time to start after inactivity.
-- Demo data is shared among visitors.
-- Please use fictional vehicle and payment information.
-- The demonstration is intended for exploring ParkAssist features.
+The first request may take longer after inactivity. If this build has no demo buttons, you can still [check availability without signing in](https://parkassist-ijah.netlify.app/find-parking).
 
 ---
 
@@ -239,7 +223,7 @@ Open a second PowerShell terminal from the repository root.
 
 ```powershell
 cd frontend
-npm install
+npm ci
 npm run dev
 ```
 
@@ -251,7 +235,7 @@ The Vite development server proxies API requests to the local backend.
 
 Keep local passwords, JWT secrets and database credentials out of Git.
 
-For public demo accounts and additional fictional mall data, see the deployment and demonstration guides in `Docs/`.
+See the [frontend README](frontend/README.md) for role buttons and the [backend README](backend/README.md) for account protection, login limits and demo maintenance. The [mall walkthrough](Docs/demo-guide.md) uses a separate presentation setup.
 
 ---
 
@@ -284,13 +268,14 @@ From the `backend` directory, run
 .\mvnw.cmd -DskipTests package
 ```
 
-### Frontend Build and Lint
+### Frontend Tests, Build and Lint
 
 From the repository root in a separate terminal, run
 
 ```powershell
 cd frontend
-npm install
+npm ci
+npm test
 npm run build
 npm run lint
 ```
@@ -311,7 +296,20 @@ The frontend uses `VITE_API_URL` to locate the deployed backend.
 
 The backend uses `PARKASSIST_CORS_ORIGINS` to configure allowed frontend origins.
 
-### Environment Variables
+### Public demo settings
+
+The frontend reads these values at build time. Use only dedicated public demo passwords. Visitors can read credentials bundled into the site. Keep all private credentials on the server.
+
+| Netlify key | Value |
+|---|---|
+| `VITE_ENABLE_DEMO_LOGIN` | `true` to show configured roles, `false` to hide them after rebuilding |
+| `VITE_DEMO_ADMIN_PASSWORD` | Current password for `demo_admin` |
+| `VITE_DEMO_ENTRY_PASSWORD` | Current password for `demo_entry` |
+| `VITE_DEMO_EXIT_PASSWORD` | Current password for `demo_exit` |
+
+Leaving a password blank hides that role. The buttons use the standard login flow. To block demo sign-ins at the API, set `PARKASSIST_DEMO_LOGIN_ENABLED=false` on Render and redeploy the backend.
+
+### Backend environment variables
 
 | Variable | Purpose |
 |---|---|
@@ -322,6 +320,8 @@ The backend uses `PARKASSIST_CORS_ORIGINS` to configure allowed frontend origins
 | `PARKASSIST_CORS_ORIGINS` | Allowed frontend origins |
 | `PARKASSIST_DEMO_PASSWORD` | Password used when creating new shared demo accounts |
 | `PARKASSIST_DEMO_PROTECT` | Protects shared demo account credentials |
+| `PARKASSIST_DEMO_LOGIN_ENABLED` | Controls sign-in for the three shared accounts |
+| `PARKASSIST_DEMO_MAINTENANCE_ENABLED` | Controls scheduled session cleanup under `public-demo` |
 | `PARKASSIST_DEMO_TIMEZONE` | Time zone for demo data |
 | `PARKASSIST_DEMO_PLATFORM` | Controls additional fictional mall data creation |
 | `PARKASSIST_SUPER_ADMIN_USERNAME` | Initial Super Admin username |

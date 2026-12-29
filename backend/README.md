@@ -26,6 +26,8 @@ $env:PARKASSIST_CORS_ORIGINS = 'http://localhost:5173'
 
 ## Run and test
 
+Prepare the separate `parkassist_test` database and set `PARKASSIST_TEST_DB_PASSWORD` before running tests. Start the app with the development profile only for local work.
+
 ```powershell
 .\mvnw.cmd clean test
 $env:SPRING_PROFILES_ACTIVE = 'dev'
@@ -34,9 +36,52 @@ $env:SPRING_PROFILES_ACTIVE = 'dev'
 
 Tests use `PARKASSIST_TEST_DB_URL`, which defaults to the separate local `parkassist_test` database, and `PARKASSIST_TEST_DB_USERNAME` (default `postgres`). `PARKASSIST_TEST_DB_PASSWORD` is required; do not copy `PARKASSIST_DB_PASSWORD` into it, and do not point test runs at production. No test database or credentials are provisioned by Maven. Startup uses Hibernate `ddl-auto=update`; it does not drop the database or schema.
 
-The `dev` profile creates the login page's demo facility and any missing demo accounts at startup. Existing accounts are never modified. Do not activate this profile in production.
+The `dev` profile creates local development accounts at startup. Existing accounts are never modified. Do not activate this profile in production.
 
-### Database migrations (automatic)
+## Shared public demo
+
+The `public-demo` profile provisions missing facility accounts when `PARKASSIST_DEMO_PASSWORD` contains at least eight characters. The [frontend](../frontend/README.md) offers three presets that go through the usual `POST /auth/login` endpoint when the visitor chooses **Sign In**.
+
+| Account | Role |
+|---|---|
+| `demo_admin` | `ADMIN` |
+| `demo_entry` | `STAFF_ENTRY` |
+| `demo_exit` | `STAFF_EXIT` |
+
+`PARKASSIST_DEMO_PASSWORD` seeds new accounts. The initializer skips existing usernames. Keep each existing password in sync with its corresponding frontend preset. Never reuse public passwords for private users.
+
+### Access controls
+
+- Enable `PARKASSIST_DEMO_PROTECT=true` or the `public-demo` profile for the shared-account credential and deactivation safeguards. A protected account gets a generic acknowledgement for a reset request, with no reset token. A blocked credential change can return `403 DEMO_ACCOUNT_PROTECTED`.
+- Set `PARKASSIST_DEMO_LOGIN_ENABLED=false` and restart or redeploy the backend to **temporarily pause** shared demo access. While disabled, initial login, MFA completion, token issuance, refresh, protected API requests, and WebSocket handshakes/broadcasts for `demo_admin`, `demo_entry`, and `demo_exit` are rejected (`DEMO_LOGIN_DISABLED`). Because this is a temporary pause rather than permanent revocation, existing non-expired sessions resume if `PARKASSIST_DEMO_LOGIN_ENABLED` is set back to `true` before expiry; to permanently revoke access, deactivate the accounts and revoke their refresh tokens.
+- Removing the profile leaves existing accounts in place. Hiding frontend buttons has no effect on API access.
+
+### Login limits
+
+These are application defaults. Test configuration can override them.
+
+| Environment variable | Default | Effect |
+|---|---|---|
+| `PARKASSIST_DEMO_LOGIN_RATE_LIMIT` | 10 | Requests per minute per client across the three demo roles |
+| `PARKASSIST_CLIENT_LOGIN_RATE_LIMIT` | 30 | Aggregate login requests per minute per client |
+| `PARKASSIST_CAPTCHA_THRESHOLD` | 3 | Failures before a CAPTCHA is required |
+| `PARKASSIST_CAPTCHA_EXPIRATION_MINUTES` | 5 | Lifetime of a single-use challenge in minutes |
+| `PARKASSIST_LOCKOUT_THRESHOLD` | 5 | Failed attempts before a temporary lockout |
+| `PARKASSIST_LOCKOUT_MINUTES` | 15 | Lockout duration in minutes |
+
+Demo failure counters use the normalized username and client address. Ordinary accounts retain username-based failure counters. A client may share an address with other visitors. On HTTP 429, wait for `Retry-After` before retrying. The in-memory counters reset on restart and are local to each instance. The limiter defaults to 10,000 tracked keys per map. The separate JWT revocation map removes expired entries on a schedule and has no matching fixed count limit.
+
+`ClientIpResolver` uses the servlet remote address. Verify the proxy configuration with distinct networks in staging. Only trust forwarding information from verified proxy hops.
+
+### Demo session maintenance
+
+With `public-demo` active, `PARKASSIST_DEMO_MAINTENANCE_ENABLED` defaults to `true`. When `PARKASSIST_DEMO_FACILITY_ID` (`app.demo-data.facility-id`) is set, maintenance targets that exact facility ID (never falling back if invalid or missing); otherwise it runs only when a single facility named **ParkAssist Demo Facility** (ignoring case) exists and its ownership by shared demo accounts is verified.
+
+The default delay between runs is 30 minutes. The job closes active sessions older than `PARKASSIST_DEMO_STALE_SESSION_HOURS` (default 4), releasing physical slots or capacity-based occupancy. If at least 90% of unblocked physical slots are occupied or held, it closes only physical-slot sessions older than 15 minutes, oldest first, until physical occupancy reaches 75% or eligible sessions run out (capacity-only visits are not closed for physical-slot relief). This can close seeded examples (including the 27-hour and 4-hour mall examples) as well as visitor sessions.
+
+For a presentation that relies on older tickets, review the [mall walkthrough](../Docs/demo-guide.md) before enabling cleanup. See the [deployment guide](../Docs/deployment-guide.md) for rollout checks.
+
+## Database migrations (automatic)
 
 The SQL files in `src/main/resources/db/migration` (`V<version>__<name>.sql`) are applied automatically at startup, after Hibernate's `update` and before the web server accepts requests. Each one runs once, in its own transaction, under a PostgreSQL advisory lock so two instances cannot run them together. Applied versions and checksums are recorded in `parkassist_schema_history`. If a migration fails, its transaction rolls back and the backend refuses to start; nothing is half-applied.
 
@@ -46,7 +91,7 @@ Because Hibernate `update` cannot widen existing enum CHECK constraints, the bac
 
 Optional: `PARKASSIST_DATA_KEY` (base64 of 32 random bytes) encrypts stored bank account numbers. Without it, a key is derived from `PARKASSIST_JWT_SECRET`, so set a dedicated data key **before** you ever rotate the JWT secret, or re-enter the bank account afterwards.
 
-### Sample data for demonstrations
+## Sample data for demonstrations
 
 The opt-in `demo-data` profile adds about 90 days of realistic history (sessions, payments by method, a few verified bank transfers and admin override exits) plus vehicles currently parked and two transfers awaiting verification:
 
@@ -74,24 +119,25 @@ On the first start with these set, the account is created, the time is stored in
 
 Existing data is preserved on upgrade: existing facilities get a code (`FAC-00001`, ...), status `ACTIVE` and source `LEGACY`, and each existing `ADMIN` keeps its login and password and is assigned to its existing facility.
 
-Main API groups (all require `SUPER_ADMIN`): `/platform/overview`, `/platform/facilities`, `/platform/registrations`, `/platform/invitations`, `/platform/admins`, `/platform/analytics`, `/platform/audit-logs`, `/platform/settings`. Public, unauthenticated: `GET /public/facilities?q=` (active facilities with live free spaces). Facility administrators assigned to several facilities use `GET /auth/facilities` and `POST /auth/switch-facility`. See `Docs/super-admin.md`.
+Main API groups (all require `SUPER_ADMIN`): `/platform/overview`, `/platform/facilities`, `/platform/registrations`, `/platform/invitations`, `/platform/admins`, `/platform/analytics`, `/platform/audit-logs`, `/platform/settings`. Public, unauthenticated: `GET /public/facilities?q=` (active facilities with live free spaces). Facility administrators assigned to several facilities use `GET /auth/facilities` and `POST /auth/switch-facility`. See the platform administration notes in `Docs/super-admin.md`.
 
-### Mall demo for presentations
+## Mall demo for presentations
 
-The opt-in `mall-demo` profile prepares "ParkAssist Demo Facility" as a shopping-mall car park for a full walkthrough. It adds:
+The opt-in `mall-demo` profile prepares a local mall walkthrough. Verify the target in an isolated demo database. Set `PARKASSIST_DEMO_FACILITY_ID` explicitly for an existing facility. With no ID, the seeder can fall back to a facility belonging to `admin` or the only eligible facility. Available examples include
+
 - the mall layout, pricing, features and payment methods;
 - about 90 days of history, credited to the facility's own entry and exit staff;
-- eight demo vehicles that are parked now, each showing a different exit scenario;
+- up to eight sample vehicles showing different exit scenarios, subject to space and session cleanup,
 - other demo malls, registrations and invitation codes for the Super Admin screens.
 
-It is additive and safe to run again: it never changes existing accounts, passwords or records. Step-by-step instructions and a demo script are in `Docs/demo-guide.md`.
+Check the logs and current tickets after each run. Setup can update facility records and add platform examples. See the [mall presentation guide](../Docs/demo-guide.md).
 
 ```bat
 set SPRING_PROFILES_ACTIVE=mall-demo
 mvnw.cmd spring-boot:run
 ```
 
-New demo accounts use the password configured through PARKASSIST_DEMO_PASSWORD. Set `PARKASSIST_DEMO_PLATFORM=false` to skip the extra malls.
+New demo accounts use the password configured through PARKASSIST_DEMO_PASSWORD. Set `PARKASSIST_DEMO_PLATFORM=false` to skip the extra malls in this profile. The standalone SQL seed has separate behaviour.
 
 ## First use
 

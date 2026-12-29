@@ -1,32 +1,64 @@
-# React + TypeScript + Vite
+# ParkAssist frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+The React and TypeScript app serves the facility sign-in page, staff consoles, admin dashboard and [public availability page](https://parkassist-ijah.netlify.app/find-parking). It supports English, Hindi and Marathi.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Start the [Spring Boot backend](../backend/README.md) on port 8080. From the repository root, use Node.js 22.12 or newer in the 22.x line.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```sh
+cd frontend
+npm ci
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open the URL printed by Vite, usually `http://localhost:5173`. Leave `VITE_API_URL` empty to use the local development proxy.
+
+## Configure the public demo
+
+For local testing, copy [`.env.example`](.env.example) to `.env.local` if you do not already have one. Use isolated test accounts. Keep the file out of Git. In Netlify, enter build values under **Manage → Keys and secrets** for the intended deployment context.
+
+| Key | What to supply |
+|---|---|
+| `VITE_API_URL` | Deployed API origin without a trailing slash, or empty for the local proxy |
+| `VITE_ENABLE_DEMO_LOGIN` | Exactly `true` to enable **Explore ParkAssist** |
+| `VITE_DEMO_ADMIN_PASSWORD` | Password for `demo_admin` |
+| `VITE_DEMO_ENTRY_PASSWORD` | Password for `demo_entry` |
+| `VITE_DEMO_EXIT_PASSWORD` | Password for `demo_exit` |
+
+Each role uses its own value. A missing or whitespace-only password hides that button. With no configured roles, the public section stays hidden. The local development presets are separate.
+
+**Treat every password used for autofill as public.** Anyone who loads the enabled build can read it. Never use a platform owner, private operator or database password. Assigning a frontend value leaves the stored password unchanged.
+
+Restart the dev server after changing local values. Rebuild and publish after changing Netlify values. To stop access on the server, follow the [deployment guide](../Docs/deployment-guide.md).
+
+## Check the sign-in flow
+
+1. Choose **Entry Staff**. Both fields should fill without a login request. Switch to **Exit Staff** and check that both fields change.
+2. Edit the preset username. The form should clear its autofilled password. Try manual sign-in with a local test user.
+3. Choose a role again and select **Sign In**. The normal login request handles any CAPTCHA or MFA challenge. The public buttons disappear during MFA.
+4. Check each role in all three languages. Verify that a missing password hides only that role.
+
+## Test and build
+
+Run these commands from `frontend/`.
+
+```sh
+npm test
+npm run lint
+npm run build
+```
+
+[Preset tests](src/config/demoConfig.test.ts) cover configuration. [Login page tests](src/pages/auth/LoginPage.test.tsx) exercise form behaviour. Vite writes the production build to `dist/`.
+
+Before publishing, use dummy values to check both enabled and disabled builds. Confirm that the disabled build omits the dummy passwords and that development presets are absent from the production UI.
+
+## Troubleshooting
+
+| Symptom | Check |
+|---|---|
+| Buttons missing | Verify the flag, the role values, the deployment context and the last published build. |
+| Manual login works but the preset is stale | Check the role’s **Live app (Production)** value. Rebuild on Netlify, confirm the new deploy is live and try in a private window. |
+| Sign-in returns 401 | Confirm that the role's value matches its current account password. |
+| `DEMO_LOGIN_DISABLED` | Check the server setting with the operator. |
+| HTTP 429 | Wait for the interval in `Retry-After` before trying again. |
