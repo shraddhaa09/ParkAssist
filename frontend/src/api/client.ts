@@ -7,6 +7,7 @@ export const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 
 export const apiClient = axios.create({
   baseURL: API_BASE_URL,
+  timeout: 20_000,
   headers: {
     'Content-Type': 'application/json',
   },
@@ -45,18 +46,33 @@ export function storeTokens(token: string, refreshToken?: string | null) {
   if (refreshToken) localStorage.setItem(SESSION_KEYS.refresh, refreshToken);
 }
 
-let refreshing: Promise<string | null> | null = null;
+type RefreshResult =
+  | { status: 'ok'; token: string }
+  | { status: 'revoked'; message?: string }
+  | { status: 'transient' };
 
-async function refreshAccessToken(): Promise<string | null> {
+let refreshing: Promise<RefreshResult> | null = null;
+
+async function refreshAccessToken(): Promise<RefreshResult> {
   const refreshToken = localStorage.getItem(SESSION_KEYS.refresh);
-  if (!refreshToken) return null;
+  if (!refreshToken) return { status: 'revoked' };
   try {
-    const res = await axios.post<{ token: string | null; refreshToken: string | null }>(`${API_BASE_URL}/auth/refresh`, { refreshToken });
-    if (!res.data.token) return null;
+    const res = await axios.post<{ token: string | null; refreshToken: string | null }>(
+      `${API_BASE_URL}/auth/refresh`,
+      { refreshToken },
+      { timeout: 15_000 },
+    );
+    if (!res.data.token) return { status: 'revoked' };
     storeTokens(res.data.token, res.data.refreshToken);
-    return res.data.token;
-  } catch {
-    return null;
+    return { status: 'ok', token: res.data.token };
+  } catch (err) {
+    if (axios.isAxiosError(err) && err.response) {
+      const status = err.response.status;
+      if (status === 401 || status === 403) {
+        return { status: 'revoked', message: (err.response.data as ApiError | undefined)?.message };
+      }
+    }
+    return { status: 'transient' };
   }
 }
 
@@ -71,10 +87,13 @@ apiClient.interceptors.response.use(
       if (!REVOKED_CODES.has(code ?? '') && !original._retried) {
         original._retried = true;
         refreshing ??= refreshAccessToken().finally(() => { refreshing = null; });
-        const token = await refreshing;
-        if (token) {
-          original.headers.Authorization = `Bearer ${token}`;
+        const result = await refreshing;
+        if (result.status === 'ok') {
+          original.headers.Authorization = `Bearer ${result.token}`;
           return apiClient(original);
+        }
+        if (result.status === 'transient') {
+          return Promise.reject(error);
         }
       }
       clearSession(error.response.data?.message ? localizeServerMessage(error.response.data.code, error.response.data.message) : tr('Your session has expired. Please sign in again.'));
@@ -97,19 +116,41 @@ export function localizeServerMessage(code: string | undefined, message: string)
 }
 
 export function getErrorMessage(error: unknown): string {
-  if (axios.isAxiosError(error) && error.response?.data) {
-    const data = error.response.data as ApiError;
-    const lines = problemLines(serverFieldProblems(data.details));
-    if (lines.length) {
-      const generic = !data.message || /^(The request is invalid\.|Invalid request\.|Validation failed.*)$/i.test(data.message);
-      const intro = generic ? tr('Please correct the following:') : localizeServerMessage(data.code, data.message);
-      return `${intro}\n${lines.map((line) => `• ${line}`).join('\n')}`;
+  if (axios.isAxiosError(error)) {
+    if (axios.isCancel(error)) {
+      return tr('The request was cancelled.');
     }
-    if (data.message) {
-      return localizeServerMessage(data.code, data.message);
+    if (!error.response) {
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+        return tr('You appear to be offline. Check your internet connection.');
+      }
+      if (error.code === 'ECONNABORTED') {
+        return tr('The request timed out. Please try again.');
+      }
+      return tr('Unable to reach the server. Please try again.');
     }
-    if (data.code) {
-      return `Error (${data.code}): ${data.status}`;
+    const httpStatus = error.response.status;
+    if (httpStatus === 502 || httpStatus === 503 || httpStatus === 504) {
+      return tr('The server is temporarily unavailable. Please try again.');
+    }
+    const rawData = error.response.data;
+    if (rawData && typeof rawData === 'object' && !Array.isArray(rawData)) {
+      const data = rawData as ApiError;
+      const lines = problemLines(serverFieldProblems(data.details));
+      if (lines.length) {
+        const generic = !data.message || /^(The request is invalid\.|Invalid request\.|Validation failed.*)$/i.test(data.message);
+        const intro = generic ? tr('Please correct the following:') : localizeServerMessage(data.code, data.message);
+        return `${intro}\n${lines.map((line) => `• ${line}`).join('\n')}`;
+      }
+      if (data.message) {
+        return localizeServerMessage(data.code, data.message);
+      }
+      if (data.code) {
+        return `Error (${data.code}): ${data.status}`;
+      }
+    }
+    if (httpStatus >= 500) {
+      return tr('An unexpected server error occurred.');
     }
   }
   if (error instanceof Error) {

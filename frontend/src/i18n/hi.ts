@@ -1177,4 +1177,13 @@ export const hi: Record<string, string> = {
   "Shared demo environment. Please use sample data only.": "साझा डेमो वातावरण। कृपया केवल नमूना डेटा का उपयोग करें।",
   "Fill demo credentials for {role}": "{role} के लिए डेमो विवरण भरें",
   "Too many attempts. Please wait {seconds} seconds before trying again.": "बहुत अधिक प्रयास किए गए। कृपया पुनः प्रयास करने से पहले {seconds} सेकंड प्रतीक्षा करें।",
+  "Checking server availability...": "सर्वर उपलब्धता की जाँच की जा रही है...",
+  "Preparing your workspace. The server may take a few minutes to start after inactivity.": "आपका कार्यक्षेत्र तैयार किया जा रहा है। निष्क्रियता के बाद सर्वर को शुरू होने में कुछ मिनट लग सकते हैं।",
+  "Server ready.": "सर्वर तैयार है।",
+  "You appear to be offline. Check your internet connection.": "आप ऑफ़लाइन प्रतीत होते हैं। कृपया अपना इंटरनेट कनेक्शन जाँचें।",
+  "The server is temporarily unavailable. Please try again.": "सर्वर अस्थायी रूप से अनुपलब्ध है। कृपया पुनः प्रयास करें।",
+  "Reconnecting to the server...": "सर्वर से पुनः कनेक्ट किया जा रहा है...",
+  "The request was cancelled.": "अनुरोध रद्द कर दिया गया था।",
+  "The request timed out. Please try again.": "अनुरोध का समय समाप्त हो गया। कृपया पुनः प्रयास करें।",
+  "Unable to reach the server. Please try again.": "सर्वर से संपर्क नहीं हो पा रहा है। कृपया पुनः प्रयास करें।",
 };

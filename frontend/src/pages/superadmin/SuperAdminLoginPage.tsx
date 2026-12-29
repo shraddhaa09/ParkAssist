@@ -1,5 +1,7 @@
 import { LanguageSwitcher } from '../../components/common/LanguageSwitcher';
 import { AuthBackground } from '../../components/common/AuthBackground';
+import { BackendStatus } from '../../components/common/BackendStatus';
+import { useBackendStatus } from '../../hooks/useBackendStatus';
 import React, { useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { KeyRound, Lock, ShieldCheck, User } from 'lucide-react';
@@ -28,11 +30,17 @@ export const SuperAdminLoginPage: React.FC = () => {
     sessionStorage.removeItem(PLATFORM_KEYS.notice);
     return message;
   });
+  const backendStatus = useBackendStatus();
+  const isServerBlocked =
+    backendStatus.status === 'starting' ||
+    backendStatus.status === 'retrying' ||
+    backendStatus.status === 'offline';
 
   if (ready && user) return <Navigate to={from} replace />;
 
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
+    if (loading || isServerBlocked) return;
     setError(null);
     const missing = mfaToken
       ? (code.trim() ? [] : [tr('Authentication code is required')])
@@ -118,7 +126,12 @@ export const SuperAdminLoginPage: React.FC = () => {
               )}
             </Field>
           )}
-          <Button type="submit" block size="lg" loading={loading} >
+          <BackendStatus
+            status={backendStatus.status}
+            withinGracePeriod={backendStatus.withinGracePeriod}
+            onRetry={backendStatus.retry}
+          />
+          <Button type="submit" block size="lg" loading={loading} disabled={isServerBlocked}>
             {mfaToken ? tr('Verify') : tr('Sign in')}
           </Button>
           <p className="text-center text-xs text-slate-500">

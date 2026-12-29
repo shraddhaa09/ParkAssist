@@ -8,6 +8,8 @@ import { useLanguage } from '../../context/LanguageContext';
 import { authApi } from '../../api/authApi';
 import { getErrorMessage } from '../../api/client';
 import { Alert } from '../../components/common/Alert';
+import { BackendStatus } from '../../components/common/BackendStatus';
+import { useBackendStatus } from '../../hooks/useBackendStatus';
 import { Car, Lock, User, LogIn, ArrowRight, Sparkles, Check } from 'lucide-react';
 import { tr } from '../../i18n';
 import {
@@ -44,10 +46,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   } | null>(null);
 
   const resolvedPublicPresets = publicDemoPresets ?? getPublicDemoPresets();
+  const backendStatus = useBackendStatus();
+  const isServerBlocked =
+    backendStatus.status === 'starting' ||
+    backendStatus.status === 'retrying' ||
+    backendStatus.status === 'offline';
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (loading) return;
+    if (loading || isServerBlocked) return;
     setError(null);
     setPlatformAccount(false);
     setLoading(true);
@@ -209,10 +216,16 @@ export const LoginPage: React.FC<LoginPageProps> = ({
               </div>
             )}
 
+            <BackendStatus
+              status={backendStatus.status}
+              withinGracePeriod={backendStatus.withinGracePeriod}
+              onRetry={backendStatus.retry}
+            />
+
             <button
               type="submit"
-              disabled={loading}
-              className="w-full flex justify-center items-center gap-2 py-3 px-4 border border-transparent rounded-xl shadow-md text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 transition-all cursor-pointer disabled:opacity-50 mt-2"
+              disabled={loading || isServerBlocked}
+              className="w-full flex justify-center items-center gap-2 py-3 px-4 border border-transparent rounded-xl shadow-md text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500 transition-all cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed mt-2"
             >
               {loading ? (
                 t('loading')

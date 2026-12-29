@@ -19,7 +19,7 @@ export const PLATFORM_KEYS = {
 } as const;
 
 const base = import.meta.env.VITE_API_URL || '';
-export const platformClient = axios.create({ baseURL: base, headers: { 'Content-Type': 'application/json' } });
+export const platformClient = axios.create({ baseURL: base, timeout: 20_000, headers: { 'Content-Type': 'application/json' } });
 
 /** Sign-in, refresh, registration and public calls never carry a token (a stale one would only get them rejected). */
 export const PUBLIC_AUTH_PATH = /^\/(auth\/(login|super-admin\/login|refresh|onboarding|mfa\/verify|password-reset)|public\/|availability\/public\/)/;
@@ -30,19 +30,27 @@ platformClient.interceptors.request.use((config) => {
   return config;
 });
 
-let refreshing: Promise<string | null> | null = null;
+type PlatformRefreshResult =
+  | { status: 'ok'; token: string }
+  | { status: 'revoked' }
+  | { status: 'transient' };
 
-async function refreshAccessToken(): Promise<string | null> {
+let refreshing: Promise<PlatformRefreshResult> | null = null;
+
+async function refreshAccessToken(): Promise<PlatformRefreshResult> {
   const refreshToken = localStorage.getItem(PLATFORM_KEYS.refresh);
-  if (!refreshToken) return null;
+  if (!refreshToken) return { status: 'revoked' };
   try {
-    const res = await axios.post<PlatformLoginResponse>(`${base}/auth/refresh`, { refreshToken });
-    if (!res.data.token || res.data.user?.role !== 'SUPER_ADMIN') return null;
+    const res = await axios.post<PlatformLoginResponse>(`${base}/auth/refresh`, { refreshToken }, { timeout: 15_000 });
+    if (!res.data.token || res.data.user?.role !== 'SUPER_ADMIN') return { status: 'revoked' };
     localStorage.setItem(PLATFORM_KEYS.token, res.data.token);
     if (res.data.refreshToken) localStorage.setItem(PLATFORM_KEYS.refresh, res.data.refreshToken);
-    return res.data.token;
-  } catch {
-    return null;
+    return { status: 'ok', token: res.data.token };
+  } catch (err) {
+    if (axios.isAxiosError(err) && err.response && (err.response.status === 401 || err.response.status === 403)) {
+      return { status: 'revoked' };
+    }
+    return { status: 'transient' };
   }
 }
 
@@ -61,10 +69,13 @@ platformClient.interceptors.response.use(
     if (error.response?.status === 401 && original && !original._retried && !isAuthCall) {
       original._retried = true;
       refreshing = refreshing ?? refreshAccessToken().finally(() => { refreshing = null; });
-      const token = await refreshing;
-      if (token) {
-        original.headers.Authorization = `Bearer ${token}`;
+      const result = await refreshing;
+      if (result.status === 'ok') {
+        original.headers.Authorization = `Bearer ${result.token}`;
         return platformClient(original);
+      }
+      if (result.status === 'transient') {
+        return Promise.reject(error);
       }
       const message = tr(error.response.data?.message ?? 'Your session has expired. Please sign in again.');
       clearPlatformSession(message);

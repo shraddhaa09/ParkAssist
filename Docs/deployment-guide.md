@@ -85,6 +85,7 @@ Add these variables in Render's Environment settings.
 | `PARKASSIST_DEMO_PASSWORD` | `<private-demo-password>` | Password for newly created shared demo accounts |
 | `PARKASSIST_DEMO_PROTECT` | `true` | Protects shared demo account credentials |
 | `PARKASSIST_DEMO_LOGIN_ENABLED` | `true` | Allow shared demo sign-in while the demo is open |
+| `PARKASSIST_DEMO_FACILITY_ID` | `<demo-facility-uuid>` | Optional explicit facility UUID for demo seeding and maintenance |
 | `PARKASSIST_DEMO_MAINTENANCE_ENABLED` | `true` | Close eligible parking sessions under the public-demo profile |
 | `PARKASSIST_DEMO_STALE_SESSION_HOURS` | `4` | Age threshold for stale sessions |
 | `PARKASSIST_DEMO_TIMEZONE` | `Asia/Kolkata` | Time zone for demo history |
@@ -385,7 +386,7 @@ Password changes require a separate account update.
 
 ### Pause or resume the demo
 
-To temporarily pause access, set `PARKASSIST_DEMO_LOGIN_ENABLED=false` on Render and redeploy. While disabled, initial login, MFA completion, token issuance, token refresh, protected API requests, and WebSocket handshakes/broadcasts for the three shared demo accounts are rejected (`DEMO_LOGIN_DISABLED`). Existing non-expired sessions are not permanently invalidated by this pause and will resume if `PARKASSIST_DEMO_LOGIN_ENABLED` is set back to `true` before expiry; to permanently revoke access, deactivate the accounts and revoke their refresh tokens. To hide the buttons, set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify and rebuild. Removing a Spring profile alone leaves existing accounts in the database.
+To temporarily pause access, set `PARKASSIST_DEMO_LOGIN_ENABLED=false` on Render and redeploy. While disabled, initial login, MFA completion, token issuance, token refresh, protected API requests, and WebSocket handshakes/broadcasts for the three shared demo accounts are rejected (`DEMO_LOGIN_DISABLED`). Existing sessions are not guaranteed to resume after re-enabling (tokens may have expired or been cleared during client error handling); to permanently revoke access, deactivate the accounts and revoke their refresh tokens. To hide the buttons, set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify and rebuild. Removing a Spring profile alone leaves existing accounts in the database.
 
 To reopen, verify the [backend safeguards](../backend/README.md), enable demo login and deploy the backend first. Then enable the frontend flag, rebuild and repeat the role checks.
 

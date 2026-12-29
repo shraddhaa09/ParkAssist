@@ -52,7 +52,7 @@ On the facility login page, choose a role under **Explore ParkAssist**. The butt
 
 The demo is shared. Other visitors can change availability. Use fictional data only and never send money. **Super Admin** is reserved for the platform owner.
 
-The first request may take longer after inactivity. If this build has no demo buttons, you can still [check availability without signing in](https://parkassist-ijah.netlify.app/find-parking).
+The first request may take longer after inactivity while the server wakes up; the sign-in page checks server readiness automatically and shows status updates until ready. If this build has no demo buttons, you can still [check availability without signing in](https://parkassist-ijah.netlify.app/find-parking).
 
 ---
 

@@ -53,7 +53,7 @@ The `public-demo` profile provisions missing facility accounts when `PARKASSIST_
 ### Access controls
 
 - Enable `PARKASSIST_DEMO_PROTECT=true` or the `public-demo` profile for the shared-account credential and deactivation safeguards. A protected account gets a generic acknowledgement for a reset request, with no reset token. A blocked credential change can return `403 DEMO_ACCOUNT_PROTECTED`.
-- Set `PARKASSIST_DEMO_LOGIN_ENABLED=false` and restart or redeploy the backend to **temporarily pause** shared demo access. While disabled, initial login, MFA completion, token issuance, refresh, protected API requests, and WebSocket handshakes/broadcasts for `demo_admin`, `demo_entry`, and `demo_exit` are rejected (`DEMO_LOGIN_DISABLED`). Because this is a temporary pause rather than permanent revocation, existing non-expired sessions resume if `PARKASSIST_DEMO_LOGIN_ENABLED` is set back to `true` before expiry; to permanently revoke access, deactivate the accounts and revoke their refresh tokens.
+- Set `PARKASSIST_DEMO_LOGIN_ENABLED=false` and restart or redeploy the backend to **temporarily pause** shared demo access. While disabled, initial login, MFA completion, token issuance, refresh, protected API requests, and WebSocket handshakes/broadcasts for `demo_admin`, `demo_entry`, and `demo_exit` are rejected (`DEMO_LOGIN_DISABLED`). Existing sessions are not guaranteed to resume if re-enabled (tokens may expire or be cleared by client error handling); to permanently revoke access, deactivate the accounts and revoke their refresh tokens.
 - Removing the profile leaves existing accounts in place. Hiding frontend buttons has no effect on API access.
 
 ### Login limits
@@ -80,6 +80,13 @@ With `public-demo` active, `PARKASSIST_DEMO_MAINTENANCE_ENABLED` defaults to `tr
 The default delay between runs is 30 minutes. The job closes active sessions older than `PARKASSIST_DEMO_STALE_SESSION_HOURS` (default 4), releasing physical slots or capacity-based occupancy. If at least 90% of unblocked physical slots are occupied or held, it closes only physical-slot sessions older than 15 minutes, oldest first, until physical occupancy reaches 75% or eligible sessions run out (capacity-only visits are not closed for physical-slot relief). This can close seeded examples (including the 27-hour and 4-hour mall examples) as well as visitor sessions.
 
 For a presentation that relies on older tickets, review the [mall walkthrough](../Docs/demo-guide.md) before enabling cleanup. See the [deployment guide](../Docs/deployment-guide.md) for rollout checks.
+
+### Health endpoints and startup
+
+- `GET /health` returns `503 {"status":"STARTING"}` while startup runners execute, and `200 {"status":"UP"}` once `ApplicationReadyEvent` fires (without querying the database on every poll).
+- `GET /health/live` returns `200 {"status":"UP"}` as soon as the web server is listening.
+- `Dockerfile` extracts the Spring Boot JAR (`java -Djarmode=tools ... extract`) in the build stage to avoid runtime nested-JAR decompression on CPU-constrained containers.
+- `application-prod.properties` tunes HikariCP (`connection-timeout=20000`, `max-lifetime=600000`, `keepalive-time=120000`) for Neon PostgreSQL wake-up and idle limits. Once demo data is seeded, removing `mall-demo` from `SPRING_PROFILES_ACTIVE` (keeping `prod,public-demo`) avoids repeating mall-demo verification on every cold start.
 
 ## Database migrations (automatic)
 

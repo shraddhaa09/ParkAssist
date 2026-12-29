@@ -8,7 +8,8 @@ COPY mvnw pom.xml ./
 RUN chmod +x mvnw && ./mvnw dependency:go-offline -B
 
 COPY src/ src/
-RUN ./mvnw package -DskipTests -B
+RUN ./mvnw package -DskipTests -B \
+    && java -Djarmode=tools -jar target/*.jar extract --destination extracted
 
 FROM eclipse-temurin:25-jre
 WORKDIR /app
@@ -16,10 +17,10 @@ WORKDIR /app
 RUN groupadd --system parkassist && useradd --system --gid parkassist --create-home parkassist
 USER parkassist
 
-COPY --from=build /app/target/*.jar app.jar
+COPY --from=build /app/extracted/ ./
 
 ENV PORT=8080
-ENV JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=75.0 -XX:+UseSerialGC -Djava.security.egd=file:/dev/urandom"
+ENV JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=75.0 -XX:+UseSerialGC -XX:+ExitOnOutOfMemoryError -Djava.security.egd=file:/dev/urandom"
 
 EXPOSE 8080
-ENTRYPOINT ["java", "-jar", "/app/app.jar"]
+ENTRYPOINT ["java", "-jar", "/app/backend-0.0.1-SNAPSHOT.jar"]

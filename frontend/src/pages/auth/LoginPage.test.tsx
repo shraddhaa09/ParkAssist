@@ -1,10 +1,11 @@
-import { describe, expect, it, vi, beforeEach } from 'vitest';
+import { describe, expect, it, vi, beforeEach, afterEach } from 'vitest';
 import { render, screen, fireEvent, waitFor, act } from '@testing-library/react';
-import { AxiosError, AxiosHeaders } from 'axios';
+import axios, { AxiosError, AxiosHeaders } from 'axios';
 import { LoginPage } from './LoginPage';
 import type { DemoPreset } from '../../config/demoConfig';
 import { setLanguage } from '../../i18n';
 import { LanguageProvider } from '../../context/LanguageContext';
+import { backendHealthService } from '../../services/backendHealthService';
 
 const mockEstablish = vi.fn();
 const mockClearNotice = vi.fn();
@@ -41,9 +42,18 @@ function renderLogin(presets: DemoPreset[] = PUBLIC_PRESETS) {
 }
 
 describe('LoginPage Public Demo Autofill & Auth Flow', () => {
+  let healthGetSpy: ReturnType<typeof vi.spyOn>;
+
   beforeEach(() => {
     vi.clearAllMocks();
+    backendHealthService.resetForTests();
+    healthGetSpy = vi.spyOn(axios, 'get').mockResolvedValue({ status: 200, data: { status: 'UP' } });
     setLanguage('en');
+  });
+
+  afterEach(() => {
+    backendHealthService.resetForTests();
+    healthGetSpy.mockRestore();
   });
 
   it('hides the public demo section when presets are empty', () => {
@@ -254,5 +264,57 @@ describe('LoginPage Public Demo Autofill & Auth Flow', () => {
       </LanguageProvider>
     );
     expect(screen.getByText('ParkAssist एक्सप्लोर करा')).toBeInTheDocument();
+  });
+
+  it('shows cold-start feedback, allows demo autofill during startup, and enables Sign In without auto-submit when ready', async () => {
+    healthGetSpy.mockRejectedValueOnce(
+      new AxiosError('Bad Gateway', 'ERR_BAD_RESPONSE', undefined, undefined, {
+        status: 502,
+        statusText: 'Bad Gateway',
+        headers: new AxiosHeaders(),
+        config: { headers: new AxiosHeaders() },
+        data: '<html>502</html>',
+      }),
+    );
+
+    renderLogin();
+
+    expect(await screen.findByText(/preparing your workspace/i)).toBeInTheDocument();
+    const signInBtn = screen.getByRole('button', { name: /sign in/i });
+    expect(signInBtn).toBeDisabled();
+
+    // Demo autofill still works during startup and keeps credentials populated
+    fireEvent.click(screen.getByRole('button', { name: /fill demo credentials for admin/i }));
+    const usernameInput = document.getElementById('login-username') as HTMLInputElement;
+    const passwordInput = document.getElementById('login-password') as HTMLInputElement;
+    expect(usernameInput.value).toBe('demo_admin');
+    expect(passwordInput.value).toBe('DummyAdmin!1');
+    expect(mockLoginApi).not.toHaveBeenCalled();
+
+    // Manual retry succeeds -> server ready, Sign In enabled, no auto-submit
+    healthGetSpy.mockResolvedValueOnce({ status: 200, data: { status: 'UP' } });
+    fireEvent.click(screen.getByRole('button', { name: /retry/i }));
+
+    expect(await screen.findByText('Server ready.')).toBeInTheDocument();
+    expect(signInBtn).not.toBeDisabled();
+    expect(usernameInput.value).toBe('demo_admin');
+    expect(passwordInput.value).toBe('DummyAdmin!1');
+    expect(mockLoginApi).not.toHaveBeenCalled();
+  });
+
+  it('does not permanently block Sign In when /health is unavailable (e.g. HTTP 500)', async () => {
+    healthGetSpy.mockRejectedValueOnce(
+      new AxiosError('Internal Error', 'ERR_BAD_RESPONSE', undefined, undefined, {
+        status: 500,
+        statusText: 'Internal Server Error',
+        headers: new AxiosHeaders(),
+        config: { headers: new AxiosHeaders() },
+        data: {},
+      }),
+    );
+
+    renderLogin();
+    expect(await screen.findByText(/temporarily unavailable/i)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /sign in/i })).not.toBeDisabled();
   });
 });

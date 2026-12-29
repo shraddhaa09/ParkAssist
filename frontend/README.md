@@ -53,6 +53,13 @@ npm run build
 
 Before publishing, use dummy values to check both enabled and disabled builds. Confirm that the disabled build omits the dummy passwords and that development presets are absent from the production UI.
 
+## Server readiness and wake-up
+
+On the login pages, `backendHealthService` (`src/services/backendHealthService.ts`) issues a demand-driven `GET /health` check on load (with no auth headers or credentials) and retries with bounded exponential backoff + jitter (10s per-request timeout, 5s initial delay up to 25s max, 14 attempts / 240s budget) while a sleeping backend starts.
+
+- Retries pause automatically when the browser is offline or the tab is hidden, and stop immediately once `{ status: "UP" }` is received.
+- Demo role selection and credential typing remain available during startup; **Sign In** is enabled as soon as the server is ready (or if `/health` is unavailable after budget exhaustion, so a health endpoint issue never permanently blocks login).
+
 ## Troubleshooting
 
 | Symptom | Check |

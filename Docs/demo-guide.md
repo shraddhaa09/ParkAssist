@@ -144,7 +144,7 @@ Keep the platform sign-in and any active invitation codes private. These account
 
 ## 5. Public demo autofill
 
-Open [ParkAssist](https://parkassist-ijah.netlify.app). When **Explore ParkAssist** is enabled, choose a role below **Sign In**. The selection fills the fields without sending a login request. Select **Sign In** yourself and complete any security prompt.
+Open [ParkAssist](https://parkassist-ijah.netlify.app). If the server has been inactive, the login page checks `GET /health` automatically and displays readiness status while waking up. When **Explore ParkAssist** is enabled, choose a role below **Sign In**. The selection fills the fields without sending a login request. Select **Sign In** yourself and complete any security prompt.
 
 | Button | Username | Example |
 |---|---|---|

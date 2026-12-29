@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
+import axios from 'axios';
 import type { UserRole, Facility, LoginResponse, MyFacility } from '../types';
 import { authApi } from '../api/authApi';
 import { facilityApi } from '../api/facilityApi';
@@ -89,10 +90,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           saveUser(session);
           setToken(localStorage.getItem(SESSION_KEYS.token));
           await loadContext(session.role);
-        } catch {
-          clearSession();
-          setToken(null);
-          setUser(null);
+        } catch (err) {
+          const isAuthRejection =
+            axios.isAxiosError(err) &&
+            (err.response?.status === 401 || err.response?.status === 403);
+          if (isAuthRejection) {
+            clearSession();
+            setToken(null);
+            setUser(null);
+          }
         }
       }
       setIsLoading(false);

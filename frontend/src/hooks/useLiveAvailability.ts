@@ -81,8 +81,10 @@ export function useLiveAvailability(onEvent?: (event: LiveEvent) => void) {
       socket.onclose = () => {
         if (closed) return;
         startPolling();
+        if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+        if (retry >= 10) return;
         retry += 1;
-        reconnect = window.setTimeout(connect, Math.min(30000, 2000 * retry));
+        reconnect = window.setTimeout(connect, Math.min(60000, 2000 * Math.pow(1.5, retry - 1)));
       };
     };
 
