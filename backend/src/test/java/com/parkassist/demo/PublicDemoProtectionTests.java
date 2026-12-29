@@ -27,6 +27,13 @@ class PublicDemoProtectionTests {
         assertThrows(ForbiddenException.class, () -> protection.assertCanDeactivate("demo_entry", false));
         assertDoesNotThrow(() -> protection.assertCanDeactivate("demo_entry", true));
         assertDoesNotThrow(() -> protection.assertCanModifyCredentials("custom_staff"));
+        assertDoesNotThrow(() -> protection.assertDemoLoginEnabled("demo_admin"));
+
+        DemoAccountProtection loginDisabled = new DemoAccountProtection(true, false, env);
+        assertFalse(loginDisabled.isLoginEnabled());
+        assertThrows(ForbiddenException.class, () -> loginDisabled.assertDemoLoginEnabled("demo_admin"));
+        assertThrows(ForbiddenException.class, () -> loginDisabled.assertDemoLoginEnabled("DEMO_ENTRY"));
+        assertDoesNotThrow(() -> loginDisabled.assertDemoLoginEnabled("custom_staff"));
     }
 
     @Test

@@ -1,5 +1,6 @@
 package com.parkassist.auth.service;
 
+import com.parkassist.auth.config.DemoAccountProtection;
 import com.parkassist.auth.entity.User;
 import com.parkassist.auth.entity.UserRole;
 import com.parkassist.auth.repository.UserRepository;
@@ -7,6 +8,7 @@ import com.parkassist.common.exception.ForbiddenException;
 import com.parkassist.facility.entity.Facility;
 import com.parkassist.platform.entity.FacilityAdminAssignment;
 import com.parkassist.platform.repository.FacilityAdminAssignmentRepository;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -29,10 +31,16 @@ import java.util.UUID;
 public class FacilityAccessService {
     private final UserRepository userRepository;
     private final FacilityAdminAssignmentRepository assignmentRepository;
+    private DemoAccountProtection demoAccountProtection;
 
     public FacilityAccessService(UserRepository userRepository, FacilityAdminAssignmentRepository assignmentRepository) {
         this.userRepository = userRepository;
         this.assignmentRepository = assignmentRepository;
+    }
+
+    @Autowired(required = false)
+    void setDemoAccountProtection(DemoAccountProtection demoAccountProtection) {
+        this.demoAccountProtection = demoAccountProtection;
     }
 
     /** Facilities the user may work in (any status), home facility first. */
@@ -93,6 +101,10 @@ public class FacilityAccessService {
         }
         if (user == null || !user.isActive()) {
             throw new AccessRevokedException("ACCOUNT_DISABLED", "This account has been deactivated. Contact your administrator.");
+        }
+        if (demoAccountProtection != null && !demoAccountProtection.isLoginEnabled()
+                && DemoAccountProtection.isSharedDemoUsername(user.getUsername())) {
+            throw new AccessRevokedException("DEMO_LOGIN_DISABLED", "Public demo access is currently disabled.");
         }
         if (!Objects.equals(user.getRole().name(), role)) {
             throw new AccessRevokedException("ROLE_CHANGED", "Your permissions changed. Please sign in again.");

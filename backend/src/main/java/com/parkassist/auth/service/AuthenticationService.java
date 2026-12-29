@@ -1,5 +1,6 @@
 package com.parkassist.auth.service;
 
+import com.parkassist.auth.config.DemoAccountProtection;
 import com.parkassist.auth.dto.CaptchaChallenge;
 import com.parkassist.auth.dto.LoginRequest;
 import com.parkassist.auth.dto.LoginResponse;
@@ -39,6 +40,7 @@ public class AuthenticationService {
     private final FacilityAccessService facilityAccessService;
     private final PlatformAuditService platformAuditService;
     private final ClientIpResolver clientIpResolver;
+    private final DemoAccountProtection demoAccountProtection;
 
     public AuthenticationService(
             UserRepository userRepository,
@@ -50,7 +52,7 @@ public class AuthenticationService {
             PlatformAuditService platformAuditService
     ) {
         this(userRepository, passwordEncoder, rateLimiterService, refreshTokenService, mfaService,
-                facilityAccessService, platformAuditService, new ClientIpResolver(false));
+                facilityAccessService, platformAuditService, new ClientIpResolver(), null);
     }
 
     @Autowired
@@ -62,7 +64,8 @@ public class AuthenticationService {
             MfaService mfaService,
             FacilityAccessService facilityAccessService,
             PlatformAuditService platformAuditService,
-            ClientIpResolver clientIpResolver
+            ClientIpResolver clientIpResolver,
+            DemoAccountProtection demoAccountProtection
     ) {
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
@@ -72,11 +75,15 @@ public class AuthenticationService {
         this.facilityAccessService = facilityAccessService;
         this.platformAuditService = platformAuditService;
         this.clientIpResolver = clientIpResolver;
+        this.demoAccountProtection = demoAccountProtection;
     }
 
     /** Facility administrators and staff. */
     @Transactional
     public LoginResponse login(LoginRequest request) {
+        if (demoAccountProtection != null) {
+            demoAccountProtection.assertDemoLoginEnabled(request.username());
+        }
         User user = authenticate(request, false);
         if (user.getRole() == UserRole.SUPER_ADMIN) {
             throw new ForbiddenException("USE_PLATFORM_LOGIN", "Platform administrators sign in at /super-admin/login.");

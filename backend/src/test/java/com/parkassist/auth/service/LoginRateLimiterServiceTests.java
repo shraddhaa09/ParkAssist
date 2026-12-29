@@ -216,16 +216,13 @@ class LoginRateLimiterServiceTests {
     }
 
     @Test
-    void clientIpResolverIgnoresUntrustedForwardedHeadersUnlessConfigured() {
+    void clientIpResolverUsesRemoteAddrAndIgnoresRawForwardedHeaders() {
         MockHttpServletRequest request = new MockHttpServletRequest();
         request.setRemoteAddr("10.0.0.5");
         request.addHeader("X-Forwarded-For", "198.51.100.99, 203.0.113.42");
 
-        ClientIpResolver untrusted = new ClientIpResolver(false);
-        assertEquals("10.0.0.5", untrusted.resolveFromRequest(request));
-
-        ClientIpResolver trusted = new ClientIpResolver(true);
-        assertEquals("203.0.113.42", trusted.resolveFromRequest(request));
-        assertNotNull(trusted.resolveClientKey());
+        ClientIpResolver resolver = new ClientIpResolver();
+        assertEquals("10.0.0.5", resolver.resolveFromRequest(request));
+        assertNotNull(resolver.resolveClientKey());
     }
 }

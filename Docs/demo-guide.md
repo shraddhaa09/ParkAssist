@@ -184,8 +184,10 @@ VITE_DEMO_EXIT_PASSWORD=<demo-exit-password>
 - When `VITE_ENABLE_DEMO_LOGIN` is `false` or unset at build time, Vite dead-code elimination omits demo password references from the production bundle.
 - **Security note:** `VITE_*` variables are bundled into client-side JavaScript and are intentionally public for the shared demo facility. Never place private secrets, database credentials, JWT secrets, or production admin passwords in `VITE_*` variables.
 
-### Backend Protection & Rate Limiting
+### Backend Protection, Maintenance & Rate Limiting
 - **Demo Account Protection:** Active when `PARKASSIST_DEMO_PROTECT=true` or the `public-demo` Spring profile is active (`DemoAccountProtection`). Blocks password changes, password reset token exposure/confirmation, MFA setup/toggle, and staff deactivation (`403 DEMO_ACCOUNT_PROTECTED`) for `demo_admin`, `demo_entry`, and `demo_exit`.
+- **Demo Login Kill Switch:** `app.demo-mode.login-enabled` (`PARKASSIST_DEMO_LOGIN_ENABLED`, default `true`). Setting this to `false` immediately rejects new logins for `demo_admin`, `demo_entry`, and `demo_exit` (`403 DEMO_LOGIN_DISABLED`) and revokes active demo JWTs on their next request.
+- **Demo Data Maintenance (`DemoDataMaintenanceService`):** Active when `public-demo` is enabled and `app.demo-mode.maintenance.enabled=true` (default). Strictly scoped to `ParkAssist Demo Facility` only: runs every 30 minutes (`interval-ms=1800000`) to auto-close abandoned `ACTIVE` sessions older than 4 hours (`PARKASSIST_DEMO_STALE_SESSION_HOURS=4`) and release their slots, and if occupancy reaches `>= 90%`, closes oldest visitor sessions (`> 15` minutes old) down to `<= 75%` so new visitors can always allocate slots. Never touches other facilities or user accounts.
 - **Rate Limiting (`LoginRateLimiterService`):**
   - `app.security.captcha-threshold=3` (failed attempts before math CAPTCHA)
   - `app.security.lockout-threshold=5` (failed attempts before temporary lockout)
@@ -193,13 +195,19 @@ VITE_DEMO_EXIT_PASSWORD=<demo-exit-password>
   - `app.security.captcha-expiration-minutes=5` (single-use, context-scoped CAPTCHA TTL)
   - `app.security.demo-login-requests-per-minute=10` (per-client sliding-window limit across all demo roles, returning HTTP `429` with `Retry-After`)
   - `app.security.client-login-requests-per-minute=30` (per-client aggregate login limit)
-  - `app.security.trust-forwarded-headers=false` (set `true` or `server.forward-headers-strategy=native` behind Render's reverse proxy)
+- **Reverse Proxy & Client IP Identification (`ClientIpResolver`):** Always reads `HttpServletRequest.getRemoteAddr()` and never trusts raw `X-Forwarded-For` headers in application code (preventing client IP spoofing and multi-hop proxy collapse). Behind Render's reverse proxy, do not blindly enable forwarded headers; configure Spring's `server.forward-headers-strategy=native` with `server.tomcat.remoteip.internal-proxies` matching the trusted proxy hops, and verify with two distinct client IPs that each visitor receives an independent rate-limit bucket rather than sharing a proxy IP.
 - **Shared-Account Isolation:** Failed attempts and lockouts for `demo_admin`, `demo_entry`, and `demo_exit` are scoped per `(clientKey, username)` so one visitor's mistakes do not lock out other visitors.
 - **Known Limitation:** Rate-limiting and `jti` revocation stores are in-memory (`ConcurrentHashMap`, capped at 10,000 keys with scheduled cleanup); counters reset on backend container restart and are per-instance.
 
 ### Disabling, Rotating & Rollback
 - **Hide UI buttons only:** Set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify and trigger a frontend rebuild. Note: this hides the login-page buttons but does **not** disable the accounts on the backend.
-- **Revoke demo account access completely:** Deactivate `demo_admin`, `demo_entry`, and `demo_exit` (or disable `public-demo`) on the backend/database.
+- **Revoke demo account access completely:** Removing the `public-demo` profile alone does **not** disable existing demo accounts (`PublicDemoInitializer` only creates missing accounts and skips existing ones), and `DemoAccountProtection` blocks deactivating demo staff through the facility API. To revoke access completely:
+  1. Set `PARKASSIST_DEMO_LOGIN_ENABLED=false` on Render (blocks new demo logins and invalidates active demo JWTs immediately), **and/or**
+  2. Deactivate the accounts and revoke their refresh tokens directly in PostgreSQL:
+     ```sql
+     UPDATE users SET is_active = false WHERE username IN ('demo_admin', 'demo_entry', 'demo_exit');
+     DELETE FROM refresh_tokens WHERE user_id IN (SELECT id FROM users WHERE username IN ('demo_admin', 'demo_entry', 'demo_exit'));
+     ```
 - **Rotate demo passwords:** Update the BCrypt hashes in the database, update `VITE_DEMO_*_PASSWORD` in Netlify, and redeploy the frontend.
 - **Netlify / Render Deployment:** `netlify.toml` builds from `base = "frontend"` (`npm run build` -> `dist`, `NODE_VERSION = "22"`). Backend-only commits are skipped by Netlify's frontend change detection; deploy the Render backend first when backend rate-limiting/protection changes are included, then deploy Netlify.
 - **Rollback:** Revert the commit and redeploy Render/Netlify, or set `VITE_ENABLE_DEMO_LOGIN=false` in Netlify for an immediate UI rollback.
