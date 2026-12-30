@@ -634,9 +634,11 @@ class EnhancementsIntegrationTests {
     }
 
     private void backdate(String sessionId, int minutes) {
-        var session = sessionRepository.findById(UUID.fromString(sessionId)).orElseThrow();
-        session.setEntryTime(Instant.now().minus(Duration.ofMinutes(minutes)).minusSeconds(20));
-        sessionRepository.saveAndFlush(session);
+        UUID id = UUID.fromString(sessionId);
+        Instant target = Instant.now().minus(Duration.ofMinutes(minutes)).minusSeconds(20);
+        entityManager.flush();
+        jdbcTemplate.update("update parking_sessions set entry_time = ? where id = ?", java.sql.Timestamp.from(target), id);
+        entityManager.clear();
     }
 
     private void enableBankTransfer() throws Exception {

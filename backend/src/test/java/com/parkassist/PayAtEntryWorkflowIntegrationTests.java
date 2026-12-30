@@ -41,6 +41,18 @@ class PayAtEntryWorkflowIntegrationTests {
     @Autowired
     private org.springframework.jdbc.core.JdbcTemplate jdbcTemplate;
 
+    @jakarta.persistence.PersistenceContext
+    private jakarta.persistence.EntityManager entityManager;
+
+    private void backdateEntryTime(UUID sessionId, int minutesAgo) {
+        entityManager.flush();
+        jdbcTemplate.update(
+                "update parking_sessions set entry_time = ? where id = ?",
+                java.sql.Timestamp.from(java.time.Instant.now().minus(java.time.Duration.ofMinutes(minutesAgo))),
+                sessionId);
+        entityManager.clear();
+    }
+
     private void setupFacility(String adminUsername, String password) throws Exception {
         String invite = facilityRepository.count() > 0
                 ? invitationService.createInvitation(new com.parkassist.auth.dto.CreateInvitationRequest(null, com.parkassist.auth.entity.UserRole.ADMIN, 72), "system").code()
@@ -347,9 +359,7 @@ class PayAtEntryWorkflowIntegrationTests {
         String session1Id = JsonPath.read(session1Result.getResponse().getContentAsString(), "$.sessionId");
         String ticket1 = JsonPath.read(session1Result.getResponse().getContentAsString(), "$.ticket.ticketNumber");
 
-        var s1Entity = sessionRepository.findById(UUID.fromString(session1Id)).orElseThrow();
-        s1Entity.setEntryTime(java.time.Instant.now().minus(java.time.Duration.ofMinutes(225)));
-        sessionRepository.saveAndFlush(s1Entity);
+        backdateEntryTime(java.util.UUID.fromString(session1Id), 225);
 
         mockMvc.perform(get("/tickets/{ticketNumber}", ticket1).header("Authorization", "Bearer " + exitToken))
                 .andExpect(status().isOk())
@@ -404,15 +414,17 @@ class PayAtEntryWorkflowIntegrationTests {
         String session2Id = JsonPath.read(session2Result.getResponse().getContentAsString(), "$.sessionId");
         String ticket2 = JsonPath.read(session2Result.getResponse().getContentAsString(), "$.ticket.ticketNumber");
 
-        var s2Entity = sessionRepository.findById(UUID.fromString(session2Id)).orElseThrow();
-        s2Entity.setEntryTime(java.time.Instant.now().minus(java.time.Duration.ofMinutes(75)));
+        UUID s2Uuid = UUID.fromString(session2Id);
+        var s2Entity = sessionRepository.findById(s2Uuid).orElseThrow();
         s2Entity.setEstimatedDurationMinutes(180);
         s2Entity.setUpfrontPaidAmount(new java.math.BigDecimal("90.00"));
         sessionRepository.saveAndFlush(s2Entity);
         paymentRepository.saveAndFlush(new com.parkassist.payment.entity.Payment(s2Entity, new java.math.BigDecimal("90.00"),
                 com.parkassist.payment.entity.PaymentStatus.COMPLETED, com.parkassist.payment.entity.PaymentMethod.CARD));
         // Legacy payment predates the exit by more than the grace period
-        jdbcTemplate.update("update payments set payment_time = now() - interval '74 minutes' where session_id = ?", UUID.fromString(session2Id));
+        entityManager.flush();
+        jdbcTemplate.update("update payments set payment_time = now() - interval '74 minutes' where session_id = ?", s2Uuid);
+        backdateEntryTime(s2Uuid, 75);
 
         mockMvc.perform(get("/tickets/{ticketNumber}", ticket2).header("Authorization", "Bearer " + exitToken))
                 .andExpect(status().isOk())

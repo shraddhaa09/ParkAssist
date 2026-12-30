@@ -70,6 +70,7 @@ public class SecurityConfig {
                 .cors(Customizer.withDefaults())
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 .authorizeHttpRequests(authorize -> authorize
+                        .dispatcherTypeMatchers(jakarta.servlet.DispatcherType.ERROR).permitAll()
                         .requestMatchers(HttpMethod.POST, "/auth/onboarding", "/auth/login", "/auth/super-admin/login", "/auth/refresh",
                                 "/auth/password-reset/request", "/auth/password-reset/confirm", "/auth/mfa/verify",
                                 "/auth/admin-recovery").permitAll()

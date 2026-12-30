@@ -74,6 +74,7 @@ public class PublicDemoInitializer implements ApplicationRunner {
     @Override
     @Transactional
     public void run(ApplicationArguments args) {
+        long startNanos = System.nanoTime();
         if (demoPassword == null || demoPassword.isBlank() || demoPassword.length() < 8) {
             log.warn("Public demo accounts not created: set PARKASSIST_DEMO_PASSWORD (8+ characters).");
             return;
@@ -105,10 +106,11 @@ public class PublicDemoInitializer implements ApplicationRunner {
             created++;
         }
 
+        long elapsedMs = (System.nanoTime() - startNanos) / 1_000_000L;
         if (created > 0) {
-            log.info("Created {} public demo account(s) for '{}'.", created, facility.getName());
+            log.info("Created {} public demo account(s) for '{}' in {} ms.", created, facility.getName(), elapsedMs);
         } else {
-            log.info("Public demo accounts already exist for '{}'; leaving unchanged.", facility.getName());
+            log.info("Public demo accounts already exist for '{}'; leaving unchanged ({} ms).", facility.getName(), elapsedMs);
         }
     }
 

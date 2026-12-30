@@ -281,7 +281,6 @@ public class MallDemoService {
                 .filter(a -> a.getStatus() != ParkingAreaStatus.BLOCKED).toList();
         Random random = new Random(LocalDate.now(zone).toEpochDay());
         Instant now = Instant.now().truncatedTo(ChronoUnit.SECONDS);
-        List<Object[]> sessionTimes = new ArrayList<>();
         List<Object[]> ticketTimes = new ArrayList<>();
         List<Object[]> paymentTimes = new ArrayList<>();
         List<Object[]> auditTimes = new ArrayList<>();
@@ -307,7 +306,7 @@ public class MallDemoService {
                 ParkingSlot slot = area.getAreaType() == ParkingAreaType.SLOT_BASED ? anySlot(area, random) : null;
                 if (area.getAreaType() == ParkingAreaType.SLOT_BASED && slot == null) continue;
                 boolean ev = category == VehicleCategory.FOUR_WHEELER && random.nextDouble() < 0.12 && slot != null && slot.isSupportsEv();
-                ParkingSession session = newSession(facility, entry, area, slot, category, ev, randomPlate(random), in, random, sessionTimes, ticketTimes);
+                ParkingSession session = newSession(facility, entry, area, slot, category, ev, randomPlate(random), in, random, ticketTimes);
                 BigDecimal charge = price(facility, area, category, ev, Duration.between(in, out));
                 session.complete(exit, out);
                 session.setFinalCharge(charge);
@@ -356,7 +355,7 @@ public class MallDemoService {
                 area = locked;
             }
             Instant in = now.minus(Duration.ofMinutes(demo.minutesAgo));
-            ParkingSession session = newSession(facility, entry, area, slot, demo.category, demo.ev, demo.plate, in, random, sessionTimes, ticketTimes);
+            ParkingSession session = newSession(facility, entry, area, slot, demo.category, demo.ev, demo.plate, in, random, ticketTimes);
             String ticket = session.getTicket().getTicketNumber();
             audit(facility, entry, AuditActionType.TICKET_ISSUED, slot, "Ticket " + ticket + " issued to " + demo.plate, in, auditTimes);
             switch (demo.scenario) {
@@ -416,7 +415,6 @@ public class MallDemoService {
         }
 
         entityManager.flush();
-        jdbc.batchUpdate("update parking_sessions set entry_time = ? where id = ?", sessionTimes);
         jdbc.batchUpdate("update tickets set issued_at = ? where id = ?", ticketTimes);
         jdbc.batchUpdate("update payments set payment_time = ? where id = ?", paymentTimes);
         jdbc.batchUpdate("update audit_logs set created_at = ? where id = ?", auditTimes);
@@ -544,11 +542,12 @@ public class MallDemoService {
     }
 
     private ParkingSession newSession(Facility facility, User entry, ParkingArea area, ParkingSlot slot, VehicleCategory category, boolean ev,
-                                      String plate, Instant in, Random random, List<Object[]> sessionTimes, List<Object[]> ticketTimes) {
+                                      String plate, Instant in, Random random, List<Object[]> ticketTimes) {
         Vehicle vehicle = vehicleRepository.save(new Vehicle(facility, category, ev, plate));
         Ticket ticket = ticketRepository.save(new Ticket(ticketNumber(in, random)));
-        ParkingSession session = sessionRepository.save(new ParkingSession(facility, ticket, vehicle, area, slot, entry));
-        sessionTimes.add(new Object[]{Timestamp.from(in), session.getId()});
+        ParkingSession session = new ParkingSession(facility, ticket, vehicle, area, slot, entry);
+        session.setEntryTime(in);
+        sessionRepository.save(session);
         ticketTimes.add(new Object[]{Timestamp.from(in), ticket.getId()});
         return session;
     }

@@ -96,6 +96,7 @@ public class SchemaMigrationRunner implements SmartInitializingSingleton {
     @Override
     public void afterSingletonsInstantiated() {
         if (!migrationsEnabled && !syncEnumChecks) return;
+        long startNanos = System.nanoTime();
         try (Connection connection = dataSource.getConnection()) {
             connection.setAutoCommit(true);
             try (Statement statement = connection.createStatement()) {
@@ -113,6 +114,8 @@ public class SchemaMigrationRunner implements SmartInitializingSingleton {
         } catch (SQLException | IOException exception) {
             throw new IllegalStateException("Database migration failed; the application was not started. " + exception.getMessage(), exception);
         }
+        long elapsedMs = (System.nanoTime() - startNanos) / 1_000_000L;
+        log.info("SchemaMigrationRunner completed in {} ms", elapsedMs);
     }
 
     private void migrate(Connection connection) throws SQLException, IOException {
@@ -170,41 +173,42 @@ public class SchemaMigrationRunner implements SmartInitializingSingleton {
     }
 
     private void syncEnumChecks(Connection connection) throws SQLException {
+        // Fetch existing columns and check constraints in two bulk queries instead of 2*N round-trips.
+        java.util.Set<String> existingColumns = new java.util.HashSet<>();
+        try (Statement statement = connection.createStatement();
+             ResultSet rows = statement.executeQuery("""
+                     select table_name, column_name from information_schema.columns
+                     where table_schema = current_schema()""")) {
+            while (rows.next()) {
+                existingColumns.add(rows.getString(1) + "." + rows.getString(2));
+            }
+        }
+        Map<String, String> existingConstraints = new HashMap<>();
+        try (Statement statement = connection.createStatement();
+             ResultSet rows = statement.executeQuery("""
+                     select t.relname, c.conname, pg_get_constraintdef(c.oid) from pg_constraint c
+                     join pg_class t on t.oid = c.conrelid join pg_namespace n on n.oid = t.relnamespace
+                     where n.nspname = current_schema() and c.contype = 'c'""")) {
+            while (rows.next()) {
+                existingConstraints.put(rows.getString(1) + "." + rows.getString(2), rows.getString(3));
+            }
+        }
         for (EnumTarget target : ENUM_TARGETS) {
+            if (!existingColumns.contains(target.table + "." + target.column)) {
+                continue;
+            }
             try {
-                syncEnum(connection, target);
+                syncEnum(connection, target, existingConstraints.get(target.table + "." + target.table + "_" + target.column + "_check"));
             } catch (SQLException exception) {
                 log.warn("Could not widen check constraint for {}.{}: {}", target.table, target.column, exception.getMessage());
             }
         }
     }
 
-    private void syncEnum(Connection connection, EnumTarget target) throws SQLException {
-        try (PreparedStatement exists = connection.prepareStatement("""
-                select count(*) from information_schema.columns
-                where table_schema = current_schema() and table_name = ? and column_name = ?""")) {
-            exists.setString(1, target.table);
-            exists.setString(2, target.column);
-            try (ResultSet rows = exists.executeQuery()) {
-                rows.next();
-                if (rows.getInt(1) == 0) return;
-            }
-        }
+    private void syncEnum(Connection connection, EnumTarget target, String existingDefinition) throws SQLException {
         String name = target.table + "_" + target.column + "_check";
-        String definition = null;
-        try (PreparedStatement current = connection.prepareStatement("""
-                select pg_get_constraintdef(c.oid) from pg_constraint c
-                join pg_class t on t.oid = c.conrelid join pg_namespace n on n.oid = t.relnamespace
-                where n.nspname = current_schema() and t.relname = ? and c.conname = ?""")) {
-            current.setString(1, target.table);
-            current.setString(2, name);
-            try (ResultSet rows = current.executeQuery()) {
-                if (rows.next()) definition = rows.getString(1);
-            }
-        }
         List<String> values = Arrays.stream(target.type.getEnumConstants()).map(Enum::name).toList();
-        final String existing = definition;
-        if (existing != null && values.stream().allMatch(value -> existing.contains("'" + value + "'"))) return;
+        if (existingDefinition != null && values.stream().allMatch(value -> existingDefinition.contains("'" + value + "'"))) return;
         String allowed = values.stream().map(value -> "'" + value + "'").collect(Collectors.joining(", "));
         try (Statement statement = connection.createStatement()) {
             statement.execute("alter table " + target.table + " drop constraint if exists " + name);

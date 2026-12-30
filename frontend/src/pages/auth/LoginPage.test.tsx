@@ -317,4 +317,32 @@ describe('LoginPage Public Demo Autofill & Auth Flow', () => {
     expect(await screen.findByText(/temporarily unavailable/i)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /sign in/i })).not.toBeDisabled();
   });
+
+  it('preserves entered credentials and never shows invalid password on 502 or network failure during login', async () => {
+    renderLogin();
+    await screen.findByText('Server ready.');
+
+    const usernameInput = document.getElementById('login-username') as HTMLInputElement;
+    const passwordInput = document.getElementById('login-password') as HTMLInputElement;
+    fireEvent.change(usernameInput, { target: { value: 'demo_admin' } });
+    fireEvent.change(passwordInput, { target: { value: 'MySecret!1' } });
+
+    mockLoginApi.mockRejectedValueOnce(
+      new AxiosError('Bad Gateway', 'ERR_BAD_RESPONSE', undefined, undefined, {
+        status: 502,
+        statusText: 'Bad Gateway',
+        headers: new AxiosHeaders(),
+        config: { headers: new AxiosHeaders() },
+        data: '<html>502</html>',
+      }),
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: /sign in/i }));
+
+    expect(await screen.findByText(/server is temporarily unavailable/i)).toBeInTheDocument();
+    expect(screen.queryByText(/invalid username or password/i)).not.toBeInTheDocument();
+    expect(mockLoginApi).toHaveBeenCalledTimes(1);
+    expect(usernameInput.value).toBe('demo_admin');
+    expect(passwordInput.value).toBe('MySecret!1');
+  });
 });

@@ -358,13 +358,15 @@ Changing Render environment variables does not update those stored hashes.
 
 Use the supported password recovery process for ordinary accounts. For a protected demo account, coordinate an administrative rotation, update the matching Netlify value and rebuild.
 
-### Backend Startup
+### Backend Startup and 502 Errors
 
-Free Render services may spin down after inactivity.
+Free Render services (512 MB RAM, 0.15 CPU) spin down after inactivity and may take 30–120+ seconds to cold-start.
 
-The first request can take time while Spring Boot and the database connection start.
-
-Check Render logs for startup errors, database connection failures and memory limits.
+- **Render-generated 502 (`x-render-routing: no-deploy` or gateway timeout)** vs **CORS**: When Render's reverse proxy returns 502 before the Spring Boot container is listening (or after a deploy health-check timeout), the 502 response does not pass through Spring Security's `CorsFilter`, so the browser reports a missing `Access-Control-Allow-Origin` header. Verify `GET /health` directly before assuming a CORS misconfiguration.
+- **Health Check Path**: Keep Render's Health Check Path set to `/health` (not `/health/live`). `/health` returns `503 {"status":"STARTING"}` until migrations and essential `public-demo` accounts are ready, `503 {"status":"SHUTTING_DOWN"}` on `SIGTERM`, `503 {"status":"DOWN"}` if the cached `SELECT 1` database probe fails, and `200 {"status":"UP"}` when ready.
+- **Background demo seeding**: `MallDemoInitializer` runs asynchronously in the background (`app.demo-data.async=true`) so it does not block `/health` readiness. Once the initial demo data is seeded, you may optionally remove `mall-demo` from `SPRING_PROFILES_ACTIVE` (keeping `prod,public-demo`) to reduce cold-start background work.
+- **Memory budget**: `Dockerfile` caps heap at `55%` of container RAM (`~281 MB`) with `UseSerialGC`, `MaxMetaspaceSize=128m`, `ReservedCodeCacheSize=48m`, and `-Xss256k`, while `application-prod.properties` caps Tomcat threads at `25` to prevent OOM kills in 512 MB containers.
+- **Rollback**: If a deployment fails health checks, redeploy the previous working commit from Render's **Events / Deploys** history; no schema migrations are destructive.
 
 ### Database Connection Errors
 

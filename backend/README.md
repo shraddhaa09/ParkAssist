@@ -83,10 +83,11 @@ For a presentation that relies on older tickets, review the [mall walkthrough](.
 
 ### Health endpoints and startup
 
-- `GET /health` returns `503 {"status":"STARTING"}` while startup runners execute, and `200 {"status":"UP"}` once `ApplicationReadyEvent` fires (without querying the database on every poll).
+- `GET /health` returns `503 {"status":"STARTING"}` while startup runners execute, `503 {"status":"SHUTTING_DOWN"}` during graceful shutdown (`ContextClosedEvent`), `503 {"status":"DOWN"}` if the lightweight database probe (`SELECT 1`, 2s timeout, cached for 15s via `app.health.db-cache-ttl-ms`) fails, and `200 {"status":"UP"}` when ready. Render should use `/health` as its Health Check Path.
 - `GET /health/live` returns `200 {"status":"UP"}` as soon as the web server is listening.
-- `Dockerfile` extracts the Spring Boot JAR (`java -Djarmode=tools ... extract`) in the build stage to avoid runtime nested-JAR decompression on CPU-constrained containers.
-- `application-prod.properties` tunes HikariCP (`connection-timeout=20000`, `max-lifetime=600000`, `keepalive-time=120000`) for Neon PostgreSQL wake-up and idle limits. Once demo data is seeded, removing `mall-demo` from `SPRING_PROFILES_ACTIVE` (keeping `prod,public-demo`) avoids repeating mall-demo verification on every cold start.
+- `Dockerfile` extracts the Spring Boot JAR (`java -Djarmode=tools ... extract`) in the build stage and configures `JAVA_TOOL_OPTIONS` for a 512 MB RAM / 0.15 CPU container (`-XX:MaxRAMPercentage=55.0 -XX:InitialRAMPercentage=25.0 -XX:+UseSerialGC -XX:MaxMetaspaceSize=128m -XX:ReservedCodeCacheSize=48m -Xss256k`).
+- `application-prod.properties` bounds Tomcat threads (`max=25`, `min-spare=4`), enables graceful shutdown (`server.shutdown=graceful`) and proxy forwarding (`server.forward-headers-strategy=native`), and tunes HikariCP (`connection-timeout=20000`, `max-lifetime=600000`, `keepalive-time=120000`, `leak-detection-threshold=30000`) for Neon PostgreSQL.
+- `MallDemoInitializer` runs asynchronously in a bounded single-thread background executor (`app.demo-data.async=true`) after `PublicDemoInitializer` provisions the essential demo accounts, so demo data seeding does not block `/health` readiness. `DemoDataMaintenanceService` waits for an initial delay (`120s`) and skips any cycle while `MallDemoInitializer` is still running.
 
 ## Database migrations (automatic)
 

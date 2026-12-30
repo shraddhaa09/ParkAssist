@@ -20,7 +20,11 @@ USER parkassist
 COPY --from=build /app/extracted/ ./
 
 ENV PORT=8080
-ENV JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=75.0 -XX:+UseSerialGC -XX:+ExitOnOutOfMemoryError -Djava.security.egd=file:/dev/urandom"
+# Tuned for 512 MB RAM / 0.15 CPU (Render free tier):
+# - MaxRAMPercentage=55.0 (~281 MB heap) leaves ~230 MB for Metaspace, CodeCache, threads, and native memory.
+# - UseSerialGC avoids background GC thread contention on 0.15 CPU.
+# - MaxMetaspaceSize=128m, ReservedCodeCacheSize=48m, and Xss256k cap non-heap memory growth.
+ENV JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=55.0 -XX:InitialRAMPercentage=25.0 -XX:+UseSerialGC -XX:MaxMetaspaceSize=128m -XX:ReservedCodeCacheSize=48m -Xss256k -XX:+ExitOnOutOfMemoryError -Djava.security.egd=file:/dev/urandom"
 
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/backend-0.0.1-SNAPSHOT.jar"]

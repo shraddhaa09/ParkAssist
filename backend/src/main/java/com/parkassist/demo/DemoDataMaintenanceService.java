@@ -14,6 +14,7 @@ import com.parkassist.parking.repository.ParkingSlotRepository;
 import com.parkassist.realtime.service.LiveAvailabilityPublisher;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
@@ -63,6 +64,12 @@ public class DemoDataMaintenanceService {
     private final String configuredFacilityId;
     private final Duration staleSessionAge;
     private final Clock clock;
+    private MallDemoInitializer mallDemoInitializer;
+
+    @Autowired(required = false)
+    void setMallDemoInitializer(ObjectProvider<MallDemoInitializer> provider) {
+        this.mallDemoInitializer = provider.getIfAvailable();
+    }
 
     @Autowired
     public DemoDataMaintenanceService(
@@ -98,9 +105,16 @@ public class DemoDataMaintenanceService {
         this.clock = clock;
     }
 
-    @Scheduled(fixedDelayString = "${app.demo-mode.maintenance.interval-ms:1800000}")
+    @Scheduled(
+            initialDelayString = "${app.demo-mode.maintenance.initial-delay-ms:120000}",
+            fixedDelayString = "${app.demo-mode.maintenance.interval-ms:1800000}"
+    )
     @Transactional
     public int runMaintenance() {
+        if (mallDemoInitializer != null && mallDemoInitializer.isSeedingInProgress()) {
+            log.debug("Skipping demo maintenance while mall demo initialization is in progress.");
+            return 0;
+        }
         Facility demoFacility = resolveVerifiedDemoFacility().orElse(null);
         if (demoFacility == null) {
             return 0;

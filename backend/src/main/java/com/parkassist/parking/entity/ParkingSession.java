@@ -13,8 +13,8 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.PrePersist;
 import jakarta.persistence.Table;
-import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.Instant;
 import java.util.UUID;
@@ -59,8 +59,7 @@ public class ParkingSession {
     @JoinColumn(name = "exit_staff_id")
     private User exitStaff;
 
-    @CreationTimestamp
-    @Column(name = "entry_time", nullable = false)
+    @Column(name = "entry_time", nullable = false, updatable = false)
     private Instant entryTime;
 
     @Column(name = "exit_time")
@@ -99,6 +98,13 @@ public class ParkingSession {
         this.entryStaff = entryStaff;
         if ((area.getAreaType() == ParkingAreaType.SLOT_BASED) != (slot != null)) {
             throw new IllegalArgumentException("Slot-based sessions require a slot; capacity-based sessions must not have one");
+        }
+    }
+
+    @PrePersist
+    void onPrePersist() {
+        if (this.entryTime == null) {
+            this.entryTime = Instant.now();
         }
     }
 

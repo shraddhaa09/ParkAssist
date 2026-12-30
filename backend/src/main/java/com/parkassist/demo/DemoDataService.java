@@ -252,9 +252,7 @@ public class DemoDataService {
         }
         entityManager.flush();
 
-        // Backdate generated timestamps on seeded rows only (entry time is set by @CreationTimestamp on insert).
-        jdbcTemplate.batchUpdate("update parking_sessions set entry_time = ? where id = ?", counters.historicalEntryTimes);
-        jdbcTemplate.batchUpdate("update parking_sessions set entry_time = ? where id = ?", counters.activeEntryTimes);
+        // Backdate generated timestamps on seeded rows only (entry_time is already set before persist).
         jdbcTemplate.batchUpdate("update payments set payment_time = ? where id = ?", paymentTimes);
         jdbcTemplate.batchUpdate("update tickets set issued_at = ? where id = ?", ticketTimes);
         for (Object[] row : counters.activeTicketTimes) {
@@ -281,8 +279,8 @@ public class DemoDataService {
         Vehicle vehicle = vehicleRepository.save(new Vehicle(facility, category, electric, plate));
         Ticket ticket = ticketRepository.save(new Ticket(ticketNumber(entry, random)));
         ParkingSession session = new ParkingSession(facility, ticket, vehicle, placement.area, placement.slot, entryStaff);
+        session.setEntryTime(entry);
         sessionRepository.save(session);
-        counters.historicalEntryTimes.add(new Object[]{Timestamp.from(entry), session.getId()});
         BigDecimal charge = price(facility, placement.area, category, electric, Duration.between(entry, exit));
         session.complete(exitStaff, exit);
         session.setFinalCharge(charge);
@@ -311,8 +309,8 @@ public class DemoDataService {
         Vehicle vehicle = vehicleRepository.save(new Vehicle(facility, category, electric, plate));
         Ticket ticket = ticketRepository.save(new Ticket(ticketNumber(entry, random)));
         ParkingSession session = new ParkingSession(facility, ticket, vehicle, area, slot, entryStaff);
+        session.setEntryTime(entry);
         sessionRepository.save(session);
-        counters.activeEntryTimes.add(new Object[]{Timestamp.from(entry), session.getId()});
         counters.activeTicketTimes.add(new Object[]{Timestamp.from(entry), ticket.getId()});
         counters.active++;
         // A few customers have already sent a bank transfer that the exit desk still has to verify.
@@ -556,8 +554,6 @@ public class DemoDataService {
         int payments;
         int pendingTransfers;
         final List<Object[]> activeTicketTimes = new ArrayList<>();
-        final List<Object[]> activeEntryTimes = new ArrayList<>();
-        final List<Object[]> historicalEntryTimes = new ArrayList<>();
         final List<Object[]> activePaymentTimes = new ArrayList<>();
     }
 

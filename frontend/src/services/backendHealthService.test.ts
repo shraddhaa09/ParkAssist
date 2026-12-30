@@ -183,4 +183,41 @@ describe('BackendHealthService', () => {
     expect(service.getSnapshot().status).toBe('ready');
     unsub();
   });
+
+  it('cancels polling when last subscriber unmounts but preserves in-flight check across React Strict Mode remount', async () => {
+    let resolveFirst!: (value: unknown) => void;
+    getSpy.mockImplementationOnce(
+      () => new Promise((resolve) => {
+        resolveFirst = resolve;
+      }),
+    );
+
+    // Strict Mode mount -> unmount -> remount in the same tick
+    const unsub1 = service.subscribe(() => undefined);
+    const p1 = service.ensureChecking();
+    unsub1();
+    const unsub2 = service.subscribe(() => undefined);
+    const p2 = service.ensureChecking();
+
+    // Flush microtasks; should NOT cancel because unsub2 re-subscribed
+    await Promise.resolve();
+    expect(getSpy).toHaveBeenCalledTimes(1);
+
+    resolveFirst({ status: 200, data: { status: 'UP' } });
+    await Promise.all([p1, p2]);
+    expect(service.getSnapshot().status).toBe('ready');
+
+    // Now truly unmount last subscriber while a new retry timer is pending
+    unsub2();
+    getSpy.mockRejectedValueOnce(makeAxiosError(502));
+    const unsub3 = service.subscribe(() => undefined);
+    await service.checkNow();
+    expect(service.getSnapshot().status).toBe('starting');
+    unsub3();
+    await Promise.resolve(); // microtask runs pausePolling()
+
+    const callsAfterUnmount = getSpy.mock.calls.length;
+    await vi.advanceTimersByTimeAsync(60_000);
+    expect(getSpy).toHaveBeenCalledTimes(callsAfterUnmount);
+  });
 });

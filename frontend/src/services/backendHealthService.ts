@@ -86,8 +86,22 @@ export class BackendHealthService {
       this.listeners.delete(listener);
       if (this.listeners.size === 0) {
         this.detachWindowListeners();
+        // Defer cancellation to a microtask so React Strict Mode remounts do not abort in-flight checks.
+        queueMicrotask(() => {
+          if (this.listeners.size === 0) {
+            this.pausePolling();
+          }
+        });
       }
     };
+  }
+
+  private pausePolling(): void {
+    this.generation++;
+    this.clearRetryTimer();
+    this.abortController?.abort();
+    this.abortController = null;
+    this.inFlight = null;
   }
 
   /** Starts a health check if idle/unavailable, deduplicating concurrent calls. */
